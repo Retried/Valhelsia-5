@@ -3123,6 +3123,11 @@ hash = "f2bdada853b7968d2106949fcc1327dd0f445149a75c7e523f9d07c05d6d9fc0"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "30c94ab9f98e98a854c4c193d3d07d390e62de339145c7671db1c98b8863501a"
+metafile = true
+
+[[files]]
 file = "mods/environmental.pw.toml"
 hash = "527e595e794e670d9c7bfefb05027d56c9f83250ff04bbc4697f3780da0cdae5"
 metafile = true
@@ -3165,6 +3170,11 @@ metafile = true
 [[files]]
 file = "mods/falling-tree.pw.toml"
 hash = "b5f5ad1499a895f3622ebc5e0ea6294b3733dc2f9888e77355822e470b6d4931"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "4206562f7ea19b9db665f4bc2ff87d7d835ba5e7f2aae354826351e030f6f31b"
 metafile = true
 
 [[files]]
@@ -3260,6 +3270,11 @@ metafile = true
 [[files]]
 file = "mods/iceberg.pw.toml"
 hash = "9b1c5b42fbba136057f7a8073382fd1338bb301a037f622afe9d16e02d8f7438"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "76e7b7387254dbcf20376080bd0ddcba26f4c4f9d3abbc37362f7df5a0d5b9d8"
 metafile = true
 
 [[files]]

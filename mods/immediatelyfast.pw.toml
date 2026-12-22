@@ -1,0 +1,8 @@
+name = "ImmediatelyFast"
+filename = "ImmediatelyFast-Forge-1.4.1+1.19.2.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Retried/ImmediatelyFast/releases/download/v1.4.1/ImmediatelyFast-Forge-1.4.1%2B1.19.2.jar"
+hash-format = "sha256"
+hash = "5e180ff27f47c08cc284e9969d3e5ba7c4965f36e7e15d94dcc3b18a1e277007"

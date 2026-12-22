@@ -10,3 +10,6 @@
 # Mod files are downloaded from the list in mods/*.pw.toml
 /mods/*.jar
 /mods/*.jar.disabled
+
+# Build output of our own add-ons
+/addons/*/build/
