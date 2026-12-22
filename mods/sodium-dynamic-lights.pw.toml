@@ -1,0 +1,8 @@
+name = "Sodium Dynamic Lights"
+filename = "sodium_dynamic_lights-2.0.2+1.19.2-forge.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Retried/SodiumDynamicLights/releases/download/2.0.2-mc1.19.2/sodium_dynamic_lights-2.0.2%2B1.19.2-forge.jar"
+hash-format = "sha256"
+hash = "7ed4fbce07b9e75b71a0eb49863f0df1cc8a8f4f81f878545aef8fbe072b50de"
