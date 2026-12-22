@@ -3073,6 +3073,11 @@ hash = "d0b28810e1fd6bc162e85092a8a8158835c59a3be7b63060cd461c0e3e62c042"
 metafile = true
 
 [[files]]
+file = "mods/embeddium.pw.toml"
+hash = "482540a297fb3b335394ee347b2d101ea83b1796e269912d8c1fef8c789fd82e"
+metafile = true
+
+[[files]]
 file = "mods/emi-create-schematics.pw.toml"
 hash = "5b868281bacabe0a86c12adf1c4360f63d9fd5115f9d82a16023ce13fceafdb5"
 metafile = true
