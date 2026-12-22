@@ -3168,6 +3168,11 @@ hash = "b5f5ad1499a895f3622ebc5e0ea6294b3733dc2f9888e77355822e470b6d4931"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "4206562f7ea19b9db665f4bc2ff87d7d835ba5e7f2aae354826351e030f6f31b"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "2f0d30f69784a97558a03cec6e647be036bda30602dde06b82df78cd4ef464ee"
 metafile = true
