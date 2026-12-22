@@ -1,0 +1,13 @@
+name = "BisectHosting Server Integration Menu [FORGE]"
+filename = "BHMenu-Forge-1.19.2-2.4.3.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "1ebd27d7aa580a89a84a302e1e7bb4e7d5951ac3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7207886
+project-id = 585546

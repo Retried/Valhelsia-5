@@ -1,0 +1,13 @@
+name = "Dyed"
+filename = "dyed-forge-1.19.4-1.2.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d7009adabd7bc19de17501bbcd415f7322ff6c31"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7067585
+project-id = 577468

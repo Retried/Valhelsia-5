@@ -1,0 +1,13 @@
+name = "Fusion"
+filename = "fusion-1.3.18-forge-mc1.19.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9c2cee1c53ffd4e7379b3c8186e4bf5622809e1d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10397078
+project-id = 854949

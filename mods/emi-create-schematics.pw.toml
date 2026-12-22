@@ -1,0 +1,13 @@
+name = "EMI: Create Schematics"
+filename = "EMI Create Schematics [1.0.0 forge1.19.2].jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "640a543f0e25b6648b116a5eb7934306445336e7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5216819
+project-id = 940673

@@ -1,0 +1,13 @@
+name = "Just Enough Botania"
+filename = "Just-Enough-Botania-1.19.2-v0.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "2058f56123dcce08d31197f5c9900b4dadd115d2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6795364
+project-id = 1286494

@@ -1,0 +1,13 @@
+name = "EightsEconomyP"
+filename = "EightsEconomyP-1.19-FORGE-1.1.0-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "78693efa9408fada5e15f136591e941ee0ad7bca"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4007963
+project-id = 559967

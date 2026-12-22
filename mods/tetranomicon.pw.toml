@@ -1,0 +1,13 @@
+name = "Tetranomicon"
+filename = "tetranomicon-1.6.0-1.19.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1b4a231a16524629fbc1cc7a9226bd499fe82c0c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6284082
+project-id = 445385

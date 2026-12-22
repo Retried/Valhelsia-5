@@ -1,0 +1,13 @@
+name = "Cloth Config v8 API"
+filename = "cloth-config-8.3.164-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "086360d08224c2e22e33802fefc40970e2019f26"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10271002
+project-id = 348521

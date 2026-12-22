@@ -1,0 +1,13 @@
+name = "IntegratedCrafting"
+filename = "IntegratedCrafting-1.19.2-1.1.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4db6ea85ca8f6b22f7aa5c049aae5c63b59af85e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7246581
+project-id = 287357

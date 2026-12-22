@@ -1,0 +1,13 @@
+name = "EMI"
+filename = "emi-1.1.24+1.19.2+forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f9204f839906f986ffb824877c33d7e2ba977085"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8081373
+project-id = 580555

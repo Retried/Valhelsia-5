@@ -3,3 +3,10 @@
 
 # ProbeJS Data
 /kubejs/probe/
+# packwiz exports
+/*.zip
+/*.mrpack
+
+# Mod files are downloaded from the list in mods/*.pw.toml
+/mods/*.jar
+/mods/*.jar.disabled

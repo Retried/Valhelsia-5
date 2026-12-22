@@ -1,0 +1,13 @@
+name = "Every Compat"
+filename = "everycomp-1.19.2-2.5.37.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1286a1d78b1a96e97b6046749912ff7cb2a9d50c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9391442
+project-id = 628539

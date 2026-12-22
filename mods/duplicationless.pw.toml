@@ -1,0 +1,13 @@
+name = "Duplicationless"
+filename = "duplicationless-1.19.2-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b86c86997a41de68c2468ef5cabf6e54fbcbfa4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7446384
+project-id = 1380105

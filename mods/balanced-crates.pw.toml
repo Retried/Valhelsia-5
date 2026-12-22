@@ -1,0 +1,13 @@
+name = "Lettuce's Balanced Crates"
+filename = "balanced_crates-1.7.71 (1.19.2).jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b369b21b0277c3766527d2be01a432f949181444"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5059120
+project-id = 641089

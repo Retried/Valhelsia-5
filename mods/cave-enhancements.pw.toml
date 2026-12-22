@@ -1,0 +1,13 @@
+name = "Cave Enhancements"
+filename = "cave-enhancements-1.19.2-2.1.12-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dd86be6916d38f9898def46fefd584203a731d20"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4534808
+project-id = 597562

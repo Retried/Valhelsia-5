@@ -1,0 +1,13 @@
+name = "Immersive Petroleum"
+filename = "ImmersivePetroleum-1.19.2-4.2.0-29b.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "25fe64cc3f9a7b325acc9c9e32b8590f8cb7db46"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7413342
+project-id = 268250

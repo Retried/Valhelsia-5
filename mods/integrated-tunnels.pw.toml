@@ -1,0 +1,13 @@
+name = "IntegratedTunnels"
+filename = "IntegratedTunnels-1.19.2-1.8.43.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b86896d5e3cb4543c422493151785b11d3532413"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7245759
+project-id = 251389

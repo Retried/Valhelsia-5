@@ -1,0 +1,13 @@
+name = "Not Enough Animations"
+filename = "notenoughanimations-forge-1.12.8-mc1.19.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "b126e614ee988ae8a1f74f773ccc1cb2c96ad1ba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10158103
+project-id = 433760
