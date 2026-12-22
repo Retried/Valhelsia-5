@@ -1,0 +1,13 @@
+name = "Ad Astra: Giselle Addon"
+filename = "Ad-Astra-Giselle-Addon-forge-1.19.2-1.30.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4bfa4bb9528731ebb9af146702f0a714ca568ac8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10241908
+project-id = 714958

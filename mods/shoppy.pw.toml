@@ -1,0 +1,13 @@
+name = "Shoppy - Player Maintained Shops"
+filename = "Shoppy-1.19.2-FORGE-1.0.7-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a2bf1a0399fa75b49ec50ed108521a420955f3a1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4510076
+project-id = 559983

@@ -1,0 +1,13 @@
+name = "Rotten Creatures"
+filename = "rottencreatures-forge-1.19.2-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e6dbaf79d7c147e9553e62a61b8f07324d6f85b8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6336715
+project-id = 371033

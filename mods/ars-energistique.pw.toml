@@ -1,0 +1,13 @@
+name = "Ars Énergistique"
+filename = "arseng-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c96f89ab5f290e426a6c05900ec5c28deffdd9be"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5971141
+project-id = 905641

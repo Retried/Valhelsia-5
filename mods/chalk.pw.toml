@@ -1,0 +1,13 @@
+name = "Chalk"
+filename = "chalk-1.19.2-1.6.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "efe8a8a4598a1cedded3e8fec1faebb33904fb56"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7370701
+project-id = 533748

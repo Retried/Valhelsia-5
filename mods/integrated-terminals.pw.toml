@@ -1,0 +1,13 @@
+name = "IntegratedTerminals"
+filename = "IntegratedTerminals-1.19.2-1.6.17.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b237d77672a376e6398ed0dc76259228df95d385"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7738420
+project-id = 295910

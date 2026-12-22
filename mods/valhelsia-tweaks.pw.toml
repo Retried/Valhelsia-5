@@ -1,0 +1,13 @@
+name = "Valhelsia Tweaks"
+filename = "valhelsia_tweaks-forge-1.19.2-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "24d826a32275647b1b9e1bdc8140b414cbbbe16f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4424367
+project-id = 377624

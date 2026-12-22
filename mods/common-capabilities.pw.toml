@@ -1,0 +1,13 @@
+name = "CommonCapabilities"
+filename = "CommonCapabilities-1.19.2-2.9.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7e38f71a86f71de2ea49a5c83b019c7cd2c35728"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7229316
+project-id = 247007

@@ -1,0 +1,13 @@
+name = "Platform"
+filename = "Platform-forge-1.19.2-1.2.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d151ea1da94c3bc174fc5dc900252579bb914c10"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6441844
+project-id = 997634

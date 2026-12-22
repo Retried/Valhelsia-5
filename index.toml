@@ -1,0 +1,4161 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/Advancedperipherals/world.toml"
+hash = "b9715f87afc918ae6b4f5eb3f0094d985f425f47b5fbdafcbf62eddd25cd5e78"
+
+[[files]]
+file = "config/Mekanism/additions.toml"
+hash = "165b3a1de447d3610773a4dfe11467a205719da0b42ec6f42a4ecf903f0be2a0"
+
+[[files]]
+file = "config/Mekanism/generators.toml"
+hash = "61d120b243735c4d964f5fa3eb894c753ba514bb999e51871d4cfa5f62dbe547"
+
+[[files]]
+file = "config/Mekanism/tools-client.toml"
+hash = "992f8d148078fb46b8f28a2e412fa02f9344c704bce031cf1d8636ae9fde84a3"
+
+[[files]]
+file = "config/Mekanism/tools.toml"
+hash = "41c30fcb409092ca2324111ce6f9a13606f4877a611860acf9aca4f6887f00f8"
+
+[[files]]
+file = "config/Obscuria/obscure-api-client.toml"
+hash = "70e51a68b1480554b6796304e476204a8ba13115b9647cb6ec9a2d16d6d06519"
+
+[[files]]
+file = "config/advancementplaques-common.toml"
+hash = "6423bfc2779a45c078da478c2b62ff025739ff3cc252113819d34b4485f57327"
+
+[[files]]
+file = "config/aether-client.toml"
+hash = "8184919c17759dc3db1529919795fad41879051fb71edd687c4acfb8ae55dfd2"
+
+[[files]]
+file = "config/aether-common.toml"
+hash = "543ac34c21ccdc28e7416dec471325e68c46fc855348d2b6b19985e48fdbca9e"
+
+[[files]]
+file = "config/akashictome-common.toml"
+hash = "8992022103dcd18f536e0baf86deed6319e278c44dc2f93791624690a8f41dde"
+
+[[files]]
+file = "config/alexsmobs.toml"
+hash = "6ef63e53a4ad6740a10a1e5faa4612bde393764417a3024ba853551158fabc44"
+
+[[files]]
+file = "config/alexsmobs/fly_spawns.json"
+hash = "795b1e8e8551ab6a0dc21f719f0d7ada1f36e102cc143163889c321d57cb6e2e"
+
+[[files]]
+file = "config/ars_nouveau-client.toml"
+hash = "4f9e67c72b56261fff0dc684b035bccafb84b09d5aad962daaf1cb3d58421131"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "d3f451a95e9cbec550e3284eab523f75b730446c5a3b42b11de2a6036c415b9a"
+
+[[files]]
+file = "config/artifacts-common.toml"
+hash = "c3e79ce2466b7a0e2fb0ccb67d74515b3817132755a9bbe091e3d86113fadf05"
+
+[[files]]
+file = "config/bcc-common.toml"
+hash = "4ecbd190d89b2bbfcbbc1301f4654ea4ebcb3cc322884da963944034bd5461cb"
+
+[[files]]
+file = "config/bettermineshafts-forge-1_19.toml"
+hash = "5773d8ad4e222bcb3f113baa1bae1dafb4702fa5d10e33f7927b00573ff5f267"
+
+[[files]]
+file = "config/betterstrongholds-forge-1_19.toml"
+hash = "c16a5d6c1b55471b34912508d2d631f5abcc1b292fdf9c1669df612adc44df2c"
+
+[[files]]
+file = "config/bhmenu-client.toml"
+hash = "30944a66b28317ac16493094f5663e3f4e39c2e3d59423a4f564ec047f45b6c8"
+
+[[files]]
+file = "config/biomesoplenty/biome_toggles.json"
+hash = "9b3ce56fbc4d85da00f8ce3020e0762999b5d6b3b14472bda8a3aed5ee4400e2"
+
+[[files]]
+file = "config/biomesoplenty/generation.toml"
+hash = "4a107cb95fb44318696b91506031ff1e46c2733dde577ecb9ca1b6657046acf5"
+
+[[files]]
+file = "config/blue_skies-client.toml"
+hash = "4ecac62e844a47731131b44a45878c36305096f2901b4cb93512662a68ae66e7"
+
+[[files]]
+file = "config/blue_skies-common.toml"
+hash = "a0cfa288244b91c15a869290e75841baa0150f2f0f7c052b4ca8805c4736c305"
+
+[[files]]
+file = "config/carryon-common.toml"
+hash = "3d855d063d58d25e7c6b7aa3c068d832c6f6b032c7fcb1b6a72567c34959d543"
+
+[[files]]
+file = "config/citadel-common.toml"
+hash = "0a41518641bbb4133fc61b934e8663ae5271ffd8190a281e5b35d1efd97fb3e3"
+
+[[files]]
+file = "config/clean_tooltips-client.toml"
+hash = "4771831147b3d5eb2ce9ba6798496b6dace3553b9d7a79220797161d9378c864"
+
+[[files]]
+file = "config/connectivity-common.toml"
+hash = "73ebfa713bedbfc8011fd40e7436ed58ecb418ce757b1d79be21a4b9375b5885"
+
+[[files]]
+file = "config/cosmeticarmorreworked-client.toml"
+hash = "3962d8a9658d9909872b326dbba01e263adeb96c0ec0276f7393c7eeae8bfd1d"
+
+[[files]]
+file = "config/cosmeticarmorreworked-common.toml"
+hash = "6757206ceb6a84e7fb186baf20d58686429a15c03f3f59305fb049093a335536"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "cafce50cace493d1e3fa788c0433c5ca7c638fb4de215417e6bb38abaa6e0f0d"
+
+[[files]]
+file = "config/createaddition-common.toml"
+hash = "3e7a5c325cf4bc9e54427d644077d2e236c47d63f808bb9f680077194f5bf455"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "7cf6949ac46e9e6ca82a082b23e2a8ab6609e31442f778950c32d6302b994dc3"
+
+[[files]]
+file = "config/defaultoptions/options.txt"
+hash = "4c41bb693aeadf4f2f193c9ce121a51f1e91dcd68e570bb7b7845961c0b53dbc"
+
+[[files]]
+file = "config/domestication-innovation.toml"
+hash = "21ee0cd2e31c259fb145c34808a2329c1344ee38cd8e3dc8a93ccf12ae2c767f"
+
+[[files]]
+file = "config/ecologics-common.toml"
+hash = "55b5bfc839bde51a505d97080c2441cc7ac1c5a8ce8ea2ba650dd7dfab45e006"
+
+[[files]]
+file = "config/fallingtree.json"
+hash = "25cf805f5fb9fe067c7df809df00cb3f5e1458037d25a58dbb2e96ef4e738155"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "33a7538189b104668ba576efd64da9f2dfba1a8ec5e63c99a95eb2085175633a"
+
+[[files]]
+file = "config/fancymenu/customization/valhelsia-ingame_menu.txt"
+hash = "3592e8c096ae375345b458ab89ffe7c1ad944b09028a4b74460bef9d715f6255"
+
+[[files]]
+file = "config/fancymenu/customization/valhelsia-main_menu.txt"
+hash = "0f7dd53e559dbea1f389243ef3cc5ca57270a50d9f96a9e6c8e74cbfc4c7ea0d"
+
+[[files]]
+file = "config/fancymenu/extensions/fmaudio/config.cfg"
+hash = "f3e260206c13bf58788b0572f453f95a3b7c67066dbf85f1a1118c1126d11d62"
+
+[[files]]
+file = "config/fancymenu/extensions/fmaudio/locals/en_us.local"
+hash = "d1a39200e583c953b6f56d972ffa0361fc5740e4f69809c22cf2e76486100396"
+
+[[files]]
+file = "config/fancymenu/locals/de_de.local"
+hash = "13485f1d678322a328e798c34f1ff9f7f9c690464d1050e2e7c1ea02b0f49b61"
+
+[[files]]
+file = "config/fancymenu/locals/en_us.local"
+hash = "b0d171d4b61ec85b02e1f1e30a1cdc299ce5f5236dbad01689606923d99ca4cb"
+
+[[files]]
+file = "config/fancymenu/locals/pl_pl.local"
+hash = "66d4e9b270d4d92bffd85b13255def475d3ff6c865965deaa700be2ed1b08bc0"
+
+[[files]]
+file = "config/fancymenu/locals/pt_br.local"
+hash = "0b19fc1d8bd8c86435eb39886116aceb3b4554fa749561fc87be2df0157a134c"
+
+[[files]]
+file = "config/fancymenu/locals/ru_ru.local"
+hash = "2120cd2e1de7d8ec9ee8d18f24db70645e92042ba55ffbbc68403ecdc8a50fce"
+
+[[files]]
+file = "config/fancymenu/locals/uk_ua.local"
+hash = "c9a592ff8445f3d8d6a87a59df27e72a67b71afcf0fc03dad27a5ded2f94a780"
+
+[[files]]
+file = "config/fancymenu/locals/zh_cn.local"
+hash = "50cf30919fd2c7b11f6ce246425d657e3b93dfb919a0b6fe4730dc5d9fee0d2a"
+
+[[files]]
+file = "config/fancymenu/menu_identifiers.db"
+hash = "9dfa943b1306339bcea776147394c19db55f7cfc41ed3f3fb639f41a360baffe"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "f587a6032eb66f758431158dc6bd54540bebb920ea65ac85996d06385b4740aa"
+
+[[files]]
+file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_0.png"
+hash = "8818286937093a12d2739c6ee5aae672ce78902859ba98f7a032d0d9c6c9cd49"
+
+[[files]]
+file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_1.png"
+hash = "9c540646aa7b9a5ca473585cdaaf265bed20858d3c103effabfcbe40fd1509b9"
+
+[[files]]
+file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_2.png"
+hash = "e38c387ff82815a23fc83fd0aede0d382e6af70f041c8bfaec5ad7432f6b93c9"
+
+[[files]]
+file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_3.png"
+hash = "406b14b8eb0e3356125f2dd85deb28b74521fe061d0d419d98130ea889f91671"
+
+[[files]]
+file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_4.png"
+hash = "62c992150cd5db1ae38404520df89fd480a5e2bdaef4e8b0968ae671ea2ecd50"
+
+[[files]]
+file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_5.png"
+hash = "a79c72bd938e1184cfdf557300a3ef6e225cb894b9941009c45c1555de3be311"
+
+[[files]]
+file = "config/fancymenu/panoramas/valhelsia/properties.txt"
+hash = "6539abce90303fee5ee48f5fb387f31fbfe0433686d7ca60ffbe4082848687d3"
+
+[[files]]
+file = "config/fml.toml"
+hash = "82818e661324621728305cc484607de0a9c18bf6a1948fc665b86334473215ff"
+
+[[files]]
+file = "config/forge-client.toml"
+hash = "466697f1bb5630e7728bf99cdeaadc128caf79f7d3512e92d780418e8415b7f7"
+
+[[files]]
+file = "config/galosphere-common.toml"
+hash = "0fd55a98e69cf11d193dc1b8b2522f76452918e83a6fe28707f6910db25619c9"
+
+[[files]]
+file = "config/goblintraders-common.toml"
+hash = "547ff820159b87e8234af533328bce5f95c7c2de158c4b7215e7b6dd3141eb8d"
+
+[[files]]
+file = "config/guardvillagers-common.toml"
+hash = "ed5e9ab022784017698694016c17bfe349807370c4e9996ffa6384753ac6edbe"
+
+[[files]]
+file = "config/hourglass-client.toml"
+hash = "612d38f3af44ce3d0284cb5825d1530857df36a2bc562f06ab1c4f5f09554245"
+
+[[files]]
+file = "config/hunterillager-common.toml"
+hash = "e93d2aea43385f78f7704808a0f625987a7652412799752b4c3d2a766a41e49b"
+
+[[files]]
+file = "config/immersiveengineering-client.toml"
+hash = "d43f72f04db9e4e10f20b9351e9e40baebd342097feff54ee85a5ba59ffa9f95"
+
+[[files]]
+file = "config/integrateddynamics-common.toml"
+hash = "0f8420091ccd125ab0d055db73720c06e9a335834b3ad628955bc3e15707c801"
+
+[[files]]
+file = "config/inventoryhud-client.toml"
+hash = "72d055ad466f563b3c594f0a383126c46ee2a0ae5db94510b320762b744d1ec0"
+
+[[files]]
+file = "config/irons_spellbooks-client.toml"
+hash = "d8a5be0e166b52d0483e9f874a040f87670bae820aa7540cdd7a8455a7d0f1c4"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "2e9a321f5e4a5ce166dbc226bcf977ad1f4a076bb7e3399537221b8faa3a2547"
+
+[[files]]
+file = "config/kiwi-client.toml"
+hash = "7eafab020ed277df8be96cdb63acdb3b83090dcfaebc8b6c960fb04d6908e111"
+
+[[files]]
+file = "config/lightoverlay.properties"
+hash = "10d97d022d0b848efce7d91f15b76523f30b5e698dee825134b46c8cc8415b18"
+
+[[files]]
+file = "config/modularrouters-common.toml"
+hash = "ec87723886aac2b5a735842701c27484c98eea98c6e736ae919d0c6db7f551c5"
+
+[[files]]
+file = "config/neapolitan-common.toml"
+hash = "812676da41e2419337aeabf1c9869954948bb4fcb8d3f32d66f556cf610b7cd4"
+
+[[files]]
+file = "config/neat-client.toml"
+hash = "c9bfce963e526aad7a575a59c721eca0a59fafcf8bcf621d12bcc4c60c63bcb0"
+
+[[files]]
+file = "config/openloader/advanced_options.json"
+hash = "97c64147276f55cad728249dd77602661e2327fa178aeb8e0db12866df448211"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/block/alu_fence_inventory.json"
+hash = "9241a6e04029a525fd9575f8de7b935e526d99672ef67cdbb075a523009347e4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/block/alu_fence_post.json"
+hash = "265b959ff97c7f93e1e68055b812aab386274e4f9c345631aa7e4780280496fa"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/block/alu_fence_side.json"
+hash = "76c95dd1d5893df12aebead4de239836352e2514c44cc4f5af2105ed5610081a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/block/steel_fence_inventory.json"
+hash = "08bdcf169a9e7f2703e0c85567229fda222b9426bab6438de50289eb58741b87"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/block/steel_fence_post.json"
+hash = "157e77d6da3de510d66dc080d783185fff31c35fa0df826d853571461d82b1ca"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/block/steel_fence_side.json"
+hash = "ff824d622ac5f7201d8430bb790517334d888ffb3d87b6ba90879b7fcb64ad3b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/item/alu_fence.json"
+hash = "5c5166c6c735b81e1e3a053f6ea3ef68319f9a56346a7a32323a6fa1977fbe94"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/item/steel_fence.json"
+hash = "fc0848ccdf64d6d3ecf9cd7994a103de070866da8d9d3a64fec65398265055eb"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/aluminum_fence.png"
+hash = "5eba2a00cce1e883d1868fcdae5f0f3dfd733f88f4f407beb33caa64ea46b255"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/aluminum_fence_item.png"
+hash = "60d1adcae7b294e562165272e5abfd1e95c17bf70453e5a850bd38f90c26b055"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/aluminum_fence_side.png"
+hash = "15d64c819eba916a3a0b028d531b7aec4ed1a318fcb93cf8495558421ca37cec"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/deepslate_ore_aluminum.png"
+hash = "cbb912a9dfcb33840f6f12ae166d90d202b81549064a6714eb8d9dddd6a104ba"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/deepslate_ore_lead.png"
+hash = "3f1728f3b67eafca94bc7a114da490d03e65dcc1bcb0c0d7b044f35c4ce3e990"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/deepslate_ore_nickel.png"
+hash = "1d64bd50fbeac82620b0f12d29044a4a71de17f9f62fb100c0798d2a09e0491d"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/deepslate_ore_silver.png"
+hash = "2f57e8a0271fe0153fe0cf37bd36092f221c1d9820a8da77090120839ae67e02"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/deepslate_ore_uranium.png"
+hash = "e4e86892284d0b8dd9757687adb454c0db57f97ec30a6e4186b805ffb674ef7c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/ore_aluminum.png"
+hash = "85b13d4ce64b62de88fc6c28fd543eb3b2573b8b197c31de8ec74570f6602597"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/ore_lead.png"
+hash = "2d79edb444437e4a8708c94896d0bde48fb60769ac254e76acf40ad382082c3b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/ore_nickel.png"
+hash = "7ab0ff313497e2cb95f252e3c9f990c60d8ebe3d924da8d1ef2b366e5848277e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/ore_silver.png"
+hash = "6f69ce49c1042e033f509af8ad60b12d060a56dfdb79d6dfc08325f7c2ff6ea7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/ore_uranium.png"
+hash = "2b80e11cc7dd502a098739edcc6e558dcc89ce58c9fb2c0fe9830d8c9b2f58c8"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/raw_aluminum.png"
+hash = "814ea65d3db2bf07017e6f41be3b6b91c0ff9a4f9a24bda663e6f5fda144f171"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/raw_lead.png"
+hash = "c8c942588e1c283ef4efeb46a0014c86d2583be8ae303e11cefe20513ca836c7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/raw_nickel.png"
+hash = "1fd14df426ccd650068f659f5ebb0dc1335bce5ba1161268086986a38ab6b189"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/raw_silver.png"
+hash = "99be060df7a06eb25cd5b2e52089c7faa35dd02cb179e520e16e326d153da79a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/raw_uranium.png"
+hash = "405a0ed5dd574c44f225aa06c1089b72fc0e838c78f0005f5b4ad7856c514124"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_aluminum.png"
+hash = "c6e161c9b9e6b1ddf481c225bc6c409e095cb145fdbb1a32a9af875311c8f4bd"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_black.png"
+hash = "87034bf9276b1cc0c1a8d659198b0141b6da9dc76ee688e296af70af7b92e0f0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_blue.png"
+hash = "53f36950d8b8515a53432a1608131a775e9b4236a8d7d3f434f55a5ddbb64127"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_brown.png"
+hash = "40871c0b1db23e27d55affee1b40aa8b50657cb97d2329ce289cb9f517e10edb"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_constantan.png"
+hash = "606f38bb5dc10049aa1d58c0f422de33ab4c8ca2077b0e6358d205d9c1ac04cd"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_copper.png"
+hash = "066d577861caf8ed0d56a394a81fc5f2ec981857b4a765a87566ca1475a5397e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_cyan.png"
+hash = "fe39a9f09aeaf2025eeed6d9deb6ff7d5e1d9833032d8419dab0f0c3ee742bc6"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_electrum.png"
+hash = "b3aa1e7de1b30ea47edd719a8f7059826bb3e0c6e9256c814de40a334905e541"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_gold.png"
+hash = "83b20237f3a00b387b00fd69b363b22094699cdb27218f1e79b39f5d5aef4614"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_gray.png"
+hash = "d96e1eacac2b5f35442e623c5387013f0c0f2d1b9846b5dd215490b97963b135"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_green.png"
+hash = "a59238d7d01aee98994d735b2236c312470b2e4a257a846dfbe8865ca8483b7f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_iron.png"
+hash = "cc1d0fc1813ca0afdd750553e1d0fc64844b882770a1f83ad1b1d23ddb5b138c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_lead.png"
+hash = "d977e90fd64854b3a4c2538849d12cd6942c800e04ba4af9d69f526044c231ea"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_light_blue.png"
+hash = "d45ef05f7d525ae0461b1b2b1c6008b30c3227eaa0a30fa460aeea61ea41fd9f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_light_gray.png"
+hash = "6b3497dfdcfa46f24543a5d294825c07618c7d44e9bbd1f5ca2503395defa8cf"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_lime.png"
+hash = "dbb460cdb1368c0e275d97ef5e7889c874f98735a88d312def47339bd2400dbf"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_magenta.png"
+hash = "8f5f831e4160fa481eaee3ec8f78d4990111bce447697c6d512cfa2346009dd5"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_nickel.png"
+hash = "28b4b641a977ec0abaa1bb536a9120f07fe3ae2d17908d86fbaebfbf001afd6a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_orange.png"
+hash = "763b6725bee71ff79453dab98ff8779c2648d33ca55ab47989ce92c9a56c1502"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_pink.png"
+hash = "a5358ab53ebc096a34b414b31c12ca7ae28b016757621ffe9c963190fe63e36d"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_purple.png"
+hash = "ff0820299fe6348edba22d88e193fe8eefc2dc3cbbdf378d277c27c0c0a2f9b0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_red.png"
+hash = "25f5876fbd6a7e5b8d180df9d3df4cc58ab662bf979f989527bc208b9d5d9576"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_silver.png"
+hash = "566c415a8e320ea0118cdefdb6a4e420b09f4ff63ccdab719e119d4fb508c9cd"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_steel.png"
+hash = "9e174f7c1418f8bdc51b5d297120b09f92ce25f4f52fed1e1ac3896f1e2b1614"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_uranium.png"
+hash = "3ad6955d10d3ad42565c6f15649ab4b9ec5ed5543e8edf77f206416aefeeb6e5"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_white.png"
+hash = "7c9a658a5d5bf803c9480b25a7c5583cd0b666875c59a0385535e43d38b7aff5"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/sheetmetal_yellow.png"
+hash = "93ba4e3795e34ab64b08ea1ecfc8bd29defd8f48ed4bf3f8f668862b6db2d64d"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/steel_fence.png"
+hash = "b15bca4405e4fc22fff6af0991232dd230a0705a71ba6fa0d7ef08a4b55c9134"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/steel_fence_item.png"
+hash = "cc0390930eb7dc6ec879abee4360e125b846e77c6d088e8ee4f7737b5600fcc1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/steel_fence_side.png"
+hash = "4b3757986457bf7bfb9135c4026c00d2a8e09bb921d1235296be8b15d227a8d8"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_aluminum.png"
+hash = "ba03641c505a5e316729485b758fd15ed305e2e39533d2ee06d0b06a70fb5b70"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_constantan.png"
+hash = "7d335906f4b3eb873bc75e25a5176872e91ec722281f7e7e2e83fa080b76aa4b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_electrum.png"
+hash = "ff5799091985f5854169980f076b68178284b8ea299912704f0f0914b4bcfb08"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_lead.png"
+hash = "d2f3b290e6d839349805db68ea0272ec3fa336c18a884a09edef436705046ec9"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_nickel.png"
+hash = "b82ca44b2ad03fe7bbfc1374c469fe463e9ae39b9738674e696b727b59071cce"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_silver.png"
+hash = "71a60b5ed091a5953558746ce5cdd12b7f54d128ce4c0072c84151a66aebef01"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_steel.png"
+hash = "143c932891d3568bf657c43ab0a6ed9eebf407f95702d9284d25aa62ee9cc775"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_uranium_side.png"
+hash = "672a82640eabb1883ea2ff3a1a3c025ea468d6840fc43cb4c62a678ece71a25a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal/storage_uranium_top.png"
+hash = "0dc037940882a8509e100a1300c9b7fa6e0b5ee17b0f6b897c30f0b2029667b9"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/aluminum_post.png"
+hash = "fc4b0f987fbddf6fbc5cb86b237f25f61d691372c88985bbb6e42515f448f424"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/aluminum_wallmount.png"
+hash = "fd84b48bf959330e4fa11f8064ba7510d291656c67b4644fbcbb02ad0ebd1620"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/coil_hv_side.png"
+hash = "c5fa21dd5f6d421c2fa12ac788455fc92bb7125b36b4e7e15c3ded1114d7a76b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/coil_hv_top.png"
+hash = "8cbc9e4c5b1c635adf5e24ad2da349aa5e49967728bfb9ab95eeedeee5f36f3b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/coil_lv_side.png"
+hash = "015877d58d6d1d516bd1a07f13f0977cb427d57c952a8886bba7107fa36ab4ae"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/coil_lv_top.png"
+hash = "379122fbd4b766cd50e186e07a898d86597bcee07429ca7daf5613a71be8454c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/coil_mv_side.png"
+hash = "e4f8e1a60f583cd1d252e684b5085b297d5a15b79adfd5c153877377e316f495"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/coil_mv_top.png"
+hash = "ac0bb884bcc85bc4750f79f21d2e73bccfd9a997daf80cb46f613b090ad6741d"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/lantern.png"
+hash = "aaf1be19b42eb292c80d80c8d6ee1f38add2002659d91108a00666c74eda0ab1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/steel_post.png"
+hash = "39bee5571444dadb1c9c84852f261a585e709fed8526a38560098ce29c9c84d4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_decoration/steel_wallmount.png"
+hash = "bb817ae4c88df23adc38657b14ef48b7393bbf03b1becd50acc1b309d0f55e2b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_device/electric_lantern.png"
+hash = "d3b8569d9f1f5f92e5620eda53524b920a4187a453945d14c544e97140a08a5b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/block/metal_device/electric_lantern_on.png"
+hash = "f3e3f0c44e4daa2b42380c7739ea8afc239eb2e071722347c7f14065a7b8081e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/armor_faraday_chest.png"
+hash = "f7e0fe11be4cd00f6519bba22776fa634e2542dce948e4a6b9f9df6a6c20d2b0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/armor_faraday_feet.png"
+hash = "ec482a62f2c5f43606f6afc54c62eef297aeaa40aaeb289301e441723d7fa24b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/armor_faraday_head.png"
+hash = "82c281c6cea6f2976e6fdba08a98aa336cfbc5ab3484d4f6f364cb6a1fb9468b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/armor_faraday_legs.png"
+hash = "3b3e57279d76b87562893164f24af291e4edea31e9818aaffa4427e3489ac39c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/armor_steel_chest.png"
+hash = "f950efcc536eccd29c6211cfd5d4babd1c456aa9412ff50d668bedc90f994be4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/armor_steel_feet.png"
+hash = "6ebfb7fc4f35e379331cfcee9e38305d1058e5e1f3f02a51f33d5e9a7d463fc3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/armor_steel_head.png"
+hash = "238a8ddc295c4f9da390d5e79c8cb2c5f69c67e25e8a1b365e51ac58f680858d"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/armor_steel_legs.png"
+hash = "a0d13e9777c0ce1a043bc7ec1faccc8e07afb943f997910702eaa937c8e89e1a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bla.png"
+hash = "6aa4612e34c249cbf38441e6f743b49ee4edb6be5442ed4dedab52dcb58df090"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/blueprint.png"
+hash = "451cfa4a5539eb251ba3b8ab81cdd405e0059a42cce3c3c50ea6845101b9a228"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_armor_piercing.png"
+hash = "7bc1e170994b9d4663892824def5c58de4cafd736167121dcd420abc7cba3013"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_buckshot.png"
+hash = "b140d475160760117304a2bb96ba00af3939ce6861125b485b50a5c460fc79f3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_casull.png"
+hash = "58753abb4d9bc2bbbb7fa28ca8870995e97f90e71e2c7868c5b5f2662a1d377c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_crystalwill.png"
+hash = "5363219afc3da3ec36d9621169f3b0c047e06ecc03af327f624324a4aa586ca1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_dragons_breath.png"
+hash = "0914415b1794f7568dd0e3cbeb516c0b9d1b7d12f78b2abc197f8fd0855bfb55"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_empty_casing.png"
+hash = "a880c99f3920d475dd653c125a06cd7f086f1f668f0ea88fc78cff058d987903"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_empty_shell.png"
+hash = "c619eb781b8625557967477e35b4ea1e8d546be9d1955081913c6c5bb02c562c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_firework.png"
+hash = "35e4984fb5eeb8d32db8a02b453e5b82d5764cc6dca75cb88bfedc24a9982d71"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_flare.png"
+hash = "08fefd9ce4a74b7b8cf9fc4f017af045e36f80403d61a56927edba08cd6c542e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_flare_layer.png"
+hash = "6f6cf5b4e9ca0ad91f99316c2732ec82e33579829310140859639597020680c0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_he.png"
+hash = "55e59eafc7777184ebdb777e6c6da7bf67294b4cb1539ecf81ad091ef7064b58"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_homing.png"
+hash = "3f2ea5d68832cc8000f4fc7d52e9eedaee26832bd78f81dd79693f3add5c735f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_potion.png"
+hash = "d05e6dbaa09ba89c5efab100c392ab4c12e5b124775e0ae2da3365e9e2dd152e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_potion_layer.png"
+hash = "125b553fcc35c8dd5b67a105f9c1d1c2097cb2f367eaa00a4ceeaf7543c30dc6"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_silver.png"
+hash = "988ea24029980025d04ed98a6dc39ec7437e620c62c240a8918a0fba4a2d70d4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_terrasteel.png"
+hash = "30d2cb3a1b5601a28c57365b304160c984a273789135f19ecce843ada416a2d5"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/bullet_wolfpack.png"
+hash = "9a61fc9fb11f54ab6314cbe85a579067b059e018f4fec57769f9efb013e78359"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/drillhead_iron.png"
+hash = "54654872f7658553ef9759ef4b164b6a274f8fb463083189ebce7be4276c0b71"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/drillhead_steel.png"
+hash = "f2e918de37ff1239395b795b49f27b972938f434d38f660a376aa26bc79a8be7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/earmuffs.png"
+hash = "5b91324f91a6c31a6b8884da1858d4a432e660502bca43236eb74db7a7a4a2d2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/earmuffs_overlay.png"
+hash = "b7e7665df87a0f408a0c3d3c4080ad088c9a0f7a82cefbc681e572b13a25a27a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/fertilizer.png"
+hash = "963bf6d312e6548f786f0bf4f60af38ee580321fa84541597332c62e9aa98f30"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/graphite_electrode.png"
+hash = "9aa3fcad9c9c160a32dd71a5ea662961bbff4a34208f54998ed43a2df0b3dce4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/jerrycan.png"
+hash = "b6d5d73f1ce265ea7858aadb492365de83f953ce8fc1cef449536cc12982e590"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/logic_circuit.png"
+hash = "3b1faf6781eeecfacb3feaf4376e85c6c01be037564c9fce1d363caea8f39287"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/maintenance_kit.png"
+hash = "b132a44f080fd834fd1fd28802306b904be9dcd6b8c05443f8066b77cea76734"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_circuit_board.png"
+hash = "0f1f6040938132325146bff1e2cde298585a1a01e6fbff21dbf8823e5d882a53"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_coal_coke.png"
+hash = "27b5a97a4cc224a19cf71541e65aea37c459849bc9f598642c77c4244c67309d"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_component_electronic.png"
+hash = "f6da87bcda482123b790106b2f184b55ed2cd552bbe254ce7fc1cd494b8d520e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_component_electronic_adv.png"
+hash = "c7d38e71b28ab96e5cde32149ded9f86a62de7ce16b9dafc5710c8c89f7370a7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_component_iron.png"
+hash = "495a99ac29b282b498defd1ce4069a9c12d0ed10c770907b0f15f761023c44ba"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_component_steel.png"
+hash = "3f0dd6e605f5ec1f867bb6a03fe4e5efd109ba69aa6f3f48f16dd98bd0b57734"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_dust_coke.png"
+hash = "f19eb7d789d6000bd39d3c48c27be5586fb6e4b44b34fbe164413fd9e579bc92"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_dust_hop_graphite.png"
+hash = "28b1febe9d4097026f25e8f56e7f29916596db8f4fd57d6cc19ef38976421221"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_dust_saltpeter.png"
+hash = "16f9dfdd2ff5e1e4016153ec1c3f4c0298050469ec1d4184d635546fd242b518"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_dust_sulfur.png"
+hash = "422150c19430ebf5c5dda8d35998191554090c289e0bdb605ca49bb78097a4ab"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_dust_wood.png"
+hash = "86fb27d44e139989fdf61070c4dd9ba93b741afc4f84e34a4c79a9b8a1dd6994"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_electron_tube.png"
+hash = "2b4597ab96ea8887fe7d02a02d99b2bb05f4334a0cd26d6743c95c779784f2c3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_gunpart_barrel.png"
+hash = "1541dc4450b8416d74709cb76b6122e81c84c55227eedfefc6aa0120d082c187"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_gunpart_drum.png"
+hash = "f5cc4526ea60b74b4b83aa5bea0849433f21bd25f5aea2b142355ce910117ac0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_gunpart_hammer.png"
+hash = "a3bb228ce0ac0730965dceaed3e02d040a0c58e11291809045214b563b89a09c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_hemp_fabric.png"
+hash = "d522d84ecd3ce5a48664effe9e7ebb9a7ef212bdd98d32c3d264b04c787e976b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_hemp_fiber.png"
+hash = "d33592d7e7de070bddf585555c7af975a5f5282af873fb3991873938632784d7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_ingot_hop_graphite.png"
+hash = "06d198837341cb15f843b71ddf8efe827b5c747fccb86534e4ca3db798a019ad"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_light_bulb.png"
+hash = "37ede7889de68d56bd2b8b6b744398f6e2b60fe2998a6f56779cb57ea3a52fc8"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_plate_duroplast.png"
+hash = "4151ba55cf2804e7fbb761e75bedfc36309b9c8bb6f8edef0b2ee725477d2f7e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_slag.png"
+hash = "8272942120c3fe1084af0b1198ac1c69f41765704c7e5dbb4455cf36fac02b62"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_stick_aluminum.png"
+hash = "a665f1c932505cb44ce1e55b0bd7bda2c4ffcfa87b67ba4676df556cc101b5c6"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_stick_iron.png"
+hash = "522651ff47faa3c8c5f89765547005cbe10016d36a8700422181c7e1775c62a6"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_stick_steel.png"
+hash = "dd8523c8ce60d817ce0ce825213ac5d62359f43926bc6f06f5c2d8193aee17c7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_stick_treated.png"
+hash = "b2dd8ab3e169eddfdf14b4cef3b32810211ac83826be749b23fcbd73c2a96b4d"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_waterwheel_segment.png"
+hash = "dc0d29a68db4c82611a201ba4183ec96a8b5dc7bb8dce458745d8e1f0e0dd82a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_windmill_blade.png"
+hash = "6f05a30dbb44c57cb46d4fc7c54e85448794762a2c2e92378530ae9c007ae98a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_windmill_sail.png"
+hash = "28b272f27c924993dc4ebb732c54f80ed254742b66310a25937d4956a9ce03ef"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_wire_aluminum.png"
+hash = "96183ddbdb7b92713526598ba0de391cafc28840526dde76af7d32781b9115c4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_wire_copper.png"
+hash = "3ef58fe9d714f395558075038f309739f51f6234dbe2d308c90f5233f0fb0566"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_wire_electrum.png"
+hash = "0a4967a5a47639d9ad4d575c5cc3cf14b9c4e0e07c7ac7c23e9b9ab710339445"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_wire_lead.png"
+hash = "29db44ebbd47e77646715f47685b27e30dfbffed4595536c127dc5bce7e5eff7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_wire_steel.png"
+hash = "62388f12a2f190b807a0e117db18d77906118da463c1ac705e060c1249265116"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/material_wooden_grip.png"
+hash = "468efa5cedc990c69686aa42c5a1f05af648d943595154149085f9b615bc0c2c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_aluminum.png"
+hash = "73adf9b567a9f0a255c4392d65664b6155f73d8645ed3ca90be2bff6a9cd1edd"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_constantan.png"
+hash = "008f46e9afe4f1c8f09f8135e8dec4e84c4f9c03600fe9eecf3418d10f175386"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_copper.png"
+hash = "5fc8e4e54a092c86cf39417a4c6b1f769a8654de0e8af79429d7c4a69a514457"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_electrum.png"
+hash = "42c9c6cb685209a1c84e0fe74a7e1fee94d96aea3cf8dcc0742dd192ec599c30"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_gold.png"
+hash = "7174280a61db0c494c5fc55df8db540c8feda963085b648f41b4a65163332c3e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_iron.png"
+hash = "bc7180c655d58d687c0ed7511ede3bb924e54e0be8e0c47f7d230a9a38d534fd"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_lead.png"
+hash = "2543c00cf6997c6cc9f54eb99ed0affbc9ffb730bc6bac059ca3c404e0f5c9d4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_nickel.png"
+hash = "5d1441ad959882e9292c60042883ca36827d362f752ed00e2bdd17478adca83f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_quartz.png"
+hash = "9a0e8bc122dbf87f1a06617a2493ed1320eaea2750dc8996c570158fe27d7cf3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_silver.png"
+hash = "bc7bf6c4927c375d57eb9be69b725227495544dc0e24e52023039ea6ecf8f2de"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_steel.png"
+hash = "78c8c3258d7841034360466cd7c81d856f7402ae00d8ef48e1158bd206b0ece9"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_dust_uranium.png"
+hash = "862a73ec86061ffff734c71c0bb876717765eec4320c6746b07a4dbb0a8f49ce"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_aluminum.png"
+hash = "ff6f43d22eed17b6f651761086c2c24ad26ea0229539bf7c139a97f9bb66e700"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_constantan.png"
+hash = "bed4890706a4ea17d8de8863d8ec64d335b2507459b6db687899abefcb89f974"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_copper.png"
+hash = "ef59e77b687805ead96ba95f8e13798ebf268769adf0721d5d46bed02a419e69"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_electrum.png"
+hash = "24214286dca8191231b288f9635219dbab0dee65f23156b1f9a5b120db9ba480"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_lead.png"
+hash = "6a4493282ae984d4e6fbf4dd5cb76289f70e3b5268378da1806a573ddfcb10ed"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_nickel.png"
+hash = "d60f0402d477688986bd1cb8d16781cb3419873be0097e2d99582704bbf8e406"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_silver.png"
+hash = "42ce9ff36f168743eb34578b67102bd45ea3953128052aa9ff6e3087dfb514e7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_steel.png"
+hash = "de06060b5c7ec917e124ad288a323072c67b33809c4707efa2e1f9928526d6af"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_ingot_uranium.png"
+hash = "0ac39daaa6140e0d052b045463e7c43a4559683e5aa12a3af5f7b23762b66cb3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_aluminum.png"
+hash = "bad87539bc413523d1e00a7f02779475d5652272551a0850cdc71609c361b229"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_constantan.png"
+hash = "3facb18afb3e92315a52bc0fd76a591cdc1e8fe3e36baa77a88dad5f696dec10"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_copper.png"
+hash = "0703ffddf5b96bd7dbd464a478dc2110ca4f58508b7ea8337abd48a47e1d2fe4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_electrum.png"
+hash = "aefa8b68917b7a555f9cf4676e2450ab141b3af82d8c161f3ddd30a98ef56bbc"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_iron.png"
+hash = "40f3ad7c2c3f8b72df6ee009e246e576a2d101c7d495d4672d9fda481b1fab84"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_lead.png"
+hash = "f614718b748dd5bc322666b6ed91ebde38e989b72a9e5e365a8691d31e3bcd2a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_nickel.png"
+hash = "a254c2790fe0d032f6a5dd1d277f0d602ef9bb095c31202a8f6156f8e8dbaf07"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_silver.png"
+hash = "af85fee8709017a4d4fd50a35eb9ab69e4e5374ea39ee64af8da6a1e661a5de7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_steel.png"
+hash = "ac59b3836443c542b2929987d1eb42559b341350ad640feb4d1c096aa56fc7d0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_nugget_uranium.png"
+hash = "24608823c769b9668df17180c47035ffcfc21a4dd690407e7410f45f34fc9c46"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_aluminum.png"
+hash = "0bcccc75ad8ee337b9119a5cd748cf7380b1c8338d345efdb2862e7d29429dba"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_constantan.png"
+hash = "5d8bc21818d15e9f6e34ab9a59e4d7ddf8dc4217d03497a9b829eb1977f2a30c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_copper.png"
+hash = "09f7af7b6a3ccb7078071b4db9154c76d08fa1255e71e4eda76359e2f36f1f09"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_electrum.png"
+hash = "65fa09e8dc375da5f7994b351eddc8ff6bea2875539faa44ca7e7b5094baeda2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_gold.png"
+hash = "5e035df5d6e4865d7743f82a4eea18e79f8a5b9abf8b117b92b9e344c61da7b3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_iron.png"
+hash = "db181f9bc6d1aeb1fff8390898e0f55c85410942c11a18e3b3b3ffa5309b3877"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_lead.png"
+hash = "ccb375db079c0debe0258b14a23199b71ecaac92042e33793168c404887038eb"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_nickel.png"
+hash = "7ced28bbf8cdffbc5c7856f19f9965683a7b6e818bc50db8a90d574b471d6a9e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_silver.png"
+hash = "37c7b51a68e0ddb96d792dd29bc11b4178108994f30fa1ffc2e0537e7f1bae69"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_steel.png"
+hash = "88731f6ebbc3e714ffe7452003f7331f1e3629a3eae02416adc2ce6e642ff5f3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_plate_uranium.png"
+hash = "af5aaeeb1904121d5e75b68cf8d1f18bad0cd3089e28d013a29c0fca8e77daac"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_raw_aluminum.png"
+hash = "450e6b1f966ec6d3b08d77c163869cd4eced94e2e6ef89c846ffcfb2c718b95c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_raw_lead.png"
+hash = "f9ba01e8e97276c5573ce439794d15f9493dd66cf44f0f2b81c2d6459d95dfbe"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_raw_nickel.png"
+hash = "e3720283ccce682678e61a64ee7a71f1d8bdf1d4324dbf1ef9757ed9c4fd6925"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_raw_silver.png"
+hash = "6a1f2e264978e4c111a26d02f161f0fe8b098c7a87fbba5acde4c215cb2e2720"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/metal_raw_uranium.png"
+hash = "bc835e1e2c5120d02509ece00d62d9b42dec720676992dc8e909b2cfec343dd0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/mold_bullet_casing.png"
+hash = "7cce1f9fd4e3617a8a21cf0c6ba698eba30daa831ae4c98c1dcf7d8c32321409"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/mold_gear.png"
+hash = "35d04a97ffc1ff90473fa7432e25a33ecb8b4e4dd72f0529dfc7bd834d2ddd48"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/mold_packing_4.png"
+hash = "9bc931ef1850161e18ef8c9eec5da1dd404821e38c9d82dfc63dbf923372ce20"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/mold_packing_9.png"
+hash = "4dd6a3a64d258e7b1d223c65a9504212d153ec13228040a449c412af44c4c276"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/mold_plate.png"
+hash = "8f8a1a3b07daaf42a3acaddfd705ef4a477855e7b5cc4ec219784265767eef27"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/mold_rod.png"
+hash = "80cced29d43485b9e1f82eb3112a6d6f8591c399c296486613f96677eb814dc6"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/mold_unpacking.png"
+hash = "3cb86fc1c77b72783e741b1431249ad0fc9b50dc1079b44116703eaad35f2196"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/mold_wire.png"
+hash = "93ca7a34cb3848306de92bf4c70e3b73e91208932c8572910e6f029ae05a7187"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/powerpack.png"
+hash = "6c10b463841eebca11a51c5b93310c009e25fbdafd8947ebe97f9f6d33041a30"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/revolver_speedloader.png"
+hash = "2a1fc8d9aa7b5cba330ef928081b76943e067b573a3697b284532aa32a0ada90"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/rockcutter.png"
+hash = "b370f992b20df510e374fb4e560139c863269750a274ad183ca90eea27019970"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/sawblade.png"
+hash = "6d22c518b6739487612aebde6b3954157490a2dd4b4885cd85cdc02d0d6ede40"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/seed_hemp.png"
+hash = "8a9d11bab3bc7981d03f3c745f82e06c10fab0ed989515dfc97d7ad0808cd68c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/shader_0.png"
+hash = "905231859b10c2e63db1551857c1443a30e54135304eb097d9de7e1e15303bb1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/shader_1.png"
+hash = "b4c1e421b33404cef6a159fd508c95646d9b2b8b84dd51efd389bf4ed072f3f2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/shader_2.png"
+hash = "1f2cda720e1ae2972e6e72cbf22c8f5225095f1fcba5098407b04dc7e4458af2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/shader_bag.png"
+hash = "fe5bee115135e902eaa97be25bc6fe11fcd124e89e5f3fb1811df7b3e3da220b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/shader_bag.png.mcmeta"
+hash = "ce479ab843a80c18cb7f5852b592648b6582cd18ad7a49f12d721dde10603e37"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/shader_slot.png"
+hash = "242d6b3cd1a3f50a32160ba5f917c0716a5e803fc49ef2279e23734c479b5314"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/skyhook.png"
+hash = "2e9b15c9902577f9d2e8bcca052c5a3e436a0657aa82ea8f8a94c6e3d5395f04"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/survey_tools.png"
+hash = "f07622bc02fead37ec8204033ced0a98d232c04c554e97f83e6ca30f61c61d76"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/tool_axe_steel.png"
+hash = "457a7739bc6ffe922b246ac16c5158fef9c7a393f21bad0e9a23d956dcdcc00f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/tool_hoe_steel.png"
+hash = "514a5a28b4a6e6fc97e00b0eb2dfcf03ed0c3fd91e84092447023b15a8c018e4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/tool_pickaxe_steel.png"
+hash = "c8f79e8ea9d2b59bd99bf0d53eea784bff6344b466e0e1f240f5ab5930a77d92"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/tool_shovel_steel.png"
+hash = "ac3e70285bdef7e89e1ebbda6410c24d32156329ea832633a3d872b5c6468afb"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/tool_sword_steel.png"
+hash = "160e2f4107aa303f17c8a4741826a2e8c5985c7667b04b7ed82261e9167265bc"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_buzzsaw_spareblades.png"
+hash = "522b81c1bda5bda8ca6b33682bf0b7e920ec8c5b24f9538616b9c5c188d7977c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_chemthrower_focus.png"
+hash = "9a43bdb47df64e6bc1fbdd053999c6ff8ccb6225b09ef48ade4c7aa01ad34082"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_chemthrower_multitank.png"
+hash = "76724b3ac9b353f4caa98957bd3a9bbd8f314b561cb75ba976745eff68246447"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_drill_capacity.png"
+hash = "dbf8e917014e8a4b25c7eccbb60fa4d192a76923f15a060acac3d8bb1939b666"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_drill_damage.png"
+hash = "82a7171980dde72b169905d6ea025df4e65c80e1bc036e9688bad2c74126a000"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_drill_lube.png"
+hash = "01bded4cb7cb69bb8d96cd299b2e36324d26c9d5d9955357fd1df8c1f38336bd"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_drill_waterproof.png"
+hash = "42beabddaa121adaa4fea41a6e2714f54d8333a2d74024fc13805662f0057b0b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_railgun_capacitors.png"
+hash = "9791367148042eca2410b3179946dc5acf74d322e897a54c1e61f963e7275c3c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_railgun_scope.png"
+hash = "53e164e604d041408b7498d683d11e95dd44f26acb289eaa4cfbf39e966c5a84"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_revolver_bayonet.png"
+hash = "3623550d179a61602195673692a94b7c272a16e2bc085866c5af9d5cae2bda55"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_revolver_electro.png"
+hash = "9d31c0322fd3ca8cc6c1833f8f67daa758e501fce048aa1ddd550c26952c3ab2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_revolver_magazine.png"
+hash = "de0a5378adea9407b40ba0f562f74dd40f3775e81a85f68e2714f674f018bb83"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_shield_flash.png"
+hash = "dfd96983effc26feb6e34bc63a9f6259bd2630fea128cd9d3823429c9a10aa0d"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_shield_magnet.png"
+hash = "e40053cf2886290e66189502693da4f9b9e499455c6e126644e7a094d3cfed1c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/toolupgrade_shield_shock.png"
+hash = "6a77a30d2c855d7fa44a81e3e7daeb1d8ffa4f949a3e5fcc51605e0dded842d7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/wirecoil_copper.png"
+hash = "0a9d924dcfb671b56c79692f4c55ffe1ecd91d4e37b5a5d49f72928141f13727"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/wirecoil_copper_ins.png"
+hash = "a9c9276e4f7ae5fd75e44c9af00fad8b6ab22d75910734394e8a7bd2b7db8657"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/wirecoil_electrum.png"
+hash = "926f1a4ba243a8f3f3d9b103bbcb4cfba1df0c7a8c54f47e097897fd7c499d80"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/wirecoil_electrum_ins.png"
+hash = "7f48db3a4a7e51f84925fa2f536dcfec9d2e62c6ef151bfa9baec27c6a76b8a7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/wirecoil_redstone.png"
+hash = "cd69390e04bf8486feeaacb43421b0cdcf5fb70d2dda092c1a95f7eadb6359d2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/wirecoil_steel.png"
+hash = "718bbbab7cfc60497bb4b4e8205786ac12f2e69eadb31fca7e393653db91e56c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/wirecoil_structure_rope.png"
+hash = "495c1cbf51e5b4dc71a68d0c8e58ef68afc27b75ae313569247b61b521182cff"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/item/wirecoil_structure_steel.png"
+hash = "2cf63510dc794230e8d2e7c897946c3922a2dd7ed4fc5695556202e17f80adce"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/models/armor_faraday.png"
+hash = "470682a72efaf4787a2e7d732c3ec2c7ae58bf3f7cefd927d850e6607de0d2f0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/models/armor_faraday_legs.png"
+hash = "bfac4f64e7a6e429f31970968010ac675d2b152af9de32cc456ade20d92ff020"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/models/armor_steel.png"
+hash = "3e54ff4dfc0152cf53f51dcf697846f7fcf1e8416170a19958b14248b0629f7b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/textures/models/armor_steel_legs.png"
+hash = "91022989b8ef7cd37f7269358214e54c862494f68ce492ffa92b03f5a694bf52"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/constantan_fence_post.json"
+hash = "042f3d4be14700bf87d152cc7b2b31346ac89f17ea5bdd28328060236c88d594"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/constantan_fence_side.json"
+hash = "2fbd50bb855e1d0b324221771378ec4e9ba32289eb69682f2b92a499ac6fa27f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/copper_fence_post.json"
+hash = "362f48d4a973986f1f172bec739d47cd9b6160b2132a67de2fbd5467918d201b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/copper_fence_side.json"
+hash = "345c72a79c1d77c5a34dfda5b041a56186c8661bb0afcbe49135115b89a544c1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/electrum_fence_post.json"
+hash = "fbcdef4cd665e915ee8a2a4f5b45fb3b05d6d985170f8dfeb888de1c7e19f572"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/electrum_fence_side.json"
+hash = "a6e0c946cf4e52abbd4e9efd0cd0e9a74cb6e3882420123dc8871f78f41cd1ce"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/gold_fence_post.json"
+hash = "c2955f45f4e42982938bddf7ad681e613ac71193fb3e45fdc391a96343e2234f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/gold_fence_side.json"
+hash = "b73c8d8e48a86da5515c1039f9ce777c295d78a6f18ab9e2a51ac234d8f75ac1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/constantan_fence_inventory.json"
+hash = "584306ca48bfdacfca89654436a2b42323e3b14791fffbd2d74ef3e833e70064"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/copper_fence_inventory.json"
+hash = "8421711f85a580a2deb893b64a1a4babe50ec2dfb7a1cc4ff7ae813aa94aa26a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/electrum_fence_inventory.json"
+hash = "955f5149c2514a1d5982adffcde4e23c4b842d7ce0ac0e3274e93e97ee51c946"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/gold_fence_inventory.json"
+hash = "76c0cfaab83184bfab537e74d415dae879c5f7bc00a3795d992f69987d8a4de3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/iron_fence_inventory.json"
+hash = "312b43de1a6623e6752354499eb525504652f676aaf961445ac164eeb7694f99"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/lead_fence_inventory.json"
+hash = "09be2abf772da6beb7a3c7c8fc724d6bdb01fd20da81a39c6d64f16d6cdb522b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/nickel_fence_inventory.json"
+hash = "933f3467b372dcac5a6afa221a75d5b48e4ea306074161c57cfb051692f383b9"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/silver_fence_inventory.json"
+hash = "5b099b407ebd53cb960198539c135ce8b221a7d4a2acdab57d894bfa4c2da26a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/inventory/uranium_fence_inventory.json"
+hash = "25f9d0349cec4e1566603ca5bc99bcfe32451dac0f3e88574d7e0adaa12abbae"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/iron_fence_post.json"
+hash = "ff776ac434948592e03e2005b660c86ceea1f324a9bf7c74de553d0e2ccbbd97"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/iron_fence_side.json"
+hash = "ac91fdd80d39ffdc2029f7ee9909e0b5251458a03762d407946583b3b9ac4e1c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/lead_fence_post.json"
+hash = "6de51d33811f9557eb2b7e6e285570ac6df614f40a8d2cec480afc873d0f3e77"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/lead_fence_side.json"
+hash = "1a5b4c59b841870d16dc03f4fce56de185222062c154c553e8308dd0a16c44ca"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/nickel_fence_post.json"
+hash = "d118aecc52cd822e61976bb274c950766e26bf78a3230e6f201a23d10f7a585e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/nickel_fence_side.json"
+hash = "4584d08ca7d9e8d88b69315ab8e229d4d7a6e0db8e401b04882048e8fa2b1f32"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/silver_fence_post.json"
+hash = "6fa8b6907df00081e8e01ce298510bf1478318891db3fa0d0c2a8a431794eaff"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/silver_fence_side.json"
+hash = "239a046c65ac9f1cc1522950698acfd1c299aa85745ded9deeb9f4e33b98c6e2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/uranium_fence_post.json"
+hash = "e04d73895a102d976e9b7213395be337948fd47fcba5dfcd02b52b567cfea14a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fence/uranium_fence_side.json"
+hash = "be9e22497ed162f9a17ea525f19ef9732f1a4944600e90a46b447e631af07984"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/constantan_fence_inventory.json"
+hash = "ceb8c32d0ff795cc0c4e670f16a01cb6fb98d073ffb966a0895e593271411fe0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/copper_fence_inventory.json"
+hash = "916d65c8781cb3f042f6ccd25adf4a23ffa670fa007d97200f2912031a67455c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/electrum_fence_inventory.json"
+hash = "cb885c8702845d91dda6a80f80bc937beb9c71ca38cafe4a32b8c1fec0933f77"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/gold_fence_inventory.json"
+hash = "c9421d1925d0e2ff667ea6f4907e3342d729bf3cf50e2c4d24a438c9835f9c79"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/iron_fence_inventory.json"
+hash = "dc1cd2f157576561b3d305b413b16cfa21ed2b798246b615d88270817543b8da"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/lead_fence_inventory.json"
+hash = "c4abe086221e419ae045b5d29aab6b763556172c40d6ef4e23217428ab7afb5c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/nickel_fence_inventory.json"
+hash = "3981d0efe9f45527456cd1ffa285e6bbe9d6def51710a77b10d95feb7ba85418"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/silver_fence_inventory.json"
+hash = "d76795dbd33e31d49beb396780c8ede6e95ef593ed39e781029e37bb6e0b88ae"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/block/fences/inventory/uranium_fence_inventory.json"
+hash = "476b186482a9771e6ee69d883687e68aae763dac98cc8dec1f7fd0e015740c59"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/constantan_fence_post.json"
+hash = "2b03ea068c15501f565705b38c0604c13d2d5a1fddc4fe7200af4bd6f0df2b6b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/constantan_fence_side.json"
+hash = "1909c2af4dbf1ac3c70999bc1613d248d95ad8f1bbf15d1177bccc6fb90f8551"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/copper_fence_post.json"
+hash = "f8217aaaf40ba88a7b88f40b0498a6a0738988aeaf3882d5f4c0b0aa44684d28"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/copper_fence_side.json"
+hash = "f2ac2bb740200f33ece123181e45a9775a0447ec749e8dc6476a9836e2c67df5"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/electrum_fence_post.json"
+hash = "438ab229c946bb8595dd9767c8afe86d2f39f832b9e8888a38c863fa919541f5"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/electrum_fence_side.json"
+hash = "548405c964a0120cdd531af756674e39f7cd05f60b6a295d09ca51513a7c2b19"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/gold_fence_post.json"
+hash = "12dc956f3bf7f968ede5fe060e9cd73bcd577a585195350c3f2d2ff93a768d23"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/gold_fence_side.json"
+hash = "2879fb0f9a15bdad315c2c14881f4c71aaf1aa9c648ed8b8fcb5a7a58f157d0e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/iron_fence_post.json"
+hash = "4cc2710e412a48c31be0b3421dfd7bc60afcab690cab8d46ff505588898ab2c0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/iron_fence_side.json"
+hash = "1f9b0c7f5bdcbf7b9bd5a62998f210e10632cc1a0d8bd1849a4e7b2fdd934974"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/lead_fence_post.json"
+hash = "e9396147cde632377ec0ccb4a0c40974e3303c12ac8a947939345868d55d2519"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/lead_fence_side.json"
+hash = "81cd8a9e0f4f4dc3f2903349971dbf4641868f73b2fed384fb4f886cf247f741"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/nickel_fence_post.json"
+hash = "d6b1a3882af7807f78ff8b9bb8705ae43c53ca3d07aa38c197b43411079d01f2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/nickel_fence_side.json"
+hash = "ade62270614bfc229e5f0d293b467d9e58542f2c528c63f8693cd06bfcda311e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/silver_fence_post.json"
+hash = "61945e129b4d74d2d4c83e92410c72eaed49bd71bad9ca1c063ece0120be6506"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/silver_fence_side.json"
+hash = "fa837f34953b1b7aa9e05bc8174ff6eaac46671f579eebe6b57c942bbc9da4d4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/uranium_fence_post.json"
+hash = "014492cb4945d96c0f19e04d00c7b869cc389c92aca23953b586b9de167f6b2a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/fence/uranium_fence_side.json"
+hash = "08897ffad38a217c816565cb482e074535e0f6be22e996cf960d611dcff0d169"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/constantan_fence_post.json"
+hash = "042f3d4be14700bf87d152cc7b2b31346ac89f17ea5bdd28328060236c88d594"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/constantan_fence_side.json"
+hash = "2fbd50bb855e1d0b324221771378ec4e9ba32289eb69682f2b92a499ac6fa27f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/copper_fence_post.json"
+hash = "362f48d4a973986f1f172bec739d47cd9b6160b2132a67de2fbd5467918d201b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/copper_fence_side.json"
+hash = "345c72a79c1d77c5a34dfda5b041a56186c8661bb0afcbe49135115b89a544c1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/electrum_fence_post.json"
+hash = "fbcdef4cd665e915ee8a2a4f5b45fb3b05d6d985170f8dfeb888de1c7e19f572"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/electrum_fence_side.json"
+hash = "a6e0c946cf4e52abbd4e9efd0cd0e9a74cb6e3882420123dc8871f78f41cd1ce"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_constantan.json"
+hash = "05af633eff158fad54da4c2c9990e6f1d7c552b47f92a1d50d42d02906462609"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_copper.json"
+hash = "a733ebd1b638bf21b8a133615830c3f00422bb3ce11834eee8ff3f9e08a80fc7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_electrum.json"
+hash = "027a2b60af2c5416c0b91291a6be9c377044ff392a1984537a58041b129d9e40"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_gold.json"
+hash = "3b09cbd7db5b724f46c9cbce8a4c1ed8835e615309289ab9d5c47756a022c955"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_iron.json"
+hash = "dd9a3836ec48bc08de2efdf6a0652bd5915bedf916ffa7241e953cb94de16231"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_lead.json"
+hash = "6caf2cf2bbdc3ecc2f0848a9f955f30b552f211e31d271f66bd38ecb6c9f230a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_nickel.json"
+hash = "6fc201a3eacddb5327113a5c585c70d7967a56e06f5abd936f3dcad3769e4204"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_silver.json"
+hash = "70f25c45045c09048c3b15acd1cd1019d168bf1d9c2dc9f08ce4d211ea25b087"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/fence_uranium.json"
+hash = "9102940662efa789ca63aeceb2955da6f47c0f769a0c849b90a6d64ec6d6e0a9"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/gold_fence_post.json"
+hash = "c2955f45f4e42982938bddf7ad681e613ac71193fb3e45fdc391a96343e2234f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/gold_fence_side.json"
+hash = "b73c8d8e48a86da5515c1039f9ce777c295d78a6f18ab9e2a51ac234d8f75ac1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/iron_fence_post.json"
+hash = "ff776ac434948592e03e2005b660c86ceea1f324a9bf7c74de553d0e2ccbbd97"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/iron_fence_side.json"
+hash = "ac91fdd80d39ffdc2029f7ee9909e0b5251458a03762d407946583b3b9ac4e1c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/lead_fence_post.json"
+hash = "6de51d33811f9557eb2b7e6e285570ac6df614f40a8d2cec480afc873d0f3e77"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/lead_fence_side.json"
+hash = "1a5b4c59b841870d16dc03f4fce56de185222062c154c553e8308dd0a16c44ca"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/nickel_fence_post.json"
+hash = "d118aecc52cd822e61976bb274c950766e26bf78a3230e6f201a23d10f7a585e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/nickel_fence_side.json"
+hash = "4584d08ca7d9e8d88b69315ab8e229d4d7a6e0db8e401b04882048e8fa2b1f32"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/silver_fence_post.json"
+hash = "6fa8b6907df00081e8e01ce298510bf1478318891db3fa0d0c2a8a431794eaff"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/silver_fence_side.json"
+hash = "239a046c65ac9f1cc1522950698acfd1c299aa85745ded9deeb9f4e33b98c6e2"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/uranium_fence_post.json"
+hash = "e04d73895a102d976e9b7213395be337948fd47fcba5dfcd02b52b567cfea14a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/models/item/uranium_fence_side.json"
+hash = "be9e22497ed162f9a17ea525f19ef9732f1a4944600e90a46b447e631af07984"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/constantan_fence.png"
+hash = "b8ab9bb3a6532a637cc55a9c32df0d5c0dce4e083c160f6ea92700744cb7ba87"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/constantan_fence_item.png"
+hash = "42bb83e80760d5f27269142aaeaca308462e9a6cc45d645b2cb685a069348ac8"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/constantan_fence_side.png"
+hash = "4bf76d0fd535725fc0fad5c0b54d314db8eb88b253d48bd7961027c5e2735a2f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/copper_fence.png"
+hash = "d7c4e651e2bd3bf98b60790b873d2f841d8a2b103d240a76152a4404e0d33561"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/copper_fence_item.png"
+hash = "960bf327b73984b6d29fad184bd3f809e151cb784d095b4097d2b5e77cc3e735"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/copper_fence_side.png"
+hash = "a52e8d83e75be39396105bc8e29eb12c52d761283cf108c4e9302f2abef2b89c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/electrum_fence.png"
+hash = "538568e4542f74591482a1cc19dade897051c579ae8c2239ca14866527921077"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/electrum_fence_item.png"
+hash = "abc7a7b76244d844cbfd0ca23a437dcdae3a79b1c9355f57e31c143517d473f5"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/electrum_fence_side.png"
+hash = "68def4670e879ca1b6f09daa481706cf68f3255eb5fb9f04e3e3dada8c6ff363"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/gold_fence.png"
+hash = "2c6de3c1a585797e50be2006d0f2c9c72ac9741d3e9ba91f16cdf97bc7e324c3"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/gold_fence_item.png"
+hash = "5808b1081bac72015933b7473ab8dedb78d42b8ef9fdf87e112298e0efce3551"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/gold_fence_side.png"
+hash = "14c068bfeba94a539d3eef74dc7ff1d8243a7e867241497bf3f1f30cec94db64"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/iron_fence.png"
+hash = "bb87be501338a02bf843fd7e295eae4691c9de74bbd22e57aa5140fd4f0b37e7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/iron_fence_item.png"
+hash = "144f8f17def7b9ba8ca43b9370c94ff2f41c009dc56f427ce3a2b4e8ea485254"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/iron_fence_side.png"
+hash = "dbf860054416ac3f5dd496b6ce1ca8b770a2d8a00b651cf8880143fd90c3c4e1"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/lead_fence.png"
+hash = "f5096f3ed8613be496369229c5e889ef932a80602c6e767d67a48a2b50a2c50e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/lead_fence_item.png"
+hash = "c1f8724323ecbc9e1caa14be556c266dc0008f1e73ecf613927cfcfb6a99aee4"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/lead_fence_side.png"
+hash = "02ec993c6b135ba3718b8c70a9971d4ea937b7a49e4a108f7447d3f332fc21b5"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/nickel_fence.png"
+hash = "b5190a8a378f468b8d23a6c5d9845244ef9625a7d398bb00c6782598ca27581f"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/nickel_fence_item.png"
+hash = "86c469deff6b8c9caf03bc05e2b5441c7a757bdaf381ee040b986214b946fe45"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/nickel_fence_side.png"
+hash = "9c75a3ffda1d6496cbb4bbb75eb27ed0953898c8bfcb08deac3b20834a4b42b8"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_aluminium.png"
+hash = "72c40b19b72d2dc46f8ee1e25314ed6f7136c453122e742d573235cc8b8f4e63"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_constantan.png"
+hash = "56dde624477b6b9c1020c82f59597d311b26c8c809196f9ebd1a6879573dc636"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_copper.png"
+hash = "a7fb59f4f6d5747c6b2f441521707de15e8ccdf0f33f06f88b188761f8b7276e"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_electrum.png"
+hash = "8f180d76621cab01b85b9011be55db269722b490d20812f39fdb05d165306210"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_gold.png"
+hash = "5dd57d075f49f5384290c8db5ea363137c4b04fe4c452599a875819f246c8117"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_iron.png"
+hash = "713fff1b9076b6c56fe2008e8c9304cdd6a3c16d57837818af96df874b0a9d87"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_lead.png"
+hash = "529e4c939c56a2ffea08eb06930775c9e237b5b970f245d22dc76aed6dd94329"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_nickel.png"
+hash = "97038517804d64ae23748d7b6f236e87929bafb4118320155f93d528ce5127f9"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_silver.png"
+hash = "5e62ed177046cacfab7d01e7ef45464b0daa959068ecd5d5113431fe27e4da68"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_steel.png"
+hash = "6ff5d03f5c4a6059d993921772cfee128e14684afb36340b9991534e2ec0619a"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/posts/post_uranium.png"
+hash = "22c0d3f62c477cbb5725fc06e8387fadc7c36708e2aa409abec3515121f7e18c"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/silver_fence.png"
+hash = "1bd4f213db91ef60244a309c9a2d8604ccd1202fac9c78ce049c493f4d590498"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/silver_fence_item.png"
+hash = "8198cde6c1e0bb94083a0c57bcc220be6308d2664c48eeef1b60bf1c3a9b04a0"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/silver_fence_side.png"
+hash = "43f773c47e479ffa4e971fb6f4d4eafd25aef6fdecc9f596e96965a5c40e84fe"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/uranium_fence.png"
+hash = "cc291b607edb24c81bb4968da5bdbba6ee8c8ef715bac8587d3cc8f595e98dab"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/uranium_fence_item.png"
+hash = "bf3ade724b48366d5d06bff4385e6e3912c8eb25b8f7b8731b8a77fb46006380"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/block/uranium_fence_side.png"
+hash = "a6e73b790556adbcc33895634917bf66c319a04cdbaac0eb99552a0990f6bb39"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/item/stick_constantan.png"
+hash = "134cb2c5de4b75b883a87db189a107927003da7664ad19227f655bb83baae4cc"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/item/stick_copper.png"
+hash = "0d3943e346e22c632198d39e5b2db7d266df2cf01bfc2a123fb3098ccac09778"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/item/stick_electrum.png"
+hash = "c135a6eb124c0d7380c31716d8c2a9c80aa86e5b6f9ee13faaf700935af6e004"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/item/stick_gold.png"
+hash = "b39e3fedfd07c1f420f5fd1bb563e096570220f8c71f296259190127963d0f17"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/item/stick_lead.png"
+hash = "a7fb5815cc928e5f502ac699576dc2f5a0e42613c6556c732603b3fd752fd767"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/item/stick_nickel.png"
+hash = "6b546173c2b3fbc85396f01df3eb8a7106f347a7600c26901e55d9207265955b"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/item/stick_silver.png"
+hash = "17c43b67013523e81d072b5c7dc92bc7ec1237af450624997ca510f2a9252625"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/immersiveposts/textures/item/stick_uranium.png"
+hash = "d894be6ca9718ac9556b61f95aa47676914035beff9d83537ca065e75568ab30"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/assets/minecraft/textures/item/iron_nugget.png"
+hash = "d9966e612152153293797d7b787ad101a4014ddc8e72437eba2d044fd432b6d7"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/pack.mcmeta"
+hash = "cf3b7d5b1a54ed70b9bbccc224f06391980cde25744f7dc02dc19ba2a2d7efac"
+
+[[files]]
+file = "config/openloader/resources/Updated Engineering/pack.png"
+hash = "1d14fa75e3da27dfeacf0f5e7a25a798f6f6f2e242b536a3772f237b98d779b8"
+
+[[files]]
+file = "config/quark-common.toml"
+hash = "21158c73ed429a716136f3b300fa3a8e8b32a0ac0bc36d61365cb23e705862d1"
+
+[[files]]
+file = "config/raised.json"
+hash = "5e5e5b86578b4e05547ce501db99c2ab4cd3d7468432be63088fe3537762938a"
+
+[[files]]
+file = "config/rottencreatures-common.toml"
+hash = "4961bd2a9a0f7b391e3babc0f8d6302dc3705a9898a3ae5ba48d4f4636575a6f"
+
+[[files]]
+file = "config/roughlyenoughitems/config.json5"
+hash = "54a4c519783e37a7e74800869d979b6682e18c3d3fe75a6324cbb999071ba377"
+
+[[files]]
+file = "config/rubidium_extras.toml"
+hash = "b8e6c220bbb8b4671d5aa1aa5774bd0f174650263f308f76d86f9db3acde3e9e"
+
+[[files]]
+file = "config/scaffoldingpower.toml"
+hash = "565c704fb5462942928ba0cb95dea6865f1371c7367133723718f3f395728f8f"
+
+[[files]]
+file = "config/serverconfigupdater-common.toml"
+hash = "655fadf445076699d8855d9741b7c6524f880a2867e3f5df9a14a5c9e0dab6d4"
+
+[[files]]
+file = "config/simple-rpc/simple-rpc.toml"
+hash = "0d80511e578f49af2a62a3d545a733cb8513bb49f8da4c01e93a1d1ec091ae97"
+
+[[files]]
+file = "config/simplebackups-common.toml"
+hash = "df481f35ef40d0af7e1c3da63c3fd2a12052fdd4faa5c9002a3c8a4529612a7e"
+
+[[files]]
+file = "config/sophisticatedbackpacks-common.toml"
+hash = "b377e97ca3d8ae8560448b92ab820872d7c11bef0ca52dcf3f4901b44c6ddca7"
+
+[[files]]
+file = "config/storagedrawers-common.toml"
+hash = "3ea14495aa0a31b42725a4fdac22f3923420ef6a13ca29acdc7a1fbeee019d62"
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "d6a9c10115f09c85f23f6f9abc7e6610ccb63180ac008c16a5b15041e8d1b42e"
+
+[[files]]
+file = "config/supplementaries-common.toml"
+hash = "f5586506ab408ff5aad21b716c7469e7da7a95630367f22b83c74f437192c5eb"
+
+[[files]]
+file = "config/supplementaries-registry.toml"
+hash = "72c3bbb7ef5437769f5d8c600426b4c5785097e05cc1ec657a97af7912ab5e44"
+
+[[files]]
+file = "config/toolstats.json"
+hash = "ab527360a50e3b83cd7de341bd528c78dfa5d0a8b1f4b3ac62bb8de74dfb2aa5"
+
+[[files]]
+file = "config/twilightforest-common.toml"
+hash = "7d3d4fc20e54f191b301a16f8c8a03f1b1fc66f91152f81d41a8c9fdafdfeed7"
+
+[[files]]
+file = "config/valhelsia_tweaks-client.toml"
+hash = "1cbdb5ad95c0bdb19e435b132ee7b0c9943a2238b897c8502ffe18e1f4f6da86"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "59db970343b9962377cdad2c65126548efaee5b5f39bac1b24ea4359fe16a5ce"
+
+[[files]]
+file = "config/woodworks-common.toml"
+hash = "b2f8ba3abd584237758da1758fff05e98fbc14be8cce802570a6ec168f179621"
+
+[[files]]
+file = "config/xaerominimap.txt"
+hash = "6d4aa9688976137960062149d93d67a1da561911931beb982bad72b4ff87a6b5"
+
+[[files]]
+file = "config/xaerominimap_entities.json"
+hash = "ee8e9c0500bff9f6bf0dd0cc3135f251d6f006a8e741d176bdbcb736a05351e3"
+
+[[files]]
+file = "config/xaeroworldmap.txt"
+hash = "047ba475c7f7a88aeffd93c794ef3f3bec487e19801a9164ac251b208de81532"
+
+[[files]]
+file = "config/xercamod-common.toml"
+hash = "b82fadb454eb5027760fa2ba57131dc191292a546018cfe29ebf3d2edb73a888"
+
+[[files]]
+file = "defaultconfigs/computercraft-server.toml"
+hash = "64c61092e1b93d325cb42d722dcb4aa4e8456c86d7e5bb04979e5f1855bfe19a"
+
+[[files]]
+file = "defaultconfigs/immersiveengineering-server.toml"
+hash = "593edb897d8bb5c631783f7c861a9576fa32ef05b6685b682007ddb5160cc379"
+
+[[files]]
+file = "defaultconfigs/irons_spellbooks-server.toml"
+hash = "f93534ecdc7342b34cb66e7728730731215bd0961055e15edf04cb685d3f3eb1"
+
+[[files]]
+file = "defaultconfigs/littlelogistics-server.toml"
+hash = "a9bfc5a8bc676115fbfd393ab62a0685019a09d3690c8fcaa503a64981f447f3"
+
+[[files]]
+file = "defaultconfigs/rapid_leaf_decay-server.toml"
+hash = "e7320117f7c6460b58a01e931d59dbf0fef17152b8cfb6d9838f10bfd3fb76dd"
+
+[[files]]
+file = "defaultconfigs/reap-server.toml"
+hash = "1320d54e2f9db9beb5b38690d0e4e2aca7bc34af27fdc0e0172b7e27cf079e81"
+
+[[files]]
+file = "defaultconfigs/sophisticatedbackpacks-server.toml"
+hash = "431a21698496e32d8d321c357007ef2b367fc6b069a587cb26d017a174af2511"
+
+[[files]]
+file = "icon.png"
+hash = "6aee77ea38273c37954454a55a150929dd817c8f0046875ffdad294c8ba64058"
+
+[[files]]
+file = "icons/icon_16x16.png"
+hash = "88047570077136a146025d194049c49489cc0208d0a46eafb87d7fcb5d86cb67"
+
+[[files]]
+file = "icons/icon_256x256.png"
+hash = "ad0262a314026f5dd3f81b780d19d65592b7b77835d868ea31d0cfdc2ae557cb"
+
+[[files]]
+file = "icons/icon_32x32.png"
+hash = "186fcbfa8566e2620ae97724fa495612d699360b6c078bdc2532d76acffad231"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/accessibility-button.png"
+hash = "4fb5037b456d86b8d9ad1b0e8cf5d9678344fa2022e491b3a54018c3ff455ffd"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/accessibility-hover-button.png"
+hash = "f013040c4f270ccaa4fa62e38fce83619ef784cc3c37d5e0264f3a207f4c98b7"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/bisecthosting-button.png"
+hash = "d0ea10c1ec5cabd9af787c0b2d39cef342d9bb8f23a399958e4e08cbe947ea4d"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/bisecthosting-hover-button.png"
+hash = "a432514350553fc12dd2607e60bafee17d61b614ff417f4ec0cd55dd1a2e8ee0"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/catalogue_button.png"
+hash = "c9f9351068b6ef152dfe18e15b53a0898e73bdea898c2861ab2b324b21ffe3e2"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/catalogue_hover_button.png"
+hash = "634fa60bad45e423124ef3c2e41d5788a4e3a80469ca822cffd2144588f6401e"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/discord-button.png"
+hash = "8e5d1b63698d963b9a95ea3db40e9a1175713f85f45c848861219d5965b2a5fe"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/discord-hover-button.png"
+hash = "6b8607418c31095503b60b8d1cffa022ceff65c4145b6b0cb2a8d78ccd80f3aa"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/exit-button.png"
+hash = "0dddcba1ce21d41c0d116480b9ff3a0c1d7b82baa0b414a12f9cb193d4026147"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/exit-hover-button.png"
+hash = "61da9f2b81cd14523989d5edecf124067b20dbc4a1b54d4a9bc98f5ccebe4bc5"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/language-button.png"
+hash = "6c78ce3a7f3c0fc32d73ee8e188d225d9cf2c2d412a27d3a1446d9df12d3d330"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/language-hover-button.png"
+hash = "73ae415d80a5d421844902104e038e81ff7af1b7f8bfd94c51e54beb0eec41d9"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/mods-button.png"
+hash = "a9d5e4c89d5c2b8b2a6837f66ee839c9b489cbd70e16260fafdcf433d7ffcc06"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/mods-hover-button.png"
+hash = "0f9a948472b5724ea876c499908d4f1bfad8c8b3c24c13b1df466ad877918715"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/multiplayer-button.png"
+hash = "37c67c83d91f94b14dffa25de23950651c7799c1de9c864ad4d690e7f85e41d2"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/multiplayer-hover-button.png"
+hash = "5c5633deff3c0b07b29970d06dac809735fb16f29551ee94b9312db0bf12bf14"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/options-button.png"
+hash = "bf8ce7203f5a7c10b4e0e668271f3ff9b599892309f99d3cb0799a5feea1d5fa"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/options-hover-button.png"
+hash = "c5008c75bc2da65b83ccd7059ace8b9d88bc63ed793279a0e607cfb23d0bc498"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/singleplayer-button.png"
+hash = "65858a5f18fa187b847966f744b185dd9a414a2f9c90e1b22f857eea5663914b"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/singleplayer-hover-button.png"
+hash = "98a76585a446635a3c36fbde81725657ec7e4c4142dab7d31882e72dfa8ac282"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/transparent-button.png"
+hash = "ee5c4eb36d66ce0b50b1f0f4546086b242e3c675b098a15684528ca354d9643e"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/twitter-button.png"
+hash = "6b1692d83a99cc64e9ddab6352998f4e7c2214fae14b90723a914f62160be877"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/twitter-hover-button.png"
+hash = "8094f0958b1ef658122b9d0c8b4d3e2b62efe1b00ba3c389a265d6f566f887ed"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/valhelsia-button.png"
+hash = "69c57b3432b9995ebe43df6b62bf3fd1e860680b9b9a7073f86ddf0b13343c23"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/valhelsia-hover-button.png"
+hash = "eda1d14f006fa179168bf241362a811a2f13262b6b453b6f931fa2eb35c3e5c4"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/valhelsia.png"
+hash = "fd4a9410dd8cd58cdd0e018209a8a8f88929a5ad0d9f219f9dfb321c19e56159"
+
+[[files]]
+file = "kubejs/assets/minecraft/sounds/music/menu/menu1.ogg"
+hash = "88f5578b925c828cd5795f07a7aa7ae68ec7f13f460e26ed2e2eace9014bebe3"
+
+[[files]]
+file = "kubejs/assets/minecraft/sounds/music/menu/menu2.ogg"
+hash = "88f5578b925c828cd5795f07a7aa7ae68ec7f13f460e26ed2e2eace9014bebe3"
+
+[[files]]
+file = "kubejs/assets/minecraft/sounds/music/menu/menu3.ogg"
+hash = "88f5578b925c828cd5795f07a7aa7ae68ec7f13f460e26ed2e2eace9014bebe3"
+
+[[files]]
+file = "kubejs/assets/minecraft/sounds/music/menu/menu4.ogg"
+hash = "88f5578b925c828cd5795f07a7aa7ae68ec7f13f460e26ed2e2eace9014bebe3"
+
+[[files]]
+file = "kubejs/assets/valhelsia/lang/en_us.json"
+hash = "e5d119ad08cd354c7895dacdd070c58e0d12730421a950368633d66865ed88aa"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/abacus.json"
+hash = "8b0564c27e78023bad935a67a4845d73ec8183d209eff0882e7906f36ca750ee"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/animal_dictionary.json"
+hash = "d46552d6d488c45f46059c23fa2853d0943cdf821f3f057ee9702868376ad0b5"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/banana_fronds.json"
+hash = "f68f8fac7e5a4642eadfd14ca31e1e4ad67782b42a40140efb8406241a531d45"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/banana_slug.json"
+hash = "b54233a63bd5a1bedf8fd08e370b10294d3aaa5e0391ecc9c859368cd1d265b8"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/bears.json"
+hash = "9b791519b90927d3fe30e3ac9213e9d07950e25993e99cfa98d6f651cc4d2ece"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/bison_fur.json"
+hash = "192fbbf7ace123f384962d9547cbb8e7ec9c2228d90ca7c36a335f63cced26ee"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/black_hole.json"
+hash = "3e196fdf530b90505a1ff6547a0691c6f93126ecea3c0a4a9ec37e9b68ede206"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/blue_jay.json"
+hash = "ddfffc5d9718628799ea0bfa4e36e3b05fdd6bd6219ce206fd1f1e5252daea94"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/bubble_blower.json"
+hash = "453b2ce1c2f78cc76bc495c6a675f12988f49b3f0828f840cd4019875a71d720"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/bundle.json"
+hash = "87ba53612ec983d1dde80c5d5381c7f78d317e76a0f8ac3660268b215776fbd7"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/cardboard_box.json"
+hash = "78d03ad1227ebf816aca4519f818e84cb1f4b59d17200a06cfe74301b970fa44"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/carryon.json"
+hash = "5853bc72fe0bd8cd72350cd62b061b219441943497879457bdf11f946a5275b4"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/chairs.json"
+hash = "5fc9c30c6fa80516510da2b6823b52bd78f1886c58f44ed85206f3a86189e0c7"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/chisel.json"
+hash = "c4ad90c20715039108f480dc8b05cad00cac2e608a989274ff050b93f4812c5d"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/cockroach.json"
+hash = "61328f3bfb6d4c10c4a85a156fdd4f125c0503b13022d3fff3905c4153c84e74"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/coffee.json"
+hash = "2e6c92e3301171544a22219fb683762353c97c4a00533e7781ef675eb68c0e8e"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/compass_sign_post.json"
+hash = "f01af8c984867e914422db617423695fccf49221fc6a1aca083c78028091ba76"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/crocodiles.json"
+hash = "4dcdbc9ce9f9750836f5ec82bf8583a1c713146dc3006d0aad6016fe1d86f770"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/crow_taming.json"
+hash = "a2a13d443d039974226e73f45c3af2fd71ea92de849be931a8a4620756b41cc8"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/effortless_building.json"
+hash = "defdbf3c26d8df58c828592e34113234e52bde50b8edb437d7d222e79f98b646"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/ender_pearl_dispenser.json"
+hash = "64ad17dd90662a014410f586e8e39f165e1a5984262f0277e316671d0ebd012a"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/eternal_stella.json"
+hash = "a005ac11226aaee4b6f15c983125cd9ca19919c55f5fce7fa6e2dbdc61728467"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/flower_forest.json"
+hash = "6c8ca85454995b98c7766a6e8bab41362d159323e32468964a718368e783c978"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/flute.json"
+hash = "61da091b7cf1e6683558baf49e9e4106385cd5020b8dd449f131446587eda2a0"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/gavel.json"
+hash = "3fc13cfb32056548df35f64ac707ab6822dbf5f3afda1ddf9753e50ff3c9505a"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/heat_generator.json"
+hash = "a37b4c7549c945e215cb986a64b4b9a59869e89f1ee7d8a4cd695b72d7a96fa3"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/insomnia.json"
+hash = "f72caf49400f58e3337415c19bebf01f944621aeec6a6378c87c84418ecf0c09"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/jade.json"
+hash = "380ac9b804b0f232959cdf0bca2966e62902b00175c6b3427896553c0d254aaa"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/koi.json"
+hash = "c62359fa2c67b10972cb7b766513ecd37036ddf28a67fd85ca6cfce061cac6ef"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/locked_drawers.json"
+hash = "56773287c26a90f21e891b4a87a51ec358f520fddb081f396bcd265a9ad6b752"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/luminescent_bubble.json"
+hash = "c21534fc75678018791f289f5565b647e6498980a9c1b75ebb440604616bd79a"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/magical_farmland.json"
+hash = "7a0736a2246836b4f25fd0a0cc2dd19c9367642586239a6b51e9bbad0b0ecd42"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/minecolonies_start.json"
+hash = "dafa6fdd053f0b7c244db35882c0842e976028f58bf0844ed214634c8a40c3d6"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/natures_compass.json"
+hash = "c459ad08afa629d1572a3a43ec09b8677530ee0566b1f343639d637dbe7449b0"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/platypus.json"
+hash = "e688a2075e78b030678d507ca411226439e6ae9a7a135c1667e70c285a5a8fff"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/quantum_catcher.json"
+hash = "fed3149a794c218ca8bb897b363b6eba31af022eec35b942c79bfb4b11b9921e"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/quiver.json"
+hash = "f63a8cd62c9c357b87c9f7bcb1e2216ef8e629401996f2eeadf039acda5b5c77"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/raccoons.json"
+hash = "39a25f16472c25fecbd65bfeb03027fc381a04dc9bfb249855b38cb0f36b13c7"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/schematicannon.json"
+hash = "f04204a7713bf61448d7ed21b06f1098b1470a007ce4a31fdaad5a84128363a2"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/seal_bartering.json"
+hash = "f48cf26d072970d942d4dd753a36341f122b4f32bd2d6f6f4d5255c79fcec0ff"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/shrines.json"
+hash = "90c38b7598c02744c26fa8a9c3f0db415b17727642428b945630768441d5dcc5"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/snail.json"
+hash = "0e1e87fac653dadd3b1bc86016846a5a37a6807610b188ccc8a78a0731e17cd5"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/strawberry_altitude.json"
+hash = "f2a7dd3f00054dee6ce4dfed6aaff19d172190c9ee7ee5c1695e0c63973c2538"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/tea.json"
+hash = "8bd7e7e164c9e0faf5792b02177a92ccf68dae0bf0ec2149e3210073146a6e2b"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/terrapin.json"
+hash = "ec698ad1d39d524eedb0f2f10bf588fc6163432ca46bf4c35ef830738497b38d"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/tetra.json"
+hash = "04b709d59abf6a7958bca6ba74e3e63670f4aa5a488de1aacd6549c48e5e0c47"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/trowel.json"
+hash = "27cbaec0767fef1c763e6640c7002f4ef401afea2f395261eb7c2b91635a2c4f"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/true_darkness.json"
+hash = "b4d4ca14df90c41be4bb366b9c557eab5335a219367c2bf46e3f036c74ccd77c"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/wandering_traders.json"
+hash = "90bed40856d785e5776a60498d91a6255c18b18388f53066c981d7d823a8ad00"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/xp_bottling.json"
+hash = "4b3fbbbb0a1bd839156de879fa6941e71796205e6cc6a133390595b51bfa80c9"
+
+[[files]]
+file = "kubejs/assets/valhelsia/tips/zombie_variants.json"
+hash = "9c561a5de3f21ec0b7b2bd4894e6ac43d44b708a242a080dad4b14f8270e0315"
+
+[[files]]
+file = "kubejs/client_scripts/item_tooltip.js"
+hash = "0a8fe3d4dedea91eadb11380e57f1103d50784049cef9bf7c2b46df326673bb8"
+
+[[files]]
+file = "kubejs/client_scripts/jei_blacklist.js"
+hash = "31d7a68a5fd461129a9324aeea2ee5dd6532387bd762d9af9feb09c73131ab6c"
+
+[[files]]
+file = "kubejs/client_scripts/jei_information.js"
+hash = "9b83d65644eebc90151c9a4fd17fcb6e3f3b92cbfe93a960e801b4f832c56245"
+
+[[files]]
+file = "kubejs/client_scripts/jei_remove_recipes.js"
+hash = "4377202934f7eda935b808ca771cbbcb7bd1b8f1fccd29ced7b5cbd4f76b568b"
+
+[[files]]
+file = "kubejs/client_scripts/ponder/forbidden_arcanus.js"
+hash = "ec359f3724f1e252ac5e94971ef37e1013b1a5660c6be5783d994bcc27437545"
+
+[[files]]
+file = "kubejs/client_scripts/ponder/forbidden_arcanus_1.nbt"
+hash = "f84db3894022af2192e9e47839501026d1e6154aec99a873b612fcc95ed997d6"
+
+[[files]]
+file = "kubejs/config/client.properties"
+hash = "7af99fb1c36185e257b38e850200986d378dbca7ecef935e14a92afe027b4a5f"
+
+[[files]]
+file = "kubejs/config/common.properties"
+hash = "aaca9a5309d5e05e1a1d2644666b1aadbd808a71917f66e9f36111bbaca9e9be"
+
+[[files]]
+file = "kubejs/config/packicon.png"
+hash = "0aed078448265d49eee7bb78d1edeb8e50060991208d906c97f432f4b167f37d"
+
+[[files]]
+file = "kubejs/data/biomesoplenty/advancements/biomesoplenty/all_biomes.json"
+hash = "bbd84df1819d30c169e4acc101ce8b01713c80b7d5b1752dcf1c9d26c096d3be"
+
+[[files]]
+file = "kubejs/data/environmental/forge/biome_modifier/remove_spawn/chicken.json"
+hash = "8fd00d4ac4c1fe988b0ef8e3706ffe52de95187c381050e241a3705627f96e86"
+
+[[files]]
+file = "kubejs/data/environmental/forge/biome_modifier/remove_spawn/cow.json"
+hash = "8fd00d4ac4c1fe988b0ef8e3706ffe52de95187c381050e241a3705627f96e86"
+
+[[files]]
+file = "kubejs/data/environmental/forge/biome_modifier/remove_spawn/pig.json"
+hash = "8fd00d4ac4c1fe988b0ef8e3706ffe52de95187c381050e241a3705627f96e86"
+
+[[files]]
+file = "kubejs/data/environmental/forge/biome_modifier/remove_spawn/sheep.json"
+hash = "8fd00d4ac4c1fe988b0ef8e3706ffe52de95187c381050e241a3705627f96e86"
+
+[[files]]
+file = "kubejs/server_scripts/advancements/remove.js"
+hash = "a06174a8e9b3eb5dd97e0b28afa1f94723e9e68b613c61af7b05ed20b8fc21c1"
+
+[[files]]
+file = "kubejs/server_scripts/config.js"
+hash = "b2cee5431b7c77270a4a9d1fbc1e109fbaecb756a2aa5cc2c8155843e895954e"
+
+[[files]]
+file = "kubejs/server_scripts/constants.js"
+hash = "d7bb17fc59bd591b9c27e33dea4b5e57885e9b2e889d0506f7176ab5f64937bb"
+
+[[files]]
+file = "kubejs/server_scripts/dev/commands.js"
+hash = "eb9f1cf804c0f80286a4d79c97af31d55780a64bbfef0e7edb0a7ad3d7d614d6"
+
+[[files]]
+file = "kubejs/server_scripts/dev/tips.js"
+hash = "31435c753bea84ad6311f2151b22ebe7c884ac6543f51696d4985f7e598f3a4c"
+
+[[files]]
+file = "kubejs/server_scripts/first_start.js"
+hash = "11f1acad80065a204f79df22dc067c236986dd5058b68830a5c08abf51fee89c"
+
+[[files]]
+file = "kubejs/server_scripts/functions.js"
+hash = "56698991865e1f49d4f72b32ca89f717ef005b80a410b6fdf16363de9ee34613"
+
+[[files]]
+file = "kubejs/server_scripts/loot_tables/blocks.js"
+hash = "5b3f7c982f428c7638d05b37cec369a568ed2351d3001a04f49f591c6620afb1"
+
+[[files]]
+file = "kubejs/server_scripts/loot_tables/chests.js"
+hash = "e00d4396941806a22f7b75c3ba7993caa3001a3b93131c346653b8a8ee1bc6f8"
+
+[[files]]
+file = "kubejs/server_scripts/loot_tables/entities.js"
+hash = "c92c740ad3f53f1802bcf9b8bff03db1dffe557fa44d9a984266d56218ec0c6b"
+
+[[files]]
+file = "kubejs/server_scripts/overhaul/recipes/arsnouveau.js"
+hash = "7dd75717dc8abea8922ad406c3a8d33c0c25ddcb197ec9fc7fb992c50a54a410"
+
+[[files]]
+file = "kubejs/server_scripts/overhaul/recipes/remove.js"
+hash = "4101e99bd097383b29b0a078196adbccbd0685add99efc4cede8382742df3624"
+
+[[files]]
+file = "kubejs/server_scripts/overhaul/recipes/replace.js"
+hash = "7b0872296a22e3a4d7e9ade274072b2ca052365ba1d3134f9fe0c719ecb40146"
+
+[[files]]
+file = "kubejs/server_scripts/overhaul/recipes/shaped.js"
+hash = "8b31582911adb58fef99122a973b33166513053f2a3a9d2b02893f253cf621ad"
+
+[[files]]
+file = "kubejs/server_scripts/overhaul/recipes/shapeless.js"
+hash = "f532d8a6784c5ae3c245672bf4529a3caf05cd1320bafb1266b52e76553a107f"
+
+[[files]]
+file = "kubejs/server_scripts/overhaul/tags/item_tags_remove.js"
+hash = "5e458df5556541731f83768daed1e0db27d9bd1af3bec141b948ccb2e1d4fc0a"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/alloying.js"
+hash = "74838cb6e9ad2fe5feb9162add0cecdfecf2aa1374a71b77af5f32bac3491efd"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/arsnouveau.js"
+hash = "64e0cdc5178a91d2cfd188252954dd9fc35e3604d6912f46f2b203749a1887af"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/botania.js"
+hash = "9930d57b79e212cf958f0a8834881b938c99b0dfcff506983a989b0a9836e661"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/create.js"
+hash = "71455b501b0ec9df183ae5762beb4dd5de8c84234e9998e7e4f2972312aa62d5"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/crushing.js"
+hash = "5cbd7c0a959aa45c92d9c5fddf20769dc1e932ee1baea7504916fcd4e0d2f2f9"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/farmersdelight.js"
+hash = "db88727d9348f5d5516b06b6434ffe63f3687a064eaecf852aeec001f4bee65a"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/immersiveengineering.js"
+hash = "573a93c95d040a3096eb19a6d4b2be6efc09ce9a4ec3bd4836e0543229e26c88"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/integrateddynamics.js"
+hash = "6d609c45b1cfedba21c78b91441e96a64e135b43a2f24d8335207cf221492fe1"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/kiln.js"
+hash = "415fed6b61b9aeb9036045cedbc0e39c7d4ab1d39a3c45beebe45038eacb3a88"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/mekanism.js"
+hash = "62aad23096908c85dd42c7cdee21978471a3c2f9a64bc511d8b7878d32e76344"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/polishing.js"
+hash = "ce09abab42e7d6c0bca0771c7cb2b1b65f9a849e2a6ca925bf2577260e8adde9"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/pressing.js"
+hash = "062037f8daa5ddfbe52c77263da2b33b03f3a32829fd0881b9b111651607343a"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/remove.js"
+hash = "86499507128733228df4f5d94711bb6c738567efbbbc236b9467f692fbbcaf0f"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/replace.js"
+hash = "05ddbfdf4e08ce26a1d9db23183d76dab3dd3daf9116fc0fe2cf348f5da19b87"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/sawing.js"
+hash = "f522bf5b7aa79a39d39723e5214a4718a2b35c1b2cff26eb2ad37f4f501c2a04"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/shaped.js"
+hash = "15dced2421d0b770ad7c85c5ee20701de60287cd170f168439840707e5cadf0d"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/shapeless.js"
+hash = "6b98693fb50ea085e9b2e7e88a27325d71ff0f239eca75b54351ba6e91a3261c"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/smelting.js"
+hash = "1822f92937495e9e21afced7ccc9963aa8b15d5c7c1e1568e11ae89780085541"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/smithing.js"
+hash = "70a8a20753239b0aa64ee59da4cfebe8f919c76c7b780a073bb7c78d88ab0413"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/stonecutting.js"
+hash = "fa1addfa985682eb1b3e30049bf72d99e180b6d6237485cec9a50735c4ce8b5c"
+
+[[files]]
+file = "kubejs/server_scripts/tags/block_tags.js"
+hash = "00d234eaa6358e47db389f9360b4273c989921f611a59c5dc7c871dc9327b5a9"
+
+[[files]]
+file = "kubejs/server_scripts/tags/block_tags_remove.js"
+hash = "2809b4d4b724bc67e8a1f89d051642eddf9d84c7efc6a86bede1184a5686e1cb"
+
+[[files]]
+file = "kubejs/server_scripts/tags/entity_type_tags.js"
+hash = "44a15f1124a2b66304b6461fdcf4c31b061e885c26c7a1d84dc65ae54048d946"
+
+[[files]]
+file = "kubejs/server_scripts/tags/fluid_tags.js"
+hash = "8b6b94fecef97823e7d73df12001b017c49144d802ac61691b7534032521c634"
+
+[[files]]
+file = "kubejs/server_scripts/tags/item_tags.js"
+hash = "ea514a681e58bc9eb3f8c9bc4b2e2aba72c8db90e00e48a0eddba91e6e2f436d"
+
+[[files]]
+file = "kubejs/server_scripts/tags/item_tags_remove.js"
+hash = "601985daf1ecacd9988587172292396a8c6e45afa2f64f78ccc3295f336e324d"
+
+[[files]]
+file = "kubejs/server_scripts/tags/misc_tags.js"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "kubejs/startup_scripts/brewing.js"
+hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
+
+[[files]]
+file = "kubejs/startup_scripts/misc.js"
+hash = "c4e3628339d268d1f4f91d6d16e5fc6d66b1f824745f17658684885cc9e72029"
+
+[[files]]
+file = "mods/abnormals-delight.pw.toml"
+hash = "394807520bf9d024ca4ee0cd4f209f718e725c506dd975a76f324771b79203f0"
+metafile = true
+
+[[files]]
+file = "mods/ad-astra-giselle-addon.pw.toml"
+hash = "1ff553fa92dc44c24a5b2c0c8ebb0e9c4e8519faafa1ea14ebbdd1ef7eb84d3c"
+metafile = true
+
+[[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "e400fdf1973bf6db16c58704683d2fb3b9bb8c842bec2b231b3ba6b457f55fef"
+metafile = true
+
+[[files]]
+file = "mods/advanced-peripherals.pw.toml"
+hash = "1534fbe6f1d93c291a8e38e0bc663c09c98afbbc124d82871820a5d9ef05a108"
+metafile = true
+
+[[files]]
+file = "mods/advancement-plaques.pw.toml"
+hash = "d8f9b206ecedcb45f4173eb7b8bebc03fc9ae429ff23fef341a66fd0ad37f255"
+metafile = true
+
+[[files]]
+file = "mods/aether.pw.toml"
+hash = "20e4a2a67020e892ffc25e6535a3d3c017c100b132f0eee3dadccc6072d92041"
+metafile = true
+
+[[files]]
+file = "mods/ai-improvements.pw.toml"
+hash = "594610d379b36c1ca3958704fa63968d5e87f8abd863f5a8abf0f5b7f61fdabe"
+metafile = true
+
+[[files]]
+file = "mods/akashic-tome.pw.toml"
+hash = "fb86066f119ae67a0e995aaf30935e943775e7bab417b41057c6a9e42e4181a5"
+metafile = true
+
+[[files]]
+file = "mods/alexs-delight.pw.toml"
+hash = "516e8eba75da9ad192bf8122c4edaf6bacd5fa90b4f89495e2d261d92851ba29"
+metafile = true
+
+[[files]]
+file = "mods/alexs-mobs.pw.toml"
+hash = "db28449fb57fcd2607019fa7cefb558d13df13937b44298b732d44bac0e32e96"
+metafile = true
+
+[[files]]
+file = "mods/allurement.pw.toml"
+hash = "2c59220b3f9e2374168c615890a6f3ea0444a1f55e18e05d9d2682e3722cf4b3"
+metafile = true
+
+[[files]]
+file = "mods/ambient-environment.pw.toml"
+hash = "c9e266f2021268c9629473a3f92edd5866c7154ec349bb12daf6e0b383d36644"
+metafile = true
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "9671fdbafae0642b40463c3b3e13778b15f0d82ac7781fc3ef9a5bde1f7a979c"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "1be3c626f8c8e445e57444f2559dc590edafc75b6c8c18d4599703dbc614a7e8"
+metafile = true
+
+[[files]]
+file = "mods/applied-botanics-addon.pw.toml"
+hash = "73e72d7bf9dbf6ae420413f606dc908fcfbad193ffc8bf4608a76f9a9022b706"
+metafile = true
+
+[[files]]
+file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
+hash = "cdc65d49eb4a1ebdffdab6eefa5c3ed90b1e32016a45b894a5cc431c109b7e3b"
+metafile = true
+
+[[files]]
+file = "mods/applied-energistics-2.pw.toml"
+hash = "189fbd62c873718ee19b3a4da65a471ed230d9ab1b8de10a228380d03133a989"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "3761680fb5aecd99a6ad070c4b8387157aab76962e90cf4f81aa864898acd87e"
+metafile = true
+
+[[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "476944319ba93e243bfd6b907e2aabc85e19a9a86b714e6f553ca60b097a9ff4"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "24d1c2e7d195afd90564ee57508c9e62e30fa566e3965308020047ba2cbd2059"
+metafile = true
+
+[[files]]
+file = "mods/ars-armiger.pw.toml"
+hash = "263492efc887381f7cb7827e9a47bb4a7c13bc357463a915c81180172c518327"
+metafile = true
+
+[[files]]
+file = "mods/ars-creo.pw.toml"
+hash = "f5c9f8149dfeb65e1488c5f9775dddb8d0afe6531101dc5519a7ac407b2391d1"
+metafile = true
+
+[[files]]
+file = "mods/ars-elemental.pw.toml"
+hash = "5d86bcaf1ee621abef8f5169485e2647e2f0fb0c9c5fb90b1fd8b359e57f3382"
+metafile = true
+
+[[files]]
+file = "mods/ars-energistique.pw.toml"
+hash = "f43f1af7da60ca6158ac57c18ff456b74ff6ac1e4f7b151811c72e5add902367"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "964b286efbbea56b5e5b48ad0b40409a4431d1487392531678988c3a0cb95fb4"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "a73afee71e2288d59eae918b593bc433485184b288a4616db1ece8cb257fb5d8"
+metafile = true
+
+[[files]]
+file = "mods/atmospheric.pw.toml"
+hash = "b1a192f3f280ed31922583e1b563ad3552e8a951310d76bda5ad018770c3cbda"
+metafile = true
+
+[[files]]
+file = "mods/attributefix.pw.toml"
+hash = "71ac69abb3b7e06485b7982f7ef9fef9a3e50016fbf9d4dc9536e8670360d579"
+metafile = true
+
+[[files]]
+file = "mods/autoreglib.pw.toml"
+hash = "93e1dd0ac54ad216cf4ee82e5ab12a7de23d7cdfe7a27eb0b0c168a1c939db4a"
+metafile = true
+
+[[files]]
+file = "mods/autumnity.pw.toml"
+hash = "0998e316d4a99d0befb6acd637ac1bf715bbf56f1a46ac21e88df0358792e840"
+metafile = true
+
+[[files]]
+file = "mods/bad-wither-no-cookie-reloaded.pw.toml"
+hash = "5e6e9558ff14e40ea9b238c060467f9ac29578b1cff44fbb345de15457567bc3"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "c6563048a89886d1449efed0bbc2c85efab5b134f0d98258d90ea0ca2036ae96"
+metafile = true
+
+[[files]]
+file = "mods/badpackets.pw.toml"
+hash = "6c7ee4389584b656fc4d835050fe8af5b6ca85965f4a8b21c72e1194c1b7fe89"
+metafile = true
+
+[[files]]
+file = "mods/balanced-crates.pw.toml"
+hash = "233547bdeaf5976e3a29e0e956743c7dc79ec35a03a96b5cf1ea1b6f75f0d5ca"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "6ef81f8c63f2266f2075d800a2f629bde4213ee91b36600628bf8e7900f2532f"
+metafile = true
+
+[[files]]
+file = "mods/berry-good.pw.toml"
+hash = "cc8fc16f7fee78d6d92a1613520140b2b504dffff51d01aea21295fbc94d9080"
+metafile = true
+
+[[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "eef559e883571b6f758e6e20dc78e8f02edcde146bb17006fad4097530d7ed43"
+metafile = true
+
+[[files]]
+file = "mods/better-compatibility-checker.pw.toml"
+hash = "d6e632815eec579cf9763057f706a5a4eae2dd9237601e63b4c32bc57ac90338"
+metafile = true
+
+[[files]]
+file = "mods/better-jukeboxes.pw.toml"
+hash = "ecd0324ac3eeddffc5dcbc379aced2d680d41ee48725cbcb375e60552fa4f7e3"
+metafile = true
+
+[[files]]
+file = "mods/better-lily-pads.pw.toml"
+hash = "5ded7ed94bb21f6e74dee23ea8d655bf449c4afa8b3ef0ecf864d215bf656c83"
+metafile = true
+
+[[files]]
+file = "mods/betterf3.pw.toml"
+hash = "376791134a79abc4dde5302cae21e99cdcb9f0a5a4647650b5a2fbde82745fea"
+metafile = true
+
+[[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "c8e7c5ac6a6ff113e87d004e59406a05d5571a85e17f0972b324f54f7b3f3ef2"
+metafile = true
+
+[[files]]
+file = "mods/bisecthosting-server-integration-menu-forge.pw.toml"
+hash = "2f74421820d3d37011e567fd5256e01704c52f15fc309fe67d3ca378c34f5646"
+metafile = true
+
+[[files]]
+file = "mods/blockui.pw.toml"
+hash = "b6a9c7347fa890187eb9ee17c5bedb37e5214d4cc490e8544242238bbcf7aff8"
+metafile = true
+
+[[files]]
+file = "mods/blue-skies.pw.toml"
+hash = "453fcfde78387fcda8cf097a9f4457d0fbaf717d23ac8202ced23f5ac4bea8b4"
+metafile = true
+
+[[files]]
+file = "mods/blueprint.pw.toml"
+hash = "079bdd15fe839b3937ae6f75e421c9d72e170374497055858d7265100a50fd48"
+metafile = true
+
+[[files]]
+file = "mods/boatload.pw.toml"
+hash = "ec2c604b2ee6b27810c4b856fe2e00afeafa4a2e65c776539e8996892a9d919c"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf.pw.toml"
+hash = "3094a52897889217e37bf772fa43727fc4a7f81d0dc9a5e25be933630192bcbb"
+metafile = true
+
+[[files]]
+file = "mods/botania.pw.toml"
+hash = "ec03b352a31b6f18a751e0e690ccb6c86d64ad04cc81a19b3857facb6a5bba47"
+metafile = true
+
+[[files]]
+file = "mods/botarium.pw.toml"
+hash = "8dd2658f4f55f60b82295fa6b236a3a76c13f13e215663411dcff68fc96a7a7e"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "4b77a0ebc231a20fd3e2a9c7eca190353dbe00cdc13230e695edb2f5749278b7"
+metafile = true
+
+[[files]]
+file = "mods/buzzier-bees.pw.toml"
+hash = "32620e1840e795720406f70ce61a79c9220540a2161772c84bcae6d16e44bfec"
+metafile = true
+
+[[files]]
+file = "mods/caelus.pw.toml"
+hash = "55d9f1bfa65b3df621c949647ca2cf6b89b66159cb98bd2d834ad8a3c9e63329"
+metafile = true
+
+[[files]]
+file = "mods/canary.pw.toml"
+hash = "5ac82b3b4a39fbab4255daff457d85787c09f32b01bbfeac5cf4aa2234b2164a"
+metafile = true
+
+[[files]]
+file = "mods/carpeted-stairs.pw.toml"
+hash = "f551da58dbe0e32fc8b24e9ca9a3cfffa5b431d2eee2ac760cc8a2368b811180"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "cd0ea1a626697c69a958b5d91615f4b61f6e4f275b55b2471140281e22cc485e"
+metafile = true
+
+[[files]]
+file = "mods/catalogue.pw.toml"
+hash = "b3c16f0a62d3cd60e7db213c748920aa03a8dfd9d731a2723f0dcd59515b562b"
+metafile = true
+
+[[files]]
+file = "mods/cave-enhancements.pw.toml"
+hash = "e1a35f61fa041268c705d15cb256ff2e63ec590325008ec7577e49bfefa8dbaf"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "10ee6e657f98a4c9ce0e6fb8bd615f7a0332fe9123df35b3a64ab8a0beeea7b6"
+metafile = true
+
+[[files]]
+file = "mods/chalk.pw.toml"
+hash = "c837cd07c2732068689d1704dfcf0648b0500598b426bc90c6fd9f7240a42bfc"
+metafile = true
+
+[[files]]
+file = "mods/charm-of-undying.pw.toml"
+hash = "52723d1fe9d6d39ca8041665d117305e1ca863e04bce7ede8f0b878c6fa8576b"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "882b44782ad4b3dcff3d2e50499e99cd730e640b646acd3e94d378ea49e159b1"
+metafile = true
+
+[[files]]
+file = "mods/cherished-worlds.pw.toml"
+hash = "ba1cfa446571fbdd48a47e3fcb6fb973f24ebed9c5fe7f5e053fba2955a0f630"
+metafile = true
+
+[[files]]
+file = "mods/chunk-sending-forge-fabric.pw.toml"
+hash = "dd844f7ca4f478c198bc08bd5e2b40c198806755e34ffe1ef75cb6efa5aa0cb7"
+metafile = true
+
+[[files]]
+file = "mods/citadel.pw.toml"
+hash = "36b059a08858d8a67c051da3ef5dbaf71787482156521c37c8284a36230e6bcd"
+metafile = true
+
+[[files]]
+file = "mods/clayworks.pw.toml"
+hash = "96dc621ee2b0ebfe8e847a50934b72f5de054e936910a33d83eb766ad79de797"
+metafile = true
+
+[[files]]
+file = "mods/clean-tooltips.pw.toml"
+hash = "abe291b686963ee4628d0179e5203cdbae936f85c42535ca5b73b803449d8d1a"
+metafile = true
+
+[[files]]
+file = "mods/clickable-advancements.pw.toml"
+hash = "5accff726e9b6b2fcfa31a7739c4de8802f26e10f63e3689c3199437a76ab5a7"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "9fc39911f30ee354db82cebf0699ce799d5cb83fb89430ca70c8a4f47bd544b3"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "5880c81df1af395ec3762eff4e98c78f7b75e62db67e1d191a1772d79aabc073"
+metafile = true
+
+[[files]]
+file = "mods/codechicken-lib-1-8.pw.toml"
+hash = "f0137997b6406301bf2abf9c60394c9ce77243e15e6264fb8193281f54b1c239"
+metafile = true
+
+[[files]]
+file = "mods/cofh-core.pw.toml"
+hash = "09796a48f3857c1f41280849c100baff40631035f64e79d494b2a0538a7676fb"
+metafile = true
+
+[[files]]
+file = "mods/common-capabilities.pw.toml"
+hash = "a7104996c3b101d552f554ecf0ee15d838709615fa4acf42d000d69d57ebfed3"
+metafile = true
+
+[[files]]
+file = "mods/compressedcreativity.pw.toml"
+hash = "c7d25531b2276ff8fd96b346d85cbe6d93b9c41618ff3a7b9992e579b30bfdc6"
+metafile = true
+
+[[files]]
+file = "mods/configured.pw.toml"
+hash = "38abb00776d34d4c650c59ef4a75a6562c96f914cbe17f09f176a682f23fd883"
+metafile = true
+
+[[files]]
+file = "mods/connectedness.pw.toml"
+hash = "7bb6482ff3ce0f7771c8d7c5600216933ec579c744f266c3b8be8c3d0af6b0da"
+metafile = true
+
+[[files]]
+file = "mods/connectivity.pw.toml"
+hash = "945a8d433a3882284a923dab71d3e28c1940da5bade937f5c855d0018ac9e423"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "ff54075e027c8b92cd02c42e5030108cffb34358b92fd3ab4adcaf47c9d5b898"
+metafile = true
+
+[[files]]
+file = "mods/cosmetic-armor-reworked.pw.toml"
+hash = "c98b92c96eb546872a0d203969ddba29a17f6ab0e57ff93081d81a138562e8b7"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "a54cb1c1e62e5ed9770ba33628f348b84d6ddc36635294c59024e3538d8a4781"
+metafile = true
+
+[[files]]
+file = "mods/craterlib.pw.toml"
+hash = "4d81906c40ba14f967abf406be0b6d0fcfdb4c96af6d26f7b0cf65f7c24742d1"
+metafile = true
+
+[[files]]
+file = "mods/create-connected.pw.toml"
+hash = "eea56cfb081a67edcf551641cdd710fe79aa0c6bfb6bde123fca4cacb32d3bf2"
+metafile = true
+
+[[files]]
+file = "mods/create-deco.pw.toml"
+hash = "b0bb61105e0ac0c763edfa41ea5b0406f157bc17e421af1bf8b2cbb49325ced6"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails.pw.toml"
+hash = "6c60f28ddec48a53161763304b35130ffc9cba2cc8f12cabb97dd9d483983bc4"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "3b323331e2ebcd03843ee1a7e783290025750f67091c22e717bb29248dea61f6"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "713f8cf3c96b31477e4f6836ca785f94b311d4f515cecdf39d7e3a21995165a8"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "0fd10c12dafdf5bc68631af61cbf32e5153be1fde4a98d46840b935b6a2e6e3b"
+metafile = true
+
+[[files]]
+file = "mods/creatures-and-beasts.pw.toml"
+hash = "a0ad62b4db90697c0b17914798c9950553b41a097a93e66b849da80b62225190"
+metafile = true
+
+[[files]]
+file = "mods/creeper-overhaul.pw.toml"
+hash = "9b6eba81b6899e5b6961cdb6533a8dc9844baf91671048b0313fb1deb0c525c5"
+metafile = true
+
+[[files]]
+file = "mods/cull-leaves.pw.toml"
+hash = "2069170de54c70cf42d1e96e29880a7292529eb709727216eb74f13a9b5f7050"
+metafile = true
+
+[[files]]
+file = "mods/cupboard.pw.toml"
+hash = "a91da14e84c3e8d4f225cad1cb2932cd026fb74fb5ffe85f714ba2d6cfafb447"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "83f098110c80743244b7431074586724f9ff292cbaa9283fae3f21509e5a1867"
+metafile = true
+
+[[files]]
+file = "mods/cyclops-core.pw.toml"
+hash = "23b08861ece5887279544776ab054595ad39d83f4e927b1b77a8e8b1ec9bb768"
+metafile = true
+
+[[files]]
+file = "mods/dark-utilities.pw.toml"
+hash = "c64bdff1093c4040970ed3ceefc1c33f866e962d0aac38d2da499b6e59025f62"
+metafile = true
+
+[[files]]
+file = "mods/darker-depths.pw.toml"
+hash = "c204ffe479c168639f95cd41161ecc6971f429004aa24a4fa956e8152921e332"
+metafile = true
+
+[[files]]
+file = "mods/decorative-blocks.pw.toml"
+hash = "b33441b07f85bd9d3a7757020afcc01b80a44cc376b29475ed246b0f97ec7d11"
+metafile = true
+
+[[files]]
+file = "mods/deeperdarker.pw.toml"
+hash = "65d63af350191698cf634960b8e8c87b6505a85f8460e1c4c6ee75bdccbbe2b5"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "3c3db423d76d506a075a7b55a33b7bed658141002de9edc337ed496b1620d857"
+metafile = true
+
+[[files]]
+file = "mods/deuf-duplicate-entity-uuid-fix.pw.toml"
+hash = "4da0e051253b1ca6cf6703093110c4aa05178f3beefd7867b915428abab18abc"
+metafile = true
+
+[[files]]
+file = "mods/doespotatotick.pw.toml"
+hash = "ac71d52aeb8293afb7630ed6e3b6c71a84b1b1e6371c762f3dddd463f8b650e0"
+metafile = true
+
+[[files]]
+file = "mods/domestication-innovation.pw.toml"
+hash = "119876b8e10ab75446efdb1eec68f13851e04454c889cba40a54e9b9a2cf613b"
+metafile = true
+
+[[files]]
+file = "mods/domum-ornamentum.pw.toml"
+hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
+metafile = true
+
+[[files]]
+file = "mods/duplicationless.pw.toml"
+hash = "33eb8288e4cf45cd49187a009c7643ca28e226a070c4d8ea679523ea81b22570"
+metafile = true
+
+[[files]]
+file = "mods/dusk.pw.toml"
+hash = "1ace4ffff4f4d13efdf89b9d63d3cf8775baeca23efec1903736d22c34747e16"
+metafile = true
+
+[[files]]
+file = "mods/dyed.pw.toml"
+hash = "7d5a1b79697d02dac3291ac2b25cb2e58fb5e8b633f1e0ca94741a5ad44216a8"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "4d2518d15a15ee03ba8b371e044bc1011d0165901d51c6fb9864fa910eddf7e6"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-view.pw.toml"
+hash = "6fb9c08b53b4dc0d2201eb94b966b3e48d9e38d2e6be90a219f9baaa23447aa9"
+metafile = true
+
+[[files]]
+file = "mods/ecologics.pw.toml"
+hash = "dfa75372673f799e133f90331afd2bea4c3db2c914fe5b72b47840ea849c35c9"
+metafile = true
+
+[[files]]
+file = "mods/effortless-building.pw.toml"
+hash = "d1b1d595027472d03ce8faf913a26225da6c7c6b3bf56cae37ca01a906d8f4a2"
+metafile = true
+
+[[files]]
+file = "mods/eightseconomyp.pw.toml"
+hash = "a3b392d4e72a00b65c103aec5178a89a57725c7a91f013a1672f6aeb28b3e0ec"
+metafile = true
+
+[[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "d0b28810e1fd6bc162e85092a8a8158835c59a3be7b63060cd461c0e3e62c042"
+metafile = true
+
+[[files]]
+file = "mods/emi-create-schematics.pw.toml"
+hash = "5b868281bacabe0a86c12adf1c4360f63d9fd5115f9d82a16023ce13fceafdb5"
+metafile = true
+
+[[files]]
+file = "mods/emi-loot.pw.toml"
+hash = "9de78792a96e67746080f9123b3e84104687dace655b6b6098ef8dd96fd3c86f"
+metafile = true
+
+[[files]]
+file = "mods/emi-ores.pw.toml"
+hash = "fe440fdd8025379fb4af4ca69f70695066948bc3a3fafa767afb85a5c6ec33a5"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "4c6cba4bb83bcd5afc24b40ea241406deaf81c6285ff91fef3476cf726755cae"
+metafile = true
+
+[[files]]
+file = "mods/emienchants.pw.toml"
+hash = "989589bafff578998bbea091f38afda206cfbb05aa34edc6cf135db8a2cee27d"
+metafile = true
+
+[[files]]
+file = "mods/ender-storage-1-8.pw.toml"
+hash = "b8ba0a251d14abf255a8477337c2d81023228c779793218ef3990247632ef86e"
+metafile = true
+
+[[files]]
+file = "mods/engineers-decor.pw.toml"
+hash = "86078f7819e53162c8624dc356663198d98c2829b689b4ae39dc52217824a027"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-block-entities-reloaded.pw.toml"
+hash = "4e8a4ceb327d44d7c512a5957c37ef2faa247640222023c82e3e927f108bd3af"
+metafile = true
+
+[[files]]
+file = "mods/enlightend.pw.toml"
+hash = "e5840dec9cc03123bb651136244894f1bba0f68b113b7fed243b4a59e581c7ef"
+metafile = true
+
+[[files]]
+file = "mods/ensorcellation.pw.toml"
+hash = "6fa723c96d6ff394d0bd82262c603a5efc5800c8f592d6b44ac952518271f4c6"
+metafile = true
+
+[[files]]
+file = "mods/entity-collision-fps-fix.pw.toml"
+hash = "f2bdada853b7968d2106949fcc1327dd0f445149a75c7e523f9d07c05d6d9fc0"
+metafile = true
+
+[[files]]
+file = "mods/environmental.pw.toml"
+hash = "527e595e794e670d9c7bfefb05027d56c9f83250ff04bbc4697f3780da0cdae5"
+metafile = true
+
+[[files]]
+file = "mods/equipment-compare.pw.toml"
+hash = "5141f2f911be20252ba5ce72a68c5a8aaf26b23bca9b35a7c2fb04b7878e1483"
+metafile = true
+
+[[files]]
+file = "mods/etched.pw.toml"
+hash = "2492053472e5201326fa4f35536758fa7152317a3549039e37d8b5544664365d"
+metafile = true
+
+[[files]]
+file = "mods/every-compat.pw.toml"
+hash = "de693d01e9322159d8c84ce13e7b632716ebd2d97fb4e9319f938f89a8312ae2"
+metafile = true
+
+[[files]]
+file = "mods/exquisito.pw.toml"
+hash = "fa0b0533d5458f074ad7833079af0c80fe4e63cfb12eacb7e783890c302ea569"
+metafile = true
+
+[[files]]
+file = "mods/extreme-sound-muffler.pw.toml"
+hash = "17cb14478efd5a45cf6e0a122a06cd6101c96d0f1311391137e9046d1a4c8fd2"
+metafile = true
+
+[[files]]
+file = "mods/fairy-lights.pw.toml"
+hash = "20a984816bd95bc61df2016982457dfd34e59426cf1f4844ba1035489ef80e86"
+metafile = true
+
+[[files]]
+file = "mods/falling-leaves-forge.pw.toml"
+hash = "bb09e12cb19ea5bc49a9a52e81c6c30e7f811dfe35446b51dfd04e9356d67d76"
+metafile = true
+
+[[files]]
+file = "mods/falling-tree.pw.toml"
+hash = "b5f5ad1499a895f3622ebc5e0ea6294b3733dc2f9888e77355822e470b6d4931"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "2f0d30f69784a97558a03cec6e647be036bda30602dde06b82df78cd4ef464ee"
+metafile = true
+
+[[files]]
+file = "mods/farmers-respite.pw.toml"
+hash = "51436656f2fbac1996b8b0db1313674727e70dd14ed8e102a4ea8905c82b4860"
+metafile = true
+
+[[files]]
+file = "mods/farsight.pw.toml"
+hash = "f18681ce0779039b2e94d249d2b9b4852b2a2d3c7d96d5fb3ecc08ebeb65580d"
+metafile = true
+
+[[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "6ec4fcec4795f75ffdb7333316b4a40acb97bd4e5560d0ea437d477358b10d87"
+metafile = true
+
+[[files]]
+file = "mods/fix-gpu-memory-leak.pw.toml"
+hash = "393248bcea28e0ec97dc597b3c8ee0d6824d545524448223aa4ba1778a3757ff"
+metafile = true
+
+[[files]]
+file = "mods/flower-patch.pw.toml"
+hash = "c05ec0cf62d774a15b6dec9121700ab0573acecacecfaeb826cf1c8b5f427355"
+metafile = true
+
+[[files]]
+file = "mods/flux-networks.pw.toml"
+hash = "d3e5d8756716534280c0bd4c2caddab5691dc0aeb16a23b76634b108dfc7e291"
+metafile = true
+
+[[files]]
+file = "mods/forbidden-arcanus.pw.toml"
+hash = "4d845d5140634048e523dcfabad12811a66473c186fa1168e404dcecd1588416"
+metafile = true
+
+[[files]]
+file = "mods/fps-reducer.pw.toml"
+hash = "966364d0645672cd48a2025362c6d1412c4b9186a42210135aa2d37c31db307c"
+metafile = true
+
+[[files]]
+file = "mods/framedblocks.pw.toml"
+hash = "15781aaeba7673898fdc7b29859886909748a520a22d382595717337186d1b56"
+metafile = true
+
+[[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "72817cf3b92a64f79c88aa888b254b43b7f33787d30b2cb52c4d600860798cd6"
+metafile = true
+
+[[files]]
+file = "mods/galosphere-delight-a-farmers-delight-add-on.pw.toml"
+hash = "2a088f94d1b1b3a647ab0ba2984631d6b16391a63d79e5ab1ddb819b92d4a523"
+metafile = true
+
+[[files]]
+file = "mods/galosphere.pw.toml"
+hash = "322e7e5828b46ea533c7cd5c9c78fc201956ab5e418732ed615455fd9a30b967"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "ab7bb11199e592a43542ec0ca68c0536b91b5045e070a77525ae1593ca722b90"
+metafile = true
+
+[[files]]
+file = "mods/goblin-traders.pw.toml"
+hash = "d83b4072a6c23924f4d75a223fad99743f16e2b80df27fb0fdbcd8b00c233308"
+metafile = true
+
+[[files]]
+file = "mods/guard-villagers.pw.toml"
+hash = "cd9b3980113dae1bde7f8e68ca0dc3b2348127ded0ec122d0e3e8ed9a949179d"
+metafile = true
+
+[[files]]
+file = "mods/hourglass.pw.toml"
+hash = "0fd4e39201d42fc5f347a386b0beedcb7a9e81e3dcf7752d3ae88cd3968e0d27"
+metafile = true
+
+[[files]]
+file = "mods/huntersreturn.pw.toml"
+hash = "14b14470083ab66ffadf965d5497e407a0f6022263637af9c93ecdc12ba3e891"
+metafile = true
+
+[[files]]
+file = "mods/iceberg.pw.toml"
+hash = "9b1c5b42fbba136057f7a8073382fd1338bb301a037f622afe9d16e02d8f7438"
+metafile = true
+
+[[files]]
+file = "mods/immersive-engineering.pw.toml"
+hash = "364cb2d5ea8d33e8643998f53390f207bce9e1aa7bb834ad938cc63d310edb4e"
+metafile = true
+
+[[files]]
+file = "mods/immersive-petroleum.pw.toml"
+hash = "951a1f82a715976a8a2bd662ed6f26d95afaaa2992884561f0c388d2aeba3abe"
+metafile = true
+
+[[files]]
+file = "mods/immersiveposts.pw.toml"
+hash = "4e503303c49e2b16f21c0f0d87a5d22f2830533ae0a50e92353db13b74d59d3a"
+metafile = true
+
+[[files]]
+file = "mods/incubation.pw.toml"
+hash = "89b713b99d91c115f56140d5372867d4daca26f4d8ff9fb1e03b51c18a5ca550"
+metafile = true
+
+[[files]]
+file = "mods/integrated-crafting.pw.toml"
+hash = "1b18c35062588e3bccc0f1476032b332ead01ae20a6fdbe81e7fb92997b33076"
+metafile = true
+
+[[files]]
+file = "mods/integrated-dynamics.pw.toml"
+hash = "cfe0ea8544f99639cd9880aa3c951dce51e6ee1a6b5ebbb30755181c60d17fe5"
+metafile = true
+
+[[files]]
+file = "mods/integrated-nbt.pw.toml"
+hash = "2769589425e1a04ef22dc1a6a06facbbe9ab0412078b2e8fb165fc25b5c12a58"
+metafile = true
+
+[[files]]
+file = "mods/integrated-terminals.pw.toml"
+hash = "d2fe41b8040dbb13f2e4d04ae81adc8786dedb7ce6138cad7578fea7bd9d2ea0"
+metafile = true
+
+[[files]]
+file = "mods/integrated-tunnels.pw.toml"
+hash = "39c8a103dbd9eaedffe07951f4065addf7f99e9c44cecbc1291f03ce6f11f946"
+metafile = true
+
+[[files]]
+file = "mods/inventory-hud-forge.pw.toml"
+hash = "7426f068c01832917e790850c817f65952094372b85e41b6cd6a6c5e78792cf4"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks.pw.toml"
+hash = "c56c4c91b0c81bce838550256e72ba7afb8bd8b9affc1d06e38925fe7d099c53"
+metafile = true
+
+[[files]]
+file = "mods/jade-addons.pw.toml"
+hash = "59bfe727c8345c80b01d0bd7c6fa194234ad3130187bb2fafffb5b6aab37285b"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "2857b1737b8debe4430c17f7f4fe75901710d9ddf5dc946777c6e8f219d595ed"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "a7d635b9e2ba5870381701eb0e0719bd4a3acb83540950e982af05786030c42d"
+metafile = true
+
+[[files]]
+file = "mods/joy-of-painting.pw.toml"
+hash = "793954fc0569547dcac38dd17617466e497ad49b47da10334175ef4d4c01386d"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-botania.pw.toml"
+hash = "9c284442e2cdf45e82edadc90291f30593d04d1015cc965889fe591f4c4e5596"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-effect-descriptions-jeed.pw.toml"
+hash = "1e4ffbb45a1fe86c795797d191ddc7888fb36e7974a7b3e364b4552182291992"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-immersive-multiblocks.pw.toml"
+hash = "4056b6c2435fda13fdd5a452195206f42b1fd2a2da748f25fe15f0de0426e688"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-mekanism-multiblocks.pw.toml"
+hash = "42c7e529e1433184d4cdc522ac565f9f6e608a892a62998342170e2fd56ef795"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-professions-jep.pw.toml"
+hash = "ae7e189ad9d91a4f4b92404374ce10210b970762cea7541dc32d737fd3c31c9a"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-resources-jer.pw.toml"
+hash = "f4a46dc37a8de124f41a85e5d3f1a11bbe5a2287f5cf8215b34f56e6b05a5a4d"
+metafile = true
+
+[[files]]
+file = "mods/justenoughbreeding.pw.toml"
+hash = "d1862a8686b9d3234ec1fff3611faed7fe95f0cc3ba3a649ccce8fe4c20bcf8a"
+metafile = true
+
+[[files]]
+file = "mods/kiwi.pw.toml"
+hash = "9436d64e13753db44578f76c23ba0cf6d0d9c9122b5f7866652246805fe825bc"
+metafile = true
+
+[[files]]
+file = "mods/kleeslabs.pw.toml"
+hash = "c6e2a0c7fb38e49759444332fa4540e64a67f3aa84f527b44a2d38ded9e5f67f"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "270449307f70aa1546d5ceb557b69c73de2a2b158c73b114aa59ea678e4364a0"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "8fd61b13a6da4b7f5cdf69ab6241c296b3019846a1635a2cbb427fbbb21635b2"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-ars-nouveau.pw.toml"
+hash = "d1d91b12dd29d8c75a64b02b1c58dd26fce9f12aea6e0c00b394a54687a230ad"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-botania.pw.toml"
+hash = "20e026a0cecdaa8ca6acf1af00885c9246447fb6ab085e9520e10243994f9402"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-create.pw.toml"
+hash = "e684c8fa38f3b965abf0f8982b158e72689be99d1c87a5eb5994af3137727f08"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-delight.pw.toml"
+hash = "c5e23b1f2c4abdabb0a4fd447120fe2f0e627e466d2ca8542b83c245e43ecae9"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-immersive-engineering.pw.toml"
+hash = "ebb7720d89cc578176f12cf3da1aab3779f261629554241007b9754195aac992"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-mekanism.pw.toml"
+hash = "928b596b67d5b351c0ca363be9827d0bfb9329692bb4177cd7c92611b4220314"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "f9a0baff44b25f6462f60b23876c677ba4c4c093fe2e7dd2793c9be55672e75d"
+metafile = true
+
+[[files]]
+file = "mods/labels.pw.toml"
+hash = "55f6d18a638294915969c0cfe9cfad1662c714b80674fd84550968ddfa498410"
+metafile = true
+
+[[files]]
+file = "mods/lapis-reserve.pw.toml"
+hash = "92a593afc5f1c188a65c5cf451eeb9bfe0d34f4d5354258e337ada2c0d8b701f"
+metafile = true
+
+[[files]]
+file = "mods/lazy-dfu-forge.pw.toml"
+hash = "4197e21b90ffc991b42fb07a8e2c55824ba30f66185688a1e63ddbbecd10937e"
+metafile = true
+
+[[files]]
+file = "mods/let-me-despawn.pw.toml"
+hash = "8db3b09d58809defb8cdd6282fda16c14784f5788a9aad4b88d28211df0e47b5"
+metafile = true
+
+[[files]]
+file = "mods/libx.pw.toml"
+hash = "fb537f8737c8ee73a27c661ada6636b972a9a580dfd989bd1eabbec50b97a901"
+metafile = true
+
+[[files]]
+file = "mods/light-overlay.pw.toml"
+hash = "3b8e6688752232e263d2b3dec11e88d7605321702985feb4d5436472886438c5"
+metafile = true
+
+[[files]]
+file = "mods/little-botanics.pw.toml"
+hash = "21369220e9375d557d44687687e754d7784e8aa4ac8850a06ed546a263f487f4"
+metafile = true
+
+[[files]]
+file = "mods/little-contraptions.pw.toml"
+hash = "6db3aeb9a695e8e75048bf5dd0bc2cde03026396018dd848837683fb18f7bde8"
+metafile = true
+
+[[files]]
+file = "mods/little-logistics.pw.toml"
+hash = "c58af2b040eed6276c1b575973b82459a4b2559c89ed835fe397445eb32d0321"
+metafile = true
+
+[[files]]
+file = "mods/lodestone.pw.toml"
+hash = "88cfd56c39dd71c2ba4a2312f32772d0108d123ca169650e5dafd58c1af724db"
+metafile = true
+
+[[files]]
+file = "mods/login-protection.pw.toml"
+hash = "588694bc6109111b4bb199bd3f749d16671611112cd851b7f70f02fb3b3a8ad3"
+metafile = true
+
+[[files]]
+file = "mods/loot-integrations.pw.toml"
+hash = "0be4c06d3395a58c64bd1002bb56b5262a7e3d1701c477450672de1aa5579c3a"
+metafile = true
+
+[[files]]
+file = "mods/malum.pw.toml"
+hash = "1fa206fe672858fd1f7be5b09572566c103f6740d3cede8fcbcadb9340151d45"
+metafile = true
+
+[[files]]
+file = "mods/max-health-fix.pw.toml"
+hash = "1a68e6d0ffd704bb3c7cdde74568b841cd110b82c39d3beebc63886156f3da7b"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-additions.pw.toml"
+hash = "4a3bba5ee25abee71e11f41208f0ae7f09d48dbd43099b52ef1750532d0247fe"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "0a6a0129d354bbf733d4adb7efd39c6646f790827d76ae3a2e25cc855bdecd4d"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "5ceee998d53af5f7bc5b20b48a695d4e2f19fa60af701376f3e34f6a271c62d9"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "36b3da73d8ce3dfaa5c9a5dae7db10df3ee25f0d32cff6e1cde5407c5e6f271f"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "313e8d86888699c1b31c8440938b7512171ad7f123f0ef4689878f933eff188e"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "2189b63d63a51aa74ef0e26a4ae8180e9bf9011f386c7539ce50cbc9b65982a3"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "27dd1ad380e2f72b71a484c297500e531703e292b2c555ec1e1fca958000aa2a"
+metafile = true
+
+[[files]]
+file = "mods/minecolonies.pw.toml"
+hash = "a6866c8a345ef6b82f330c6ce840f0023fba4f0075aded4bbb7a9a8f4d3b419e"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "d5ebd6a072c380a9872729df7c48021f5f187329f51afbfcee43e952c49f6d08"
+metafile = true
+
+[[files]]
+file = "mods/modular-routers.pw.toml"
+hash = "3b0fdb82dca2930f81332da8fc62c26d46291136e673d5157f92615d504565fb"
+metafile = true
+
+[[files]]
+file = "mods/more-minecarts.pw.toml"
+hash = "a6a0ba6205d7b957dca0b506c2e2c707cec49e5edf2b6003526ec07d9b39a4f2"
+metafile = true
+
+[[files]]
+file = "mods/morejs.pw.toml"
+hash = "d6b5e3c31b7260eca0cc1d7e6074f26a6ff00d38d508901c1e7851d771c950b3"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "65847d25954b387800944c72231b44cf3eeb8ebc2f43238f39ccbd76cf9c6a4d"
+metafile = true
+
+[[files]]
+file = "mods/multi-piston.pw.toml"
+hash = "c4ce8a94f9b56c5afe792f655030f4a4dcf84de01443d40788d78c410377ac10"
+metafile = true
+
+[[files]]
+file = "mods/music-maker-mod.pw.toml"
+hash = "5b946c165aed5bb495a30c2bae2435785d0d2db3dcc51bb5daf67a24bb27f711"
+metafile = true
+
+[[files]]
+file = "mods/mutil.pw.toml"
+hash = "5e2479056133260ff0d3f29f1378567eda68762007f090ceb1839e4a59742885"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "63800317329d340d3550b00dda4fecb2861cc6a643c2390d34f446c550ff9f06"
+metafile = true
+
+[[files]]
+file = "mods/neapolitan.pw.toml"
+hash = "92b4a9b24698ab7087bbb69ade86f8bbe77f6f402996669a6542a5b1c643fcb9"
+metafile = true
+
+[[files]]
+file = "mods/neat.pw.toml"
+hash = "88ad2710aa5bf4484b75c20f447f1f8de0c6a58c5b3afa144a6b79e22f6b57ef"
+metafile = true
+
+[[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "f7408d58f734dce3adc9839946e88c7bdfa5cab1f2c45b374902d253c5359222"
+metafile = true
+
+[[files]]
+file = "mods/nethers-delight.pw.toml"
+hash = "7942da454d725373481664c245954c24764d26317968c8c4473743e5f54bbf1d"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "df353566113e870bedae6a3ba74b2e98faf38eea0c59588592adf6ccf4c92375"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-restrictions.pw.toml"
+hash = "008ccb4a1c3527c5f285a383d47f87ea7a5ea0db67a34ebe0289a115655f667c"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "2fa67e12c776cdb246d2631a316ee329c5af5d18fb85d2ef19a6f945c6422c12"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-crashes-forge.pw.toml"
+hash = "ccb76162943ee60c92d3f3ce6bea9f0046d0e255065ac387ed6f26ec01197663"
+metafile = true
+
+[[files]]
+file = "mods/notenoughrecipebook.pw.toml"
+hash = "415e8b90eda716cd0de348bc03e4479d0896905bc5ea0c595e174eaf52c496d6"
+metafile = true
+
+[[files]]
+file = "mods/obscure-api.pw.toml"
+hash = "676ad657e4d7828df36b5d545b309355acdf232680cc780faf18b4817c2da8ad"
+metafile = true
+
+[[files]]
+file = "mods/observable.pw.toml"
+hash = "7bc26cb7026d2ad04304e3802cbdd274be75c646cdccbdb469a5ed7d63f25547"
+metafile = true
+
+[[files]]
+file = "mods/open-loader.pw.toml"
+hash = "85a191e6fdd48638d9757ad52fa2626221ba2604978ffa7673c22ed365720074"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims.pw.toml"
+hash = "01ad0ad6938dcac1dfdd2610bbf57f014e3ed91b5fc6ed7818adafcbe6ff5444"
+metafile = true
+
+[[files]]
+file = "mods/openblocks-elevator.pw.toml"
+hash = "1336857e4281effc5b92dd8586bb7551cdc646a77bfd142a81f69648fd1cd131"
+metafile = true
+
+[[files]]
+file = "mods/paintings.pw.toml"
+hash = "807bc9952f8d95e8d02df8317f84b01d86d14050febe75b24732c012008479fe"
+metafile = true
+
+[[files]]
+file = "mods/pane-in-the-glass.pw.toml"
+hash = "0b1e4e6bcfa1fa30601e872f3903e36875b33a9ef1b15420929b17a58d5ae502"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "e0cbe5dbdbece52f9471e318cabec09569b95c35ed72e568b015e2d9c5d3c9dc"
+metafile = true
+
+[[files]]
+file = "mods/peculiars.pw.toml"
+hash = "a7b6b747351394afecd40e6ca4652af3406b783efde433a269769238ae65907a"
+metafile = true
+
+[[files]]
+file = "mods/personality.pw.toml"
+hash = "34eaa62a613a766bd8369cc85683bb679014cbcb5852bccbb94ea8bcd993b5e4"
+metafile = true
+
+[[files]]
+file = "mods/pig-pen-cipher.pw.toml"
+hash = "13c88dde7a2157bbe8e803fc9a46a765c9c7392ff724cbe3855ae84f1f77e91b"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "44be5b4e3516115e78d80e5ba5d888104bf6a0224df4f2dc186332597a66402a"
+metafile = true
+
+[[files]]
+file = "mods/platform.pw.toml"
+hash = "8bfcce0e81ac4a0411f86fa8893d804d6c21de7c68d8eaf39264260a958e116f"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "0a2eb7f0b4f837c580350b1105001f43a272ac15868d845cca544d5a5380494f"
+metafile = true
+
+[[files]]
+file = "mods/pneumaticcraft-repressurized.pw.toml"
+hash = "255039d16695b267a10fc09e2ca1efde5c8dfae02c7cf86fa9281c22d516f7ad"
+metafile = true
+
+[[files]]
+file = "mods/pollen.pw.toml"
+hash = "ae6d9d8911efa59aaa1cddfc8fae86fd7937bb898784c14c17e3dd60ed4b7283"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "d5790fa3912f1802cd64d12f075f1828d8e7778bc1fd2860bf7ddf9f08b80715"
+metafile = true
+
+[[files]]
+file = "mods/ponder-kjs.pw.toml"
+hash = "f780b59a1a0049c662a979a01fa20874a75b5ab7ab4200dee16f55243eef2735"
+metafile = true
+
+[[files]]
+file = "mods/quark-oddities.pw.toml"
+hash = "c0bc72dd17a97fcdfd2f3c9e31310ad7235b5f9905957032b337f6c8d55c893f"
+metafile = true
+
+[[files]]
+file = "mods/quark.pw.toml"
+hash = "d06f9962b29db69d2e8fb32940cf29471eb6230043dc5fb9d341af36148a09c3"
+metafile = true
+
+[[files]]
+file = "mods/raised.pw.toml"
+hash = "ae917ade5b71c2f6d489375f6ac71566b324cc72a442f0131c0b1b8922b1437c"
+metafile = true
+
+[[files]]
+file = "mods/reap-mod.pw.toml"
+hash = "02e96b244f072818a3145e2306c29d2c72dcd6ac6b8a5686e7095d91b3040946"
+metafile = true
+
+[[files]]
+file = "mods/reauth.pw.toml"
+hash = "71ea9ac031814496a679ede967bbd8db9b765a2725dbfddee7f0b90e653abd38"
+metafile = true
+
+[[files]]
+file = "mods/rechiseled-create.pw.toml"
+hash = "1284d097ba8c83cdec1dc6f3c9bbe61f614fee262a10a661ef2b389ce85b7dae"
+metafile = true
+
+[[files]]
+file = "mods/rechiseled.pw.toml"
+hash = "b0401002983864e3dd3ff7eb935ae51eb9bfc377c3cb46ec4079661a8e03f108"
+metafile = true
+
+[[files]]
+file = "mods/recipe-essentials-forge-fabric.pw.toml"
+hash = "f44b53123b9c3398e002081f1e4c45a69ce441c8b37a6b014b65dbd1f40081eb"
+metafile = true
+
+[[files]]
+file = "mods/redirector.pw.toml"
+hash = "598583e7acba1c7e5e322c5fb3e737feba1ae2b18ee84db2e1675c6ad78f76fd"
+metafile = true
+
+[[files]]
+file = "mods/reforgium.pw.toml"
+hash = "66fc910e71bc101ef51d9f8b5cef6cae2d7f00e80c13694dd724c916a5abf8dc"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "72f912e9893c002b994da409e5114078180139bfea729785859b1887ba5de3fe"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "248562f7717f02d954ea1b73c03033a666db6f5c9156f331cb0287869626d6da"
+metafile = true
+
+[[files]]
+file = "mods/respiteful.pw.toml"
+hash = "4b6b00f67477b87bcb3c3c44400dbb6f32c2bd4d3b0a37b7b796e6115d8b2c47"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "aec4286f0e205df1d35997fe6f73e8daf5130768e1cbe39c1c73a2339f020b39"
+metafile = true
+
+[[files]]
+file = "mods/rotten-creatures.pw.toml"
+hash = "0f50a048b84a9b8d8441b82c80a383733196bf1793c07e784644814674c87549"
+metafile = true
+
+[[files]]
+file = "mods/runelic.pw.toml"
+hash = "9f392f9749a83036acb8b59b0023f385f495b327ee576a291137aade517982e7"
+metafile = true
+
+[[files]]
+file = "mods/savage-and-ravage.pw.toml"
+hash = "0c4f398645a0fdbe74cd7204efafe1348c448170dab1e007e1d00d8a832e63f5"
+metafile = true
+
+[[files]]
+file = "mods/seasonals.pw.toml"
+hash = "0203b4d9cbb5601d8b9a967aeefc3f4ec344e8fdabb8fc8b959c2ce7ead9aab2"
+metafile = true
+
+[[files]]
+file = "mods/selene.pw.toml"
+hash = "2f90faf22e9ecc093dac8faf84c5df75e121778f37afea828faa6f9fdbc87421"
+metafile = true
+
+[[files]]
+file = "mods/server-tab-info.pw.toml"
+hash = "51e1688240dd89a1e03a600bc306bdfb24255042ea13ec773a05680c9a27a817"
+metafile = true
+
+[[files]]
+file = "mods/serverconfig-updater.pw.toml"
+hash = "2df158cad477ccfe1204099a787e9a4b3e05803a0503804a68194ae1aa394bfb"
+metafile = true
+
+[[files]]
+file = "mods/shoppy.pw.toml"
+hash = "566a8ef29bec7a05ea3f97d2f1cb523c072f1d09eccf9bf615b25c1c0277c038"
+metafile = true
+
+[[files]]
+file = "mods/simple-backups.pw.toml"
+hash = "87a9fdb6dbf667b47e56a4f660f36f41cd9bb9166ad544098610bc2ca0050034"
+metafile = true
+
+[[files]]
+file = "mods/simple-discord-rpc.pw.toml"
+hash = "d404de58c0ccc04a52a9b8d9540b355ee7a77c9c88c58ab1b4ffbf07d0357e7c"
+metafile = true
+
+[[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "61605ed33cc3304c9bf15868fa72e17f1cbe579a53e9ca80ee819ca99b7cdc23"
+metafile = true
+
+[[files]]
+file = "mods/smarter-farmers-farmers-replant.pw.toml"
+hash = "794575492ef1688e59d36e4ebd1c82007816641337467943beb10255e7d21c51"
+metafile = true
+
+[[files]]
+file = "mods/smooth-chunk-save.pw.toml"
+hash = "4be45b496e403b68c22eca9687281c288ef6a0090ca280ec63c1f49be741f591"
+metafile = true
+
+[[files]]
+file = "mods/snow-real-magic.pw.toml"
+hash = "2ec69b6ef9107b3c9bad05069faad87a4a1582d752c5255df0bc9bc1f61bee7b"
+metafile = true
+
+[[files]]
+file = "mods/snow-under-trees.pw.toml"
+hash = "dda18cb30c6c88e7f45e29dfeb32273da72c159eb4e3469080d27ae2ff5a7fe9"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "d02bc31ff9b7c11b645162ca5af171b3844eb76f76522ce9986884019070f510"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "ae167d4ca249afe94c9aceaef7b1a784dea94bbd5711b2e91c5090bd0748fe63"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "555c2ed7500d7deb9f0dbfbc6a597bfa76ae2a22ccdbe7ab3632cde4278169b4"
+metafile = true
+
+[[files]]
+file = "mods/spirit.pw.toml"
+hash = "dafeda8ba53414304cde3ee4418dba90670c1e306f2d879f2f86c7976bec5086"
+metafile = true
+
+[[files]]
+file = "mods/starbunclemania.pw.toml"
+hash = "1f9d1e266791bdfdfa1dd1b57696a01ebd1a86cf91a4e1b3e621602ac0ae174c"
+metafile = true
+
+[[files]]
+file = "mods/starlight-forge.pw.toml"
+hash = "84b4303c211a5837819e5b88b8d131b659820c59dd8136fb8a69859c29922345"
+metafile = true
+
+[[files]]
+file = "mods/storage-drawers.pw.toml"
+hash = "282243cfcdb33175a733c16f56e1bcb155dfa0fce7b61824096909c2dc76bbf8"
+metafile = true
+
+[[files]]
+file = "mods/structure-essentials-forge-fabric.pw.toml"
+hash = "868bdba2b12b9d95d1b31d591b0611c9401d0f5b70fa8b506a5fbaf3856a7368"
+metafile = true
+
+[[files]]
+file = "mods/structure-gel-api.pw.toml"
+hash = "0b1cb023f725238fb401e700c8147b451af1217633eda07f126a0988723b70d0"
+metafile = true
+
+[[files]]
+file = "mods/structurize.pw.toml"
+hash = "874a6d3162fe7243879c09ec85c3f6d9e2e97cfd3baf0ef9366f44a6410ee190"
+metafile = true
+
+[[files]]
+file = "mods/sullys-mod.pw.toml"
+hash = "5080f2cfeaf087d691091fd595a5ef8b673f751a590830cdc8c0480b33879374"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "1f20786408ae526f5df6a6cde7c04c4dd4afc2d87d5bc24a109687622f9db356"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "cac00f84096cb6b24665584f0f4aedcfa65b58d51e82e150884c5359e855ff67"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries-squared.pw.toml"
+hash = "e5193ed1544359284f88c9882d32d918ebf237015a03daadfbbb8d1fe71e22ab"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "c8fe1aa2391ea5a0ed155de631d6cf9b46c90b2a2541a4afb3497a3285d537d7"
+metafile = true
+
+[[files]]
+file = "mods/swingthroughgrass.pw.toml"
+hash = "ca83d6d210d1d289fc8999c481a778a3edcf4228c9de3d280cfd86012868e30f"
+metafile = true
+
+[[files]]
+file = "mods/terrablender.pw.toml"
+hash = "7caf2ec426e1325e93cca489595aca14a1381eda967a02ed401f0e4804f7bbd0"
+metafile = true
+
+[[files]]
+file = "mods/tetra.pw.toml"
+hash = "e4985d5bacaa77dba02140abe50a0c07e2fd31f877a4f23fb246c91dab02c7e9"
+metafile = true
+
+[[files]]
+file = "mods/tetranomicon.pw.toml"
+hash = "532cc2dbc87b1ebec7db843dec4946d3b0224480d9868dfbd2e71391cda07b89"
+metafile = true
+
+[[files]]
+file = "mods/the-conjurer.pw.toml"
+hash = "08e44a3f1e7aa4f175e3be1daaf5d0ad0b807532196a4f05938294e992a2e8c9"
+metafile = true
+
+[[files]]
+file = "mods/the-twilight-forest.pw.toml"
+hash = "176eda94ad465f880e240ef29685dfd9b21aac18c1606c8d526b9dcad4a232f4"
+metafile = true
+
+[[files]]
+file = "mods/tips.pw.toml"
+hash = "304722782c3984ce5c9a8c679fb6998c02e0e8f3025f31c717d1d6ef594533ea"
+metafile = true
+
+[[files]]
+file = "mods/too-many-glyphs.pw.toml"
+hash = "f24be919aa35c39f01c1f507415b1a50b922082c77f9dc3f5379bf95b90bc44a"
+metafile = true
+
+[[files]]
+file = "mods/tool-stats.pw.toml"
+hash = "2b4fee20fc34a59abc89368441bf319e172908bb1cef0df944ebb088197e04b8"
+metafile = true
+
+[[files]]
+file = "mods/towntalk.pw.toml"
+hash = "3b270cfec218e5337398e2de26c687e0a4fabbd993ebd8a6e97011723bc7ab31"
+metafile = true
+
+[[files]]
+file = "mods/transparent.pw.toml"
+hash = "0a8ee5773a4ab4ef5bf0a5188e95fddfcab806c1dfa7d6185acb76d6a4324198"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "9dd680e7e847c90451529fc930fa1da0e3c5e0e557ac1d7338e9a9d03266718b"
+metafile = true
+
+[[files]]
+file = "mods/trolldom.pw.toml"
+hash = "9735d60391b95c7d3d45b8e04a5eba88625bed982e3e9fc69689ad9fc0144e11"
+metafile = true
+
+[[files]]
+file = "mods/upgrade-aquatic.pw.toml"
+hash = "76d67686a7cbe1849420042bee7e2a346e073bed173f8f1f57ae6717e5bdea29"
+metafile = true
+
+[[files]]
+file = "mods/valhelsia-core.pw.toml"
+hash = "8d2c6294be2f0e0efcc0e7605456350cc061c4e7dac921c895dd3510d58cdbf5"
+metafile = true
+
+[[files]]
+file = "mods/valhelsia-furniture.pw.toml"
+hash = "2912d4288fc91d94e65cb35be537c6797aa3edf2c54692dd4690be95e9a2431c"
+metafile = true
+
+[[files]]
+file = "mods/valhelsia-structures.pw.toml"
+hash = "31d11af28e835a12ecca41b9161baf8cab019f28eb73a5b05237aca535bdb0a1"
+metafile = true
+
+[[files]]
+file = "mods/valhelsia-tweaks.pw.toml"
+hash = "f75b88df21cae8a977f6c9ccce8db3808e4ce548384c8ad542740579f643e9e6"
+metafile = true
+
+[[files]]
+file = "mods/vertical-slabs-compat.pw.toml"
+hash = "0933c751ef107dc173728e8456eca8a03f088e7ccce28233707a37acda8ede5c"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "0136dbc530293d8074c4a128fd468acd6d0047e01ba717db9fce876e551cd6b0"
+metafile = true
+
+[[files]]
+file = "mods/windowlogging.pw.toml"
+hash = "70d9c0e8b3706da79edb435275f18b5a43c2a6f584bba1706dd248473644e910"
+metafile = true
+
+[[files]]
+file = "mods/windsweptmod.pw.toml"
+hash = "ad2ffafd347ee12be77e0afaa35a9d89b1b66835e816f6307d5f109a2f5c432a"
+metafile = true
+
+[[files]]
+file = "mods/woodworks.pw.toml"
+hash = "7443120ba0ed3fcb7a3393e8116e3719b09c26ad2fd9c269151519349362703d"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "a5e3cec8f65db10adf123f1960c4082229afbe8a40ffdd873dc732163f11d66c"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "81838926881b5b26f7adf8ec8ed628ce12b5eb16496c37b2c1946875e887ad35"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "21bd1df72dae658182c41efb1d379a7b92b2e2b4eb75ffc8341a95cc5f832c26"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-desert-temples.pw.toml"
+hash = "b39c8d64d0fab5aea4df3ec41094233f8e31ac0fd103d2aa6f3684d9e36c9427"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "35f59326f0c7084f6706a1c8d1ecc3ad420ed3f2543ef1e7095c5f09dbfdfff2"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-end-island.pw.toml"
+hash = "f41bdcdd6738bfdf833afc851769bde4255a4030d88a14612dbf7ced8b24577b"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-jungle-temples.pw.toml"
+hash = "f08087d575a26502a5c40d6dd522fb937170646ef7d59ac814c26f8e13b2492f"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts-forge.pw.toml"
+hash = "513685ea9c757b9f3c3b86b14daa50f96770073e42075341db61983c5a4c3d0c"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "00dc42af5c56f2da0909a3d3b968bc29a36089b490626d9bea9e0b88acdf8ecd"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-ocean-monuments.pw.toml"
+hash = "22a4c0ef498a6b83c3b0751f789c18c4c159507d1af2071aa170818302645547"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-strongholds.pw.toml"
+hash = "0dd0b6f1d75abd75149a05c216bcfd95ca4b15246e09aa490b4a21d7c9d23d31"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Valhelsia Paintings.zip"
+hash = "1716c948f5c831c5e406f4625700f9d031597229ed4080f548912197d8362452"
+
+[[files]]
+file = "resourcepacks/Valhelsia UI.zip"
+hash = "b96bebc7265e6c41da4f0bde0d512095e9a2d29087f5e0bc37bb789158598b41"
+
+[[files]]
+file = "resourcepacks/xalis-bushy-leaves.pw.toml"
+hash = "27967c58538eb57d5ce904c03fdf408482ee2ca6136d165b6f8e29ee535af66b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xalis-enhanced-jungle-wood.pw.toml"
+hash = "3040adb8d68f2faa0ea005fc88513ff081fe7eb7809f8ca7f7d18d4bfb4f370e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xalis-enhanced-vanilla.pw.toml"
+hash = "330d0c9fc69613d1ba900c133f40bafb2a34edd53ebc08138a8cf19b2767b3f4"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.1.1.zip.txt"
+hash = "3158e5ad0fa591a5a928d930489c209ed6561a996f528bbdd2b1081b5caefa4e"
+
+[[files]]
+file = "shaderpacks/ComplementaryShaders_r5.1.1+Valhelsia_r1.0.zip"
+hash = "fd30cd09331d4a616c126bd8192546c5b60bfb7c6477a8343fb5fe06a29f9dea"
+
+[[files]]
+file = "shaderpacks/ComplementaryShaders_r5.1.1+Valhelsia_r1.0.zip.txt"
+hash = "3beeb3e10816f4d972350431696fa51bad66008702bbf0d5305f07b8a767585b"
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.1.1.zip.txt"
+hash = "cc4b034f4b6a8a6c5c0b364dedae254ce8d1ac99098cfc5b9844d3ff5263d64b"
+
+[[files]]
+file = "shaderpacks/Spooklementary_1.1.zip.txt"
+hash = "26c712c5db1cca5d4ca3efaeb37442b0efa2c41a91b641e7d2ecf314484dc16a"
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "8a2330ece332599090664da5613ebf74741e65958375af782d5f01b36cee8edf"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "d6e12c488d1c682f8756822d3ca4a28d54b1bef047c50f829375e7997f7163ad"
+metafile = true

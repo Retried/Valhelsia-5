@@ -1,0 +1,13 @@
+name = "EMI Ores"
+filename = "emi_ores-1.3+1.19.2+forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "62fc06a6449ad4b42ba5d4c8715bafb45b6fa06b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8254296
+project-id = 974009

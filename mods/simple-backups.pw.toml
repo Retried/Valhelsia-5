@@ -1,0 +1,13 @@
+name = "Simple Backups"
+filename = "SimpleBackups-1.19.1-2.1.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fzSKSXVK/versions/ItOMGLwj/SimpleBackups-1.19.1-2.1.15.jar"
+hash-format = "sha512"
+hash = "afea1747a5eba3dab50faf92af3af017b396e02e75bb4f5beeca5913ead2605cdd1e7f8655e1dd757742f86a2bd56d806d9d57e1bf45d30f3da2a62264c3588b"
+
+[update]
+[update.modrinth]
+mod-id = "fzSKSXVK"
+version = "ItOMGLwj"

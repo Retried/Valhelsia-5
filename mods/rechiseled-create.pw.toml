@@ -1,0 +1,13 @@
+name = "Rechiseled: Create"
+filename = "rechiseledcreate-1.1.1-forge-mc1.19.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b595e2553eba9efe5bad74574502b0d452e63bbd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8302783
+project-id = 888624

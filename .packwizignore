@@ -1,0 +1,3 @@
+# Files that belong to the repository, not to the game folder
+/.vscode/
+/docs/

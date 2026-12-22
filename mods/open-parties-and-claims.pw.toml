@@ -1,0 +1,13 @@
+name = "Open Parties and Claims"
+filename = "open-parties-and-claims-forge-1.19.2-0.34.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "312eb2d1a7042d5713582760617e49bef9cd2288"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9927797
+project-id = 636608

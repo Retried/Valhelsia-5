@@ -1,0 +1,13 @@
+name = "Trolldom"
+filename = "trolldom-1.19.2-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d3ae9d45f27d48ba4bc03fb7b79eba800c8d26ba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3973404
+project-id = 656784

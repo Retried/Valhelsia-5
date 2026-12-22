@@ -1,0 +1,13 @@
+name = "Reap Mod"
+filename = "reap-forge-1.19.2-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2a42a3fcca560ee88a4eecbe9a8f4bfc98ac40ff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5592704
+project-id = 244256
