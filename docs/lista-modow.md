@@ -3,27 +3,34 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. Samych plików jar w repozytorium nie ma.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 322 mody, prawie wszystkie z CurseForge i Modrinth. ImmediatelyFast to własny build pobierany z wydania na GitHubie.
+- `mods/`: 327 modów, w tym sześć własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
-## Mody, których nie ma na liście
+## Własne buildy
 
-Sześć plików to własne buildy, przeniesione na Forge 1.19.2 lub poprawione. Nie da się ich pobrać z CurseForge ani Modrinth, więc packwiz ich nie zainstaluje. **Do czasu ich udostępnienia trzeba dodać je do folderu `mods` ręcznie.**
+To mody przeniesione na Forge 1.19.2 lub poprawione, na licencjach GPL, LGPL i MIT. Wolno je udostępniać razem z licencją i informacją o autorach, a przy GPL i LGPL także z kodem źródłowym dokładnie tej wersji.
 
-| Mod | Plik | Licencja | Strona | Kod źródłowy | SHA-256 |
-|---|---|---|---|---|---|
-| Chunky | `Chunky-Forge-1.5.122.jar` | GPL-3.0 | klient i serwer | [Retried/Chunky@d2f341b](https://github.com/Retried/Chunky/tree/d2f341b) | `1ffd8e03f0c23c46b985f2a2276ee221f894abcad277bd9b1fdb9039442b29d8` |
-| Embeddium | `embeddium-0.3.42+mc1.19.2.jar` | LGPL-3.0 | klient | [Retried/embeddium@360196a](https://github.com/Retried/embeddium/tree/360196a1) | `ec84386806d8dfbea03aa9885f5939149f9f62814240e5cde5af4eee4bdfb0b5` |
-| FerriteCore | `ferritecore-5.0.4-forge.jar` | MIT | klient i serwer | [Retried/FerriteCore@0d30277](https://github.com/Retried/FerriteCore/tree/0d30277) | `19693a693ede84ca808a4e3f6ec31f0678aba843580f405521a20a7015475a29` |
-| Nvidium | `nvidium-0.3.1-forge.2+mc1.19.2.jar` | LGPL-3.0 | klient | [Retried/nvidium@28a394a](https://github.com/Retried/nvidium/tree/28a394a) | `7a28ba8471c479228377e182acda592758b8a7541ea8017afec70673c3f09213` |
-| Sodium Dynamic Lights | `sodium_dynamic_lights-2.0.2+1.19.2-forge.jar` | MIT | klient | [Retried/SodiumDynamicLights@754f951](https://github.com/Retried/SodiumDynamicLights/tree/754f951) | `7ed4fbce07b9e75b71a0eb49863f0df1cc8a8f4f81f878545aef8fbe072b50de` |
-| Sodium Extras | `sodium_extras-2.1.1+1.19.2-forge.jar` | LGPL-3.0 | klient | [Retried/SodiumExtras@5fe55cc](https://github.com/Retried/SodiumExtras/tree/5fe55cc) | `b780c604bd2dd68e3800012b1f0d864a11c099b5369ee2633895224cb7bccc75` |
+Na liście, pobierane z wydań na GitHubie:
 
-Commity dobrano na podstawie dat, listy klas i plików zasobów w jarach. Nie potwierdzono ich ponowną kompilacją.
+| Mod | Licencja | Strona | Wydanie |
+|---|---|---|---|
+| Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
+| FerriteCore 5.0.4 | MIT | klient i serwer | [build-5.0.4](https://github.com/Retried/FerriteCore/releases/tag/build-5.0.4) |
+| ImmediatelyFast 1.4.1 | LGPL-3.0 | klient | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
+| Nvidium 0.3.1-forge.2 | LGPL-3.0 | klient | [0.3.1-forge.2-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.2-mc1.19.2) |
+| Sodium Dynamic Lights 2.0.2 | MIT | klient | [2.0.2-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.2-mc1.19.2) |
+| Sodium Extras 2.1.1 | LGPL-3.0 | klient | [2.1.1-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.1-mc1.19.2) |
 
-- Te mody są na licencjach GPL, LGPL i MIT. Wolno je udostępniać razem z licencją i informacją o autorach, a przy GPL i LGPL także z kodem źródłowym dokładnie tej wersji.
-- **Nvidium**: ten plik nie zawiera poprawki suwaka „Max gpu memory” (`3cf82a8`), która jest już w gałęzi `19.2/forge`.
+Plik Sodium Dynamic Lights zawiera jeszcze jedną poprawkę spoza taga wydania ([754f951](https://github.com/Retried/SodiumDynamicLights/commit/754f951), jest w `main`).
+
+**Jeszcze bez wydania. Do tego czasu trzeba go dodać do folderu `mods` ręcznie:**
+
+| Mod | Plik | Licencja | Strona | Kod źródłowy |
+|---|---|---|---|---|
+| Embeddium | `embeddium-0.3.42+mc1.19.2.jar` | LGPL-3.0 | klient | [Retried/embeddium@360196a](https://github.com/Retried/embeddium/tree/360196a1) |
+
+Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną, więc instalacja przestałaby działać. Nowy build to nowe wydanie i zmiana wpisu w `mods/`.
 
 ## EntityCulling
 

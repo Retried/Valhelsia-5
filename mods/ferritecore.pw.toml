@@ -1,0 +1,8 @@
+name = "FerriteCore"
+filename = "ferritecore-5.0.4-forge.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Retried/FerriteCore/releases/download/build-5.0.4/ferritecore-5.0.4-forge.jar"
+hash-format = "sha256"
+hash = "7845a9dccc3b6fc182914e8a317256daf260244f043a725db253acbb85b4ba12"

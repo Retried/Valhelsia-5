@@ -1,0 +1,8 @@
+name = "Chunky"
+filename = "Chunky-Forge-1.5.122.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Retried/Chunky/releases/download/1.5.122-forge-1.19.2/Chunky-Forge-1.5.122.jar"
+hash-format = "sha256"
+hash = "1ffd8e03f0c23c46b985f2a2276ee221f894abcad277bd9b1fdb9039442b29d8"

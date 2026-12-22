@@ -2833,6 +2833,11 @@ hash = "dd844f7ca4f478c198bc08bd5e2b40c198806755e34ffe1ef75cb6efa5aa0cb7"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "e51dba6ec25f5899e59c4bde63f0bcc65c312d54091632192f2c00549c558c8b"
+metafile = true
+
+[[files]]
 file = "mods/citadel.pw.toml"
 hash = "36b059a08858d8a67c051da3ef5dbaf71787482156521c37c8284a36230e6bcd"
 metafile = true
@@ -3195,6 +3200,11 @@ metafile = true
 [[files]]
 file = "mods/fastsuite.pw.toml"
 hash = "6ec4fcec4795f75ffdb7333316b4a40acb97bd4e5560d0ea437d477358b10d87"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "c2d5ac4bd79a2c058327258a583c1f6a3226c48d9f2cbfac8de615698d3cdbb6"
 metafile = true
 
 [[files]]
@@ -3643,6 +3653,11 @@ hash = "415e8b90eda716cd0de348bc03e4479d0896905bc5ea0c595e174eaf52c496d6"
 metafile = true
 
 [[files]]
+file = "mods/nvidium.pw.toml"
+hash = "031c83e088096256f0179b684b59250290f1cc3758602032d50fe4b583feebec"
+metafile = true
+
+[[files]]
 file = "mods/obscure-api.pw.toml"
 hash = "676ad657e4d7828df36b5d545b309355acdf232680cc780faf18b4817c2da8ad"
 metafile = true
@@ -3875,6 +3890,16 @@ metafile = true
 [[files]]
 file = "mods/snow-under-trees.pw.toml"
 hash = "dda18cb30c6c88e7f45e29dfeb32273da72c159eb4e3469080d27ae2ff5a7fe9"
+metafile = true
+
+[[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "c9697b59341397a2d604637629d80ae935ebb4ac047bc1d3b1eb03294bfbc92f"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extras.pw.toml"
+hash = "8650b7d86bffd352da5ae39c8d085a73d1fa61b7a5b0035b633262ed6d226000"
 metafile = true
 
 [[files]]
