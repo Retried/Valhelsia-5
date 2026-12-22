@@ -3,7 +3,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. Samych plików jar w repozytorium nie ma.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 326 modów, w tym pięć własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 327 modów, w tym sześć własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -16,6 +16,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Mod | Licencja | Strona | Wydanie |
 |---|---|---|---|
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
+| FerriteCore 5.0.4 | MIT | klient i serwer | [build-5.0.4](https://github.com/Retried/FerriteCore/releases/tag/build-5.0.4) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | klient | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | Nvidium 0.3.1-forge.2 | LGPL-3.0 | klient | [0.3.1-forge.2-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.2-mc1.19.2) |
 | Sodium Dynamic Lights 2.0.2 | MIT | klient | [2.0.2-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.2-mc1.19.2) |
@@ -23,12 +24,11 @@ Na liście, pobierane z wydań na GitHubie:
 
 Plik Sodium Dynamic Lights zawiera jeszcze jedną poprawkę spoza taga wydania ([754f951](https://github.com/Retried/SodiumDynamicLights/commit/754f951), jest w `main`).
 
-**Jeszcze bez wydania. Do tego czasu trzeba je dodać do folderu `mods` ręcznie:**
+**Jeszcze bez wydania. Do tego czasu trzeba go dodać do folderu `mods` ręcznie:**
 
 | Mod | Plik | Licencja | Strona | Kod źródłowy |
 |---|---|---|---|---|
 | Embeddium | `embeddium-0.3.42+mc1.19.2.jar` | LGPL-3.0 | klient | [Retried/embeddium@360196a](https://github.com/Retried/embeddium/tree/360196a1) |
-| FerriteCore | `ferritecore-5.0.4-forge.jar` | MIT | klient i serwer | [Retried/FerriteCore, gałąź 1.19.2](https://github.com/Retried/FerriteCore/tree/1.19.2) |
 
 Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną, więc instalacja przestałaby działać. Nowy build to nowe wydanie i zmiana wpisu w `mods/`.
 

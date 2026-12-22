@@ -3203,6 +3203,11 @@ hash = "6ec4fcec4795f75ffdb7333316b4a40acb97bd4e5560d0ea437d477358b10d87"
 metafile = true
 
 [[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "c2d5ac4bd79a2c058327258a583c1f6a3226c48d9f2cbfac8de615698d3cdbb6"
+metafile = true
+
+[[files]]
 file = "mods/fix-gpu-memory-leak.pw.toml"
 hash = "393248bcea28e0ec97dc597b3c8ee0d6824d545524448223aa4ba1778a3757ff"
 metafile = true
