@@ -1,0 +1,13 @@
+name = "Too Fast"
+filename = "toofast-1.19-0.2.2.4.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/w6JSkKSH/versions/W0lHQupo/toofast-1.19-0.2.2.4.jar"
+hash-format = "sha512"
+hash = "b17d66d24fc02f44610d9f75ceb9bc7e3e1859533e6fed07b8ec83b6aaa3cce3618b5e80954c1b07f405d0de8a967e2df31da6b82a6080b9de8bbe980dac6be9"
+
+[update]
+[update.modrinth]
+mod-id = "w6JSkKSH"
+version = "W0lHQupo"

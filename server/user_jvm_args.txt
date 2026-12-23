@@ -1,0 +1,3 @@
+# Pamięć serwera. 8 GB to punkt wyjścia; przy większej liczbie graczy zwiększ obie wartości.
+-Xms8G
+-Xmx8G

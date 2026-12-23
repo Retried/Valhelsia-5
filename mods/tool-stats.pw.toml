@@ -1,6 +1,6 @@
 name = "ToolStats"
 filename = "ToolStats-Forge-1.19.2-12.1.6.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

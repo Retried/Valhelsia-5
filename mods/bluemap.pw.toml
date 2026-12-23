@@ -1,0 +1,8 @@
+name = "BlueMap"
+filename = "bluemap-5.31-25-forge.jar"
+side = "server"
+
+[download]
+url = "https://github.com/Retried/BlueMap/releases/download/bluemap-5.31-25/bluemap-5.31-25-forge.jar"
+hash-format = "sha256"
+hash = "5f58698c6b219b880252f3ea78f90177433f3699bfd02af860e0497c8cb36303"

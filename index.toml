@@ -3361,6 +3361,10 @@ file = "kubejs/server_scripts/tags/misc_tags.js"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "kubejs/server_scripts/vs_command_permissions.js"
+hash = "47b4711bcedd85f68bf06fbca0287d65e96fef7011a124e594bc42ca11ff5469"
+
+[[files]]
 file = "kubejs/startup_scripts/brewing.js"
 hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
 
@@ -3603,6 +3607,11 @@ hash = "453fcfde78387fcda8cf097a9f4457d0fbaf717d23ac8202ced23f5ac4bea8b4"
 metafile = true
 
 [[files]]
+file = "mods/bluemap.pw.toml"
+hash = "37b1e7bc4105ae54c94806c5316c2bf1b3facd1a23a07a28e201a0eb7006f0cc"
+metafile = true
+
+[[files]]
 file = "mods/blueprint.pw.toml"
 hash = "079bdd15fe839b3937ae6f75e421c9d72e170374497055858d7265100a50fd48"
 metafile = true
@@ -3659,7 +3668,7 @@ metafile = true
 
 [[files]]
 file = "mods/catalogue.pw.toml"
-hash = "b3c16f0a62d3cd60e7db213c748920aa03a8dfd9d731a2723f0dcd59515b562b"
+hash = "f123a2b4bae7be86d7bc6c4f6cfb30d914991558cd744b3b3c561088848ae416"
 metafile = true
 
 [[files]]
@@ -3689,7 +3698,7 @@ metafile = true
 
 [[files]]
 file = "mods/cherished-worlds.pw.toml"
-hash = "ba1cfa446571fbdd48a47e3fcb6fb973f24ebed9c5fe7f5e053fba2955a0f630"
+hash = "bc49103a2044bbe189899c9fa9c8dea5a8d2f845132540d482b04c378fb96352"
 metafile = true
 
 [[files]]
@@ -3789,7 +3798,7 @@ metafile = true
 
 [[files]]
 file = "mods/craterlib.pw.toml"
-hash = "4d81906c40ba14f967abf406be0b6d0fcfdb4c96af6d26f7b0cf65f7c24742d1"
+hash = "f02d94472a6ec3c0d880f3f4975a6499209b0a71758964407322f8e4fa04b636"
 metafile = true
 
 [[files]]
@@ -3833,13 +3842,18 @@ hash = "6c60f28ddec48a53161763304b35130ffc9cba2cc8f12cabb97dd9d483983bc4"
 metafile = true
 
 [[files]]
+file = "mods/create-track-map.pw.toml"
+hash = "f1219648c3c7c17e678f07c9b9964a07d4f7e1e86ffe09deae5a54bf821e12d8"
+metafile = true
+
+[[files]]
 file = "mods/create-vintage-improvements.pw.toml"
 hash = "b2a9f9352cb44e016f787526b7769445904e6ba5c186c910148250bae8b69855"
 metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
-hash = "3b323331e2ebcd03843ee1a7e783290025750f67091c22e717bb29248dea61f6"
+hash = "45d23f946a728a4ec6ccd6b33cbc86d343d55a45f0ed1165e3676b1f7502e874"
 metafile = true
 
 [[files]]
@@ -3849,7 +3863,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "0fd10c12dafdf5bc68631af61cbf32e5153be1fde4a98d46840b935b6a2e6e3b"
+hash = "9e26f1aa898c61ecdc7616438eefcd24585d217375b3bf5d7308a7d8a3c8763c"
 metafile = true
 
 [[files]]
@@ -3904,7 +3918,7 @@ metafile = true
 
 [[files]]
 file = "mods/default-options.pw.toml"
-hash = "3c3db423d76d506a075a7b55a33b7bed658141002de9edc337ed496b1620d857"
+hash = "4dca4237863144e4f09dbc62d8f9e952521fc34c5b205397a158a841461d8c72"
 metafile = true
 
 [[files]]
@@ -4029,7 +4043,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-collision-fps-fix.pw.toml"
-hash = "f2bdada853b7968d2106949fcc1327dd0f445149a75c7e523f9d07c05d6d9fc0"
+hash = "be7e571d96df4be059d97ac435ac4fe4c180ca5d084b62e2e25343faae4ec238"
 metafile = true
 
 [[files]]
@@ -4117,6 +4131,11 @@ hash = "9e4f6db1b45deead3e86f4e3036c2632b4c5d9e478323f6f54328e1c7b505637"
 metafile = true
 
 [[files]]
+file = "mods/fb-bluemap-compat.pw.toml"
+hash = "09ae397dea70e95b99c5fb0562509cc95202e43797262df6366560bba32e2295"
+metafile = true
+
+[[files]]
 file = "mods/ferritecore.pw.toml"
 hash = "c2d5ac4bd79a2c058327258a583c1f6a3226c48d9f2cbfac8de615698d3cdbb6"
 metafile = true
@@ -4153,7 +4172,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "72817cf3b92a64f79c88aa888b254b43b7f33787d30b2cb52c4d600860798cd6"
+hash = "6e0220076643d368bc4cb78da499547fc66c10a33d8744cc0d54c0e3eb29327d"
 metafile = true
 
 [[files]]
@@ -4193,7 +4212,7 @@ metafile = true
 
 [[files]]
 file = "mods/iceberg.pw.toml"
-hash = "9b1c5b42fbba136057f7a8073382fd1338bb301a037f622afe9d16e02d8f7438"
+hash = "f72cd47406f55383555c7714cf4103894811cfbe1d8809811037ed2ad396ac72"
 metafile = true
 
 [[files]]
@@ -4323,7 +4342,7 @@ metafile = true
 
 [[files]]
 file = "mods/justenoughbreeding.pw.toml"
-hash = "d1862a8686b9d3234ec1fff3611faed7fe95f0cc3ba3a649ccce8fe4c20bcf8a"
+hash = "ad385af2dc54a0cf0eee68d78609cfddfb0625315dc0e9938808c7c7b532dcc4"
 metafile = true
 
 [[files]]
@@ -4338,12 +4357,12 @@ metafile = true
 
 [[files]]
 file = "mods/konkrete.pw.toml"
-hash = "270449307f70aa1546d5ceb557b69c73de2a2b158c73b114aa59ea678e4364a0"
+hash = "b7e52dd4613ec2cefc9ffc83d485ecc61a09e7fdec5aa0a8cf90798f46409265"
 metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "8fd61b13a6da4b7f5cdf69ab6241c296b3019846a1635a2cbb427fbbb21635b2"
+hash = "d5fba76e70c85347ac615a1b2bcb0f02041e2ffb03fb670ce10685054fb61b46"
 metafile = true
 
 [[files]]
@@ -4394,6 +4413,11 @@ metafile = true
 [[files]]
 file = "mods/lazy-dfu-forge.pw.toml"
 hash = "4197e21b90ffc991b42fb07a8e2c55824ba30f66185688a1e63ddbbecd10937e"
+metafile = true
+
+[[files]]
+file = "mods/leaky.pw.toml"
+hash = "f8b582821d5e88506623f53d8ec4c81032a0c3b0a5df81f782e86cd1b47b345e"
 metafile = true
 
 [[files]]
@@ -4473,7 +4497,7 @@ metafile = true
 
 [[files]]
 file = "mods/melody.pw.toml"
-hash = "313e8d86888699c1b31c8440938b7512171ad7f123f0ef4689878f933eff188e"
+hash = "385f69fd067848088bb1c7ac4689d19baf034dae29bb637cd21cf81994cfd1fd"
 metafile = true
 
 [[files]]
@@ -4483,7 +4507,7 @@ metafile = true
 
 [[files]]
 file = "mods/midnightlib.pw.toml"
-hash = "27dd1ad380e2f72b71a484c297500e531703e292b2c555ec1e1fca958000aa2a"
+hash = "6baff19dd568caf2b0db01a0cd064cfb990b3ad7beadaa180f699cb5e6d8b04c"
 metafile = true
 
 [[files]]
@@ -4677,6 +4701,11 @@ hash = "f780b59a1a0049c662a979a01fa20874a75b5ab7ab4200dee16f55243eef2735"
 metafile = true
 
 [[files]]
+file = "mods/proxy-protocol-support.pw.toml"
+hash = "5a7404cb695deee641d5d7d5717062805cb1183ca4af8de86ea6e5ce4dd00667"
+metafile = true
+
+[[files]]
 file = "mods/quark-oddities.pw.toml"
 hash = "c0bc72dd17a97fcdfd2f3c9e31310ad7235b5f9905957032b337f6c8d55c893f"
 metafile = true
@@ -4684,6 +4713,21 @@ metafile = true
 [[files]]
 file = "mods/quark.pw.toml"
 hash = "d06f9962b29db69d2e8fb32940cf29471eb6230043dc5fb9d341af36148a09c3"
+metafile = true
+
+[[files]]
+file = "mods/quickhomes.pw.toml"
+hash = "23e9d3b3c5e97871698ffc49ab56feedd178723d64786cba1a636eed45fb004b"
+metafile = true
+
+[[files]]
+file = "mods/quickspawns.pw.toml"
+hash = "d4417ecbe6a3224dea48fb3e0d43d5042a06a0839d7a3a51eb0d67869a8d90d6"
+metafile = true
+
+[[files]]
+file = "mods/quickteleports.pw.toml"
+hash = "d741a01991ef01da5a0b27668e2ba3bae3fab8e733909afe4f63471438ab0d3e"
 metafile = true
 
 [[files]]
@@ -4933,7 +4977,12 @@ metafile = true
 
 [[files]]
 file = "mods/tips.pw.toml"
-hash = "304722782c3984ce5c9a8c679fb6998c02e0e8f3025f31c717d1d6ef594533ea"
+hash = "2f85d4f707cd877353fdd387198f4a6543441bf094f649746d2d795765f84185"
+metafile = true
+
+[[files]]
+file = "mods/too-fast.pw.toml"
+hash = "90c821570edfaeb945c50260937b7430891ccebf2c0d341da7247c4f85e08872"
 metafile = true
 
 [[files]]
@@ -4943,12 +4992,12 @@ metafile = true
 
 [[files]]
 file = "mods/tool-stats.pw.toml"
-hash = "2b4fee20fc34a59abc89368441bf319e172908bb1cef0df944ebb088197e04b8"
+hash = "a48c467657d941ff269aa615097533fa34f4fdc0a6b492d5fd008dbb2da18a8b"
 metafile = true
 
 [[files]]
 file = "mods/towntalk.pw.toml"
-hash = "3b270cfec218e5337398e2de26c687e0a4fabbd993ebd8a6e97011723bc7ab31"
+hash = "fe61687a5ef675c3191aa4b3654759c138ba10dbcc3233baadfb4c46f83ba21a"
 metafile = true
 
 [[files]]
