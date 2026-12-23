@@ -1,0 +1,13 @@
+name = "Create Railways Navigator"
+filename = "createrailwaysnavigator-forge-1.19.2-beta-0.8.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "28de0a17bef5ff8e20693e542ec4e52533934938"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6693811
+project-id = 935929

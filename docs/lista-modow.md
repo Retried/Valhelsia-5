@@ -3,7 +3,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: własny dodatek `fancymenufix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 338 modów, w tym siedemnaście własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 342 mody, w tym siedemnaście własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -64,6 +64,10 @@ Poza listą są też Saturn (w instancji jest wyłączony) i Oculus (w instancji
 Przepisy w grze pokazuje EMI, a JEI dostarcza mu dane z modów, które nie wspierają EMI bezpośrednio. EMI 1.1.25 to własny build zgodny z nowym API JEI: gdy JEI jest zainstalowane, wymaga wersji 11.81.0 lub nowszej. Polymorph 0.46.7 wymaga JEI 11.63 lub nowszego.
 
 Te trzy mody zmieniaj razem. Oficjalne EMI 1.1.24, ostatnie dla 1.19.2, działa tylko ze starszym JEI (sprawdzone z 11.16.0.1048 i Polymorph 0.46.6).
+
+## Create Railways Navigator
+
+Na liście jest beta 0.8.4, najnowsza dla 1.19.2. Wymagana biblioteka DragonLib 2.2.24 jest wbudowana w plik moda, więc nie trzeba jej dodawać osobno. To inna biblioteka niż Create: Dragon Lib (`create_dragon_lib`), którą dołącza Create Enchantment Industry.
 
 ## Klient i serwer
 
