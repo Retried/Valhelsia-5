@@ -3073,6 +3073,11 @@ hash = "d0b28810e1fd6bc162e85092a8a8158835c59a3be7b63060cd461c0e3e62c042"
 metafile = true
 
 [[files]]
+file = "mods/embeddium.pw.toml"
+hash = "482540a297fb3b335394ee347b2d101ea83b1796e269912d8c1fef8c789fd82e"
+metafile = true
+
+[[files]]
 file = "mods/emi-create-schematics.pw.toml"
 hash = "5b868281bacabe0a86c12adf1c4360f63d9fd5115f9d82a16023ce13fceafdb5"
 metafile = true
@@ -3181,6 +3186,10 @@ metafile = true
 file = "mods/fancymenu.pw.toml"
 hash = "4206562f7ea19b9db665f4bc2ff87d7d835ba5e7f2aae354826351e030f6f31b"
 metafile = true
+
+[[files]]
+file = "mods/fancymenufix-1.0.0.jar"
+hash = "169bef51caee0ac1b7857a007faaa1bc85b873684853a3495341faf0e21d8d43"
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
