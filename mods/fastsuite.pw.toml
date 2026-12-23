@@ -1,13 +1,8 @@
 name = "FastSuite"
-filename = "FastSuite-1.19.2-4.1.1.jar"
+filename = "FastSuite-1.19.2-7.0.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "d17b34d2e3018e24aa6704edeb70e74cab0a1e38"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 4679156
-project-id = 475117
+url = "https://github.com/Retried/FastSuite/releases/download/7.0.0-mc1.19.2/FastSuite-1.19.2-7.0.0.jar"
+hash-format = "sha256"
+hash = "e7846ac64e5c23ba2e4f652fe63fb8273b53b67c17615f67cbed83c85300fc33"

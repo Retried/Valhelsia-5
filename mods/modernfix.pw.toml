@@ -1,13 +1,8 @@
 name = "ModernFix"
-filename = "modernfix-forge-5.18.1+mc1.19.2.jar"
+filename = "modernfix-forge-5.28.3+mc1.19.2.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "532d4dcc05095d7aa2289e4758e5c8265c759c9b"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 5803581
-project-id = 790626
+url = "https://github.com/Retried/ModernFix/releases/download/5.28.3%2Bmc1.19.2/modernfix-forge-5.28.3%2Bmc1.19.2.jar"
+hash-format = "sha256"
+hash = "3e2b01c05710affd9feb7307640af873288e1c70aff3326337cafec617a581dc"
