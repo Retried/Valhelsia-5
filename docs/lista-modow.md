@@ -3,7 +3,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: własny dodatek `fancymenufix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 328 modów, w tym siedem własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 327 modów, w tym jedenaście własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -15,15 +15,21 @@ Na liście, pobierane z wydań na GitHubie:
 
 | Mod | Licencja | Strona | Wydanie |
 |---|---|---|---|
+| Applied Energistics 2 12.10.0 | LGPL-3.0, tekstury i modele CC BY-NC-SA 3.0 | klient i serwer | [forge/v12.10.0](https://github.com/Retried/Applied-Energistics-2/releases/tag/forge/v12.10.0) |
+| Carry On 2.1.6 | LGPL-3.0 | klient i serwer | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Embeddium 0.3.42 | LGPL-3.0 | klient | [0.3.42-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.42-mc1.19.2) |
+| FastSuite 7.0.0 | MIT | klient i serwer | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
 | FerriteCore 5.0.4 | MIT | klient i serwer | [build-5.0.4](https://github.com/Retried/FerriteCore/releases/tag/build-5.0.4) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | klient | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
-| Nvidium 0.3.1-forge.2 | LGPL-3.0 | klient | [0.3.1-forge.2-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.2-mc1.19.2) |
+| ModernFix 5.28.3 | LGPL-3.0 | klient i serwer | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
+| Nvidium 0.3.1-forge.3 | LGPL-3.0 | klient | [0.3.1-forge.3-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.3-mc1.19.2) |
 | Sodium Dynamic Lights 2.0.2 | MIT | klient | [2.0.2-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.2-mc1.19.2) |
 | Sodium Extras 2.1.1 | LGPL-3.0 | klient | [2.1.1-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.1-mc1.19.2) |
 
 Plik Sodium Dynamic Lights zawiera jeszcze jedną poprawkę spoza taga wydania ([754f951](https://github.com/Retried/SodiumDynamicLights/commit/754f951), jest w `main`).
+
+AE2, Carry On, FastSuite i ModernFix muszą być w tej samej wersji u graczy i na serwerze. AE2 i FastSuite wymagają też Forge 43.5.2 lub nowszego.
 
 Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną, więc instalacja przestałaby działać. Nowy build to nowe wydanie i zmiana wpisu w `mods/`.
 

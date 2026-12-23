@@ -1,13 +1,8 @@
 name = "Carry On"
-filename = "carryon-forge-1.19.2-2.1.2.23.jar"
+filename = "carryon-forge-1.19.2-2.1.6.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "5d2f59451665f5b703cce9fbd9bd6af1aec4c6ad"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 5141759
-project-id = 274259
+url = "https://github.com/Retried/CarryOn/releases/download/v2.1.6-1.19.2/carryon-forge-1.19.2-2.1.6.jar"
+hash-format = "sha256"
+hash = "3a89f072254e01fc508c9484ef5563b446d2b15d7d3a9160740ab2586d8ed031"
