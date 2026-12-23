@@ -3805,11 +3805,6 @@ hash = "f44b53123b9c3398e002081f1e4c45a69ce441c8b37a6b014b65dbd1f40081eb"
 metafile = true
 
 [[files]]
-file = "mods/redirector.pw.toml"
-hash = "598583e7acba1c7e5e322c5fb3e737feba1ae2b18ee84db2e1675c6ad78f76fd"
-metafile = true
-
-[[files]]
 file = "mods/reforgium.pw.toml"
 hash = "66fc910e71bc101ef51d9f8b5cef6cae2d7f00e80c13694dd724c916a5abf8dc"
 metafile = true
