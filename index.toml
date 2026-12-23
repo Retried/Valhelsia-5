@@ -2931,6 +2931,11 @@ hash = "4d81906c40ba14f967abf406be0b6d0fcfdb4c96af6d26f7b0cf65f7c24742d1"
 metafile = true
 
 [[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "393280e2b18f284d6e7f9fac5606a2893ffe50440033a7cf0551d1eca20605dd"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "eea56cfb081a67edcf551641cdd710fe79aa0c6bfb6bde123fca4cacb32d3bf2"
 metafile = true
@@ -2938,6 +2943,16 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "b0bb61105e0ac0c763edfa41ea5b0406f157bc17e421af1bf8b2cbb49325ced6"
+metafile = true
+
+[[files]]
+file = "mods/create-diesel-generators.pw.toml"
+hash = "1d3277b6c9d52969c9a71f51f0fa63cb46040f56cdec7065edd361706887dbc0"
+metafile = true
+
+[[files]]
+file = "mods/create-ore-excavation.pw.toml"
+hash = "8b14538177e132056111b1d6cf1692e440b3a3774c66f8dc4d9615658c94689e"
 metafile = true
 
 [[files]]
@@ -3302,6 +3317,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "76e7b7387254dbcf20376080bd0ddcba26f4c4f9d3abbc37362f7df5a0d5b9d8"
+metafile = true
+
+[[files]]
+file = "mods/immersive-aircraft.pw.toml"
+hash = "dcd86184d9776fee81f07cd422e2cbe1787a41ffd3bb366bbf508cb458898434"
 metafile = true
 
 [[files]]
