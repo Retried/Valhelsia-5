@@ -3,7 +3,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: własny dodatek `fancymenufix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 327 modów, w tym jedenaście własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 327 modów, w tym dwanaście własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -26,6 +26,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Nvidium 0.3.1-forge.3 | LGPL-3.0 | klient | [0.3.1-forge.3-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.3-mc1.19.2) |
 | Sodium Dynamic Lights 2.0.2 | MIT | klient | [2.0.2-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.2-mc1.19.2) |
 | Sodium Extras 2.1.1 | LGPL-3.0 | klient | [2.1.1-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.1-mc1.19.2) |
+| spark 1.10.208 | GPL-3.0 | klient i serwer | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
 
 Plik Sodium Dynamic Lights zawiera jeszcze jedną poprawkę spoza taga wydania ([754f951](https://github.com/Retried/SodiumDynamicLights/commit/754f951), jest w `main`).
 

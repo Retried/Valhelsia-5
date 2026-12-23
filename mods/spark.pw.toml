@@ -1,13 +1,8 @@
 name = "spark"
-filename = "spark-1.10.37-forge.jar"
+filename = "spark-1.10.208-forge-1.19.2.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "74b6892e6df6f764c4b8833ad0547bfa46457be0"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 4505309
-project-id = 361579
+url = "https://github.com/Retried/spark/releases/download/forge-1.19.2-v1.10.208/spark-1.10.208-forge-1.19.2.jar"
+hash-format = "sha256"
+hash = "0ca8485ebeafd586b6fe1e250c680a538a657a56ab2ce0217964deab836fc75c"
