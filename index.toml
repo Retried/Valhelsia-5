@@ -3127,7 +3127,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi.pw.toml"
-hash = "4c6cba4bb83bcd5afc24b40ea241406deaf81c6285ff91fef3476cf726755cae"
+hash = "69906231e903ae9f89b5caf445a41ea4af893320d82492259c6e0fea73d899b1"
 metafile = true
 
 [[files]]
@@ -3183,6 +3183,11 @@ metafile = true
 [[files]]
 file = "mods/etched.pw.toml"
 hash = "2492053472e5201326fa4f35536758fa7152317a3549039e37d8b5544664365d"
+metafile = true
+
+[[files]]
+file = "mods/eureka.pw.toml"
+hash = "b58cafbf5c9c0fae3d173c1f8507495816ab2e4e2faf580b023f57030b53f2db"
 metafile = true
 
 [[files]]
@@ -3406,7 +3411,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "590bc049d0d85c512c564ee327ac71e7b54613201b18addfa21d7767d50e5f8b"
+hash = "a7d635b9e2ba5870381701eb0e0719bd4a3acb83540950e982af05786030c42d"
 metafile = true
 
 [[files]]
@@ -3791,7 +3796,7 @@ metafile = true
 
 [[files]]
 file = "mods/polymorph.pw.toml"
-hash = "3c6aa77fb2b27d20e5dd4218c30b49fd35da85503381fbdc79c3690c4bdd3db9"
+hash = "d5790fa3912f1802cd64d12f075f1828d8e7778bc1fd2860bf7ddf9f08b80715"
 metafile = true
 
 [[files]]
@@ -4115,6 +4120,11 @@ hash = "f75b88df21cae8a977f6c9ccce8db3808e4ce548384c8ad542740579f643e9e6"
 metafile = true
 
 [[files]]
+file = "mods/valkyrien-sails.pw.toml"
+hash = "e1b1fd5f660a289d642cb5650033df11c41260d88fa9e5d3ebb0a7576738844d"
+metafile = true
+
+[[files]]
 file = "mods/valkyrien-skies.pw.toml"
 hash = "af7cf49bc2f9b0167b0a8c7d4336f6cf51f03e23e7eccc07b9fe5fb83da7ad9b"
 metafile = true
@@ -4122,6 +4132,11 @@ metafile = true
 [[files]]
 file = "mods/vertical-slabs-compat.pw.toml"
 hash = "0933c751ef107dc173728e8456eca8a03f088e7ccce28233707a37acda8ede5c"
+metafile = true
+
+[[files]]
+file = "mods/vmod.pw.toml"
+hash = "5732ba5bf3aef226cc9580dc18eb5a7596dd4febff5205752105a44180bd7b8c"
 metafile = true
 
 [[files]]
