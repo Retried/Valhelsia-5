@@ -106,7 +106,14 @@ ServerEvents.recipes(event => {
 
     if (typeof output != 'undefined') {
       if (Array.isArray(output)) {
-        recipeData.result.items = output;
+        recipeData.result.items = output.map(entry => {
+          let stack = OutputItem.of(entry);
+          let result = {item: stack.item.toJson()};
+          if (stack.hasChance()) {
+            result.chance = stack.getChance();
+          }
+          return result;
+        });
         id = `${OutputItem.of(output[0]).item.id.replace(':','/')}${mid}${id}`;
       } else {
         recipeData.result.items = [Item.of(output).toJson()];
