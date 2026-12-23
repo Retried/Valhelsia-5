@@ -45,7 +45,7 @@ skull_candles = false
 	#If true, this will invert the above option from a blacklist to a whitelist.
 	flipIdList = false
 	#Disable the uncrafting function of the uncrafting table. Recommended as a last resort if there's too many things to change about its behavior.
-	disableUncrafting = true
+	disableUncrafting = false
 	#Setting this to true will make it so you dont have to pay XP to uncraft stuff. This will only affect uncrafting.
 	#If you want to disable the xp cost for repairing and recrafting, see the below option.
 	disableUncraftingXpCost = false

@@ -42,7 +42,7 @@ hash = "8992022103dcd18f536e0baf86deed6319e278c44dc2f93791624690a8f41dde"
 
 [[files]]
 file = "config/alexsmobs.toml"
-hash = "6ef63e53a4ad6740a10a1e5faa4612bde393764417a3024ba853551158fabc44"
+hash = "176b263c820fc04f344de6311c27f16b68f3c0a79f513dbee8d303525a85bf2b"
 
 [[files]]
 file = "config/alexsmobs/fly_spawns.json"
@@ -1874,7 +1874,7 @@ hash = "ab527360a50e3b83cd7de341bd528c78dfa5d0a8b1f4b3ac62bb8de74dfb2aa5"
 
 [[files]]
 file = "config/twilightforest-common.toml"
-hash = "7d3d4fc20e54f191b301a16f8c8a03f1b1fc66f91152f81d41a8c9fdafdfeed7"
+hash = "8d085ca6c8e20ae79ffd04156600a13a71bb85ab93814c5f64312651cc4e5f3a"
 
 [[files]]
 file = "config/valhelsia_tweaks-client.toml"
@@ -1909,6 +1909,10 @@ file = "defaultconfigs/computercraft-server.toml"
 hash = "64c61092e1b93d325cb42d722dcb4aa4e8456c86d7e5bb04979e5f1855bfe19a"
 
 [[files]]
+file = "defaultconfigs/create-server.toml"
+hash = "c9816058f4f9e9a87a107fa72f56d950292f264592a2ae6a6ef3309bf9d1a2b7"
+
+[[files]]
 file = "defaultconfigs/immersiveengineering-server.toml"
 hash = "593edb897d8bb5c631783f7c861a9576fa32ef05b6685b682007ddb5160cc379"
 
@@ -1919,6 +1923,10 @@ hash = "f93534ecdc7342b34cb66e7728730731215bd0961055e15edf04cb685d3f3eb1"
 [[files]]
 file = "defaultconfigs/littlelogistics-server.toml"
 hash = "a9bfc5a8bc676115fbfd393ab62a0685019a09d3690c8fcaa503a64981f447f3"
+
+[[files]]
+file = "defaultconfigs/openpartiesandclaims-server.toml"
+hash = "708bf05d103f007a170b9865713301f06f87b2c50c33d0c7a266ebb9a04b6101"
 
 [[files]]
 file = "defaultconfigs/rapid_leaf_decay-server.toml"
