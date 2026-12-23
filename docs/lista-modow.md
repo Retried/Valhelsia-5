@@ -39,6 +39,14 @@ Nie aktualizuj FancyMenu do 3.11.0–3.11.2, bo te wersje nie uruchamiają się 
 
 Poza listą są też Saturn (w instancji jest wyłączony) i Oculus (w instancji go nie ma, więc shadery na razie się nie włączą).
 
+## EMI, JEI i Polymorph
+
+Przepisy w grze pokazuje EMI, a JEI dostarcza mu dane z modów, które nie wspierają EMI bezpośrednio. Dlatego JEI jest celowo zatrzymane na 11.16.0.1048. To najnowsza sprawdzona wersja zgodna z EMI 1.1.24, ostatnim wydaniem dla 1.19.2. Nowsze JEI ma zmienione API i EMI gubi wtedy część przepisów.
+
+Polymorph zostaje na 0.46.6, bo 0.46.7 wymaga JEI 11.63 lub nowszego.
+
+Nie aktualizuj JEI ani Polymorph, dopóki nie wyjdzie EMI zgodne z nowszym JEI.
+
 ## Klient i serwer
 
 Pole `side` mówi, gdzie mod jest potrzebny:
