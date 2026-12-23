@@ -3,11 +3,11 @@ filename = "netherportalfix-forge-1.19-10.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/nPZr02ET/versions/WJBCsJlq/netherportalfix-forge-1.19-10.0.2.jar"
-hash-format = "sha512"
-hash = "ad3d4709a2dc3908fb8525690ab28353f3f1ca36db0cd6d617914b4a248df2af5fed1e611be28fe5c600189421b27babe9ae76f73edf9624a695a0058e413bcc"
+hash-format = "sha1"
+hash = "72de1002ee0f707d68275049625a3cde4967f9b3"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "nPZr02ET"
-version = "WJBCsJlq"
+[update.curseforge]
+file-id = 4939741
+project-id = 241160
