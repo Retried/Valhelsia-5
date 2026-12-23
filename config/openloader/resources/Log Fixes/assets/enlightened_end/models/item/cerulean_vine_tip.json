@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "enlightened_end:blocks/cerulean_vine_tip"
+  },
+  "render_type": "translucent"
+}

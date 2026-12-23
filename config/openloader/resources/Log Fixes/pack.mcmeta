@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 9,
+    "description": "Fixes for broken mod assets"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^galosphere$",
+        "path": "^blockstates/lichen_cordyceps\\.json$"
+      }
+    ]
+  }
+}

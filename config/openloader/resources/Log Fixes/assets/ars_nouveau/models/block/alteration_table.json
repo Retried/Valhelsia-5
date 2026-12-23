@@ -1,0 +1,7 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "ars_nouveau:blocks/alteration_table"
+  }
+}

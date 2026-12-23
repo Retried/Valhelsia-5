@@ -1,0 +1,66 @@
+{
+  "pack": {
+    "pack_format": 10,
+    "description": "Hides mod data that refers to content that does not exist"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^railways$",
+        "path": "^loot_tables/blocks/track_(byg|hexcasting|create_dd)_.*\\.json$"
+      },
+      {
+        "namespace": "^malum$",
+        "path": "^advancements/recipes/(impetus_creation|node_focusing)_[a-z]+\\.json$"
+      },
+      {
+        "namespace": "^malum$",
+        "path": "^advancements/recipes/[a-z]+_from_node_(smelting|blasting)\\.json$"
+      },
+      {
+        "namespace": "^abnormals_delight$",
+        "path": "^recipes/environmental/cooking/truffle_mash\\.json$"
+      },
+      {
+        "namespace": "^alexsdelight$",
+        "path": "^recipes/barbecue_on_a_stick\\.json$"
+      },
+      {
+        "namespace": "^create$",
+        "path": "^recipes/crushing/compat/ae2/deepslate_quartz_ore\\.json$"
+      },
+      {
+        "namespace": "^create$",
+        "path": "^recipes/crushing/compat/ae2/quartz_ore\\.json$"
+      },
+      {
+        "namespace": "^enlightened_end$",
+        "path": "^recipes/blast_void_shale_bismuth_ore\\.json$"
+      },
+      {
+        "namespace": "^enlightened_end$",
+        "path": "^recipes/smelt_void_shale_bismuth_ore\\.json$"
+      },
+      {
+        "namespace": "^malum$",
+        "path": "^recipes/create/crushing/crush_rare_earths_block\\.json$"
+      },
+      {
+        "namespace": "^malum$",
+        "path": "^recipes/malum/blazing_sconce\\.json$"
+      },
+      {
+        "namespace": "^peculiars$",
+        "path": "^recipes/passionfruit_ice_cream\\.json$"
+      },
+      {
+        "namespace": "^peculiars$",
+        "path": "^recipes/tropical_salad\\.json$"
+      },
+      {
+        "namespace": "^tetranomicon$",
+        "path": "^recipes/netherite_opal\\.json$"
+      }
+    ]
+  }
+}

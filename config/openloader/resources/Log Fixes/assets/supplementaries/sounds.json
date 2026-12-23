@@ -1,0 +1,10 @@
+{
+  "item.wrench.hit": {
+    "sounds": [
+      {
+        "name": "minecraft:block.anvil.land",
+        "type": "event"
+      }
+    ]
+  }
+}

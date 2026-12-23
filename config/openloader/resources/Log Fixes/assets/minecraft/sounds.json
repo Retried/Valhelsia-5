@@ -1,0 +1,13 @@
+{
+  "entity.goat.screaming.horn_break": {
+    "sounds": [
+      {
+        "name": "minecraft:entity.goat.horn_break",
+        "type": "event"
+      }
+    ]
+  },
+  "item.goat_horn.play": {
+    "sounds": []
+  }
+}

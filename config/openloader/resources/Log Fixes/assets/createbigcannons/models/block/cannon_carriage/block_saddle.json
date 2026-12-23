@@ -1,0 +1,7 @@
+{
+  "parent": "createbigcannons:block/cannon_carriage/textures",
+  "loader": "forge:obj",
+  "model": "createbigcannons:models/block/cannon_carriage/complete_saddled.obj",
+  "flip_v": true,
+  "automatic_culling": false
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "darkerdepths:item/glowshroom_cap_inventory"
+  },
+  "perspectives": {
+    "head": {
+      "parent": "darkerdepths:item/glowshroom_cap_head"
+    }
+  }
+}
