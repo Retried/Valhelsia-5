@@ -3,7 +3,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: własny dodatek `fancymenufix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 333 mody, w tym trzynaście własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 335 modów, w tym trzynaście własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 

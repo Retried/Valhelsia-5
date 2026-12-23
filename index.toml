@@ -2916,6 +2916,11 @@ hash = "ff54075e027c8b92cd02c42e5030108cffb34358b92fd3ab4adcaf47c9d5b898"
 metafile = true
 
 [[files]]
+file = "mods/copycats.pw.toml"
+hash = "574596b6cd1e6a36e1284a612ceda6605375c08f04cfaa6d7a598398ffee35ed"
+metafile = true
+
+[[files]]
 file = "mods/cosmetic-armor-reworked.pw.toml"
 hash = "c98b92c96eb546872a0d203969ddba29a17f6ab0e57ff93081d81a138562e8b7"
 metafile = true
@@ -2948,6 +2953,11 @@ metafile = true
 [[files]]
 file = "mods/create-diesel-generators.pw.toml"
 hash = "1d3277b6c9d52969c9a71f51f0fa63cb46040f56cdec7065edd361706887dbc0"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "face96cf16375252de19585fa414685f9ada8b00cb1525ceb9fd735a326fe8da"
 metafile = true
 
 [[files]]
