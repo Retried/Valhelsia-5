@@ -3548,6 +3548,11 @@ hash = "6ef81f8c63f2266f2075d800a2f629bde4213ee91b36600628bf8e7900f2532f"
 metafile = true
 
 [[files]]
+file = "mods/bellsandwhistles.pw.toml"
+hash = "54ccab972b3d57293fdaca5fa5318e26798bb68de4aa0dea83b92f9cf361bd47"
+metafile = true
+
+[[files]]
 file = "mods/berry-good.pw.toml"
 hash = "cc8fc16f7fee78d6d92a1613520140b2b504dffff51d01aea21295fbc94d9080"
 metafile = true
@@ -3818,8 +3823,18 @@ hash = "8b14538177e132056111b1d6cf1692e440b3a3774c66f8dc4d9615658c94689e"
 metafile = true
 
 [[files]]
+file = "mods/create-railways-navigator.pw.toml"
+hash = "abca128012961bd48e5b8988d3012348259bed28dc643dfdbfa15ac57846e203"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails.pw.toml"
 hash = "6c60f28ddec48a53161763304b35130ffc9cba2cc8f12cabb97dd9d483983bc4"
+metafile = true
+
+[[files]]
+file = "mods/create-vintage-improvements.pw.toml"
+hash = "b2a9f9352cb44e016f787526b7769445904e6ba5c186c910148250bae8b69855"
 metafile = true
 
 [[files]]
@@ -4234,6 +4249,11 @@ metafile = true
 [[files]]
 file = "mods/integrated-tunnels.pw.toml"
 hash = "39c8a103dbd9eaedffe07951f4065addf7f99e9c44cecbc1291f03ce6f11f946"
+metafile = true
+
+[[files]]
+file = "mods/interiors.pw.toml"
+hash = "4412405f1b544a7909d9de5e42b643f2c28fd24d39c3921088d62202ad98f3b3"
 metafile = true
 
 [[files]]
