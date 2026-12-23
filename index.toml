@@ -4080,6 +4080,11 @@ hash = "f75b88df21cae8a977f6c9ccce8db3808e4ce548384c8ad542740579f643e9e6"
 metafile = true
 
 [[files]]
+file = "mods/valkyrien-skies.pw.toml"
+hash = "5105e4ce9a1fb7c07a0e2bca8938c115dac88a2d241c8aa42894fc66a28977a1"
+metafile = true
+
+[[files]]
 file = "mods/vertical-slabs-compat.pw.toml"
 hash = "0933c751ef107dc173728e8456eca8a03f088e7ccce28233707a37acda8ede5c"
 metafile = true
