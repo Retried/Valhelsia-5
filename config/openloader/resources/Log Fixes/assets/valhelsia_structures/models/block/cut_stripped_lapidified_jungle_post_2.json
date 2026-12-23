@@ -1,0 +1,7 @@
+{
+  "parent": "valhelsia_structures:block/cut_post_2",
+  "textures": {
+    "post_end": "minecraft:block/stripped_jungle_log_top",
+    "post_side": "minecraft:block/stripped_jungle_log"
+  }
+}

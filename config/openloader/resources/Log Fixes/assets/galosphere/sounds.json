@@ -1,0 +1,58 @@
+{
+  "block.lichen_cordyceps_bulb.break": {
+    "sounds": [
+      {
+        "name": "galosphere:block.lichen_cordyceps.break",
+        "type": "event"
+      }
+    ]
+  },
+  "block.lichen_cordyceps_bulb.fall": {
+    "sounds": [
+      {
+        "name": "galosphere:block.lichen_cordyceps.fall",
+        "type": "event"
+      }
+    ]
+  },
+  "block.lichen_cordyceps_bulb.hit": {
+    "sounds": [
+      {
+        "name": "galosphere:block.lichen_cordyceps.hit",
+        "type": "event"
+      }
+    ]
+  },
+  "block.lichen_cordyceps_bulb.place": {
+    "sounds": [
+      {
+        "name": "galosphere:block.lichen_cordyceps.place",
+        "type": "event"
+      }
+    ]
+  },
+  "block.lichen_cordyceps_bulb.step": {
+    "sounds": [
+      {
+        "name": "galosphere:block.lichen_cordyceps.step",
+        "type": "event"
+      }
+    ]
+  },
+  "entity.spectre.bottle.empty": {
+    "sounds": [
+      {
+        "name": "minecraft:item.bottle.empty",
+        "type": "event"
+      }
+    ]
+  },
+  "entity.spectre.bottle.fill": {
+    "sounds": [
+      {
+        "name": "minecraft:item.bottle.fill",
+        "type": "event"
+      }
+    ]
+  }
+}

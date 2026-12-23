@@ -1,0 +1,7 @@
+{
+  "parent": "supplementaries:block/wall_lantern_template",
+  "textures": {
+    "1": "supplementaries:blocks/wall_lanterns/wall_lantern_silver",
+    "particle": "supplementaries:blocks/wall_lanterns/wall_lantern_silver"
+  }
+}

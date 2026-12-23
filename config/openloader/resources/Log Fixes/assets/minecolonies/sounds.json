@@ -1,0 +1,410 @@
+{
+  "citizen.child.female1.badhousing": {
+    "sounds": []
+  },
+  "citizen.child.female1.badweather": {
+    "sounds": []
+  },
+  "citizen.child.female1.danger": {
+    "sounds": []
+  },
+  "citizen.child.female1.farewell": {
+    "sounds": []
+  },
+  "citizen.child.female1.general": {
+    "sounds": []
+  },
+  "citizen.child.female1.goodhousing": {
+    "sounds": []
+  },
+  "citizen.child.female1.gotobed": {
+    "sounds": []
+  },
+  "citizen.child.female1.greeting": {
+    "sounds": []
+  },
+  "citizen.child.female1.happy": {
+    "sounds": []
+  },
+  "citizen.child.female1.highsaturation": {
+    "sounds": []
+  },
+  "citizen.child.female1.interaction": {
+    "sounds": []
+  },
+  "citizen.child.female1.lowsaturation": {
+    "sounds": []
+  },
+  "citizen.child.female1.missingequipment": {
+    "sounds": []
+  },
+  "citizen.child.female1.noise": {
+    "sounds": []
+  },
+  "citizen.child.female1.sick": {
+    "sounds": []
+  },
+  "citizen.child.female1.success": {
+    "sounds": []
+  },
+  "citizen.child.female1.unhappy": {
+    "sounds": []
+  },
+  "citizen.child.female2.badhousing": {
+    "sounds": []
+  },
+  "citizen.child.female2.badweather": {
+    "sounds": []
+  },
+  "citizen.child.female2.danger": {
+    "sounds": []
+  },
+  "citizen.child.female2.farewell": {
+    "sounds": []
+  },
+  "citizen.child.female2.general": {
+    "sounds": []
+  },
+  "citizen.child.female2.goodhousing": {
+    "sounds": []
+  },
+  "citizen.child.female2.gotobed": {
+    "sounds": []
+  },
+  "citizen.child.female2.greeting": {
+    "sounds": []
+  },
+  "citizen.child.female2.happy": {
+    "sounds": []
+  },
+  "citizen.child.female2.highsaturation": {
+    "sounds": []
+  },
+  "citizen.child.female2.interaction": {
+    "sounds": []
+  },
+  "citizen.child.female2.lowsaturation": {
+    "sounds": []
+  },
+  "citizen.child.female2.missingequipment": {
+    "sounds": []
+  },
+  "citizen.child.female2.noise": {
+    "sounds": []
+  },
+  "citizen.child.female2.sick": {
+    "sounds": []
+  },
+  "citizen.child.female2.success": {
+    "sounds": []
+  },
+  "citizen.child.female2.unhappy": {
+    "sounds": []
+  },
+  "citizen.child.female3.badhousing": {
+    "sounds": []
+  },
+  "citizen.child.female3.badweather": {
+    "sounds": []
+  },
+  "citizen.child.female3.danger": {
+    "sounds": []
+  },
+  "citizen.child.female3.farewell": {
+    "sounds": []
+  },
+  "citizen.child.female3.general": {
+    "sounds": []
+  },
+  "citizen.child.female3.goodhousing": {
+    "sounds": []
+  },
+  "citizen.child.female3.gotobed": {
+    "sounds": []
+  },
+  "citizen.child.female3.greeting": {
+    "sounds": []
+  },
+  "citizen.child.female3.happy": {
+    "sounds": []
+  },
+  "citizen.child.female3.highsaturation": {
+    "sounds": []
+  },
+  "citizen.child.female3.interaction": {
+    "sounds": []
+  },
+  "citizen.child.female3.lowsaturation": {
+    "sounds": []
+  },
+  "citizen.child.female3.missingequipment": {
+    "sounds": []
+  },
+  "citizen.child.female3.noise": {
+    "sounds": []
+  },
+  "citizen.child.female3.sick": {
+    "sounds": []
+  },
+  "citizen.child.female3.success": {
+    "sounds": []
+  },
+  "citizen.child.female3.unhappy": {
+    "sounds": []
+  },
+  "citizen.child.female4.badhousing": {
+    "sounds": []
+  },
+  "citizen.child.female4.badweather": {
+    "sounds": []
+  },
+  "citizen.child.female4.danger": {
+    "sounds": []
+  },
+  "citizen.child.female4.farewell": {
+    "sounds": []
+  },
+  "citizen.child.female4.general": {
+    "sounds": []
+  },
+  "citizen.child.female4.goodhousing": {
+    "sounds": []
+  },
+  "citizen.child.female4.gotobed": {
+    "sounds": []
+  },
+  "citizen.child.female4.greeting": {
+    "sounds": []
+  },
+  "citizen.child.female4.happy": {
+    "sounds": []
+  },
+  "citizen.child.female4.highsaturation": {
+    "sounds": []
+  },
+  "citizen.child.female4.interaction": {
+    "sounds": []
+  },
+  "citizen.child.female4.lowsaturation": {
+    "sounds": []
+  },
+  "citizen.child.female4.missingequipment": {
+    "sounds": []
+  },
+  "citizen.child.female4.noise": {
+    "sounds": []
+  },
+  "citizen.child.female4.sick": {
+    "sounds": []
+  },
+  "citizen.child.female4.success": {
+    "sounds": []
+  },
+  "citizen.child.female4.unhappy": {
+    "sounds": []
+  },
+  "citizen.child.male1.badhousing": {
+    "sounds": []
+  },
+  "citizen.child.male1.badweather": {
+    "sounds": []
+  },
+  "citizen.child.male1.danger": {
+    "sounds": []
+  },
+  "citizen.child.male1.farewell": {
+    "sounds": []
+  },
+  "citizen.child.male1.general": {
+    "sounds": []
+  },
+  "citizen.child.male1.goodhousing": {
+    "sounds": []
+  },
+  "citizen.child.male1.gotobed": {
+    "sounds": []
+  },
+  "citizen.child.male1.greeting": {
+    "sounds": []
+  },
+  "citizen.child.male1.happy": {
+    "sounds": []
+  },
+  "citizen.child.male1.highsaturation": {
+    "sounds": []
+  },
+  "citizen.child.male1.interaction": {
+    "sounds": []
+  },
+  "citizen.child.male1.lowsaturation": {
+    "sounds": []
+  },
+  "citizen.child.male1.missingequipment": {
+    "sounds": []
+  },
+  "citizen.child.male1.noise": {
+    "sounds": []
+  },
+  "citizen.child.male1.sick": {
+    "sounds": []
+  },
+  "citizen.child.male1.success": {
+    "sounds": []
+  },
+  "citizen.child.male1.unhappy": {
+    "sounds": []
+  },
+  "citizen.child.male2.badhousing": {
+    "sounds": []
+  },
+  "citizen.child.male2.badweather": {
+    "sounds": []
+  },
+  "citizen.child.male2.danger": {
+    "sounds": []
+  },
+  "citizen.child.male2.farewell": {
+    "sounds": []
+  },
+  "citizen.child.male2.general": {
+    "sounds": []
+  },
+  "citizen.child.male2.goodhousing": {
+    "sounds": []
+  },
+  "citizen.child.male2.gotobed": {
+    "sounds": []
+  },
+  "citizen.child.male2.greeting": {
+    "sounds": []
+  },
+  "citizen.child.male2.happy": {
+    "sounds": []
+  },
+  "citizen.child.male2.highsaturation": {
+    "sounds": []
+  },
+  "citizen.child.male2.interaction": {
+    "sounds": []
+  },
+  "citizen.child.male2.lowsaturation": {
+    "sounds": []
+  },
+  "citizen.child.male2.missingequipment": {
+    "sounds": []
+  },
+  "citizen.child.male2.noise": {
+    "sounds": []
+  },
+  "citizen.child.male2.sick": {
+    "sounds": []
+  },
+  "citizen.child.male2.success": {
+    "sounds": []
+  },
+  "citizen.child.male2.unhappy": {
+    "sounds": []
+  },
+  "citizen.child.male3.badhousing": {
+    "sounds": []
+  },
+  "citizen.child.male3.badweather": {
+    "sounds": []
+  },
+  "citizen.child.male3.danger": {
+    "sounds": []
+  },
+  "citizen.child.male3.farewell": {
+    "sounds": []
+  },
+  "citizen.child.male3.general": {
+    "sounds": []
+  },
+  "citizen.child.male3.goodhousing": {
+    "sounds": []
+  },
+  "citizen.child.male3.gotobed": {
+    "sounds": []
+  },
+  "citizen.child.male3.greeting": {
+    "sounds": []
+  },
+  "citizen.child.male3.happy": {
+    "sounds": []
+  },
+  "citizen.child.male3.highsaturation": {
+    "sounds": []
+  },
+  "citizen.child.male3.interaction": {
+    "sounds": []
+  },
+  "citizen.child.male3.lowsaturation": {
+    "sounds": []
+  },
+  "citizen.child.male3.missingequipment": {
+    "sounds": []
+  },
+  "citizen.child.male3.noise": {
+    "sounds": []
+  },
+  "citizen.child.male3.sick": {
+    "sounds": []
+  },
+  "citizen.child.male3.success": {
+    "sounds": []
+  },
+  "citizen.child.male3.unhappy": {
+    "sounds": []
+  },
+  "citizen.child.male4.badhousing": {
+    "sounds": []
+  },
+  "citizen.child.male4.badweather": {
+    "sounds": []
+  },
+  "citizen.child.male4.danger": {
+    "sounds": []
+  },
+  "citizen.child.male4.farewell": {
+    "sounds": []
+  },
+  "citizen.child.male4.general": {
+    "sounds": []
+  },
+  "citizen.child.male4.goodhousing": {
+    "sounds": []
+  },
+  "citizen.child.male4.gotobed": {
+    "sounds": []
+  },
+  "citizen.child.male4.greeting": {
+    "sounds": []
+  },
+  "citizen.child.male4.happy": {
+    "sounds": []
+  },
+  "citizen.child.male4.highsaturation": {
+    "sounds": []
+  },
+  "citizen.child.male4.interaction": {
+    "sounds": []
+  },
+  "citizen.child.male4.lowsaturation": {
+    "sounds": []
+  },
+  "citizen.child.male4.missingequipment": {
+    "sounds": []
+  },
+  "citizen.child.male4.noise": {
+    "sounds": []
+  },
+  "citizen.child.male4.sick": {
+    "sounds": []
+  },
+  "citizen.child.male4.success": {
+    "sounds": []
+  },
+  "citizen.child.male4.unhappy": {
+    "sounds": []
+  }
+}

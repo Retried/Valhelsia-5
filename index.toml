@@ -301,6 +301,850 @@ file = "config/openloader/advanced_options.json"
 hash = "97c64147276f55cad728249dd77602661e2327fa178aeb8e0db12866df448211"
 
 [[files]]
+file = "config/openloader/data/Log Fixes/data/enlightened_end/tags/items/cerulean_stalk_blocks.json"
+hash = "e8cfaa0f550673a7e050cdb1febd1c8bbd815bff53b164d9d333028c24a4979b"
+
+[[files]]
+file = "config/openloader/data/Log Fixes/data/fabric/tags/blocks/mineable/needs_tool_level_0.json"
+hash = "98a4f648c5bbcf9c1382ee21b2417b72d9b79a2f5a586a1b20cf0cb60d93bbc9"
+
+[[files]]
+file = "config/openloader/data/Log Fixes/data/fabric/tags/blocks/mineable/needs_tool_level_1.json"
+hash = "1d9efa217c56f5de952c01db70e85afc3ed75a6c56cc0ab01513485228c073ca"
+
+[[files]]
+file = "config/openloader/data/Log Fixes/data/fabric/tags/blocks/mineable/needs_tool_level_2.json"
+hash = "3fa99d9018dc8c1a2af90b3aa513af44ee9544a2ca45f5112df7df7a5887bcdf"
+
+[[files]]
+file = "config/openloader/data/Log Fixes/data/fabric/tags/blocks/mineable/needs_tool_level_3.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "config/openloader/data/Log Fixes/data/minecraft/tags/items/cluster_max_harvestables.json"
+hash = "6df9b1229f71d28e1c7ae8f5777590c806f31152e628ac4079e094068ff38030"
+
+[[files]]
+file = "config/openloader/data/Log Fixes/data/minecraft/tags/items/rails.json"
+hash = "66c048e07e3cb01b1fb05119b34f5cc8fce9269bc07f0345c9886b7cec8067ee"
+
+[[files]]
+file = "config/openloader/data/Log Fixes/pack.mcmeta"
+hash = "911cc6fb4f049045e3ac7cf78a7ddb6647d75c0419d84c4e9a43417f507ff335"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/aether/sounds.json"
+hash = "0b9a35d909d474fa6cf79e78a01f73fdb407f57303953c53f306d66abe2d2eaa"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/ars_creo/models/block/starbuncle_wheel.json"
+hash = "756c714e2619df1ce9cc93f2b6e4248715d8240083d7784881e22ac5efc81aa4"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/ars_nouveau/blockstates/magelight_torch.json"
+hash = "91b8047ef086e2691346984eda8d9db37441b7b47a98ce5092175e5b4ae06f30"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/ars_nouveau/models/block/alteration_table.json"
+hash = "463a524908b17992db9c41344a4f30ab3116640d731e00d2705a32224c052abc"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/ars_nouveau/models/block/redstone_relay.json"
+hash = "7b69d3b53c509cb20260381ade86ced9cf40dc1fd16e467814bcfa1db33ec922"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/ars_nouveau/models/item/temporary_block.json"
+hash = "1c1d7a2333abad683ffa24e63d811d1ba2586f0557393db6b1e0caeea1a25b07"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/cave_enhancements/models/item/amethyst_flute.json"
+hash = "1cfcf2efc75a059394b2a7314d428da1fc8d2c79355724548516abbab70aa6d5"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/cnb/models/item/cactem_spear.json"
+hash = "cdb9fd270cb6efa41c632581cc8e8a358e712aa273247bf71c3c6fd6dfa297c6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/create_enchantment_industry/models/block/blaze_enchanter.json"
+hash = "735247055ee78c4893a9a158d64f39e0676f7e32ccca450c2e18fa059ad2175d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/createaddition/models/block/connector/girder_base.json"
+hash = "c6475b660c2ba14af4b735ecd391f63765d55c0c94ea2c90469f5000f7bb8f51"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/createaddition/models/block/connector/small_light.json"
+hash = "da6fd1fb6ba763820bb2531c4e2d0ae9b1c2a0765539780dc3729591278e8332"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/createbigcannons/models/block/cannon_carriage/block.json"
+hash = "cf169e8c2c347cff6a53d70e1f349233d42e98bef403eb38845ad8c88b133750"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/createbigcannons/models/block/cannon_carriage/block_saddle.json"
+hash = "8f3b12726715a4b779500c4242ab3953feae77ec5c6b9b0f3a746515296aeec5"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/createbigcannons/models/block/cannon_carriage/carriage_wheel.json"
+hash = "c20a5dc4a5ae29338b52e8d3c23d2235d8017ff4f6099dd5cccd561eb2fc996c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/darkerdepths/models/block/glowspurs.json"
+hash = "8195d9501d866a67ddab1b88ab6e0357729e48f39fab0e1a1dfdc577deee7790"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/darkerdepths/models/block/potted_glowshroom.json"
+hash = "c950550f643f398ef8c6c3988d99b1ea847797773eba011d1059f0b7e3e3aad7"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/darkerdepths/models/item/glowshroom_cap.json"
+hash = "ff5c2fa6f9f13ed42e8e87a90f40871cb26cbe524a97f7e86fabac100484e5b9"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/decorative_blocks/models/item/blockstate_copy_item.json"
+hash = "d832e0ba84db1f77e86f212db567990e593c220d8aa4d262de6a706b043d54d2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/domum_ornamentum/models/block/doors/door_waffle_top_left_open_spec.json"
+hash = "7ce8789bfe047dc66543970a6121f5e43a0c0f454de40aeec91294461b960032"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/domum_ornamentum/models/block/doors/door_waffle_top_left_spec.json"
+hash = "68f3344829c752c4d71332af105b493504b6fed106cb4db73340d7b9962872f2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/domum_ornamentum/models/block/doors/door_waffle_top_right_open_spec.json"
+hash = "68f3344829c752c4d71332af105b493504b6fed106cb4db73340d7b9962872f2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/domum_ornamentum/models/block/doors/door_waffle_top_right_spec.json"
+hash = "7ce8789bfe047dc66543970a6121f5e43a0c0f454de40aeec91294461b960032"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/domum_ornamentum/models/block/trapdoors/trapdoor_waffle_spec.json"
+hash = "2fc2bd47493c024cdaa582190801c27090d3cbd51eccfac3b1a4d25fbf789877"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/enlightened_end/models/item/cerulean_bush_top.json"
+hash = "0db66f71a08579ff5b0a998ba704daf49a759bd7776070b3d38075984d240a5d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/enlightened_end/models/item/cerulean_vine_tip.json"
+hash = "a4ab63782988b949fe0cf075d9e614c46feaaafe3b2b2d0018d53f0d6dd5f91b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/exquisito/models/block/zure_berry_cake_slice1.json"
+hash = "fd3383194279d69ed45b02e27cfe203af2313b0170365b6a468505ea69816a2c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/flowerpatch/models/block/patch2.json"
+hash = "379a1db92c646361c4584f82719f5e4a88a328f044de8e852c27d940127de492"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/flowerpatch/models/block/patch3.json"
+hash = "14a926c0b14319f2d4e0548c6f192a3e6b58a6c7599db7615f3e2f26c2c74d79"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/flowerpatch/models/block/patch4.json"
+hash = "037d7a2e2999741e6374d3f6ce49dcb4e0317c8b0e5f27a8faacef8ac8b92cf0"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/galosphere/blockstates/lichen_cordyceps.json"
+hash = "84ebf7bd6b6789483e75821eb1578bf06dfe4c8b98f79bd1fffea3836a4a655a"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/galosphere/models/block/chandelier_bottom.json"
+hash = "dfbb4ed649129148b8ec1cba210f63064a4450a4628a1aaf4cd2511f81f538e1"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/galosphere/models/item/spectre_bound_spyglass.json"
+hash = "2309956d676f371b3a82f0cfdf2bda11b90c864438b92c693cf7a2406e74a625"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/galosphere/sounds.json"
+hash = "4a7e1bb649c180e46633f8c3e19a5a2ed2fbbf1a8146112c12581f82c148881f"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/models/item/keeper_flamberge_gui.json"
+hash = "5c93030d0ff0220e4e164d3a263dbe695d96fed3826f414b27e29ee85a7098d0"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/models/item/keeper_flamberge_normal.json"
+hash = "78439171f4862de13ab12c01cdd539bed71b2e59e040507497614c09a65c43c1"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/models/item/magehunter_gui.json"
+hash = "0c30ed1a8a3266e6c83633740227759832d71cedd4423fd39d8dc795d10851c7"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/models/item/magehunter_normal.json"
+hash = "b613c34ec0c8b7d0f8ff32781fbc586a997f66e75b3f29e2422713fd70ccb194"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/models/item/truthseeker_gui.json"
+hash = "4f9a2a716de8f8f55172d68f2dc8438e899c59ca63093e4500d3c9ada82be36c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/models/item/truthseeker_normal.json"
+hash = "dcb131ac5b85da3eb7a2e7705fb9cd37268fcaff137e992ec352dbd3dce3e392"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/malum/models/item/creative_scythe.json"
+hash = "65626168aedf73a738161ddcab534c2b0daf0d50b44055b5106c9f4c19e6e1f2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/malum/models/item/crude_scythe.json"
+hash = "615357f1951df5ad67760ed59d48fb034ce3d15c2f7a56dfd1db723feba8d3c3"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/malum/models/item/mephitic_edge.json"
+hash = "34048c0a348032d13a755d9a63ac79bbb80ae2419804cee2e7be2d5568eec919"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/malum/models/item/primordial_soup.json"
+hash = "dfb07f560c6898346b069225054d8d9e32806fc764ecc81ce9aaf0a4296dd1f9"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/malum/models/item/soul_stained_steel_scythe.json"
+hash = "baaad27871ab44ef3303c4bf8e9103a17216a21d745d6bec95ba81905397fe6b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/malum/models/item/spirit_crucible.json"
+hash = "bd1a464e2662bdf8ecab711f10f85bb1ddee361c401ff2ad9b0fe8cfbd0280aa"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/minecolonies/models/item/spear.json"
+hash = "b9112cb44f372244046eb2c186713d791aeb2a5282c921fdf97d4d582b34eff6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/minecolonies/sounds.json"
+hash = "1ac73c18a3002f0d6dc21046a6c9257114bee54f60a2289e307546f312cccb64"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/minecraft/sounds.json"
+hash = "fe24530f0401eb74886e1ecd3094b793febf19286a61da18cbc1e76de564ffe0"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/moreminecarts/models/block/locking_powered_rail_inverted_off.json"
+hash = "8f95ffe92380b1cac73c6bf317b8b4e5cce347e705803db66483c3ce7c2eafa6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/moreminecarts/models/block/locking_powered_rail_on.json"
+hash = "06ed7999ffa9a02c2209b9e651729c6aebebc1d771bab7fb0f31cd1e39ba16bc"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/multipiston/models/block/multipistonblock.json"
+hash = "825c97615be165bb0c81013cc9b7d58a0c0adb90fa8cfe6125e5e742dafaa327"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/railways/models/block/monorail/monorail/girder/segment_middle.json"
+hash = "f623ae5a80a3f167e79086f1746d30606347a6bd4ca6d001701d9741eb3e8026"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/railways/models/block/monorail/monorail/girder/segment_top.json"
+hash = "8447b301cf42d676eac61ff9aa4cd5dbc8ac415a9d75d1db93f8954b98d48efc"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/models/block/plants/chunkrodite_block.json"
+hash = "fd50cf65519e0b52243d628dd768a2fa85ab0c79ad5ce371bd88181d897c7854"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/models/block/plants/glass_cactus.json"
+hash = "978103ed9946d3ffcb3a3bcbf62190f717d6b5d4d31f198ff0291b8e7c7b48d8"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/models/blocks/wall_lanterns/wall_lantern_brass.json"
+hash = "293de49d744a9f3d6e24ec6894fc9f0931e3027d6e24a0ba8a496d5a86a27f52"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/models/blocks/wall_lanterns/wall_lantern_copper.json"
+hash = "03a404806114c954120421ee08dc5279ef01b9cf4b9963e330481396644cf554"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/models/blocks/wall_lanterns/wall_lantern_deorum.json"
+hash = "8d794812e29b0f061cdef68729764f774bbcbe8aa9a4e261587b344342a0c0ab"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/models/blocks/wall_lanterns/wall_lantern_gold.json"
+hash = "4b4c78a31cc79eb8d22850b55cf9cd305a8fe94ce7fe179c70db8dde23f42a57"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/models/blocks/wall_lanterns/wall_lantern_lead.json"
+hash = "8cd9ac952eb84cbb8cae1390674fcfa48cb04b740d4685e427b1ffd7f0a862d1"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/models/blocks/wall_lanterns/wall_lantern_silver.json"
+hash = "07ef9bfa4195005cb7251f236e05a29ac4a082a02edb57aceb8ff6df6e77d62b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/sounds.json"
+hash = "e3761c3171c622d46b9c0064063a488663b9f476993e81bf32bcf3009636ef3b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/alexsmobs/brazil.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/atmospheric/cochineal.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/autumnity/swirl.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/axe.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/fish.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/flower.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/hoe.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/lexicon.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/logo.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/pickaxe.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/sapling.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/shovel.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/spark_dispersive.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/spark_dominant.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/spark_isolated.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/spark_recessive.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/sword.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/botania/tiny_potato.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/cave_enhancements/goop.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/environmental/lumberer.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/immersiveengineering/bevels.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/immersiveengineering/hammer.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/immersiveengineering/ornate.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/immersiveengineering/treated_wood.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/immersiveengineering/windmill.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/immersiveengineering/wolf.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/immersiveengineering/wolf_l.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/immersiveengineering/wolf_r.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/bear.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/cantabrian.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/eagle.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/fleur.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/horse.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/lion.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/theart.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/tinycross.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/minecolonies/tower.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/neapolitan/chimpanzee.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_0.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_1.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_2.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_3.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_4.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_5.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_6.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_7.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_8.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_9.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_a.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_and.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_apostrophe.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_asterisk.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_b.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_c.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_comma.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_d.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_dash.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_dollar.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_e.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_exclamation.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_f.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_g.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_h.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_hashtag.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_i.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_j.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_k.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_l.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_left_bracket.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_m.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_n.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_o.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_p.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_percent.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_period.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_plus.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_q.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_quote.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_r.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_right_bracket.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_s.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_slash.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_t.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_u.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_v.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_w.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_x.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_y.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/runelic/runelic_z.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/alpha_yeti.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/hydra.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/knight_phantom.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/lich.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/minoshroom.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/naga.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/quest_ram.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/snow_queen.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/twilightforest/ur_ghast.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_arzinist.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_chu.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_dausora.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_drong.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_ganpan14o.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_jet.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_jinou.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_leftchaotix.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_looxond.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_mantic0re.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_novaxentret.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/items/globes/globe_zam.png"
+hash = "609520816657d5419d4246594cc5bd5b950340223c715701d872b9f0b6a0c4e6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/tetra/models/item/shootable_dummy.json"
+hash = "0e48a2bdece17734271953c266be4d321fed27852e9bb12033ccc8237b70c6df"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/tetra/textures/mob_effect/bleeding.png"
+hash = "ada49452bbe2f4e97aab950ba427e964d9a3f50f235c6cf3624265ad24f3c68b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/tetra/textures/mob_effect/mining_speed.png"
+hash = "039311e0de694fdab020841d87a57e6658d0d433eb6a818d1a505de3f7b1570d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/tetra/textures/mob_effect/stun.png"
+hash = "5776100d31f51acf73a97e9209893d720637e3c6c41fb9e37fbc8e70c4541fec"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/tetra/textures/mob_effect/suspended.png"
+hash = "c885ff00b2faa6c6d8c1793d6fe6ea5bf544e5c518b6730f8e81af1f7055fd06"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/the_vmod/models/item/toolgun.json"
+hash = "409f302ae976c17083aa74d8176565be4b929f1448ee96992814878e639d6beb"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/trolldom/blockstates/fire_shrine.json"
+hash = "d7e67abd7a2fe2a10bbd03ce253da604fbb546dec6a3f634149a14f9b5862c59"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/trolldom/models/block/fire_shrine.json"
+hash = "f2473114d99542178cebbf986c308e5822be514385001948805f2e307d170572"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/trolldom/textures/mob_effect/fire_charge.png"
+hash = "7ad35acc3f6b35b7a291131d5ba63f79711fd3c2f9792f112325e252ca69f576"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/trolldom/textures/mob_effect/water_charge.png"
+hash = "ef216ff9110a1343d670b58f122e9151a7cf7518d7817d8079f05fed3a816b5b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/blockstates/cut_stripped_lapidified_jungle_post.json"
+hash = "3c87cb819aecc5df59b420eb17d50fef253cbd8e8206571fd12b079ef9b8472a"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/blockstates/stripped_lapidified_jungle_post.json"
+hash = "8221b2fe5193c253d1c288904969afa5dc97fa163b5515b9c2e3e0c317d21720"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/block/attached_cut_stripped_lapidified_jungle_post_1.json"
+hash = "11abccc69037d700ba2475b245e47fd1cf022263dea3bb829c3fdc9e5c14f1f8"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/block/attached_cut_stripped_lapidified_jungle_post_2.json"
+hash = "39587d487072cbb3b851ede79eb95c77f6705edac6a6763039aea038c65f7819"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/block/attached_cut_stripped_lapidified_jungle_post_3.json"
+hash = "6ce3195db8c2cb7d02268cc317442a5aeeba68aad547145140aa113276be2051"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/block/attached_stripped_lapidified_jungle_post.json"
+hash = "a17374ac05d1c6a098e9bd2cf8ae714f25f228ba2d2a986c705edfa110703f00"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/block/cut_stripped_lapidified_jungle_post_1.json"
+hash = "923ee19acc459cfbffcfd346302541f9e538ef13c3f6b7d2893505de5289e060"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/block/cut_stripped_lapidified_jungle_post_2.json"
+hash = "c4914dccb7d1d72d00419f2f1f8519bd724fcab05cbab57b523ee74a3156230e"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/block/cut_stripped_lapidified_jungle_post_3.json"
+hash = "a002a572fdcc56c5029de336af0fddbe4cabd43ba063acf0ffa2aee380aed5b9"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/block/stripped_lapidified_jungle_post.json"
+hash = "9a75fbd2d6d77a66d4c6eb71dc5b622f63acffc44a6e132c3acee7f8dc677ebd"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/item/cut_stripped_lapidified_jungle_post.json"
+hash = "ebff0e8c030de5e04d72e77fd86017aca6934e5083c510a4f3942c527cc9432e"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/models/item/stripped_lapidified_jungle_post.json"
+hash = "01f9e2b21e16ecbcfef412d339272e3d36a46046f986cd800800659ea2a9cfd5"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valhelsia_tweaks/models/block/birthday_cake.json"
+hash = "5d9eab90f7887fdd0f31f91702de79be7215d3fc6870773607278ee346a78a23"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valkyrienskies/models/block/test_wing.json"
+hash = "c4bf09b649b5545cd4f510b8068edf8e8d26dbd7976af9c87254f9b4e8978af2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valkyrienskies/models/item/test_flap.json"
+hash = "c4bf09b649b5545cd4f510b8068edf8e8d26dbd7976af9c87254f9b4e8978af2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/valkyrienskies/models/item/test_wing.json"
+hash = "c4bf09b649b5545cd4f510b8068edf8e8d26dbd7976af9c87254f9b4e8978af2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vs_sails/models/block/anchor.json"
+hash = "95bb1329285565056b205fe9f6230bcaaa8fe59a96dbb03133ea3aa861c03257"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vs_sails/models/block/helm_block.json"
+hash = "67540e53a79760545908045457fee641f998d371971245495b24dea8716bfe23"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vs_sails/models/block/wind_flag/rotate_overlay_base.json"
+hash = "7ed17c51f561c59b0e223ef269bba9137dd6b2c83abf7fb9e23be31f01f04e08"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/windswept/models/block/bluebells_template.json"
+hash = "eb9aa2944d419113da1b58a3835267611b05e3ea85e8e61c495663e32e53cd1b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/pack.mcmeta"
+hash = "94f33df0f2bf09555254157e2321c5ede04a2a21d9746e75c39a8491a032d453"
+
+[[files]]
 file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/block/alu_fence_inventory.json"
 hash = "9241a6e04029a525fd9575f8de7b935e526d99672ef67cdbb075a523009347e4"
 
@@ -2285,6 +3129,10 @@ file = "kubejs/assets/valhelsia/tips/zombie_variants.json"
 hash = "9c561a5de3f21ec0b7b2bd4894e6ac43d44b708a242a080dad4b14f8270e0315"
 
 [[files]]
+file = "kubejs/client_scripts/cut_post_models.js"
+hash = "07c7e661632d679622628ab5c39b3373c7080a896283a625d8ccb9494ac9a327"
+
+[[files]]
 file = "kubejs/client_scripts/item_tooltip.js"
 hash = "0a8fe3d4dedea91eadb11380e57f1103d50784049cef9bf7c2b46df326673bb8"
 
@@ -2519,6 +3367,10 @@ hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
 [[files]]
 file = "kubejs/startup_scripts/misc.js"
 hash = "c4e3628339d268d1f4f91d6d16e5fc6d66b1f824745f17658684885cc9e72029"
+
+[[files]]
+file = "kubejs/startup_scripts/new_world_tag_fix.js"
+hash = "19f176dddafc4cd0a20b04d406f2a2d1048ed5c088e496de71cadc742fad8040"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
