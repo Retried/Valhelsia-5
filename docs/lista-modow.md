@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. Samych plików jar w repozytorium nie ma.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: własny dodatek `fancymenufix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 328 modów, w tym siedem własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -33,7 +33,7 @@ Na liście jest oficjalne wydanie 1.6.1 z CurseForge, najnowsze dla Forge 1.19.2
 
 ## FancyMenu
 
-Na liście jest oficjalne FancyMenu 3.10.0 z CurseForge. Zmienionego pliku jar nie wolno przekazywać nikomu, dlatego poprawka awarii jest w osobnym dodatku: [`addons/fancymenu-empty-button-fix`](../addons/fancymenu-empty-button-fix/README.md). Gotowego pliku dodatku nie ma jeszcze na liście. Bez niego gra może się wyłączyć, na przykład przy otwieraniu terminala AE2 Wireless Terminals.
+Na liście jest oficjalne FancyMenu 3.10.0 z CurseForge. Zmienionego pliku jar nie wolno przekazywać nikomu, dlatego poprawka awarii jest w osobnym dodatku: [`addons/fancymenu-empty-button-fix`](../addons/fancymenu-empty-button-fix/README.md). Gotowy plik to `mods/fancymenufix-1.0.0.jar`, instalowany razem z paczką. Bez niego gra może się wyłączyć, na przykład przy otwieraniu terminala AE2 Wireless Terminals.
 
 Nie aktualizuj FancyMenu do 3.11.0–3.11.2, bo te wersje nie uruchamiają się na 1.19.2. Wpis musi wskazywać CurseForge, a nie Modrinth. Inaczej eksport do formatu CurseForge dołączy plik jar do paczki, czego licencja zabrania.
 
