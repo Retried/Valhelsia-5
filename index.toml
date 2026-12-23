@@ -3363,7 +3363,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "a7d635b9e2ba5870381701eb0e0719bd4a3acb83540950e982af05786030c42d"
+hash = "590bc049d0d85c512c564ee327ac71e7b54613201b18addfa21d7767d50e5f8b"
 metafile = true
 
 [[files]]
@@ -3748,7 +3748,7 @@ metafile = true
 
 [[files]]
 file = "mods/polymorph.pw.toml"
-hash = "d5790fa3912f1802cd64d12f075f1828d8e7778bc1fd2860bf7ddf9f08b80715"
+hash = "3c6aa77fb2b27d20e5dd4218c30b49fd35da85503381fbdc79c3690c4bdd3db9"
 metafile = true
 
 [[files]]
