@@ -35,7 +35,7 @@
     if (typeof secondary != 'undefined') {
       if (Array.isArray(secondary)) {
         event.recipes.immersiveengineering.crusher(output, input, secondary, 3200).id(`${ID_PREFIX}immersiveengineering/${recipeIDLocal}`);
-        event.recipes.create.crushing(output.concat(secondary), input).id(`${ID_PREFIX}create/${recipeIDLocal}`);
+        event.recipes.create.crushing([output].concat(secondary), input).id(`${ID_PREFIX}create/${recipeIDLocal}`);
       } else {
         event.recipes.immersiveengineering.crusher(output, input, [secondary], 3200).id(`${ID_PREFIX}immersiveengineering/${recipeIDLocal}`);
         event.recipes.create.crushing([output, secondary], input).id(`${ID_PREFIX}create/${recipeIDLocal}`);
@@ -63,7 +63,7 @@
     
     if (typeof secondary != 'undefined') {
       if (Array.isArray(secondary)) {
-        event.recipes.create.milling(output.concat(secondary), input).id(`${ID_PREFIX}create/milling/${recipeIDLocal}`);
+        event.recipes.create.milling([output].concat(secondary), input).id(`${ID_PREFIX}create/milling/${recipeIDLocal}`);
       } else {
         event.recipes.create.milling([output, secondary], input).id(`${ID_PREFIX}create/milling/${recipeIDLocal}`);
       }

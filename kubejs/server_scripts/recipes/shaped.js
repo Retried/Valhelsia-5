@@ -258,7 +258,7 @@ ServerEvents.recipes(event => {
   }).id(`${ID_PREFIX}ladder`);
 
   // The Aether
-  wrapped('aether:golden_amber', 'darkerdepths:amber', '#forge:nuggets/gold',`${ID_PREFIX}golden_amber_from_amber`);
+  wrapped('aether:golden_amber', 'darkerdepths:amber', '#forge:nuggets/gold','golden_amber_from_amber');
 
   // Biomes 'o' Plenty
   event.shaped('3x biomesoplenty:hanging_cobweb', [

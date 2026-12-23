@@ -198,7 +198,7 @@ hash = "9dfa943b1306339bcea776147394c19db55f7cfc41ed3f3fb639f41a360baffe"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "f587a6032eb66f758431158dc6bd54540bebb920ea65ac85996d06385b4740aa"
+hash = "8d94b6a8e386fafa0e9f919aa0e91d9ad80634cee0cf1a7b00c2b47c5add7cf0"
 
 [[files]]
 file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_0.png"
@@ -2414,7 +2414,7 @@ hash = "71455b501b0ec9df183ae5762beb4dd5de8c84234e9998e7e4f2972312aa62d5"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/crushing.js"
-hash = "5cbd7c0a959aa45c92d9c5fddf20769dc1e932ee1baea7504916fcd4e0d2f2f9"
+hash = "538f7fbfad081a456a2f849b821d4249c434121c98d93be4dbc2d10c35336945"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/farmersdelight.js"
@@ -2426,7 +2426,7 @@ hash = "573a93c95d040a3096eb19a6d4b2be6efc09ce9a4ec3bd4836e0543229e26c88"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/integrateddynamics.js"
-hash = "6d609c45b1cfedba21c78b91441e96a64e135b43a2f24d8335207cf221492fe1"
+hash = "440b120d4612fc6385fd63c6c7e26b441ab1756b91ebc07bc5b89fca0dd91d54"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/kiln.js"
@@ -2458,7 +2458,7 @@ hash = "f522bf5b7aa79a39d39723e5214a4718a2b35c1b2cff26eb2ad37f4f501c2a04"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shaped.js"
-hash = "15dced2421d0b770ad7c85c5ee20701de60287cd170f168439840707e5cadf0d"
+hash = "ec85b944df3e2af232943d6ff43b4e7cdebec66824d0d0786aa89fdd1754b936"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
