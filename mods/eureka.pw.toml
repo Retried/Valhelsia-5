@@ -1,0 +1,8 @@
+name = "Eureka! Ships!"
+filename = "eureka-1192-1.7.0+8709cf13a7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Retried/Eureka/releases/download/1.19.2-1.7.0%2B8709cf13a7/eureka-1192-1.7.0%2B8709cf13a7.jar"
+hash-format = "sha256"
+hash = "4db3fa3fb2a0608c85780d7bb3dc5060d6d0496de62442e8a817afae23f8b9ce"

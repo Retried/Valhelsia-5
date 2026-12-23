@@ -1,13 +1,8 @@
 name = "EMI"
-filename = "emi-1.1.24+1.19.2+forge.jar"
+filename = "emi-1.1.25+1.19.2+forge.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "f9204f839906f986ffb824877c33d7e2ba977085"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8081373
-project-id = 580555
+url = "https://github.com/Retried/emi/releases/download/1.1.25%2B1.19.2/emi-1.1.25%2B1.19.2%2Bforge.jar"
+hash-format = "sha256"
+hash = "3346c9c89404b7ea5a448a4181091ec0a12e4279aae30a12100b68345c0f4dce"

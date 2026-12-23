@@ -1,0 +1,8 @@
+name = "VMod"
+filename = "VMod-Forge-1.19.2-1.9.1+a6c0f78439.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Retried/VMod/releases/download/1.19.2-1.9.1%2Ba6c0f78439/VMod-Forge-1.19.2-1.9.1%2Ba6c0f78439.jar"
+hash-format = "sha256"
+hash = "381a1a6c58de70c9a7e0fa5d0844d7c6607244121dd5415d68b09ffce409fa3c"
