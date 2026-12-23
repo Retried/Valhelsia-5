@@ -3676,7 +3676,7 @@ metafile = true
 
 [[files]]
 file = "mods/netherportalfix.pw.toml"
-hash = "f7408d58f734dce3adc9839946e88c7bdfa5cab1f2c45b374902d253c5359222"
+hash = "7ff71f5a547b29209e7507e38e78f312766dfb6c494629b96ceb65031ab9774d"
 metafile = true
 
 [[files]]
