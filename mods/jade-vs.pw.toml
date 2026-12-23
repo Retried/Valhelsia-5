@@ -1,0 +1,13 @@
+name = "Jade VS"
+filename = "Jade-VS-forge-1.19.2-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zNKzjsZM/versions/TyEIxZCP/Jade-VS-forge-1.19.2-1.0.0.jar"
+hash-format = "sha512"
+hash = "f16b6099dec72ed8881e7c3fc0c80926a33c985e59739bac3cec1d2573cba3dbab589e458111e5bd6a7d254e56f1946636a091cb4450986db13873792067e36d"
+
+[update]
+[update.modrinth]
+mod-id = "zNKzjsZM"
+version = "TyEIxZCP"

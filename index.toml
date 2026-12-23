@@ -3365,6 +3365,11 @@ hash = "59bfe727c8345c80b01d0bd7c6fa194234ad3130187bb2fafffb5b6aab37285b"
 metafile = true
 
 [[files]]
+file = "mods/jade-vs.pw.toml"
+hash = "ce0f5f94efa3bab1ff126e1a095ad232873f260b0f223d5b9cefb9c7116cbef5"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "2857b1737b8debe4430c17f7f4fe75901710d9ddf5dc946777c6e8f219d595ed"
 metafile = true
@@ -4081,7 +4086,7 @@ metafile = true
 
 [[files]]
 file = "mods/valkyrien-skies.pw.toml"
-hash = "5105e4ce9a1fb7c07a0e2bca8938c115dac88a2d241c8aa42894fc66a28977a1"
+hash = "af7cf49bc2f9b0167b0a8c7d4336f6cf51f03e23e7eccc07b9fe5fb83da7ad9b"
 metafile = true
 
 [[files]]
