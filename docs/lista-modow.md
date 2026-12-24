@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko sześć plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix` i `environmentalfix`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko siedem plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix` i `multiblocklistfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.

@@ -50,7 +50,7 @@ echo "Pobieram mody i konfigurację ($PACK_REF)"
 Jeśli wyżej jest napis \"must be downloaded manually\", pobierz plik z podanego adresu, włóż go do folderu mods i uruchom skrypt ponownie."
 
 # Zwykły plik na liście packwiz nie może mieć strony "client", a te dodatki naprawiają tylko ekrany gracza.
-rm -f mods/fancymenufix-*.jar mods/tradelistfix-*.jar
+rm -f mods/fancymenufix-*.jar mods/tradelistfix-*.jar mods/multiblocklistfix-*.jar
 
 echo "$FORGE" > .installer/forge-version.txt
 echo "Gotowe. Uruchom serwer: ./start.sh"
