@@ -1,0 +1,6 @@
+{
+  "parent": "kubejs:item/entity_chest",
+  "textures": {
+    "particle": "ad_astra:block/strophar_planks"
+  }
+}

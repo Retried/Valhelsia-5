@@ -1,0 +1,6 @@
+{
+  "parent": "kubejs:item/entity_chest",
+  "textures": {
+    "particle": "blue_skies:block/wood/cherry_planks"
+  }
+}
