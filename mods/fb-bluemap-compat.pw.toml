@@ -1,0 +1,8 @@
+name = "FramedBlocks BlueMap Compat"
+filename = "fb-bluemap-compat-1.19.2-2.0.2.jar"
+side = "server"
+
+[download]
+url = "https://github.com/Retried/fb-bluemap-compat/releases/download/v2.0.2-build.8/fb-bluemap-compat-1.19.2-2.0.2.jar"
+hash-format = "sha256"
+hash = "56b9d83997a2bea378058bf00927dc3b865258cbdc35075a3040ea614717b0a0"

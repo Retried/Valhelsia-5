@@ -9,8 +9,9 @@
 
 # Mod files are downloaded from the list in mods/*.pw.toml
 /mods/*.jar
-# Our own add-on (MIT), too small for a separate release
+# Our own add-ons (MIT), too small for separate releases
 !/mods/fancymenufix-*.jar
+!/mods/entitydataorder-*.jar
 /mods/*.jar.disabled
 
 # Build output of our own add-ons

@@ -1,6 +1,6 @@
 name = "MidnightLib"
 filename = "midnightlib-forge-1.0.0.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

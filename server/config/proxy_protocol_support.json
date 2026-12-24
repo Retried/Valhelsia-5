@@ -1,0 +1,5 @@
+{
+  "enable-proxy-protocol": false,
+  "proxy-protocol-whitelisted-ips": [],
+  "whitelistTCPShieldServers": false
+}

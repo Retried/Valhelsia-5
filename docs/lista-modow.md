@@ -1,9 +1,9 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: własny dodatek `fancymenufix`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko dwa pliki jar, oba własne: `fancymenufix` i `entitydataorder`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 342 mody, w tym siedemnaście własnych buildów pobieranych z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -16,6 +16,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Mod | Licencja | Strona | Wydanie |
 |---|---|---|---|
 | Applied Energistics 2 12.10.0 | LGPL-3.0, tekstury i modele CC BY-NC-SA 3.0 | klient i serwer | [forge/v12.10.0](https://github.com/Retried/Applied-Energistics-2/releases/tag/forge/v12.10.0) |
+| BlueMap 5.31-25 | MIT | serwer | [bluemap-5.31-25](https://github.com/Retried/BlueMap/releases/tag/bluemap-5.31-25) |
 | Carry On 2.1.6 | LGPL-3.0 | klient i serwer | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Embeddium 0.3.42 | LGPL-3.0 | klient | [0.3.42-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.42-mc1.19.2) |
@@ -23,6 +24,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
 | FastSuite 7.0.0 | MIT | klient i serwer | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
 | FerriteCore 5.0.4 | MIT | klient i serwer | [build-5.0.4](https://github.com/Retried/FerriteCore/releases/tag/build-5.0.4) |
+| FramedBlocks BlueMap Compat 2.0.2 | MIT | serwer | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | klient | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | ModernFix 5.28.3 | LGPL-3.0 | klient i serwer | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
 | Nvidium 0.3.1-forge.3 | LGPL-3.0 | klient | [0.3.1-forge.3-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.3-mc1.19.2) |
@@ -75,8 +77,15 @@ Pole `side` mówi, gdzie mod jest potrzebny:
 
 - `client`: tylko klient. Serwer go pominie.
 - `both`: klient i serwer, także wtedy, gdy nie było pewności.
+- `server`: tylko serwer. Gracze go nie dostaną, także w grze jednoosobowej.
 
-Wartości `server` nie używamy, choć niektóre strony tak oznaczają na przykład NetherPortalFix czy Let Me Despawn. Launcher pominąłby wtedy taki mod u gracza, a jest on potrzebny w grze jednoosobowej. Przed zbudowaniem serwera trzeba sprawdzić podział, uruchamiając serwer.
+Niektóre strony oznaczają jako serwerowe na przykład NetherPortalFix czy Let Me Despawn. Tutaj zostają jako `both`, bo są potrzebne w grze jednoosobowej. `server` mają tylko dodatki do serwera, takie jak BlueMap czy komendy `/home` i `/tpa`.
+
+Po dodaniu moda sprawdź pole `side`. packwiz przepisuje je ze strony moda, a tam bywa błędne. Mod z blokami, przedmiotami, mobami lub recepturami musi mieć `both`, bo inaczej gracze nie wejdą na serwer.
+
+Własny mod [`entitydataorder`](../addons/entity-data-order/README.md) musi być po obu stronach. Bez niego klient i serwer z różnymi zestawami modów inaczej numerują dane mobów.
+
+Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
 ## Praca z listą
 

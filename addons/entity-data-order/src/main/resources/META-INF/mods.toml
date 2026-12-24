@@ -1,0 +1,18 @@
+modLoader = "lowcodefml"
+loaderVersion = "[43,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Retried/Valhelsia-5/issues"
+
+[[mods]]
+modId = "entitydataorder"
+version = "1.0.0"
+displayName = "Entity Data Order"
+authors = "Retried"
+description = '''Gives the entity data that mods add to vanilla entities the same order on the client and on the server. Needed on both sides.'''
+
+[[dependencies.entitydataorder]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.19.2]"
+ordering = "NONE"
+side = "BOTH"

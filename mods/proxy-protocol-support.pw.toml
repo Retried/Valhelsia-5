@@ -1,0 +1,13 @@
+name = "Proxy Protocol Support"
+filename = "proxy_protocol_support-1.1.0-forge.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/mfONdVnp/versions/faWiSiGj/proxy_protocol_support-1.1.0-forge.jar"
+hash-format = "sha512"
+hash = "0adc881c5ca25c0a379f463348da5bb0ae99dbfd1596925d5ca13bbcabb2904bdaf24da4f924104ea3c27845f36b452b9ff5cb3bf381b67e725cb29e848cf020"
+
+[update]
+[update.modrinth]
+mod-id = "mfONdVnp"
+version = "faWiSiGj"

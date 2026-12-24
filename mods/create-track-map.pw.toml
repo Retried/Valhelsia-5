@@ -1,0 +1,13 @@
+name = "Create Track Map"
+filename = "create-track-map-1.4+mc1.19.2-forge-create-0.5.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/gxoNIjg6/versions/8YQhCZLT/create-track-map-1.4%2Bmc1.19.2-forge-create-0.5.1.jar"
+hash-format = "sha512"
+hash = "3340b48eb7d5b388e5dc92097d84c31b53d2f5b7796884aed50da9b273c9b47975fff34a7a13cc986b07a01b6c111d9bbd77099b734d8c30b2e9b8a68500b2d9"
+
+[update]
+[update.modrinth]
+mod-id = "gxoNIjg6"
+version = "8YQhCZLT"
