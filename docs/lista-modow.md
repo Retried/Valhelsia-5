@@ -96,6 +96,12 @@ To samo dotyczy [`twilightforestfix`](../addons/twilight-forest-fix/README.md), 
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
+## Domyślne ustawienia grafiki
+
+Default Options kopiuje ustawienia startowe do nowej instancji. `config/defaultoptions/options.txt` staje się plikiem `options.txt`, a pliki z `config/defaultoptions/extra/` trafiają pod tę samą ścieżkę w folderze gry, na przykład `extra/config/embeddium-options.json` do `config/embeddium-options.json`. Plik, który gracz już ma, nie jest zmieniany.
+
+Nie dodawaj `config/embeddium-options.json` ani `options.txt` bezpośrednio do paczki, bo aktualizacja nadpisałaby ustawienia graczy.
+
 ## Praca z listą
 
 Polecenia uruchamiaj w głównym folderze repozytorium.
