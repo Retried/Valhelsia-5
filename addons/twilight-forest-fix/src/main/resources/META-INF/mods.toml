@@ -1,0 +1,26 @@
+modLoader = "lowcodefml"
+loaderVersion = "[43,)"
+license = "LGPL-2.1"
+issueTrackerURL = "https://github.com/Retried/Valhelsia-5/issues"
+
+[[mods]]
+modId = "twilightforestfix"
+version = "1.0.0"
+displayName = "Twilight Forest Fix"
+authors = "Retried"
+credits = "TeamTwilight, authors of Twilight Forest and of the ported changes"
+description = '''Unofficial add-on. Brings fixes and two boss fight changes from newer versions of Twilight Forest to 1.19.2. Does not touch world generation. Needed on both sides.'''
+
+[[dependencies.twilightforestfix]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.19.2]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.twilightforestfix]]
+modId = "twilightforest"
+mandatory = true
+versionRange = "[4.2.1518]"
+ordering = "NONE"
+side = "BOTH"

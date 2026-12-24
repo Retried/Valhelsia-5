@@ -9,11 +9,13 @@
 
 # Mod files are downloaded from the list in mods/*.pw.toml
 /mods/*.jar
-# Our own add-ons (MIT), too small for separate releases
+# Our own add-ons, too small for separate releases
 !/mods/fancymenufix-*.jar
 !/mods/entitydataorder-*.jar
 !/mods/everycompfix-*.jar
+!/mods/twilightforestfix-*.jar
 /mods/*.jar.disabled
 
 # Build output of our own add-ons
 /addons/*/build/
+/addons/*/.gradle/

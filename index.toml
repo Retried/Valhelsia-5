@@ -125,12 +125,16 @@ file = "config/createaddition-common.toml"
 hash = "3e7a5c325cf4bc9e54427d644077d2e236c47d63f808bb9f680077194f5bf455"
 
 [[files]]
+file = "config/defaultoptions/extra/config/embeddium-options.json"
+hash = "2ed3324bf9754834f1af3502e80f039f953a1408156e33769431f350a99ef346"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "7cf6949ac46e9e6ca82a082b23e2a8ab6609e31442f778950c32d6302b994dc3"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "4c41bb693aeadf4f2f193c9ce121a51f1e91dcd68e570bb7b7845961c0b53dbc"
+hash = "dbe1ba9e4c207ff58e3ccab2431a42051a6ec067ba13c88fc750cdf67d7f0842"
 
 [[files]]
 file = "config/domestication-innovation.toml"
@@ -5006,6 +5010,10 @@ metafile = true
 file = "mods/trolldom.pw.toml"
 hash = "9735d60391b95c7d3d45b8e04a5eba88625bed982e3e9fc69689ad9fc0144e11"
 metafile = true
+
+[[files]]
+file = "mods/twilightforestfix-1.0.0.jar"
+hash = "fde93b2a09feab93795d7679a94f9d2bd7901d783fe88579e485a2fb9f05b1a7"
 
 [[files]]
 file = "mods/upgrade-aquatic.pw.toml"
