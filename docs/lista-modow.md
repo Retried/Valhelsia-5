@@ -102,6 +102,18 @@ Default Options kopiuje ustawienia startowe do nowej instancji. `config/defaulto
 
 Nie dodawaj `config/embeddium-options.json` ani `options.txt` bezpośrednio do paczki, bo aktualizacja nadpisałaby ustawienia graczy.
 
+## Pamięć RAM
+
+| | Wartość | Gdzie jest ustawiona |
+|---|---|---|
+| Minimum | 6 GB | `required_ram` w `config/valhelsia_tweaks-client.toml`. Poniżej tej wartości gra pokazuje przy starcie ostrzeżenie, które można pominąć. |
+| Zalecane | 8 GB | `recommended_ram` w tym samym pliku (treść ostrzeżenia) oraz `RECOMMENDED_RAM_MB` w `tools/export-client.py`. |
+| Maksimum | 10 GB | `MAX_MEMORY_GB` w `kubejs/client_scripts/memory_notice.js`. Powyżej tej wartości gracz dostaje wiadomość na czacie po wejściu do świata. Liczba jest też w tekstach w `kubejs/assets/valhelsia/lang` i `kubejs/assets/valhelsia_tweaks/lang`. |
+
+Paczka tylko ostrzega. Pamięć przydziela launcher. Prism przy imporcie nowej instancji ustawia zalecaną wartość z pliku zip (najwyżej 90% pamięci komputera), a przy aktualizacji istniejącej instancji jej nie zmienia.
+
+Plik dla graczy twórz poleceniem `python3 tools/export-client.py PLIK.zip`. Samo `packwiz curseforge export` nie zapisuje zalecanej pamięci.
+
 ## Praca z listą
 
 Polecenia uruchamiaj w głównym folderze repozytorium.

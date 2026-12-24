@@ -8,6 +8,7 @@
   "valhelsia.chat.wiki": "Looking for an FAQ or other information about the modpack?",
   "valhelsia.chat.wiki_link": "Check out our Wiki.\u00A7r\n",
   "valhelsia.chat.last_start_message": "Thanks for playing! We hope you enjoy exploring the worlds of Valhelsia!\u00A7r\n",
+  "valhelsia.chat.too_much_memory": "You have allocated %sGB of RAM. Use 8GB, or 10GB at most: with more memory, the game can freeze for longer when Java cleans it up.",
   
   "valhelsia.comment.commands": "-----Commands-----",
   "commands.valhelsia.config.current": "Current config entry: %s",

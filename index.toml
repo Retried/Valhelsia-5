@@ -2910,7 +2910,7 @@ hash = "8d085ca6c8e20ae79ffd04156600a13a71bb85ab93814c5f64312651cc4e5f3a"
 
 [[files]]
 file = "config/valhelsia_tweaks-client.toml"
-hash = "1cbdb5ad95c0bdb19e435b132ee7b0c9943a2238b897c8502ffe18e1f4f6da86"
+hash = "9d8554a7b72d68ce5f608bb05c97e81ba9a51bda0c428265026bc82c3f4668be"
 
 [[files]]
 file = "config/vintageimprovements-client.toml"
@@ -3194,7 +3194,7 @@ hash = "bcfccc2818ed462ceebd776a6cbe9233beb81677c2cf9170a7a57628e57680dc"
 
 [[files]]
 file = "kubejs/assets/valhelsia/lang/en_us.json"
-hash = "e5d119ad08cd354c7895dacdd070c58e0d12730421a950368633d66865ed88aa"
+hash = "84a50dd1db31fef9822bb563a603c1606589c0e8d1bb2907229882d5974fea62"
 
 [[files]]
 file = "kubejs/assets/valhelsia/tips/abacus.json"
@@ -3401,6 +3401,10 @@ file = "kubejs/assets/valhelsia/tips/zombie_variants.json"
 hash = "9c561a5de3f21ec0b7b2bd4894e6ac43d44b708a242a080dad4b14f8270e0315"
 
 [[files]]
+file = "kubejs/assets/valhelsia_tweaks/lang/en_us.json"
+hash = "1ecae4d08b0bdeacf62ad3fb73cc885645b725b504b8599f00f6c5c2bd49f079"
+
+[[files]]
 file = "kubejs/client_scripts/cut_post_models.js"
 hash = "2b668fd107c8f4abffa906ad05ce53675962aa250e2d1499f011fd52bf71ca6d"
 
@@ -3419,6 +3423,10 @@ hash = "9b83d65644eebc90151c9a4fd17fcb6e3f3b92cbfe93a960e801b4f832c56245"
 [[files]]
 file = "kubejs/client_scripts/jei_remove_recipes.js"
 hash = "4377202934f7eda935b808ca771cbbcb7bd1b8f1fccd29ced7b5cbd4f76b568b"
+
+[[files]]
+file = "kubejs/client_scripts/memory_notice.js"
+hash = "0563340e9864f2f1fa359d4f90aae79279383be93952fb4219bb3478f8427a4a"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/forbidden_arcanus.js"
