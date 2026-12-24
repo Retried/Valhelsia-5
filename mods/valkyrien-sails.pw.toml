@@ -1,8 +1,8 @@
 name = "Valkyrien Sails"
-filename = "vs_sails-1.19.2-0.3.2+5b72f84b17-forge.jar"
+filename = "vs_sails-1.19.2-0.3.2+f4670d9abb-forge.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Retried/valkyrien-sails/releases/download/1.19.2-0.3.2%2B5b72f84b17/vs_sails-1.19.2-0.3.2%2B5b72f84b17-forge.jar"
+url = "https://github.com/Retried/valkyrien-sails/releases/download/1.19.2-0.3.2%2Bf4670d9abb/vs_sails-1.19.2-0.3.2%2Bf4670d9abb-forge.jar"
 hash-format = "sha256"
-hash = "9b46d3b9e9fe63bd77306eeca94e1175ea259b39f6418f353822f5fde1b3d08b"
+hash = "73811a7008651dfc94d8a62763773e1d3e8ade29a9a4d0f5290b8c78be98e63f"
