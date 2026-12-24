@@ -126,7 +126,7 @@ hash = "3e7a5c325cf4bc9e54427d644077d2e236c47d63f808bb9f680077194f5bf455"
 
 [[files]]
 file = "config/defaultoptions/extra/config/embeddium-options.json"
-hash = "8c7a3de1824a3b92ae280d8f8a25d441fd4ec8fce89753cb3e53f6f082f5167d"
+hash = "2ed3324bf9754834f1af3502e80f039f953a1408156e33769431f350a99ef346"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
