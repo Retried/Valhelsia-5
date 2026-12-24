@@ -1,0 +1,26 @@
+modLoader = "lowcodefml"
+loaderVersion = "[43,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Retried/Valhelsia-5/issues"
+
+[[mods]]
+modId = "effortlessbuildingfix"
+version = "1.0.0"
+displayName = "Effortless Building Placement Fix"
+authors = "Retried"
+description = '''Unofficial add-on. Stops the game from crashing when a build mode of Effortless Building is active and the held block needs to know who places it. Contains no Effortless Building code.'''
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.effortlessbuildingfix]]
+modId = "effortlessbuilding"
+mandatory = false
+versionRange = "[3.5,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.effortlessbuildingfix]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.19.2]"
+ordering = "NONE"
+side = "BOTH"

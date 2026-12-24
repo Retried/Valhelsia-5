@@ -3977,6 +3977,10 @@ hash = "d1b1d595027472d03ce8faf913a26225da6c7c6b3bf56cae37ca01a906d8f4a2"
 metafile = true
 
 [[files]]
+file = "mods/effortlessbuildingfix-1.0.0.jar"
+hash = "7facd64f9e8d45aef95aeee752c54ba458cb5419748f2112a0b061ee26fa11d9"
+
+[[files]]
 file = "mods/eightseconomyp.pw.toml"
 hash = "a3b392d4e72a00b65c103aec5178a89a57725c7a91f013a1672f6aeb28b3e0ec"
 metafile = true

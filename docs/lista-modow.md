@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko dwa pliki jar, oba własne: `fancymenufix` i `entitydataorder`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko trzy pliki jar, wszystkie własne: `fancymenufix`, `entitydataorder` i `effortlessbuildingfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -60,6 +60,10 @@ Na liście jest oficjalne FancyMenu 3.10.0 z CurseForge. Zmienionego pliku jar n
 Nie aktualizuj FancyMenu do 3.11.0–3.11.2, bo te wersje nie uruchamiają się na 1.19.2. Wpis musi wskazywać CurseForge, a nie Modrinth. Inaczej eksport do formatu CurseForge dołączy plik jar do paczki, czego licencja zabrania.
 
 Poza listą są też Saturn (w instancji jest wyłączony) i Oculus (w instancji go nie ma, więc shadery na razie się nie włączą).
+
+## Effortless Building
+
+Wersja 3.5 jest ostatnia dla 1.19.2 i w trybie budowania wyłącza grę przy części bloków, na przykład `SpiralBrickBlock` z Twilight Forest. Naprawia to osobny dodatek tylko dla graczy: [`addons/effortless-building-placement-fix`](../addons/effortless-building-placement-fix/README.md), plik `mods/effortlessbuildingfix-1.0.0.jar`.
 
 ## EMI, JEI i Polymorph
 
