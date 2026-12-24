@@ -11,6 +11,10 @@
  * @copyright Valhelsia Inc 2023
  */
 
+// PonderJS writes the texts below to kubejs/assets/ponderjs_generated/lang/en_us.json. If that file is missing or
+// different, all resources load a second time after the main menu appears. After changing any text or adding a scene,
+// start the game once and commit the new version of that file.
+
 /**
  * Add tutorial with the ponder format to create some features from Forbidden and Arcanus.
  */
