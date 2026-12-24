@@ -4,6 +4,9 @@ Pliki, które naprawiają błędy modów bez zmieniania samych modów. Po aktual
 
 - `kubejs/client_scripts/cut_post_models.js`: tekstury słupków z drewna Ad Astra, których Every Compat nie potrafi zrobić. Pozostałe słupki naprawia dodatek [`everycompfix`](../addons/every-compat-fix/README.md).
 - `config/openloader/resources/Log Fixes`: brakujące lub błędne modele, tekstury i dźwięki.
+  - Modele Interiors i Vintage Improvements są bez ścianek, które nie miały tekstury.
+  - Cztery krótkie, ciche pliki zastępują brakujące dźwięki Iron's Spells i Supplementaries.
   - Wzory flag i ikony efektów, których nie dostarcza żaden mod, mają proste zastępcze obrazki. Wzory flag są przezroczyste, więc na fladze nie widać danego wzoru.
+- Wymiany wieśniaków pomijane przez Just Enough Resources naprawia dodatek [`tradelistfix`](../addons/trade-list-fix/README.md).
 - `config/openloader/data/Log Fixes`: ukrywa tabele łupów, osiągnięcia i receptury, które odwołują się do nieistniejących przedmiotów (sekcja `filter` w `pack.mcmeta`), i poprawia tagi, których gra przez takie odwołania nie wczytywała w ogóle, na przykład `minecraft:rails`.
   - Te tagi mają `replace: true`. Nowy mod, który dopisuje się do `minecraft:rails`, trzeba dopisać także tutaj.
