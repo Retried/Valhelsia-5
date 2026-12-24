@@ -2725,6 +2725,10 @@ file = "config/valhelsia_tweaks-client.toml"
 hash = "1cbdb5ad95c0bdb19e435b132ee7b0c9943a2238b897c8502ffe18e1f4f6da86"
 
 [[files]]
+file = "config/vintageimprovements-client.toml"
+hash = "618aec496ac1c75a47d6de1782625fe150e5b9a6f3cc102de3c07dbd9bea6eed"
+
+[[files]]
 file = "config/waystones-common.toml"
 hash = "59db970343b9962377cdad2c65126548efaee5b5f39bac1b24ea4359fe16a5ce"
 
