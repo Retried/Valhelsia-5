@@ -3138,7 +3138,7 @@ hash = "0a8fe3d4dedea91eadb11380e57f1103d50784049cef9bf7c2b46df326673bb8"
 
 [[files]]
 file = "kubejs/client_scripts/jei_blacklist.js"
-hash = "31d7a68a5fd461129a9324aeea2ee5dd6532387bd762d9af9feb09c73131ab6c"
+hash = "bc17c1042150b9fd0a11acd2c0d515ba651668cd81a5ffd3548574ecb025085f"
 
 [[files]]
 file = "kubejs/client_scripts/jei_information.js"
@@ -3194,7 +3194,7 @@ hash = "a06174a8e9b3eb5dd97e0b28afa1f94723e9e68b613c61af7b05ed20b8fc21c1"
 
 [[files]]
 file = "kubejs/server_scripts/config.js"
-hash = "b2cee5431b7c77270a4a9d1fbc1e109fbaecb756a2aa5cc2c8155843e895954e"
+hash = "4e0d140e8893258db379129afc589729fa9e0ec3b5b98d3e27e160d528bce4f6"
 
 [[files]]
 file = "kubejs/server_scripts/constants.js"
@@ -3227,30 +3227,6 @@ hash = "e00d4396941806a22f7b75c3ba7993caa3001a3b93131c346653b8a8ee1bc6f8"
 [[files]]
 file = "kubejs/server_scripts/loot_tables/entities.js"
 hash = "c92c740ad3f53f1802bcf9b8bff03db1dffe557fa44d9a984266d56218ec0c6b"
-
-[[files]]
-file = "kubejs/server_scripts/overhaul/recipes/arsnouveau.js"
-hash = "7dd75717dc8abea8922ad406c3a8d33c0c25ddcb197ec9fc7fb992c50a54a410"
-
-[[files]]
-file = "kubejs/server_scripts/overhaul/recipes/remove.js"
-hash = "4101e99bd097383b29b0a078196adbccbd0685add99efc4cede8382742df3624"
-
-[[files]]
-file = "kubejs/server_scripts/overhaul/recipes/replace.js"
-hash = "7b0872296a22e3a4d7e9ade274072b2ca052365ba1d3134f9fe0c719ecb40146"
-
-[[files]]
-file = "kubejs/server_scripts/overhaul/recipes/shaped.js"
-hash = "8b31582911adb58fef99122a973b33166513053f2a3a9d2b02893f253cf621ad"
-
-[[files]]
-file = "kubejs/server_scripts/overhaul/recipes/shapeless.js"
-hash = "f532d8a6784c5ae3c245672bf4529a3caf05cd1320bafb1266b52e76553a107f"
-
-[[files]]
-file = "kubejs/server_scripts/overhaul/tags/item_tags_remove.js"
-hash = "5e458df5556541731f83768daed1e0db27d9bd1af3bec141b948ccb2e1d4fc0a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/alloying.js"
