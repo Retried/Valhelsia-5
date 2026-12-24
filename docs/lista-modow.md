@@ -21,7 +21,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Effortless Building 3.5.1 | LGPL (plik `LICENSE.txt`: 2.1, strona moda na Modrinth: 3.0) | klient i serwer | [1.19.2-3.5.1](https://github.com/Retried/effortless-building-multi/releases/tag/1.19.2-3.5.1) |
 | Embeddium 0.3.43 | LGPL-3.0 | klient | [0.3.43-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.43-mc1.19.2) |
-| EMI 1.1.25 | MIT | klient i serwer | [1.1.25+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.25%2B1.19.2) |
+| EMI 1.1.26 | MIT | klient i serwer | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
 | FastSuite 7.0.0 | MIT | klient i serwer | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
 | FerriteCore 5.0.4 | MIT | klient i serwer | [build-5.0.4](https://github.com/Retried/FerriteCore/releases/tag/build-5.0.4) |
@@ -29,14 +29,12 @@ Na liście, pobierane z wydań na GitHubie:
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | klient | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | ModernFix 5.28.3 | LGPL-3.0 | klient i serwer | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
 | Nvidium 0.3.1-forge.3 | LGPL-3.0 | klient | [0.3.1-forge.3-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.3-mc1.19.2) |
-| Sodium Dynamic Lights 2.0.2 | MIT | klient | [2.0.2-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.2-mc1.19.2) |
-| Sodium Extras 2.1.1 | LGPL-3.0 | klient | [2.1.1-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.1-mc1.19.2) |
+| Sodium Dynamic Lights 2.0.3 | MIT | klient | [2.0.3-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.3-mc1.19.2) |
+| Sodium Extras 2.1.2 | LGPL-3.0 | klient | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | klient i serwer | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
 | Valkyrien Sails 0.3.2 | LGPL-3.0 (plik `LICENSE`; metadane moda podają MIT) | klient i serwer | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
 | Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+a0a41ff6b7](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2Ba0a41ff6b7) |
 | VMod 1.9.1 | MIT | klient i serwer | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
-
-Plik Sodium Dynamic Lights zawiera jeszcze jedną poprawkę spoza taga wydania ([754f951](https://github.com/Retried/SodiumDynamicLights/commit/754f951), jest w `main`).
 
 AE2, Carry On, FastSuite, ModernFix, Valkyrien Skies 2 i dodatki do niego (Eureka, Valkyrien Sails, VMod) muszą być w tej samej wersji u graczy i na serwerze. AE2, FastSuite i Valkyrien Skies 2 wymagają też Forge 43.5.2 lub nowszego.
 
@@ -68,7 +66,7 @@ Oficjalna wersja 3.5, ostatnia dla 1.19.2, w trybie budowania wyłącza grę prz
 
 ## EMI, JEI i Polymorph
 
-Przepisy w grze pokazuje EMI, a JEI dostarcza mu dane z modów, które nie wspierają EMI bezpośrednio. EMI 1.1.25 to własny build zgodny z nowym API JEI: gdy JEI jest zainstalowane, wymaga wersji 11.81.0 lub nowszej. Polymorph 0.46.7 wymaga JEI 11.63 lub nowszego.
+Przepisy w grze pokazuje EMI, a JEI dostarcza mu dane z modów, które nie wspierają EMI bezpośrednio. EMI 1.1.26 to własny build zgodny z nowym API JEI: gdy JEI jest zainstalowane, wymaga wersji 11.81.0 lub nowszej. Polymorph 0.46.7 wymaga JEI 11.63 lub nowszego.
 
 Te trzy mody zmieniaj razem. Oficjalne EMI 1.1.24, ostatnie dla 1.19.2, działa tylko ze starszym JEI (sprawdzone z 11.16.0.1048 i Polymorph 0.46.6).
 

@@ -1,8 +1,8 @@
 name = "Sodium Extras"
-filename = "sodium_extras-2.1.1+1.19.2-forge.jar"
+filename = "sodium_extras-2.1.2+1.19.2-forge.jar"
 side = "client"
 
 [download]
-url = "https://github.com/Retried/SodiumExtras/releases/download/2.1.1-mc1.19.2/sodium_extras-2.1.1%2B1.19.2-forge.jar"
+url = "https://github.com/Retried/SodiumExtras/releases/download/2.1.2-mc1.19.2/sodium_extras-2.1.2%2B1.19.2-forge.jar"
 hash-format = "sha256"
-hash = "b780c604bd2dd68e3800012b1f0d864a11c099b5369ee2633895224cb7bccc75"
+hash = "a916c9b9aa06aa0c1510a3ca357e111c6e81f34f1e645c9a30f61f4257c6261d"

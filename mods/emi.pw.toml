@@ -1,8 +1,8 @@
 name = "EMI"
-filename = "emi-1.1.25+1.19.2+forge.jar"
+filename = "emi-1.1.26+1.19.2+forge.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Retried/emi/releases/download/1.1.25%2B1.19.2/emi-1.1.25%2B1.19.2%2Bforge.jar"
+url = "https://github.com/Retried/emi/releases/download/1.1.26%2B1.19.2/emi-1.1.26%2B1.19.2%2Bforge.jar"
 hash-format = "sha256"
-hash = "3346c9c89404b7ea5a448a4181091ec0a12e4279aae30a12100b68345c0f4dce"
+hash = "1195db6ce5c9657e4954ddd4975ab57158363753eec7fe7058b21730501e9ef6"
