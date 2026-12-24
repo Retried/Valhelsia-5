@@ -1,13 +1,8 @@
 name = "Effortless Building"
-filename = "effortlessbuilding-1.19.2-3.5-all.jar"
+filename = "effortlessbuilding-1.19.2-3.5.1-all.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b9a15ee4d5ed9649459475d2c8bab344227d347f"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 4810762
-project-id = 302113
+url = "https://github.com/Retried/effortless-building-multi/releases/download/1.19.2-3.5.1/effortlessbuilding-1.19.2-3.5.1-all.jar"
+hash-format = "sha256"
+hash = "71a4c338c29e9040270a4ef83194787f82f0d22b79df0e704d597f51c65ec574"
