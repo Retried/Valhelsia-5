@@ -2669,10 +2669,6 @@ file = "config/raised.json"
 hash = "5e5e5b86578b4e05547ce501db99c2ab4cd3d7468432be63088fe3537762938a"
 
 [[files]]
-file = "config/reforgium-renderer.properties"
-hash = "c371f6666b948f8f6702a140168f6fa386f1ba61fdb2f4c9407a745563ba3089"
-
-[[files]]
 file = "config/rottencreatures-common.toml"
 hash = "4961bd2a9a0f7b391e3babc0f8d6302dc3705a9898a3ae5ba48d4f4636575a6f"
 
@@ -3976,7 +3972,7 @@ metafile = true
 
 [[files]]
 file = "mods/embeddium.pw.toml"
-hash = "482540a297fb3b335394ee347b2d101ea83b1796e269912d8c1fef8c789fd82e"
+hash = "63b77237d84bd8ee734cf7331bcd757e8bed6cfc5a976386212c2c7d75732c06"
 metafile = true
 
 [[files]]

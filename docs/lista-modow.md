@@ -20,7 +20,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Carry On 2.1.6 | LGPL-3.0 | klient i serwer | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Effortless Building 3.5.1 | LGPL (plik `LICENSE.txt`: 2.1, strona moda na Modrinth: 3.0) | klient i serwer | [1.19.2-3.5.1](https://github.com/Retried/effortless-building-multi/releases/tag/1.19.2-3.5.1) |
-| Embeddium 0.3.42 | LGPL-3.0 | klient | [0.3.42-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.42-mc1.19.2) |
+| Embeddium 0.3.43 | LGPL-3.0 | klient | [0.3.43-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.43-mc1.19.2) |
 | EMI 1.1.25 | MIT | klient i serwer | [1.1.25+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.25%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
 | FastSuite 7.0.0 | MIT | klient i serwer | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
