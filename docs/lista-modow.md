@@ -33,7 +33,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Sodium Extras 2.1.1 | LGPL-3.0 | klient | [2.1.1-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.1-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | klient i serwer | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
 | Valkyrien Sails 0.3.2 | LGPL-3.0 (plik `LICENSE`; metadane moda podają MIT) | klient i serwer | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
-| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+55fce2b753](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B55fce2b753) |
+| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+a0a41ff6b7](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2Ba0a41ff6b7) |
 | VMod 1.9.1 | MIT | klient i serwer | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
 
 Plik Sodium Dynamic Lights zawiera jeszcze jedną poprawkę spoza taga wydania ([754f951](https://github.com/Retried/SodiumDynamicLights/commit/754f951), jest w `main`).

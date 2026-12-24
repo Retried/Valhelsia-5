@@ -3613,10 +3613,6 @@ file = "kubejs/server_scripts/tags/misc_tags.js"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "kubejs/server_scripts/vs_command_permissions.js"
-hash = "47b4711bcedd85f68bf06fbca0287d65e96fef7011a124e594bc42ca11ff5469"
-
-[[files]]
 file = "kubejs/startup_scripts/brewing.js"
 hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
 
@@ -5311,7 +5307,7 @@ metafile = true
 
 [[files]]
 file = "mods/valkyrien-skies.pw.toml"
-hash = "af7cf49bc2f9b0167b0a8c7d4336f6cf51f03e23e7eccc07b9fe5fb83da7ad9b"
+hash = "dcff98530351e2c1e2ce54b51e406bb71c728a9c65d5ef5db8742ab5778638db"
 metafile = true
 
 [[files]]
