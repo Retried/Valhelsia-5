@@ -3130,7 +3130,7 @@ hash = "9c561a5de3f21ec0b7b2bd4894e6ac43d44b708a242a080dad4b14f8270e0315"
 
 [[files]]
 file = "kubejs/client_scripts/cut_post_models.js"
-hash = "07c7e661632d679622628ab5c39b3373c7080a896283a625d8ccb9494ac9a327"
+hash = "2b668fd107c8f4abffa906ad05ce53675962aa250e2d1499f011fd52bf71ca6d"
 
 [[files]]
 file = "kubejs/client_scripts/item_tooltip.js"
@@ -3247,6 +3247,10 @@ hash = "71455b501b0ec9df183ae5762beb4dd5de8c84234e9998e7e4f2972312aa62d5"
 [[files]]
 file = "kubejs/server_scripts/recipes/crushing.js"
 hash = "538f7fbfad081a456a2f849b821d4249c434121c98d93be4dbc2d10c35336945"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/everycompat.js"
+hash = "440f80f7d4eb36d524118af267508189826665343f8a2f817b9df584541e0ac4"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/farmersdelight.js"
@@ -4055,6 +4059,10 @@ metafile = true
 file = "mods/every-compat.pw.toml"
 hash = "de693d01e9322159d8c84ce13e7b632716ebd2d97fb4e9319f938f89a8312ae2"
 metafile = true
+
+[[files]]
+file = "mods/everycompfix-1.0.0.jar"
+hash = "29d542850bb2feaa7aec002057e7607d495a1cd30c17e68f572bbf02705f58ec"
 
 [[files]]
 file = "mods/exquisito.pw.toml"
