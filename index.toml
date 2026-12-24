@@ -4309,6 +4309,10 @@ hash = "527e595e794e670d9c7bfefb05027d56c9f83250ff04bbc4697f3780da0cdae5"
 metafile = true
 
 [[files]]
+file = "mods/environmentalfix-1.0.0.jar"
+hash = "9ac98ed023d2f4b69d814d3d1ddebda6138e18884212a601590664396701d22d"
+
+[[files]]
 file = "mods/equipment-compare.pw.toml"
 hash = "5141f2f911be20252ba5ce72a68c5a8aaf26b23bca9b35a7c2fb04b7878e1483"
 metafile = true

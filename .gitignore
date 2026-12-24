@@ -15,6 +15,7 @@
 !/mods/everycompfix-*.jar
 !/mods/twilightforestfix-*.jar
 !/mods/tradelistfix-*.jar
+!/mods/environmentalfix-*.jar
 /mods/*.jar.disabled
 
 # Build output of our own add-ons
