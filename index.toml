@@ -4052,6 +4052,10 @@ hash = "30c94ab9f98e98a854c4c193d3d07d390e62de339145c7671db1c98b8863501a"
 metafile = true
 
 [[files]]
+file = "mods/entitydataorder-1.0.0.jar"
+hash = "be4265886e630fa13b33f6bb53d53914bf1a6f59611586c7c41e845bf16cc87d"
+
+[[files]]
 file = "mods/environmental.pw.toml"
 hash = "527e595e794e670d9c7bfefb05027d56c9f83250ff04bbc4697f3780da0cdae5"
 metafile = true

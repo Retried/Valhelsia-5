@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: własny dodatek `fancymenufix`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko dwa pliki jar, oba własne: `fancymenufix` i `entitydataorder`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -82,6 +82,8 @@ Pole `side` mówi, gdzie mod jest potrzebny:
 Niektóre strony oznaczają jako serwerowe na przykład NetherPortalFix czy Let Me Despawn. Tutaj zostają jako `both`, bo są potrzebne w grze jednoosobowej. `server` mają tylko dodatki do serwera, takie jak BlueMap czy komendy `/home` i `/tpa`.
 
 Po dodaniu moda sprawdź pole `side`. packwiz przepisuje je ze strony moda, a tam bywa błędne. Mod z blokami, przedmiotami, mobami lub recepturami musi mieć `both`, bo inaczej gracze nie wejdą na serwer.
+
+Własny mod [`entitydataorder`](../addons/entity-data-order/README.md) musi być po obu stronach. Bez niego klient i serwer z różnymi zestawami modów inaczej numerują dane mobów.
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
