@@ -2809,6 +2809,50 @@ file = "icons/icon_32x32.png"
 hash = "186fcbfa8566e2620ae97724fa495612d699360b6c078bdc2532d76acffad231"
 
 [[files]]
+file = "kubejs/assets/ad_astra/models/item/aeronos_chest.json"
+hash = "94e90df5d573c8de412368c1f4de7fd8721ed57030c65f2bd51f2117fbff0070"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/item/strophar_chest.json"
+hash = "a07e0688c3f57422fa2eed632b7216dcb2b14d909a281a4fc6814a363f7f27fe"
+
+[[files]]
+file = "kubejs/assets/aether/models/item/chest_mimic.json"
+hash = "d90d6b21c485706d13dc579a7da2c1399ed8899453de78496324c3fc13f53501"
+
+[[files]]
+file = "kubejs/assets/aether/models/item/treasure_chest.json"
+hash = "d90d6b21c485706d13dc579a7da2c1399ed8899453de78496324c3fc13f53501"
+
+[[files]]
+file = "kubejs/assets/blue_skies/models/item/bluebright_chest.json"
+hash = "c186b56f0b7171da08e840b6dc44b6a3ec6cbce1aec263b7eb558b01aa580b54"
+
+[[files]]
+file = "kubejs/assets/blue_skies/models/item/cherry_chest.json"
+hash = "260488c6ac011bc0888e800d7e1e0b1aefe1039026d344c46e62fa69df3b46ed"
+
+[[files]]
+file = "kubejs/assets/blue_skies/models/item/dusk_chest.json"
+hash = "f41eb091c891dccbc97a4acf35fffd1ee204bb8ffc58818d613dc32c83b90cc2"
+
+[[files]]
+file = "kubejs/assets/blue_skies/models/item/frostbright_chest.json"
+hash = "f7cc052a4d205f4a8a213675478fed52c580bd1055f168c59f11fec1e7be66fd"
+
+[[files]]
+file = "kubejs/assets/blue_skies/models/item/lunar_chest.json"
+hash = "242dc1e21ba96bd996d3b5d33c9a960fb164c92e1a28be961a564708930c699c"
+
+[[files]]
+file = "kubejs/assets/blue_skies/models/item/maple_chest.json"
+hash = "c82889a383232eb4a00b8bbf197818f8bcbc231c21c311593f41a628250f5f4c"
+
+[[files]]
+file = "kubejs/assets/blue_skies/models/item/starlit_chest.json"
+hash = "1efafa0039bffb54ea832d63e96e9d86d96ccedfca2506caf2070dab1dae97eb"
+
+[[files]]
 file = "kubejs/assets/custom-menu/textures/gui/accessibility-button.png"
 hash = "4fb5037b456d86b8d9ad1b0e8cf5d9678344fa2022e491b3a54018c3ff455ffd"
 
@@ -2914,7 +2958,7 @@ hash = "fd4a9410dd8cd58cdd0e018209a8a8f88929a5ad0d9f219f9dfb321c19e56159"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/entity_chest.json"
-hash = "d1d4a9e36eff9e123ea3f896add326775e183cae6b8ab6b5d35170575d5784bc"
+hash = "c36fa2b3b926b7fe87b83cb8f369c7c2b086d8a93c0a02fef3859332b5f9a2fa"
 
 [[files]]
 file = "kubejs/assets/minecraft/sounds/music/menu/menu1.ogg"
