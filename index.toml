@@ -4256,7 +4256,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi.pw.toml"
-hash = "69906231e903ae9f89b5caf445a41ea4af893320d82492259c6e0fea73d899b1"
+hash = "101f636304fbae6090973f9754945af9591f1f8b0eb7b4f3b649f69a2a8e8bcd"
 metafile = true
 
 [[files]]
@@ -5118,12 +5118,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-dynamic-lights.pw.toml"
-hash = "c9697b59341397a2d604637629d80ae935ebb4ac047bc1d3b1eb03294bfbc92f"
+hash = "5c01c6572817665ed77fd79caaff2e2a610a173449c1107dc50b8d6306d6a582"
 metafile = true
 
 [[files]]
 file = "mods/sodium-extras.pw.toml"
-hash = "8650b7d86bffd352da5ae39c8d085a73d1fa61b7a5b0035b633262ed6d226000"
+hash = "a36ece1bdac4af2ab4c5e99b804d12543632b138bd3ce5c27e0de920b2346665"
 metafile = true
 
 [[files]]
