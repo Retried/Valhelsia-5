@@ -279,15 +279,4 @@ JEIEvents.hideItems(event => {
     'woodworks:azalea_leaf_pile',
     'woodworks:flowering_azalea_leaf_pile'
   ]);
-
-  // Remove items disabled by Recipe Overhaul Mode.
-  // Note: Not sure if the config will work for client scripts as-is. Might
-  // require implementing the config in client_scripts too?
-  if (!global.config.overhaul) {
-    return;
-  }
-
-  event.hide([
-    'moreminecarts:silica_steel_mix',
-  ]);
 });

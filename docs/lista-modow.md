@@ -1,9 +1,9 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko trzy pliki jar, wszystkie własne: `fancymenufix`, `entitydataorder` i `effortlessbuildingfix`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko trzy pliki jar, wszystkie własne: `fancymenufix`, `entitydataorder` i `everycompfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -19,6 +19,7 @@ Na liście, pobierane z wydań na GitHubie:
 | BlueMap 5.31-25 | MIT | serwer | [bluemap-5.31-25](https://github.com/Retried/BlueMap/releases/tag/bluemap-5.31-25) |
 | Carry On 2.1.6 | LGPL-3.0 | klient i serwer | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
+| Effortless Building 3.5.1 | LGPL (plik `LICENSE.txt`: 2.1, strona moda na Modrinth: 3.0) | klient i serwer | [1.19.2-3.5.1](https://github.com/Retried/effortless-building-multi/releases/tag/1.19.2-3.5.1) |
 | Embeddium 0.3.42 | LGPL-3.0 | klient | [0.3.42-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.42-mc1.19.2) |
 | EMI 1.1.25 | MIT | klient i serwer | [1.1.25+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.25%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
@@ -63,7 +64,7 @@ Poza listą są też Saturn (w instancji jest wyłączony) i Oculus (w instancji
 
 ## Effortless Building
 
-Wersja 3.5 jest ostatnia dla 1.19.2 i w trybie budowania wyłącza grę przy części bloków, na przykład `SpiralBrickBlock` z Twilight Forest. Naprawia to osobny dodatek tylko dla graczy: [`addons/effortless-building-placement-fix`](../addons/effortless-building-placement-fix/README.md), plik `mods/effortlessbuildingfix-1.0.0.jar`.
+Oficjalna wersja 3.5, ostatnia dla 1.19.2, w trybie budowania wyłącza grę przy części bloków, na przykład Spiral Bricks z Twilight Forest. Build 3.5.1 z gałęzi `1.19` forka to 3.5 z poprawką tego błędu. Każdy push do tej gałęzi z nowym `mod_version` tworzy wydanie, a wpis w `mods/` trzeba wtedy zmienić.
 
 ## EMI, JEI i Polymorph
 
@@ -88,6 +89,8 @@ Niektóre strony oznaczają jako serwerowe na przykład NetherPortalFix czy Let 
 Po dodaniu moda sprawdź pole `side`. packwiz przepisuje je ze strony moda, a tam bywa błędne. Mod z blokami, przedmiotami, mobami lub recepturami musi mieć `both`, bo inaczej gracze nie wejdą na serwer.
 
 Własny mod [`entitydataorder`](../addons/entity-data-order/README.md) musi być po obu stronach. Bez niego klient i serwer z różnymi zestawami modów inaczej numerują dane mobów.
+
+Po obu stronach musi być też [`everycompfix`](../addons/every-compat-fix/README.md). Przywraca bloki, które Every Compat przestał dodawać od wersji 2.5.32. Gracz bez tego moda nie wejdzie na serwer, który go ma.
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
