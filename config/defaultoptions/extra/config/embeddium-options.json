@@ -1,0 +1,16 @@
+{
+  "quality": {
+    "use_spherical_fog": true,
+    "use_quad_normals_for_shading": true,
+    "use_smooth_entity_lighting": true
+  },
+  "advanced": {
+    "use_sparse_buffers": true
+  },
+  "performance": {
+    "chunk_builder_threads": 1,
+    "always_defer_chunk_updates_v2": false,
+    "chunk_update_mode": "DEFER_ONE_FRAME",
+    "use_async_occlusion_culling": true
+  }
+}
