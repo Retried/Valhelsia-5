@@ -61,4 +61,4 @@ BlueMap nie rysuje mapy, dopóki w `config/bluemap/core.conf` nie ustawisz `acce
 
 ## Bezpieczeństwo
 
-Komenda `/vs perf-test` z Valkyrien Skies potrafi utworzyć naraz tysiące statków, a sama nie sprawdza uprawnień. Skrypt `kubejs/server_scripts/vs_command_permissions.js` pozwala na nią tylko operatorom.
+Komenda `/vs perf-test` z Valkyrien Skies potrafi utworzyć naraz tysiące statków, dlatego domyślnie mogą jej używać tylko operatorzy (poziom 2 lub wyższy). Wymagany poziom ustawia `perfTestCommandPerms` w pliku `serverconfig/valkyrienskies/valkyrienskies-server.toml` w folderze świata; nie zmieniaj go na 0.
