@@ -3161,6 +3161,10 @@ file = "kubejs/assets/minecraft/sounds/music/menu/menu4.ogg"
 hash = "88f5578b925c828cd5795f07a7aa7ae68ec7f13f460e26ed2e2eace9014bebe3"
 
 [[files]]
+file = "kubejs/assets/ponderjs_generated/lang/en_us.json"
+hash = "d95533f54787d7c1e0300ea267ef35fb98004883e647c82a6c7bf2329fb8bdf7"
+
+[[files]]
 file = "kubejs/assets/twilightforest/models/item/canopy_chest.json"
 hash = "53c14b0dd32249712269f67f141f09c2ff7effdd4601765564ea7d75b2bb5c55"
 
@@ -3430,7 +3434,7 @@ hash = "0563340e9864f2f1fa359d4f90aae79279383be93952fb4219bb3478f8427a4a"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/forbidden_arcanus.js"
-hash = "ec359f3724f1e252ac5e94971ef37e1013b1a5660c6be5783d994bcc27437545"
+hash = "5e882fb572d36589dc0a9a20f6bad38408c18ca3751657c21d15706a9566b753"
 
 [[files]]
 file = "kubejs/client_scripts/ponder/forbidden_arcanus_1.nbt"
