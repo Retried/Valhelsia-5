@@ -49,8 +49,8 @@ echo "Pobieram mody i konfigurację ($PACK_REF)"
     -g -s server "$PACK_URL" || fail "Instalacja nie powiodła się.
 Jeśli wyżej jest napis \"must be downloaded manually\", pobierz plik z podanego adresu, włóż go do folderu mods i uruchom skrypt ponownie."
 
-# Zwykły plik na liście packwiz nie może mieć strony "client", a ten dodatek naprawia tylko ekrany FancyMenu.
-rm -f mods/fancymenufix-*.jar
+# Zwykły plik na liście packwiz nie może mieć strony "client", a te dodatki naprawiają tylko ekrany gracza.
+rm -f mods/fancymenufix-*.jar mods/tradelistfix-*.jar
 
 echo "$FORGE" > .installer/forge-version.txt
 echo "Gotowe. Uruchom serwer: ./start.sh"

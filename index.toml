@@ -333,6 +333,10 @@ file = "config/openloader/data/Log Fixes/data/minecraft/tags/items/rails.json"
 hash = "66c048e07e3cb01b1fb05119b34f5cc8fce9269bc07f0345c9886b7cec8067ee"
 
 [[files]]
+file = "config/openloader/data/Log Fixes/data/tetra/loot_tables/blocks/hammer_break.json"
+hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
+
+[[files]]
 file = "config/openloader/data/Log Fixes/pack.mcmeta"
 hash = "911cc6fb4f049045e3ac7cf78a7ddb6647d75c0419d84c4e9a43417f507ff335"
 
@@ -359,6 +363,10 @@ hash = "7b69d3b53c509cb20260381ade86ced9cf40dc1fd16e467814bcfa1db33ec922"
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/ars_nouveau/models/item/temporary_block.json"
 hash = "1c1d7a2333abad683ffa24e63d811d1ba2586f0557393db6b1e0caeea1a25b07"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/carpeted/models/block/label.json"
+hash = "c09618b31918515553a42c70e0d1faaf432006b1f9270750595b0c74db9bc075"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/cave_enhancements/models/item/amethyst_flute.json"
@@ -469,6 +477,70 @@ file = "config/openloader/resources/Log Fixes/assets/galosphere/sounds.json"
 hash = "4a7e1bb649c180e46633f8c3e19a5a2ed2fbbf1a8146112c12581f82c148881f"
 
 [[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/chair/both.json"
+hash = "89ce6f27a662b9b3a460f28f1d798cb1f198d2a9eaa3bd06e8966ec4dae75cb8"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/chair/both_cropped.json"
+hash = "1687318f7f9086bf2c58c7ee01c018f6dba0196646d931065739d35de6c8b12c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/chair/left.json"
+hash = "d5c731b44c0fac7bae07131d35ae01df6e1194132598d919313cd9bcde65f6f8"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/chair/left_cropped.json"
+hash = "077826c738b3887cf1eb194d11110bfe3cd4bd31b5ad1a843dd4613584b4fa63"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/chair/none.json"
+hash = "e0997f94b1b26b92d144413ed17fac4987a29ad6f354a53ac82c91d14b30d95d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/chair/none_cropped.json"
+hash = "8a64a48df6dc517fc92c3c6e56b84b57570be444b0b61ef9651efb892552df11"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/chair/right.json"
+hash = "8dbb4d35d229f94f1dea97756598ec84cfcd6a3355a587f109cc4e68694b95b5"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/chair/right_cropped.json"
+hash = "1a5493de9091002415f8839c545fe32294b671a2f3df03b5b35304abfe18b01c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/floor_chair/both.json"
+hash = "263a9d8bf7e16d59662d58b7f4ea040fa1eae807de0e1b822542976262b45b24"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/floor_chair/both_cropped.json"
+hash = "ef5c5b2a4450c34b88294c64aa50cc04af83be7a8454dc4d57cc82c8a0fbc046"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/floor_chair/left.json"
+hash = "97ff4e552e66e77d46419c75305097c4663bf95ed05117e90719b00e1c09456a"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/floor_chair/left_cropped.json"
+hash = "4c5abea384a1ad1cdcdf20cd994b2fc0ff12b1775ce708e7de24b00889299730"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/floor_chair/none.json"
+hash = "06f16d330b36259d530e030a53c1ee33a00b5e519ae1316a361ce45fa50a1b62"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/floor_chair/none_cropped.json"
+hash = "19e186a43b83f40bc53e3ad9d0129da34afc71e0d6364354e82d973c7585d315"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/floor_chair/right.json"
+hash = "3becfdaf5afe81e539b1bd0fbb5df00190bbade6bf474c64ce2e9661ca405806"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/interiors/models/block/floor_chair/right_cropped.json"
+hash = "5fb6462b4b55c31646c3091f0817debba3077ed5710844ab0702fb062e583783"
+
+[[files]]
 file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/models/item/keeper_flamberge_gui.json"
 hash = "5c93030d0ff0220e4e164d3a263dbe695d96fed3826f414b27e29ee85a7098d0"
 
@@ -491,6 +563,14 @@ hash = "4f9a2a716de8f8f55172d68f2dc8438e899c59ca63093e4500d3c9ada82be36c"
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/models/item/truthseeker_normal.json"
 hash = "dcb131ac5b85da3eb7a2e7705fb9cd37268fcaff137e992ec352dbd3dce3e392"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/sounds/dead_king/music/drums.ogg"
+hash = "784e57919a0eba2ba82db2187a3e73f5b07de91a48544869d5890d3765d33319"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/sounds/dead_king/music/finale.ogg"
+hash = "784e57919a0eba2ba82db2187a3e73f5b07de91a48544869d5890d3765d33319"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/malum/models/item/creative_scythe.json"
@@ -583,6 +663,14 @@ hash = "07ef9bfa4195005cb7251f236e05a29ac4a082a02edb57aceb8ff6df6e77d62b"
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/supplementaries/sounds.json"
 hash = "e3761c3171c622d46b9c0064063a488663b9f476993e81bf32bcf3009636ef3b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/sounds/block/tick_1.ogg"
+hash = "784e57919a0eba2ba82db2187a3e73f5b07de91a48544869d5890d3765d33319"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/sounds/block/tick_2.ogg"
+hash = "784e57919a0eba2ba82db2187a3e73f5b07de91a48544869d5890d3765d33319"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/alexsmobs/brazil.png"
@@ -1127,6 +1215,102 @@ hash = "c4bf09b649b5545cd4f510b8068edf8e8d26dbd7976af9c87254f9b4e8978af2"
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/valkyrienskies/models/item/test_wing.json"
 hash = "c4bf09b649b5545cd4f510b8068edf8e8d26dbd7976af9c87254f9b4e8978af2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_active.json"
+hash = "008150d91dd6e928b80c368a0423225462c2992672b549096b3cc5a7bf469bb5"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_active_diamond.json"
+hash = "fec39bf895b914809e345e976d3cf4bb0fea8b931a754333f8c2673711016e88"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_active_iron.json"
+hash = "996e939dce1bc5b0b1e2c8e01936a423247b47c4ca3fae6d328abf3058ad76cb"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_active_obsidian.json"
+hash = "244a009b2adc1f198d2657bda7c175ff3a938e59daa99ee8b55aa27ae959c820"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_active_red.json"
+hash = "2aa6064963cbed5c711fba6ff9b94f7a0fc3fd37cf13e18add60aab982f8083d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_inactive.json"
+hash = "68788139b8134e1040097dde196ab5913d8fe96b18da8dda4ae07602c2867983"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_inactive_diamond.json"
+hash = "2c832c7099c470dd5be36217c724bbb18104ea120f4a11d808e93adb702416b2"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_inactive_iron.json"
+hash = "e6ec76203bee5c5ac2d3ce02465eeb8f7d6ccfe7b740c013c28b351af56fc3f1"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_inactive_obsidian.json"
+hash = "dbf2c45c3beed072da0b44c39a4f3139b54d171f9bda095942ab8f2263f27256"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_inactive_red.json"
+hash = "a3a9e9397f7b44acd222f236af80891331fff92be2805bea32ed6936233cb1f1"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_reversed.json"
+hash = "c01107e2976fd1941ba199c89b69615b4cacb99fb7891d440a93b7815b5a1d7c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_reversed_diamond.json"
+hash = "a39ac2e970a6c81a2b53dd3091f2ee2a86e9806144addd02df27119ddc4bb684"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_reversed_iron.json"
+hash = "498cccf74a408a325abc8e1beb529bbf47379bd310194503d33ecfd8b3afc5c3"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_reversed_obsidian.json"
+hash = "73cc488efd792c5183f1c3e00b723bc936d49c4cb2c4dd49f2985b49b44ba41d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/belt_reversed_red.json"
+hash = "6d6e20d7ab89477438e6e6c04933f73f6c38c2164f6241346e636a753df552df"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/block.json"
+hash = "d3d18c81d05a2c1c5be1df4367f7a2cde2b72af568697409357507ff1b1b835d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/belt_grinder/item.json"
+hash = "6170788080d56f8ba7f0203706b0d1d13b2da0c06149d0d5dedb05385f893c66"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/lathe/item.json"
+hash = "c1ed3a739c548965961db25445c85b9ba83772fa4b35685f0698bc3ebc03902f"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/lathe/moving_head.json"
+hash = "3b89dd289cae76075d1b25d9b542be6ed61f8000ff9bfcdc7e69df969d23a3ab"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/spring_coiling_machine/block.json"
+hash = "a40115eceb587b3a8ffc741a2dfcde6387684f0126d28572cae8d5c7b647ca24"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/spring_coiling_machine/item.json"
+hash = "04c9b8627deec079f1a5db8e13f21f5c928acca396403ff8635904bfda128b4d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/vacuum_chamber/item.json"
+hash = "c057b3a54df13e09f64ae5d99749a5304102250262338b87221164a5bd00fbf6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/vibrating_table/head.json"
+hash = "f4fbc249bb4b289f70c219559e8cb18b260ebcdf9d706edab21fefe5f0545be6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/vintageimprovements/models/block/vibrating_table/item.json"
+hash = "2c081a22d8ffcf2e36c99a60304aa111e1c271dbfcc38f41999ed78f1a691f2e"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/vs_sails/models/block/anchor.json"
@@ -2778,7 +2962,7 @@ hash = "a9bfc5a8bc676115fbfd393ab62a0685019a09d3690c8fcaa503a64981f447f3"
 
 [[files]]
 file = "defaultconfigs/openpartiesandclaims-server.toml"
-hash = "708bf05d103f007a170b9865713301f06f87b2c50c33d0c7a266ebb9a04b6101"
+hash = "e2512cd4f6273f178c2cbb2ab7f1df53ea43dfd77fac6467e1e00f1f296f4bf1"
 
 [[files]]
 file = "defaultconfigs/rapid_leaf_decay-server.toml"
@@ -5071,6 +5255,10 @@ metafile = true
 file = "mods/towntalk.pw.toml"
 hash = "fe61687a5ef675c3191aa4b3654759c138ba10dbcc3233baadfb4c46f83ba21a"
 metafile = true
+
+[[files]]
+file = "mods/tradelistfix-1.0.0.jar"
+hash = "96aaac11a8df642f55261047440b35798206ed3d073e9696d26bf5b4281b8e76"
 
 [[files]]
 file = "mods/transparent.pw.toml"
