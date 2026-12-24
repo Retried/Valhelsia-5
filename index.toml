@@ -3357,10 +3357,6 @@ file = "kubejs/startup_scripts/misc.js"
 hash = "c4e3628339d268d1f4f91d6d16e5fc6d66b1f824745f17658684885cc9e72029"
 
 [[files]]
-file = "kubejs/startup_scripts/new_world_tag_fix.js"
-hash = "19f176dddafc4cd0a20b04d406f2a2d1048ed5c088e496de71cadc742fad8040"
-
-[[files]]
 file = "mods/abnormals-delight.pw.toml"
 hash = "394807520bf9d024ca4ee0cd4f209f718e725c506dd975a76f324771b79203f0"
 metafile = true
@@ -5034,7 +5030,7 @@ metafile = true
 
 [[files]]
 file = "mods/valkyrien-sails.pw.toml"
-hash = "e1b1fd5f660a289d642cb5650033df11c41260d88fa9e5d3ebb0a7576738844d"
+hash = "9bd4bf10bd5f99d2225659a8c02e2bc084fd10d0d4a8dc4a7c68850102c0c8f6"
 metafile = true
 
 [[files]]
