@@ -2913,6 +2913,10 @@ file = "kubejs/assets/custom-menu/textures/gui/valhelsia.png"
 hash = "fd4a9410dd8cd58cdd0e018209a8a8f88929a5ad0d9f219f9dfb321c19e56159"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/entity_chest.json"
+hash = "d1d4a9e36eff9e123ea3f896add326775e183cae6b8ab6b5d35170575d5784bc"
+
+[[files]]
 file = "kubejs/assets/minecraft/sounds/music/menu/menu1.ogg"
 hash = "88f5578b925c828cd5795f07a7aa7ae68ec7f13f460e26ed2e2eace9014bebe3"
 
@@ -2927,6 +2931,38 @@ hash = "88f5578b925c828cd5795f07a7aa7ae68ec7f13f460e26ed2e2eace9014bebe3"
 [[files]]
 file = "kubejs/assets/minecraft/sounds/music/menu/menu4.ogg"
 hash = "88f5578b925c828cd5795f07a7aa7ae68ec7f13f460e26ed2e2eace9014bebe3"
+
+[[files]]
+file = "kubejs/assets/twilightforest/models/item/canopy_chest.json"
+hash = "53c14b0dd32249712269f67f141f09c2ff7effdd4601765564ea7d75b2bb5c55"
+
+[[files]]
+file = "kubejs/assets/twilightforest/models/item/darkwood_chest.json"
+hash = "c76ce126c868b89033ce7f7b10cc6c040754c21026bf75cc2dcf4edc05e42e8b"
+
+[[files]]
+file = "kubejs/assets/twilightforest/models/item/mangrove_chest.json"
+hash = "74bdfa03d3cf5e3d339908c4fe2df81648b5583a1ab910fc7facebd841e3d4eb"
+
+[[files]]
+file = "kubejs/assets/twilightforest/models/item/mining_chest.json"
+hash = "84cc994c6a85fc33d4bd223581041378f7c80a29017273d624e2040981882c4b"
+
+[[files]]
+file = "kubejs/assets/twilightforest/models/item/sorting_chest.json"
+hash = "9b703d7dc52a3691d0ab5bae12351db8fa043fc7fc4f0de0528766fb6d48bd7e"
+
+[[files]]
+file = "kubejs/assets/twilightforest/models/item/time_chest.json"
+hash = "05345d020a144170d2cf9584cc480314e5776bb6d143bbd083c40809241485e3"
+
+[[files]]
+file = "kubejs/assets/twilightforest/models/item/transformation_chest.json"
+hash = "d1a2f38b2525eb2c6852d2de31fa8edd151b16c9c60ad340778d7665e53d604f"
+
+[[files]]
+file = "kubejs/assets/twilightforest/models/item/twilight_oak_chest.json"
+hash = "bcfccc2818ed462ceebd776a6cbe9233beb81677c2cf9170a7a57628e57680dc"
 
 [[files]]
 file = "kubejs/assets/valhelsia/lang/en_us.json"
