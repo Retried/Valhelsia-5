@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko dwa pliki jar, oba własne: `fancymenufix` i `entitydataorder`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko trzy pliki jar, wszystkie własne: `fancymenufix`, `entitydataorder` i `everycompfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -84,6 +84,8 @@ Niektóre strony oznaczają jako serwerowe na przykład NetherPortalFix czy Let 
 Po dodaniu moda sprawdź pole `side`. packwiz przepisuje je ze strony moda, a tam bywa błędne. Mod z blokami, przedmiotami, mobami lub recepturami musi mieć `both`, bo inaczej gracze nie wejdą na serwer.
 
 Własny mod [`entitydataorder`](../addons/entity-data-order/README.md) musi być po obu stronach. Bez niego klient i serwer z różnymi zestawami modów inaczej numerują dane mobów.
+
+Po obu stronach musi być też [`everycompfix`](../addons/every-compat-fix/README.md). Przywraca bloki, które Every Compat przestał dodawać od wersji 2.5.32. Gracz bez tego moda nie wejdzie na serwer, który go ma.
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 

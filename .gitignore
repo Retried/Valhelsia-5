@@ -12,6 +12,7 @@
 # Our own add-ons (MIT), too small for separate releases
 !/mods/fancymenufix-*.jar
 !/mods/entitydataorder-*.jar
+!/mods/everycompfix-*.jar
 /mods/*.jar.disabled
 
 # Build output of our own add-ons
