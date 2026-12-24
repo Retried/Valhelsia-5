@@ -20,6 +20,8 @@ Jeśli Java 17 nie jest domyślna, ustaw zmienną `JAVA`, na przykład `JAVA=/us
 
 Zawsze pracuj na kopii. Świata otwartego w tej paczce nie da się bezpiecznie otworzyć z powrotem w oryginalnej Valhelsii 5.
 
+Przed pierwszym uruchomieniem sprawdź, czy w `mods` jest `environmentalfix`. Bez niego znikną dzikie pałki i wysokie suche krzaki, a w wodzie zostaną dziury, których później nie da się naprawić tym dodatkiem.
+
 Skopiuj ze starego serwera:
 
 - `world` (razem z `world/serverconfig`, czyli ustawieniami działek i modów dla tego świata),
@@ -61,4 +63,4 @@ BlueMap nie rysuje mapy, dopóki w `config/bluemap/core.conf` nie ustawisz `acce
 
 ## Bezpieczeństwo
 
-Komenda `/vs perf-test` z Valkyrien Skies potrafi utworzyć naraz tysiące statków, a sama nie sprawdza uprawnień. Skrypt `kubejs/server_scripts/vs_command_permissions.js` pozwala na nią tylko operatorom.
+Komenda `/vs perf-test` z Valkyrien Skies potrafi utworzyć naraz tysiące statków, dlatego domyślnie mogą jej używać tylko operatorzy (poziom 2 lub wyższy). Wymagany poziom ustawia `perfTestCommandPerms` w pliku `serverconfig/valkyrienskies/valkyrienskies-server.toml` w folderze świata; nie zmieniaj go na 0.

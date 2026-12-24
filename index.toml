@@ -3613,10 +3613,6 @@ file = "kubejs/server_scripts/tags/misc_tags.js"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "kubejs/server_scripts/vs_command_permissions.js"
-hash = "47b4711bcedd85f68bf06fbca0287d65e96fef7011a124e594bc42ca11ff5469"
-
-[[files]]
 file = "kubejs/startup_scripts/brewing.js"
 hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
 
@@ -4307,6 +4303,10 @@ hash = "be4265886e630fa13b33f6bb53d53914bf1a6f59611586c7c41e845bf16cc87d"
 file = "mods/environmental.pw.toml"
 hash = "527e595e794e670d9c7bfefb05027d56c9f83250ff04bbc4697f3780da0cdae5"
 metafile = true
+
+[[files]]
+file = "mods/environmentalfix-1.0.0.jar"
+hash = "9ac98ed023d2f4b69d814d3d1ddebda6138e18884212a601590664396701d22d"
 
 [[files]]
 file = "mods/equipment-compare.pw.toml"
@@ -5311,7 +5311,7 @@ metafile = true
 
 [[files]]
 file = "mods/valkyrien-skies.pw.toml"
-hash = "af7cf49bc2f9b0167b0a8c7d4336f6cf51f03e23e7eccc07b9fe5fb83da7ad9b"
+hash = "dcff98530351e2c1e2ce54b51e406bb71c728a9c65d5ef5db8742ab5778638db"
 metafile = true
 
 [[files]]

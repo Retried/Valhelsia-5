@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko pięć plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix` i `tradelistfix`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko sześć plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix` i `environmentalfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -33,7 +33,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Sodium Extras 2.1.2 | LGPL-3.0 | klient | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | klient i serwer | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
 | Valkyrien Sails 0.3.2 | LGPL-3.0 (plik `LICENSE`; metadane moda podają MIT) | klient i serwer | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
-| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+55fce2b753](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B55fce2b753) |
+| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+a0a41ff6b7](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2Ba0a41ff6b7) |
 | VMod 1.9.1 | MIT | klient i serwer | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
 
 AE2, Carry On, FastSuite, ModernFix, Valkyrien Skies 2 i dodatki do niego (Eureka, Valkyrien Sails, VMod) muszą być w tej samej wersji u graczy i na serwerze. AE2, FastSuite i Valkyrien Skies 2 wymagają też Forge 43.5.2 lub nowszego.
@@ -91,6 +91,8 @@ Własny mod [`entitydataorder`](../addons/entity-data-order/README.md) musi być
 Po obu stronach musi być też [`everycompfix`](../addons/every-compat-fix/README.md). Przywraca bloki, które Every Compat przestał dodawać od wersji 2.5.32. Gracz bez tego moda nie wejdzie na serwer, który go ma.
 
 To samo dotyczy [`twilightforestfix`](../addons/twilight-forest-fix/README.md), czyli poprawek do Twilight Forest przeniesionych z nowszych wersji. Działa tylko z Twilight Forest 4.2.1518, więc przy zmianie wersji tego moda trzeba go usunąć albo dostosować.
+
+[`environmentalfix`](../addons/environmental-fix/README.md) zamienia rośliny usunięte z Environmental na obecne, gdy gra wczytuje stary teren. Musi być w paczce, zanim ktoś otworzy w niej stary świat, i zostaje na stałe.
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
