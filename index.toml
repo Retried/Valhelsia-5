@@ -3642,7 +3642,7 @@ metafile = true
 
 [[files]]
 file = "mods/advancement-plaques.pw.toml"
-hash = "d8f9b206ecedcb45f4173eb7b8bebc03fc9ae429ff23fef341a66fd0ad37f255"
+hash = "13fb79525248913ed1bc470cca97800709e5054940bab344fe1ab6b8cc277a40"
 metafile = true
 
 [[files]]
@@ -4468,7 +4468,7 @@ metafile = true
 
 [[files]]
 file = "mods/iceberg.pw.toml"
-hash = "f72cd47406f55383555c7714cf4103894811cfbe1d8809811037ed2ad396ac72"
+hash = "9b1c5b42fbba136057f7a8073382fd1338bb301a037f622afe9d16e02d8f7438"
 metafile = true
 
 [[files]]
@@ -4800,6 +4800,10 @@ metafile = true
 file = "mods/multi-piston.pw.toml"
 hash = "c4ce8a94f9b56c5afe792f655030f4a4dcf84de01443d40788d78c410377ac10"
 metafile = true
+
+[[files]]
+file = "mods/multiblocklistfix-1.0.0.jar"
+hash = "555addc0727dedf82dca9596b9f835b23ca47b395edec2be2e943ba1a7a9ffd2"
 
 [[files]]
 file = "mods/music-maker-mod.pw.toml"

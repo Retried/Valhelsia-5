@@ -1,6 +1,6 @@
 name = "Advancement Plaques [Neo/Forge]"
 filename = "AdvancementPlaques-1.19.2-1.4.7.jar"
-side = "client"
+side = "both"
 
 [download]
 hash-format = "sha1"
