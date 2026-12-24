@@ -5004,6 +5004,10 @@ hash = "9735d60391b95c7d3d45b8e04a5eba88625bed982e3e9fc69689ad9fc0144e11"
 metafile = true
 
 [[files]]
+file = "mods/twilightforestfix-1.0.0.jar"
+hash = "fde93b2a09feab93795d7679a94f9d2bd7901d783fe88579e485a2fb9f05b1a7"
+
+[[files]]
 file = "mods/upgrade-aquatic.pw.toml"
 hash = "76d67686a7cbe1849420042bee7e2a346e073bed173f8f1f57ae6717e5bdea29"
 metafile = true

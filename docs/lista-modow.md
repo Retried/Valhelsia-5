@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko trzy pliki jar, wszystkie własne: `fancymenufix`, `entitydataorder` i `everycompfix`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są tylko cztery pliki jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix` i `twilightforestfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -91,6 +91,8 @@ Po dodaniu moda sprawdź pole `side`. packwiz przepisuje je ze strony moda, a ta
 Własny mod [`entitydataorder`](../addons/entity-data-order/README.md) musi być po obu stronach. Bez niego klient i serwer z różnymi zestawami modów inaczej numerują dane mobów.
 
 Po obu stronach musi być też [`everycompfix`](../addons/every-compat-fix/README.md). Przywraca bloki, które Every Compat przestał dodawać od wersji 2.5.32. Gracz bez tego moda nie wejdzie na serwer, który go ma.
+
+To samo dotyczy [`twilightforestfix`](../addons/twilight-forest-fix/README.md), czyli poprawek do Twilight Forest przeniesionych z nowszych wersji. Działa tylko z Twilight Forest 4.2.1518, więc przy zmianie wersji tego moda trzeba go usunąć albo dostosować.
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 

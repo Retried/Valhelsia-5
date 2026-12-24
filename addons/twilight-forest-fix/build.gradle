@@ -1,0 +1,57 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.+'
+}
+
+version = '1.0.0'
+group = 'io.github.retried'
+base.archivesName = 'twilightforestfix'
+
+minecraft {
+    mappings channel: 'official', version: '1.19.2'
+}
+
+repositories {
+    maven { url = 'https://maven.minecraftforge.net/' }
+    ivy {
+        name = 'CurseForge files'
+        url = 'https://mediafilez.forgecdn.net/files/4389/567/'
+        patternLayout { artifact '[module]-1.19.2-[revision]-universal.[ext]' }
+        metadataSources { artifact() }
+        content { includeGroup 'twilightforest' }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.19.2-43.5.2'
+    compileOnly fg.deobf('twilightforest:twilightforest:4.2.1518')
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+// The game runs with SRG names. The Mixin annotation processor writes the refmap that translates the names used in annotations.
+compileJava {
+    dependsOn 'createMcpToSrg'
+    def srg = tasks.named('createMcpToSrg').flatMap { it.output }
+    inputs.file(srg)
+    def refmap = layout.buildDirectory.file('refmap/twilightforestfix.refmap.json')
+    outputs.file(refmap)
+    options.encoding = 'UTF-8'
+    options.release = 17
+    doFirst {
+        options.compilerArgs += [
+            "-AreobfTsrgFile=${srg.get().asFile}",
+            "-AoutRefMapFile=${refmap.get().asFile}",
+            '-AdefaultObfuscationEnv=searge',
+            '-AmappingTypes=tsrg'
+        ]
+    }
+}
+
+jar {
+    from layout.buildDirectory.dir('refmap')
+    from('LICENSE') { rename { 'LICENSE_twilightforestfix' } }
+    manifest.attributes('MixinConfigs': 'twilightforestfix.mixins.json', 'Implementation-Version': project.version)
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    finalizedBy 'reobfJar'
+}
