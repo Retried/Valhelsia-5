@@ -16,9 +16,254 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "immersiveengineering:hammer"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5105000000000110", type: "checkmark" }]
+			title: "Młotek inżyniera"
+			description: [
+				"&6Immersive Engineering&r to prąd w kablach i wielkie maszyny, które stawiasz blok po bloku. Pod koniec rozdziału wydobędziesz ropę i przerobisz ją na paliwo."
+				""
+				"Zacznij od &6Engineer's Hammer&r. Młotkiem zamieniasz ułożone bloki w działającą maszynę, klikając właściwy blok prawym przyciskiem. Wykujesz nim też płyty ze sztabek."
+				""
+				"Układ każdej maszyny pokazuje &6Engineer's Manual&r, który znajdziesz w Akashic Tome."
+			]
+			tasks: [
+				{ id: "5105000000000110", type: "item", item: "immersiveengineering:hammer" }
+			]
+			rewards: [{ id: "5105000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5105000000000200"
+			x: 2.0d
+			y: 0.0d
+			icon: "immersiveengineering:coke_oven"
+			title: "Piec koksowniczy"
+			description: [
+				"Wszystko zaczyna się od &6Coke Oven&r. Ułóż pełną kostkę 3x3x3 z &6Coke Brick&r i kliknij młotkiem środek jednego z boków."
+				""
+				"Piec zamienia węgiel w &6Coal Coke&r, potrzebny do stali. Przy okazji powstaje &6Creosote Oil&r do impregnacji drewna. Nie potrzebuje prądu ani paliwa, ale pracuje powoli, więc uruchom go jak najwcześniej."
+			]
+			dependencies: ["5105000000000100"]
+			tasks: [
+				{ id: "5105000000000210", type: "advancement", title: "Zbuduj Coke Oven", icon: "immersiveengineering:coke_oven", advancement: "immersiveengineering:main/mb_cokeoven", criterion: "" }
+				{ id: "5105000000000211", type: "item", item: "immersiveengineering:coal_coke", count: 4L }
+			]
+			rewards: [{ id: "5105000000000220", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5105000000000300"
+			x: 4.0d
+			y: -2.0d
+			icon: "immersiveengineering:treated_wood_horizontal"
+			title: "Drewno na lata"
+			description: [
+				"Nabierz wiadrem &6Creosote Oil&r z Coke Oven i użyj go razem z deskami. Powstanie &6Treated Wood Planks&r."
+				""
+				"To podstawowy materiał w tym modzie. Zrobisz z niego wiatraki, słupy pod kable i stoły warsztatowe, więc przygotuj większy zapas."
+			]
+			dependencies: ["5105000000000200"]
+			tasks: [
+				{ id: "5105000000000310", type: "item", item: "immersiveengineering:treated_wood_horizontal", count: 16L }
+			]
+			rewards: [{ id: "5105000000000320", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5105000000000400"
+			x: 4.0d
+			y: 0.0d
+			icon: "immersiveengineering:blast_furnace"
+			title: "Pierwsza stal"
+			description: [
+				"&6Crude Blast Furnace&r to kolejna kostka 3x3x3, tym razem z &6Blast Brick&r. Składniki na cegły przyniesiesz z Netheru."
+				""
+				"Włóż żelazo, a jako paliwo &6Coal Coke&r. Dostaniesz stal i żużel, czyli &6Slag&r. Zabieraj żużel, bo pełny piec stanie."
+				""
+				"Tego pieca nie da się podłączyć do lejków. Potrafi to dopiero &6Improved Blast Furnace&r, na którego warto odłożyć pierwszą stal."
+			]
+			dependencies: ["5105000000000200"]
+			tasks: [
+				{ id: "5105000000000410", type: "advancement", title: "Zbuduj Crude Blast Furnace", icon: "immersiveengineering:blast_furnace", advancement: "immersiveengineering:main/mb_blastfurnace", criterion: "" }
+				{ id: "5105000000000411", type: "item", title: "Dowolna stal", icon: "mekanism:ingot_steel", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "forge:ingots/steel" } }, count: 8L }
+			]
+			rewards: [{ id: "5105000000000420", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5105000000000500"
+			x: 6.0d
+			y: -2.0d
+			icon: "immersiveengineering:windmill"
+			title: "Prąd z wiatru"
+			description: [
+				"Postaw &6Kinetic Dynamo&r, a na nim zamontuj &6Windmill&r. Wiatrak potrzebuje wolnego miejsca z przodu. Im mniej przeszkód, tym szybciej się kręci."
+				""
+				"Prąd przesyłają kable. Załóż &6LV Wire Connector&r na dynamo i drugi na maszynę, a potem kliknij oba zwojem &6LV Wire Coil&r."
+				""
+				"&cUwaga:&r goły kabel pod napięciem razi graczy i zwierzęta. Prowadź go wysoko. Zbyt duży prąd przepali kabel."
+			]
+			dependencies: ["5105000000000300"]
+			tasks: [
+				{ id: "5105000000000510", type: "item", item: "immersiveengineering:dynamo" }
+				{ id: "5105000000000511", type: "item", item: "immersiveengineering:windmill" }
+				{ id: "5105000000000512", type: "item", item: "immersiveengineering:connector_lv", count: 2L }
+				{ id: "5105000000000513", type: "item", item: "immersiveengineering:wirecoil_copper" }
+			]
+			rewards: [{ id: "5105000000000520", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5105000000000600"
+			x: 6.0d
+			y: 0.0d
+			icon: "immersiveengineering:metal_press"
+			title: "Prasa do metalu"
+			description: [
+				"&6Metal Press&r robi płyty, pręty i druty bez zużywania młotka. To najmniejsza maszyna na prąd, więc dobrze zacząć od niej."
+				""
+				"Potrzebny blok &6Heavy Engineering Block&r wymaga elektrum. Stopisz je ze złota i srebra w &6Alloy Kiln&r."
+				""
+				"Formę wykonasz w &6Engineer's Workbench&r z odpowiednim &6Engineer's Blueprint&r. Kliknij nią gotową prasę. Prąd podłącz od góry, a sztabki podawaj taśmą."
+			]
+			dependencies: ["5105000000000400", "5105000000000500"]
+			tasks: [
+				{ id: "5105000000000610", type: "item", item: "immersiveengineering:workbench" }
+				{ id: "5105000000000611", type: "item", item: "immersiveengineering:mold_plate" }
+				{ id: "5105000000000612", type: "advancement", title: "Zbuduj Metal Press", icon: "immersiveengineering:metal_press", advancement: "immersiveengineering:multiblocks/mb_metalpress", criterion: "" }
+			]
+			rewards: [{ id: "5105000000000620", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5105000000000700"
+			x: 8.0d
+			y: -2.0d
+			icon: "immersiveengineering:crusher"
+			title: "Dwa razy więcej rudy"
+			description: [
+				"&6Crusher&r mieli rudy na pył. Z pyłu wytopisz więcej metalu niż z samej rudy."
+				""
+				"Rudę wrzucaj z góry, a wynik odbierz do skrzyni lub na taśmę. Im więcej prądu dostarczysz, tym szybciej pracuje."
+				""
+				"&cUwaga:&r maszyna zmieli też ciebie, jeśli do niej wpadniesz. Przedmioty, których nie umie przerobić, znikają."
+			]
+			dependencies: ["5105000000000600"]
+			tasks: [
+				{ id: "5105000000000710", type: "advancement", title: "Zbuduj Crusher", icon: "immersiveengineering:crusher", advancement: "immersiveengineering:multiblocks/mb_crusher", criterion: "" }
+			]
+			rewards: [{ id: "5105000000000720", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5105000000000800"
+			x: 8.0d
+			y: 0.0d
+			icon: "immersiveengineering:refinery"
+			title: "Paliwo z pola"
+			description: [
+				"Biodiesel zrobisz z roślin. &6Industrial Squeezer&r wyciska olej z nasion, na przykład konopi, które wypadają z trawy. &6Industrial Fermenter&r robi etanol ze zbóż i owoców."
+				""
+				"Oba płyny doprowadź rurami &6Fluid Pipe&r do &6Refinery&r. Rafineria potrzebuje jeszcze &6Nitrate Dust&r jako katalizatora. Wypada czasem przy mieleniu piaskowca w Crusher albo w maszynach z Create. Katalizator się nie zużywa."
+			]
+			dependencies: ["5105000000000600"]
+			tasks: [
+				{ id: "5105000000000810", type: "advancement", title: "Zbuduj Industrial Squeezer", icon: "immersiveengineering:squeezer", advancement: "immersiveengineering:multiblocks/mb_squeezer", criterion: "" }
+				{ id: "5105000000000811", type: "advancement", title: "Zbuduj Industrial Fermenter", icon: "immersiveengineering:fermenter", advancement: "immersiveengineering:multiblocks/mb_fermenter", criterion: "" }
+				{ id: "5105000000000812", type: "advancement", title: "Zbuduj Refinery", icon: "immersiveengineering:refinery", advancement: "immersiveengineering:multiblocks/mb_refinery", criterion: "" }
+			]
+			rewards: [{ id: "5105000000000820", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5105000000000900"
+			x: 10.0d
+			y: 0.0d
+			icon: "immersiveengineering:diesel_generator"
+			title: "Prąd dla całej bazy"
+			description: [
+				"&6Diesel Generator&r daje dużo więcej prądu niż wiatraki. Spala biodiesel, a później także paliwa z ropy."
+				""
+				"Paliwo doprowadź do dolnych rogów, a prąd odbierz złączami na górze. Generator pracuje tylko wtedy, gdy ma komu oddać prąd."
+				""
+				"Kable LV nie przeniosą takiej mocy. Użyj &6HV Wire Coil&r, a przy maszynach obniż napięcie przez &6HV Transformer&r."
+			]
+			dependencies: ["5105000000000800"]
+			tasks: [
+				{ id: "5105000000000910", type: "advancement", title: "Zbuduj Diesel Generator", icon: "immersiveengineering:diesel_generator", advancement: "immersiveengineering:multiblocks/mb_dieselgen", criterion: "" }
+				{ id: "5105000000000911", type: "item", item: "immersiveengineering:connector_hv" }
+				{ id: "5105000000000912", type: "item", item: "immersiveengineering:wirecoil_steel" }
+			]
+			rewards: [{ id: "5105000000000920", type: "xp", xp: 80 }]
+		}
+		{
+			id: "5105000000000A00"
+			x: 10.0d
+			y: -2.0d
+			icon: "immersiveengineering:excavator"
+			title: "Kopalnia bez kilofa"
+			description: [
+				"Pod ziemią leżą żyły minerałów, których nie wykopiesz ręcznie. Szukaj ich za pomocą &6Mineral Survey Tools&r. Klikaj naturalny grunt w różnych miejscach, a wskazówki będą coraz dokładniejsze."
+				""
+				"&6Core Sample Drill&r pokaże, co dokładnie jest w danym punkcie. Tam postaw &6Excavator&r i wstaw w niego koło, czyli &6Bucket Wheel&r. Podłącz z boku mocne źródło prądu i odbieraj rudę z tyłu."
+			]
+			dependencies: ["5105000000000900"]
+			tasks: [
+				{ id: "5105000000000A10", type: "item", item: "immersiveengineering:survey_tools" }
+				{ id: "5105000000000A11", type: "item", item: "immersiveengineering:sample_drill" }
+				{ id: "5105000000000A12", type: "advancement", title: "Zbuduj Excavator", icon: "immersiveengineering:excavator", advancement: "immersiveengineering:multiblocks/mb_excavator", criterion: "" }
+			]
+			rewards: [{ id: "5105000000000A20", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5105000000000B00"
+			x: 12.0d
+			y: 0.0d
+			icon: "immersivepetroleum:seismic_survey"
+			title: "Szukanie ropy"
+			description: [
+				"&6Immersive Petroleum&r dodaje złoża pod skałą macierzystą. Oprócz ropy bywa w nich woda albo lawa."
+				""
+				"Postaw &6Seismic Survey Tool&r, załaduj nabój &6Buckshot Cartridge&r i kliknij prawym przyciskiem. Dostaniesz &6Survey Result&r, czyli mapę okolicznych złóż. Kilka pomiarów wskaże najlepsze miejsce."
+				""
+				"Przyda się też &6Projector&r. Wyświetla w świecie układ wybranej maszyny, więc nie musisz zerkać do podręcznika."
+			]
+			dependencies: ["5105000000000900"]
+			tasks: [
+				{ id: "5105000000000B10", type: "item", item: "immersivepetroleum:seismic_survey" }
+				{ id: "5105000000000B11", type: "item", item: "immersivepetroleum:projector" }
+			]
+			rewards: [{ id: "5105000000000B20", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5105000000000C00"
+			x: 14.0d
+			y: 0.0d
+			icon: "immersivepetroleum:pumpjack"
+			title: "Czarne złoto"
+			description: [
+				"Nad złożem postaw &6Derrick&r. Potrzebuje prądu, rur &6Fluid Pipe&r wkładanych ręcznie i płynnego betonu z &6Mixer&r. Pod koniec wiercenia zamiast betonu podaj wodę. Nie stawiaj wieży poniżej poziomu morza, bo zaleje odwiert."
+				""
+				"Ropa najpierw tryska sama. Podłącz duży zbiornik, najlepiej &6Oil Tank&r, bo nadmiar się zmarnuje."
+				""
+				"Gdy ciśnienie spadnie, rozbierz wieżę i postaw &6Pumpjack&r dokładnie nad odwiertem."
+			]
+			dependencies: ["5105000000000B00"]
+			tasks: [
+				{ id: "5105000000000C10", type: "advancement", title: "Zbuduj Derrick", icon: "immersivepetroleum:derrick", advancement: "immersivepetroleum:main/mb_derrick", criterion: "" }
+				{ id: "5105000000000C11", type: "advancement", title: "Zbuduj Pumpjack", icon: "immersivepetroleum:pumpjack", advancement: "immersivepetroleum:main/mb_pumpjack", criterion: "" }
+			]
+			rewards: [{ id: "5105000000000C20", type: "xp", xp: 80 }]
+		}
+		{
+			id: "5105000000000D00"
+			x: 16.0d
+			y: 0.0d
+			icon: "immersivepetroleum:distillation_tower"
+			title: "Rafineria"
+			description: [
+				"&6Distillation Tower&r rozdziela ropę na naftę, benzynę ciężką, olej napędowy i smar. Zostaje też &6Bitumen&r, z którego zrobisz asfalt. Szybciej się po nim chodzi."
+				""
+				"&6Diesel&r, &6Sulfurized Diesel&r i &6Kerosene&r spalisz w Diesel Generator. &6Naphtha&r zasili &6Portable Generator&r i &6Motorboat&r, a &6Lubricant&r przyspieszy Crusher, Excavator i Pumpjack."
+				""
+				"Dalej czekają plastik i &6Arc Furnace&r do szybkiego wytopu stali. Opisy są w Engineer's Manual."
+			]
+			dependencies: ["5105000000000C00"]
+			tasks: [
+				{ id: "5105000000000D10", type: "advancement", title: "Zbuduj Distillation Tower", icon: "immersivepetroleum:distillation_tower", advancement: "immersivepetroleum:main/mb_distillationtower", criterion: "" }
+				{ id: "5105000000000D11", type: "item", item: "immersivepetroleum:bitumen" }
+			]
+			rewards: [{ id: "5105000000000D20", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]

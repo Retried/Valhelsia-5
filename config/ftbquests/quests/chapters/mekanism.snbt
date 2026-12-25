@@ -15,10 +15,327 @@
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
-			icon: "mekanism:steel_casing"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5106000000000110", type: "checkmark" }]
+			icon: "mekanism:raw_osmium"
+			title: "Osmium na początek"
+			description: [
+				"Mekanism to maszyny na prąd: mnożą rudy, kopią za ciebie i kończą się na reaktorze oraz &6MekaSuit&r. W tym rozdziale przejdziesz tę drogę od pierwszej rudy."
+				""
+				"Potrzebujesz co najmniej kamiennego kilofa i metalu &6Osmium&r. Jego jasnoniebieską rudę znajdziesz pod ziemią niemal na każdej wysokości. Zbieraj też redstone i węgiel."
+				""
+				"Mekanism nie ma osobnego podręcznika. Najedź na przedmiot w ekwipunku i przytrzymaj &6Shift&r, żeby zobaczyć szczegóły, albo &6Shift+N&r, żeby przeczytać opis."
+			]
+			tasks: [
+				{ id: "5106000000000110", type: "item", item: "mekanism:raw_osmium", count: 8L }
+			]
+			rewards: [{ id: "5106000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5106000000000200"
+			x: 2.0d
+			y: -1.5d
+			icon: "mekanismgenerators:heat_generator"
+			title: "Pierwszy prąd"
+			description: [
+				"&6Heat Generator&r to najprostsze źródło energii. Włóż do niego węgiel, drewno albo inne paliwo do pieca. Możesz też wlać lawę."
+				""
+				"Generator oddaje energię tylko przodem. Dopóki nie masz kabli, ustaw go tak, żeby przodem dotykał maszyny."
+			]
+			dependencies: ["5106000000000100"]
+			tasks: [
+				{ id: "5106000000000210", type: "item", item: "mekanismgenerators:heat_generator" }
+			]
+			rewards: [{ id: "5106000000000220", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5106000000000300"
+			x: 2.0d
+			y: 1.5d
+			icon: "mekanism:metallurgic_infuser"
+			title: "Metallurgic Infuser"
+			description: [
+				"&6Metallurgic Infuser&r nasyca metale dodatkami, na przykład węglem albo redstone. Powstaje w nim prawie wszystko, z czego zbudujesz kolejne maszyny."
+				""
+				"W jedno miejsce wkładasz dodatek, a w drugie metal. Jeśli zmieniasz dodatek, najpierw zużyj stary albo opróżnij zbiornik przyciskiem w oknie maszyny."
+			]
+			dependencies: ["5106000000000100"]
+			tasks: [
+				{ id: "5106000000000310", type: "item", item: "mekanism:metallurgic_infuser" }
+			]
+			rewards: [{ id: "5106000000000320", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5106000000000400"
+			x: 4.0d
+			y: 0.0d
+			icon: "mekanism:ingot_steel"
+			title: "Stal, stopy i układy"
+			description: [
+				"Te trzy rzeczy będą potrzebne bez przerwy, więc zrób zapas."
+				""
+				"&6Steel&r: nasyć żelazo węglem, powstałe &6Enriched Iron&r nasyć węglem jeszcze raz, a pył przetop w piecu. &6Infused Alloy&r to żelazo z redstone, a &6Basic Control Circuit&r to osmium z redstone."
+				""
+				"Ze stali, szkła i osmium zrobisz &6Steel Casing&r, czyli obudowę większości maszyn."
+			]
+			dependencies: ["5106000000000200", "5106000000000300"]
+			tasks: [
+				{ id: "5106000000000410", type: "item", item: "mekanism:ingot_steel", count: 4L }
+				{ id: "5106000000000411", type: "item", item: "mekanism:alloy_infused", count: 4L }
+				{ id: "5106000000000412", type: "item", item: "mekanism:basic_control_circuit", count: 2L }
+			]
+			rewards: [{ id: "5106000000000420", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5106000000000500"
+			x: 6.0d
+			y: 0.0d
+			icon: "mekanism:enrichment_chamber"
+			title: "Dwa razy więcej z rudy"
+			description: [
+				"&6Enrichment Chamber&r zamienia blok rudy w dwa pyły, a &6Energized Smelter&r przetapia je na sztabki. Z surowego metalu zysk jest mniejszy, więc najlepiej wydobywaj rudy z Silk Touch."
+				""
+				"&6Crusher&r mieli sztabki z powrotem na pył i będzie potrzebny w dalszych etapach."
+				""
+				"Wzbogacaj też dodatki do Metallurgic Infuser. &6Enriched Redstone&r albo &6Enriched Carbon&r starcza na dużo dłużej niż zwykły redstone czy węgiel."
+			]
+			dependencies: ["5106000000000400"]
+			tasks: [
+				{ id: "5106000000000510", type: "item", item: "mekanism:enrichment_chamber" }
+				{ id: "5106000000000511", type: "item", item: "mekanism:crusher" }
+				{ id: "5106000000000512", type: "item", item: "mekanism:energized_smelter" }
+			]
+			rewards: [{ id: "5106000000000520", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5106000000000600"
+			x: 6.0d
+			y: -2.0d
+			icon: "mekanism:basic_universal_cable"
+			title: "Sieć energetyczna"
+			description: [
+				"&6Universal Cable&r rozprowadza energię po bazie, a &6Energy Cube&r ją magazynuje. Kostkę możesz podnieść razem z ładunkiem, a włożone do niej narzędzia się naładują."
+				""
+				"&6Wind Generator&r działa bez paliwa. Postaw go pod gołym niebem i jak najwyżej, bo wysokość zwiększa produkcję. Energię oddaje przodem i dołem."
+				""
+				"Energia z Mekanism zasila też maszyny z innych modów."
+			]
+			dependencies: ["5106000000000400"]
+			tasks: [
+				{ id: "5106000000000610", type: "item", item: "mekanism:basic_universal_cable", count: 8L }
+				{ id: "5106000000000611", type: "item", item: "mekanism:basic_energy_cube" }
+				{ id: "5106000000000612", type: "item", item: "mekanismgenerators:wind_generator" }
+			]
+			rewards: [{ id: "5106000000000620", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5106000000000700"
+			x: 6.0d
+			y: 2.0d
+			icon: "mekanism:configurator"
+			title: "Konfigurator i Factory"
+			description: [
+				"&6Factory&r to maszyna, która przerabia kilka przedmiotów naraz. Zwykłą maszynę ulepszysz na miejscu, klikając ją przedmiotem &6Basic Tier Installer&r. Kolejne poziomy dodają następne miejsca."
+				""
+				"&6Configurator&r ustala, którą stroną maszyna przyjmuje i oddaje przedmioty, energię lub gazy. To samo ustawisz w zakładce konfiguracji w oknie maszyny. Włącz tam &6Auto-eject&r, a wynik sam trafi do sąsiedniej skrzyni lub maszyny."
+				""
+				"Pracę przyspiesza &6Speed Upgrade&r, ale maszyna zużywa wtedy więcej prądu."
+			]
+			dependencies: ["5106000000000500"]
+			tasks: [
+				{ id: "5106000000000710", type: "item", item: "mekanism:configurator" }
+				{ id: "5106000000000711", type: "item", item: "mekanism:basic_enriching_factory" }
+			]
+			rewards: [{ id: "5106000000000720", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5106000000000800"
+			x: 8.0d
+			y: 0.0d
+			icon: "mekanism:purification_chamber"
+			title: "Trzy razy więcej z rudy"
+			description: [
+				"&6Electrolytic Separator&r rozdziela wodę na wodór i tlen. Tlen doprowadź do &6Purification Chamber&r przewodem &6Pressurized Tube&r. Z bloku rudy dostaniesz trzy grudki."
+				""
+				"Grudki przepuść przez Crusher, potem przez Enrichment Chamber, a na końcu przez Energized Smelter. Ustaw maszyny w rzędzie, żeby same podawały sobie materiał."
+				""
+				"Wodór zostaje jako produkt uboczny. Gdy jego zbiornik się zapełni, separator stanie, więc odprowadź gaz do &6Chemical Tank&r albo ustaw w oknie separatora usuwanie nadmiaru."
+			]
+			dependencies: ["5106000000000500", "5106000000000600"]
+			tasks: [
+				{ id: "5106000000000810", type: "item", item: "mekanism:electrolytic_separator" }
+				{ id: "5106000000000811", type: "item", item: "mekanism:purification_chamber" }
+			]
+			rewards: [{ id: "5106000000000820", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5106000000000900"
+			x: 10.0d
+			y: 0.0d
+			icon: "mekanism:chemical_injection_chamber"
+			title: "Cztery razy więcej z rudy"
+			description: [
+				"&6Chemical Injection Chamber&r daje cztery odłamki z bloku rudy. Potrzebuje gazu &6Hydrogen Chloride&r, a odłamki idą dalej do Purification Chamber i reszty linii."
+				""
+				"Najpierw zbuduj wieżę &6Thermal Evaporation Plant&r, która odparowuje wodę do solanki (Brine). Electrolytic Separator wydzieli z solanki chlor, a &6Chemical Infuser&r połączy go z wodorem."
+				""
+				"Wieża stoi na podstawie 4x4, ma pusty środek i otwartą górę. Im jest wyższa i cieplejsza, tym szybciej działa. Kształt pokaże EMI, gdy klikniesz kontroler."
+			]
+			dependencies: ["5106000000000800"]
+			tasks: [
+				{ id: "5106000000000910", type: "item", item: "mekanism:thermal_evaporation_controller" }
+				{ id: "5106000000000911", type: "item", item: "mekanism:chemical_infuser" }
+				{ id: "5106000000000912", type: "item", item: "mekanism:chemical_injection_chamber" }
+			]
+			rewards: [{ id: "5106000000000920", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5106000000000A00"
+			x: 8.0d
+			y: -4.0d
+			icon: "mekanism:alloy_atomic"
+			title: "Refined Obsidian i Atomic Alloy"
+			description: [
+				"Najlepsze maszyny wymagają mocniejszych materiałów. Zmiel obsydian w Enrichment Chamber, nasyć pył diamentem, a potem sprasuj go w &6Osmium Compressor&r. Tak powstaje &6Refined Obsidian Ingot&r."
+				""
+				"Stopy ulepszasz po kolei: Infused Alloy z diamentem daje &6Reinforced Alloy&r, a ten z pyłem Refined Obsidian daje &6Atomic Alloy&r."
+				""
+				"Lepsze stopy służą do ulepszania układów, od Basic aż do &6Ultimate Control Circuit&r."
+			]
+			dependencies: ["5106000000000500"]
+			tasks: [
+				{ id: "5106000000000A10", type: "item", item: "mekanism:osmium_compressor" }
+				{ id: "5106000000000A11", type: "item", item: "mekanism:ingot_refined_obsidian", count: 4L }
+				{ id: "5106000000000A12", type: "item", item: "mekanism:alloy_atomic", count: 2L }
+			]
+			rewards: [{ id: "5106000000000A20", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5106000000000B00"
+			x: 10.0d
+			y: -4.0d
+			icon: "mekanism:digital_miner"
+			title: "Kopanie na prąd"
+			description: [
+				"&6Atomic Disassembler&r zastępuje kilof, łopatę i siekierę. Naładuj go w Energy Cube, a szybkość kopania zmieniaj klawiszem trybu (domyślnie N)."
+				""
+				"&6Digital Miner&r sam wydobywa bloki wskazane w filtrach, na przykład wszystkie rudy, i nie zostawia tuneli. Ustaw filtr, promień i zakres wysokości, podłącz energię i postaw obok skrzynię."
+				""
+				"Kopalnia zajmuje sporo miejsca, więc przygotuj jej wolny plac. Filtr z całym tagiem rud oszczędzi ci dodawania ich po jednej."
+			]
+			dependencies: ["5106000000000600", "5106000000000A00"]
+			tasks: [
+				{ id: "5106000000000B10", type: "item", item: "mekanism:atomic_disassembler" }
+				{ id: "5106000000000B11", type: "item", item: "mekanism:digital_miner" }
+			]
+			rewards: [{ id: "5106000000000B20", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5106000000000C00"
+			x: 10.0d
+			y: 2.0d
+			icon: "mekanism:pressurized_reaction_chamber"
+			title: "Etylen i tworzywo"
+			description: [
+				"&6Pressurized Reaction Chamber&r łączy przedmiot, ciecz i gaz. Z &6Bio Fuel&r, wody i wodoru zrobi &6Substrate&r oraz gaz &6Ethylene&r. Bio Fuel dostaniesz, mieląc rośliny w Crusherze."
+				""
+				"Etylen spalony w &6Gas-Burning Generator&r daje dużo więcej energii niż poprzednie generatory. To dobre zasilanie dla całej bazy."
+				""
+				"Substrate z etylenem i tlenem zamienisz w &6HDPE Pellet&r. Etylen trzeba do tego skroplić w &6Rotary Condensentrator&r. Arkusze HDPE przydadzą się do MekaSuit."
+			]
+			dependencies: ["5106000000000800"]
+			tasks: [
+				{ id: "5106000000000C10", type: "item", item: "mekanism:pressurized_reaction_chamber" }
+				{ id: "5106000000000C11", type: "item", item: "mekanismgenerators:gas_burning_generator" }
+				{ id: "5106000000000C12", type: "item", item: "mekanism:hdpe_sheet" }
+			]
+			rewards: [{ id: "5106000000000C20", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5106000000000D00"
+			x: 12.0d
+			y: 0.0d
+			icon: "mekanism:chemical_dissolution_chamber"
+			title: "Pięć razy więcej z rudy"
+			description: [
+				"To ostatni stopień przerobu rud. &6Chemical Dissolution Chamber&r rozpuszcza rudę w kwasie, &6Chemical Washer&r płucze zawiesinę wodą, a &6Chemical Crystallizer&r robi z niej kryształy. Potem jest znana już droga, od Chemical Injection Chamber w dół."
+				""
+				"Kwas &6Sulfuric Acid&r zaczyna się od siarki. &6Chemical Oxidizer&r zmienia ją w gaz, a dwa Chemical Infusery dodają najpierw tlen, potem parę wodną. Parę zrobi z wody Rotary Condensentrator."
+				""
+				"Linia zużywa dużo prądu, więc wcześniej rozbuduj zasilanie."
+			]
+			dependencies: ["5106000000000900", "5106000000000A00"]
+			tasks: [
+				{ id: "5106000000000D10", type: "item", item: "mekanism:chemical_dissolution_chamber" }
+				{ id: "5106000000000D11", type: "item", item: "mekanism:chemical_washer" }
+				{ id: "5106000000000D12", type: "item", item: "mekanism:chemical_crystallizer" }
+			]
+			rewards: [{ id: "5106000000000D20", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5106000000000E00"
+			x: 14.0d
+			y: 0.0d
+			icon: "mekanism:hazmat_mask"
+			title: "Zanim ruszy reaktor"
+			description: [
+				"&cPromieniowanie zabija powoli i zostaje w okolicy na długo.&r Pełny komplet Hazmat chroni przed nim całkowicie, ale tylko wtedy, gdy nosisz wszystkie cztery części."
+				""
+				"&6Geiger Counter&r pokazuje skażenie otoczenia, a &6Dosimeter&r dawkę, którą przyjął gracz."
+				""
+				"Nie niszcz rur, zbiorników ani maszyn z radioaktywną zawartością, bo uwolnisz ją do otoczenia. Dotyczy to także beczki &6Radioactive Waste Barrel&r."
+			]
+			dependencies: ["5106000000000D00"]
+			tasks: [
+				{ id: "5106000000000E10", type: "item", item: "mekanism:geiger_counter" }
+				{ id: "5106000000000E11", type: "item", item: "mekanism:hazmat_mask" }
+				{ id: "5106000000000E12", type: "item", item: "mekanism:hazmat_gown" }
+				{ id: "5106000000000E13", type: "item", item: "mekanism:hazmat_pants" }
+				{ id: "5106000000000E14", type: "item", item: "mekanism:hazmat_boots" }
+			]
+			rewards: [{ id: "5106000000000E20", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5106000000000F00"
+			x: 16.0d
+			y: 0.0d
+			icon: "mekanismgenerators:fission_reactor_casing"
+			title: "Reaktor rozszczepieniowy"
+			description: [
+				"&6Fission Reactor&r podgrzewa wodę, a para napędza &6Industrial Turbine&r, która daje prąd. Paliwo powstaje z uranu i fluorytu, a ostatnim krokiem jest &6Isotopic Centrifuge&r. Cały łańcuch prześledzisz w EMI od gazu &6Fissile Fuel&r."
+				""
+				"&cŹle prowadzony reaktor wybucha i skaża okolicę.&r Zbuduj go daleko od bazy i działek innych graczy. Do stopienia prowadzi brak wody, zapchana turbina albo pełny zbiornik odpadów."
+				""
+				"Zostaw na początku domyślne, najniższe tempo spalania i obserwuj temperaturę. Gdy coś idzie źle, naciśnij &6SCRAM&r. Tryb portów zmienisz, kucając i klikając je Configuratorem. Układ bloków pokaże EMI."
+			]
+			dependencies: ["5106000000000E00"]
+			tasks: [
+				{ id: "5106000000000F10", type: "item", item: "mekanism:isotopic_centrifuge" }
+				{ id: "5106000000000F11", type: "item", item: "mekanismgenerators:fission_reactor_casing", count: 8L }
+				{ id: "5106000000000F12", type: "item", item: "mekanismgenerators:fission_fuel_assembly" }
+				{ id: "5106000000000F13", type: "item", item: "mekanismgenerators:control_rod_assembly" }
+				{ id: "5106000000000F14", type: "item", item: "mekanismgenerators:turbine_rotor" }
+			]
+			rewards: [{ id: "5106000000000F20", type: "xp", xp: 80 }]
+		}
+		{
+			id: "5106000000001000"
+			x: 18.0d
+			y: 1.5d
+			icon: "mekanism:mekasuit_bodyarmor"
+			title: "Polon i MekaSuit"
+			description: [
+				"Odpady z reaktora skieruj do &6Solar Neutron Activator&r pod gołym niebem. Zrobi z nich polon, który w Pressurized Reaction Chamber zamienisz w &6Polonium Pellet&r."
+				""
+				"&6MekaSuit&r to najlepszy pancerz w tym modzie. Zasila go energia, a jego możliwości zależą od modułów, które montujesz w &6Modification Station&r. Są wśród nich latanie, ochrona przed promieniowaniem i automatyczne karmienie. Podobnie działa narzędzie &6Meka-Tool&r."
+				""
+				"Noś go naładowanego. Dalej czekają reaktor fuzyjny &6Fusion Reactor&r i antymateria, ale to już plany na bardzo duży zapas energii."
+			]
+			dependencies: ["5106000000000C00", "5106000000000F00"]
+			tasks: [
+				{ id: "5106000000001010", type: "item", item: "mekanism:pellet_polonium" }
+				{ id: "5106000000001011", type: "item", item: "mekanism:modification_station" }
+				{ id: "5106000000001012", type: "item", item: "mekanism:mekasuit_bodyarmor" }
+			]
+			rewards: [{ id: "5106000000001020", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]

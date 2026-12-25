@@ -15,10 +15,331 @@
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
+			icon: "minecraft:diamond"
+			title: "Zanim ruszysz"
+			description: [
+				"Poza Netherem i Endem paczka ma jeszcze cztery światy do zwiedzania. Tu poznasz drogę do &6Twilight Forest&r, &6Aether&r, &6Blue Skies&r i &6Otherside&r."
+				""
+				"Zacznij od Twilight Forest, bo wystarczy do niego jeden Diamond. Otherside zostaw na koniec: droga do niego prowadzi przez Wardena."
+				""
+				"Zabierz jedzenie, bloki, łuk i zapasową zbroję. Zanim wejdziesz do portalu, zapisz jego współrzędne, bo łatwo się zgubić."
+			]
+			tasks: [{ id: "5114000000000110", type: "item", item: "minecraft:diamond" }]
+			rewards: [{ id: "5114000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5114000000000200"
+			x: 2.0d
+			y: -3.0d
 			icon: "twilightforest:twilight_portal_miniature_structure"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5114000000000110", type: "checkmark" }]
+			title: "Portal w ogrodzie"
+			description: [
+				"&6Twilight Forest&r to wielki las w wiecznym półmroku, pełen budowli i bossów."
+				""
+				"Wykop w trawie dołek 2 na 2, głęboki na jeden blok, i wypełnij go wodą. Na każdym bloku trawy przy krawędzi posadź kwiatek lub inną roślinę, a potem wrzuć do wody Diamond. Portal działa tylko z Overworldu."
+				""
+				"Bossów pokonuje się tu po kolei. Budowle dalszych bossów chroni magiczna bariera, która znika dopiero po wykonaniu poprzednich kroków."
+			]
+			dependencies: ["5114000000000100"]
+			tasks: [{ id: "5114000000000210", type: "dimension", dimension: "twilightforest:twilight_forest" }]
+			rewards: [{ id: "5114000000000220", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5114000000000300"
+			x: 4.0d
+			y: -4.5d
+			icon: "twilightforest:magic_map_focus"
+			title: "Mapa, która zna drogę"
+			description: [
+				"Budowle w Twilight Forest leżą daleko od siebie. &6Magic Map&r pokazuje krainy oraz ikony ważnych miejsc w okolicy, więc nie szukasz ich na oślep."
+				""
+				"Najpierw zrób Magic Map Focus. Najtrudniejszy składnik to Raven Feather z kruka, a Torchberries rosną w jaskiniach i świecą. Z gotowego Focusa zrób Blank Magic Map i kliknij nią prawym przyciskiem w Twilight Forest."
+			]
+			dependencies: ["5114000000000200"]
+			tasks: [
+				{ id: "5114000000000310", type: "item", item: "twilightforest:magic_map_focus" }
+				{ id: "5114000000000311", type: "advancement", advancement: "twilightforest:magic_map", criterion: "", title: "Użyj Blank Magic Map" }
+			]
+			rewards: [{ id: "5114000000000320", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5114000000000400"
+			x: 4.0d
+			y: -3.0d
+			icon: "twilightforest:naga_trophy"
+			title: "Naga"
+			description: [
+				"Pierwszy boss to &6Naga&r, wielki wąż z kamiennego dziedzińca (Naga Courtyard)."
+				""
+				"Gdy szarżuje, zasłoń się tarczą: odbije się od niej i przez chwilę będzie ogłuszona. Wtedy atakuj. Bez tarczy uciekaj na bok."
+				""
+				"Zbierz Naga Scale: powstaje z nich zbroja. Pokonanie Nagi zdejmuje barierę z wieży Licha."
+			]
+			dependencies: ["5114000000000200"]
+			tasks: [{ id: "5114000000000410", type: "advancement", advancement: "twilightforest:progress_naga", criterion: "", title: "Pokonaj Nagę" }]
+			rewards: [{ id: "5114000000000420", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5114000000000500"
+			x: 6.0d
+			y: -3.0d
+			icon: "twilightforest:lich_trophy"
+			title: "Lich na szczycie wieży"
+			description: [
+				"&6Lich&r czeka na szczycie Lich Tower, wysokiej wieży ze spiczastym dachem."
+				""
+				"Na początku chronią go magiczne tarcze i zwykłe ciosy nic nie dają. Uderzaj w jego pociski, żeby odbić je z powrotem, aż tarcze pękną. Kopie Licha nie mają tarcz i nie da się ich zranić."
+				""
+				"Zostawia jedno z czterech bereł. Jego śmierć otwiera drogę do bagien, ciemnego lasu i śniegów."
+			]
+			dependencies: ["5114000000000400"]
+			tasks: [{ id: "5114000000000510", type: "advancement", advancement: "twilightforest:progress_lich", criterion: "", title: "Pokonaj Licha" }]
+			rewards: [{ id: "5114000000000520", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5114000000000600"
+			x: 8.0d
+			y: -3.0d
+			icon: "twilightforest:hydra_trophy"
+			title: "Trzy krainy, trzy bossy"
+			description: [
+				"Te trzy drogi możesz przejść w dowolnej kolejności."
+				""
+				"&6Bagna:&r w Labyrinth pod Twilight Swamp pokonaj Minoshrooma i zjedz jego Meef Stroganoff. Potem idź na Hydrę w Fire Swamp."
+				""
+				"&6Ciemny las:&r w ruinach w Dark Forest postaw trofeum bossa na Trophy Pedestal. W podziemiach pokonaj Knight Phantoms, a na szczycie Dark Tower Ur-Ghasta."
+				""
+				"&6Śniegi:&r pokonaj Alpha Yeti w jego jaskini, a potem Snow Queen w Aurora Palace."
+			]
+			dependencies: ["5114000000000500"]
+			tasks: [
+				{ id: "5114000000000610", type: "advancement", advancement: "twilightforest:progress_hydra", criterion: "", title: "Pokonaj Hydrę" }
+				{ id: "5114000000000611", type: "advancement", advancement: "twilightforest:progress_ur_ghast", criterion: "", title: "Pokonaj Ur-Ghasta" }
+				{ id: "5114000000000612", type: "advancement", advancement: "twilightforest:progress_glacier", criterion: "", title: "Pokonaj Snow Queen" }
+			]
+			rewards: [{ id: "5114000000000620", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5114000000000700"
+			x: 10.0d
+			y: -3.0d
+			icon: "twilightforest:lamp_of_cinders"
+			title: "Przez ciernie do zamku"
+			description: [
+				"Po trzech bossach na Twilight Highlands przestaje padać kwaśny deszcz."
+				""
+				"W Troll Caves znajdź Magic Beans (wypadają też z trolli) i posadź je na świecącej Uberous Soil. Po łodydze wejdź do chmur, pokonaj Giant Minera i zabierz Giant Pickaxe. Rozbijesz nim skarbiec z wielkiego obsydianu w Troll Caves, w którym leży &6Lamp of Cinders&r."
+				""
+				"Lampa wypala ciernie w Thornlands. Za nimi stoi Final Castle. W tej wersji moda zamek nie jest skończony i nie ma w nim bossa."
+			]
+			dependencies: ["5114000000000600"]
+			tasks: [
+				{ id: "5114000000000710", type: "item", item: "twilightforest:lamp_of_cinders" }
+				{ id: "5114000000000711", type: "advancement", advancement: "twilightforest:progress_castle", criterion: "", title: "Dotrzyj do Final Castle" }
+			]
+			rewards: [{ id: "5114000000000720", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5114000000000800"
+			x: 2.0d
+			y: -1.0d
+			icon: "minecraft:glowstone"
+			title: "Wyspy w chmurach"
+			description: [
+				"&6The Aether&r to niebo pełne latających wysp."
+				""
+				"Zbuduj ramę jak do Netheru, ale z Glowstone, i wylej w środku wiadro wody."
+				""
+				"Uważaj na krawędzie: kto spadnie z wyspy, wypada wysoko nad Overworldem. Od razu zrób Cold Parachute z białych chmur (Cold Aercloud). Spadochron w ekwipunku otworzy się sam."
+				""
+				"Zwykłe narzędzia wolno kopią tutejsze bloki, więc zrób nowe ze Skyroot i Holystone. Mod opisuje Book of Lore, którą masz w Akashic Tome."
+			]
+			dependencies: ["5114000000000100"]
+			tasks: [
+				{ id: "5114000000000810", type: "dimension", dimension: "aether:the_aether" }
+				{ id: "5114000000000811", type: "item", item: "aether:cold_parachute" }
+			]
+			rewards: [{ id: "5114000000000820", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5114000000000900"
+			x: 4.0d
+			y: -1.0d
+			icon: "aether:altar"
+			title: "Ołtarz i Gravitite"
+			description: [
+				"&6Altar&r naprawia przedmioty i ulepsza niektóre z nich. Działa na Ambrosium Shards, czyli tutejszy odpowiednik węgla. Do jego budowy potrzebujesz Zanite, które zastępuje tu żelazo."
+				""
+				"Kilofem z Zanite wykop Gravitite Ore, najrzadszą rudę Aether. Odkopana ruda ucieka w górę, więc zostaw nad nią blok. W Altar zmienisz ją w &6Enchanted Gravitite&r na najlepsze narzędzia i zbroję w Aether."
+			]
+			dependencies: ["5114000000000800"]
+			tasks: [
+				{ id: "5114000000000910", type: "item", item: "aether:altar" }
+				{ id: "5114000000000911", type: "item", item: "aether:enchanted_gravitite" }
+			]
+			rewards: [{ id: "5114000000000920", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5114000000000A00"
+			x: 6.0d
+			y: -1.0d
+			icon: "aether:bronze_dungeon_key"
+			title: "Slider"
+			description: [
+				"Bronze Dungeon to kamienny loch ukryty w wyspach. W największej sali śpi &6Slider&r, wielki kamienny blok."
+				""
+				"Ranią go tylko kilofy. Miecz ani łuk nic mu nie zrobią. Slider sunie po prostej i miażdży wszystko na drodze, więc uderz, odejdź na bok i poczekaj, aż się zatrzyma."
+				""
+				"Dostaniesz Bronze Key do skrzyni ze skarbem. Szukaj w niej Valkyrie Lance, bo długi zasięg pomoże w następnym lochu."
+			]
+			dependencies: ["5114000000000900"]
+			tasks: [{ id: "5114000000000A10", type: "advancement", advancement: "aether:bronze_dungeon", criterion: "", title: "Pokonaj Slidera" }]
+			rewards: [{ id: "5114000000000A20", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5114000000000B00"
+			x: 8.0d
+			y: -1.0d
+			icon: "aether:gold_dungeon_key"
+			title: "Królowa i słońce"
+			description: [
+				"&6Silver Dungeon&r to świątynia na chmurach. Zaczep Valkyrie, żeby stanęła do walki. Za każdą pokonaną dostaniesz Victory Medal. Zanieś dziesięć medali do Valkyrie Queen, a przyjmie twoje wyzwanie."
+				""
+				"&6Gold Dungeon&r to okrągła wyspa, w której mieszka Sun Spirit. Najpierw nic go nie rani. Uderz lodowy kryształ, który sam wypuszcza, żeby odleciał w bossa. Trafiony zamarza na kilka sekund i wtedy możesz go bić. Przyda się ochrona przed ogniem."
+				""
+				"W złotym skarbcu szukaj Life Shard, który na stałe dodaje jedno serce."
+			]
+			dependencies: ["5114000000000A00"]
+			tasks: [
+				{ id: "5114000000000B10", type: "advancement", advancement: "aether:silver_dungeon", criterion: "", title: "Pokonaj Valkyrie Queen" }
+				{ id: "5114000000000B11", type: "advancement", advancement: "aether:gold_dungeon", criterion: "", title: "Pokonaj Sun Spirita" }
+			]
+			rewards: [{ id: "5114000000000B20", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5114000000000C00"
+			x: 2.0d
+			y: 1.5d
+			icon: "blue_skies:zeal_lighter"
+			title: "Dom Gatekeepera"
+			description: [
+				"&6Blue Skies&r dodaje dwa światy: mroźny Everbright i gorący Everdawn. Do obu prowadzi &6Gatekeeper&r, który mieszka samotnie w Overworldzie, na równinach, w śniegach albo w górach."
+				""
+				"Kup u niego Zeal Lighter za Emeraldy. Za zwykłą książkę dostaniesz Blue Journal: użyj go raz, a w ekwipunku pojawi się zakładka z poradnikiem."
+				""
+				"W domu albo tuż obok stoi nieczynny portal. Zapal go tak jak portal do Netheru, ale za pomocą Zeal Lightera."
+			]
+			dependencies: ["5114000000000100"]
+			tasks: [{ id: "5114000000000C10", type: "item", item: "blue_skies:zeal_lighter" }]
+			rewards: [{ id: "5114000000000C20", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5114000000000D00"
+			x: 4.0d
+			y: 0.75d
+			icon: "blue_skies:turquoise_stonebrick"
+			title: "Everbright"
+			description: [
+				"W &6Everbright&r zawsze jest dzień i zawsze jest zimno. Podczas śnieżycy pojawia się więcej wrogów."
+				""
+				"Prowadzi tu portal z Turquoise Stone Bricks. Przy każdym domu Gatekeepera stoi portal do jednego z dwóch światów. Jeśli twój prowadzi do Everdawn, zacznij tam: dalej wystarczy odwiedzić jeden ze światów."
+				""
+				"Zabierz do domu Turquoise Stone, a sam zbudujesz taki portal w dowolnym miejscu Overworldu."
+			]
+			dependencies: ["5114000000000C00"]
+			tasks: [{ id: "5114000000000D10", type: "dimension", dimension: "blue_skies:everbright" }]
+			rewards: [{ id: "5114000000000D20", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5114000000000E00"
+			x: 4.0d
+			y: 2.25d
+			icon: "blue_skies:lunar_stonebrick"
+			title: "Everdawn"
+			description: [
+				"W &6Everdawn&r trwa wieczny świt, jest gorąco i wilgotno, a owady urosły do rozmiarów psa. W deszczu wychodzi ich więcej."
+				""
+				"Prowadzi tu portal z Lunar Stone Bricks. Jeśli przy twoim domu Gatekeepera stoi portal do Everbright, poszukaj innego domu albo wróć do tego świata później."
+				""
+				"Zabierz tarczę, bo dobrze zatrzymuje tutejszych drapieżników."
+			]
+			dependencies: ["5114000000000C00"]
+			tasks: [{ id: "5114000000000E10", type: "dimension", dimension: "blue_skies:everdawn" }]
+			rewards: [{ id: "5114000000000E20", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5114000000000F00"
+			x: 6.0d
+			y: 1.5d
+			dependency_requirement: "one_completed"
+			icon: "blue_skies:aquite"
+			title: "Tutejsze narzędzia"
+			description: [
+				"W obu światach Blue Skies narzędzia z zewnątrz prawie nie kopią, a broń zadaje ułamek obrażeń. Dotyczy to nawet Netherite, więc wyposaż się na miejscu."
+				""
+				"Zacznij od drewna i kamienia, potem zrób kilof z Pyrope: kopie szybko, ale łatwo się psuje. &6Aquite&r odpowiada żelazu. Aquite Pickaxe wykopiesz Diopside i Charoite na jeszcze lepszy sprzęt."
+				""
+				"To ograniczenie nie znika nawet po pokonaniu bossów, więc miej osobny zestaw na te światy."
+			]
+			dependencies: ["5114000000000D00", "5114000000000E00"]
+			tasks: [{ id: "5114000000000F10", type: "item", item: "blue_skies:aquite" }]
+			rewards: [{ id: "5114000000000F20", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5114000000001000"
+			x: 8.0d
+			y: 1.5d
+			icon: "blue_skies:blinding_key"
+			title: "Cztery klucze"
+			description: [
+				"W obu światach stoją wieże &6Blinding Dungeon&r. Na szczycie czeka Summoner (Everbright) albo Alchemist (Everdawn)."
+				""
+				"Zbierz ze skrzyń w wieży cztery Blinding Dungeon Keys. Jeśli zabraknie, kliknij Keystone na szczycie, a Gatekeeper zacznie sprzedawać klucze."
+				""
+				"Z czterema kluczami w ręce kliknij Keystone, a boss się pojawi. Atakuj, gdy rzuca zaklęcie, bo wtedy nie może się teleportować."
+				""
+				"Wygrana otwiera drugi loch tego świata: Nature Dungeon w Everbright albo Poison Dungeon w Everdawn."
+			]
+			dependencies: ["5114000000000F00"]
+			tasks: [{ id: "5114000000001010", type: "item", item: "blue_skies:blinding_key", count: 4L }]
+			rewards: [{ id: "5114000000001020", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5114000000001100"
+			x: 2.0d
+			y: 4.0d
+			icon: "deeperdarker:heart_of_the_deep"
+			title: "Serce Wardena"
+			description: [
+				"Portal do Otherside już istnieje: to wielka rama z Reinforced Deepslate w środku każdego &6Ancient City&r, głęboko pod górami. Tej ramy nie da się wykopać ani zrobić samemu."
+				""
+				"Kluczem jest &6Heart of the Deep&r, które wypada z Wardena. Warden zabija kilkoma ciosami nawet w dobrej zbroi, więc przyjdź tu na końcu."
+				""
+				"Warden wychodzi, gdy kilka razy uruchomisz Sculk Shrieker. Jego atak dźwiękiem przechodzi przez ściany, dlatego walcz z daleka i miej drogę ucieczki."
+			]
+			dependencies: ["5114000000000100"]
+			tasks: [{ id: "5114000000001110", type: "item", item: "deeperdarker:heart_of_the_deep" }]
+			rewards: [{ id: "5114000000001120", type: "xp", xp: 80 }]
+		}
+		{
+			id: "5114000000001200"
+			x: 4.0d
+			y: 4.0d
+			icon: "deeperdarker:reinforced_echo_shard"
+			title: "Otherside"
+			description: [
+				"Kliknij Heart of the Deep wewnętrzną stronę ramy w Ancient City. Serce się zużyje, a portal zostanie otwarty."
+				""
+				"&6Otherside&r to ciemny świat porośnięty Sculkiem. Szukaj w nim Ancient Temple: w skrzyniach leżą Echo Shards i Warden Carapace, a kolejne Carapace dostaniesz z Wardena."
+				""
+				"Z Warden Carapace i Echo Shard zrobisz &6Reinforced Echo Shard&r. W Smithing Table zmienia on zbroję i broń z Netherite w sprzęt Wardena, jeden z najlepszych w paczce."
+			]
+			dependencies: ["5114000000001100"]
+			tasks: [
+				{ id: "5114000000001210", type: "dimension", dimension: "deeperdarker:otherside" }
+				{ id: "5114000000001211", type: "item", item: "deeperdarker:reinforced_echo_shard" }
+			]
+			rewards: [{ id: "5114000000001220", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]

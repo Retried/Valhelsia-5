@@ -15,10 +15,184 @@
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
+			icon: "farmersdelight:flint_knife"
+			title: "Nóż kucharza"
+			description: [
+				"Ten rozdział jest o gotowaniu. Dobre dania sycą na dłużej niż stek i dają przydatne efekty, a do startu wystarczy krzemień i patyk."
+				""
+				"Zacznij od noża z &6Farmer's Delight&r, na przykład Flint Knife. Krowy zabite nożem zawsze zostawiają skórę, świnie często szynkę, a ścinana trawa czasem &6Straw&r, czyli słomę. Słoma przyda się później do liny, płótna i kompostu."
+			]
+			tasks: [
+				{
+					id: "5102000000000110"
+					type: "item"
+					title: "Dowolny nóż"
+					icon: "farmersdelight:flint_knife"
+					item: { id: "itemfilters:tag", Count: 1b, tag: { value: "forge:tools/knives" } }
+				}
+				{ id: "5102000000000111", type: "item", item: "farmersdelight:straw" }
+			]
+			rewards: [{ id: "5102000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5102000000000200"
+			x: 2.0d
+			y: -2.0d
+			icon: "farmersdelight:tomato"
+			title: "Dzikie warzywa"
+			description: [
+				"Farmer's Delight dodaje cztery nowe uprawy, które rosną dziko. Kapusty szukaj na plażach, cebuli na równinach i w lasach, pomidorów na sawannach i pustyniach, a ryżu w płytkiej wodzie na bagnach i w dżunglach. Nasiona trafiają się też w skrzyniach, między innymi w wioskach."
+				""
+				"Kapustę, cebulę i pomidory sadź na zwykłym polu. &6Ryż&r sadź na ziemi pod wodą o głębokości jednego bloku. Pomidory urosną wyżej, jeśli powiesisz nad nimi linę."
+			]
+			dependencies: ["5102000000000100"]
+			tasks: [
+				{ id: "5102000000000210", type: "item", item: "farmersdelight:cabbage_seeds" }
+				{ id: "5102000000000211", type: "item", item: "farmersdelight:onion" }
+				{ id: "5102000000000212", type: "item", item: "farmersdelight:tomato_seeds" }
+				{ id: "5102000000000213", type: "item", item: "farmersdelight:rice" }
+			]
+			rewards: [{ id: "5102000000000220", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5102000000000300"
+			x: 2.0d
+			y: 0.0d
+			title: "Deska do krojenia"
+			description: [
+				"Na &6Cutting Board&r rozkładasz składniki na części. Połóż przedmiot na desce prawym przyciskiem, a potem kliknij ją narzędziem."
+				""
+				"Nożem pokroisz mięso, ryby i warzywa. Siekierą okorujesz pnie i zbierzesz przy tym &6Tree Bark&r. Kilof rozbija między innymi lód. W EMI widać, jakiego narzędzia wymaga dany przepis."
+			]
+			dependencies: ["5102000000000100"]
+			tasks: [{ id: "5102000000000310", type: "item", item: "farmersdelight:cutting_board" }]
+			rewards: [{ id: "5102000000000320", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5102000000000400"
+			x: 4.0d
+			y: 0.0d
 			icon: "farmersdelight:cooking_pot"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5102000000000110", type: "checkmark" }]
+			title: "Pierwszy gulasz"
+			description: [
+				"W &6Cooking Pot&r powstaje większość dań. Postaw go na źródle ciepła: na zapalonym ognisku, bloku magmy albo na zapalonym &6Stove&r. Włóż składniki, poczekaj i nabierz porcję miską. Garnek można zabrać razem z gotowym jedzeniem."
+				""
+				"Na początek ugotuj Beef Stew. Zupy i gulasze dają efekt &6Comfort&r, dzięki któremu leczysz się nawet głodny. Solidniejsze dania, takie jak Pasta with Meatballs, dają &6Nourishment&r, który wstrzymuje głodnienie. Sięgnij po nie przed dłuższą wyprawą."
+			]
+			dependencies: ["5102000000000300"]
+			tasks: [
+				{ id: "5102000000000410", type: "item", item: "farmersdelight:cooking_pot" }
+				{ id: "5102000000000411", type: "item", item: "farmersdelight:beef_stew" }
+			]
+			rewards: [{ id: "5102000000000420", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5102000000000500"
+			x: 4.0d
+			y: -2.0d
+			title: "Żyzna ziemia"
+			description: [
+				"Na &6Rich Soil&r rośliny rosną szybciej, jakby co jakiś czas ktoś dosypał im mączki kostnej. Tej ziemi się nie wytwarza. Postaw &6Organic Compost&r i poczekaj, aż dojrzeje."
+				""
+				"Kompost dojrzewa szybciej na słońcu, obok wody i w sąsiedztwie grzybów lub innych bloków kompostu. Gotową ziemię zaoraj motyką i nawodnij jak zwykłe pole. Zwykły grzyb posadzony na niezaoranym Rich Soil rozrośnie się w całą kolonię."
+			]
+			dependencies: ["5102000000000200"]
+			tasks: [
+				{ id: "5102000000000510", type: "item", item: "farmersdelight:organic_compost" }
+				{ id: "5102000000000511", type: "item", item: "farmersdelight:rich_soil" }
+			]
+			rewards: [{ id: "5102000000000520", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5102000000000600"
+			x: 6.0d
+			y: -1.5d
+			icon: "farmersrespite:green_tea"
+			title: "Chwila na herbatę"
+			description: [
+				"&6Farmer's Respite&r dodaje herbatę i kawę, a każdy napar daje inny efekt. Nasiona herbaty wypadają z dzikich krzewów na bagnach. Posadź je na ziemi i zbieraj liście nożycami, wtedy krzew odrośnie. Młody krzew daje liście zielone, starszy żółte, a najstarszy czarne."
+				""
+				"&6Kettle&r stawiasz na źródle ciepła tak jak garnek. Wlej do niego wodę z wiadra, dodaj liście i odbierz napar szklaną butelką. Dzikiej kawy szukaj w Netherze, w Basalt Deltas."
+				""
+				"&cUwaga:&r nie sadź kawy przy polu. Rosnąca kawa zamienia pobliskie uprawy w Wither Roots, które ranią przy dotknięciu."
+			]
+			dependencies: ["5102000000000400"]
+			tasks: [
+				{ id: "5102000000000610", type: "item", item: "farmersrespite:kettle" }
+				{ id: "5102000000000611", type: "item", item: "farmersrespite:green_tea" }
+			]
+			rewards: [{ id: "5102000000000620", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5102000000000700"
+			x: 6.0d
+			y: 0.5d
+			icon: "brewinandchewin:flaxen_cheese_wheel"
+			title: "Ser z beczki"
+			description: [
+				"W &6Keg&r z &6Brewin' and Chewin'&r fermentują trunki, kiszonki i sery. Płyn wstawiasz do osobnego pola, na przykład jako wiadro mleka, a gotowy produkt odbierasz odpowiednim pojemnikiem. Napoje nalewa się do Tankard, a ser wymaga Honeycomb."
+				""
+				"Ser wymaga &6ciepłej&r beczki (Warm). Jedno ognisko to za mało, postaw tuż obok niej dwa zapalone. W zimnych biomach dodaj kolejne, na pustyni może nie być potrzebne żadne. W Netherze beczka jest zawsze za gorąca na ser. Temperaturę pokazuje pasek w oknie beczki."
+				""
+				"Wyjęty krąg, Unripe Flaxen Cheese Wheel, postaw na ziemi i poczekaj, aż dojrzeje. Pokrojony nożem na desce nada się na pizzę."
+			]
+			dependencies: ["5102000000000400"]
+			tasks: [
+				{ id: "5102000000000710", type: "item", item: "brewinandchewin:keg" }
+				{ id: "5102000000000711", type: "item", item: "brewinandchewin:flaxen_cheese_wheel" }
+			]
+			rewards: [{ id: "5102000000000720", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5102000000000800"
+			x: 4.0d
+			y: 1.75d
+			title: "Lody w trzech smakach"
+			description: [
+				"&6Neapolitan&r to mod o deserach: lodach, ciastach i koktajlach. Lody neapolitańskie łączą trzy smaki, więc najpierw czeka Cię mała wyprawa."
+				""
+				"Truskawki rosną na równinach, a wanilia na sawannach. Strąki wanilii wysusz w piecu lub na ognisku. Czekoladę zrobisz z kakao, mleka i cukru. Zwykły lód zbierz kilofem z Silk Touch i rozbij kilofem na Cutting Board, a dostaniesz &6Ice Cubes&r."
+			]
+			dependencies: ["5102000000000300"]
+			tasks: [{ id: "5102000000000810", type: "item", item: "neapolitan:neapolitan_ice_cream" }]
+			rewards: [{ id: "5102000000000820", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5102000000000900"
+			x: 2.0d
+			y: 3.5d
+			icon: "cookingforblockheads:cooking_table"
+			title: "Książka kucharska"
+			description: [
+				"&6Cooking for Blockheads&r podpowiada, co da się zrobić z tego, co masz. Przepal zwykłą książkę w piecu, a dostaniesz pierwszą książkę kucharską. Pokazuje ona dania możliwe z zawartości Twojego ekwipunku."
+				""
+				"Książkę ulepsz do Cooking for Blockheads II, a z niej zrób &6Cooking Table&r. Ten stół od razu wykona wybrane danie. Obsługuje przepisy ze stołu rzemieślniczego i pieca, ale nie z Cooking Pot."
+			]
+			dependencies: ["5102000000000100"]
+			tasks: [
+				{ id: "5102000000000910", type: "item", item: "cookingforblockheads:recipe_book" }
+				{ id: "5102000000000911", type: "item", item: "cookingforblockheads:cooking_table" }
+			]
+			rewards: [{ id: "5102000000000920", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5102000000000A00"
+			x: 4.0d
+			y: 3.5d
+			icon: "cookingforblockheads:fridge"
+			title: "Cała kuchnia"
+			description: [
+				"Cooking Table korzysta z wszystkich mebli kuchennych, które stykają się z nim lub ze sobą. &6Fridge&r przechowuje składniki, &6Sink&r daje wodę, a &6Oven&r piecze i smaży. Do pieca trzeba dokładać paliwo."
+				""
+				"Kuchnię rozbudujesz o Kitchen Counter i Kitchen Cabinet na zapasy, Milk Jar na mleko i Tool Rack na narzędzia. Jeśli meble stoją daleko od siebie, połącz je podłogą Kitchen Floor. Dzięki temu składniki trzymasz w jednym miejscu, a dania robisz jednym kliknięciem."
+			]
+			dependencies: ["5102000000000900"]
+			tasks: [
+				{ id: "5102000000000A10", type: "item", item: "cookingforblockheads:fridge" }
+				{ id: "5102000000000A11", type: "item", item: "cookingforblockheads:sink" }
+				{ id: "5102000000000A12", type: "item", item: "cookingforblockheads:oven" }
+			]
+			rewards: [{ id: "5102000000000A20", type: "xp", xp: 40 }]
 		}
 	]
 	quest_links: [ ]
