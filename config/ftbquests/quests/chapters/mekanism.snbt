@@ -190,7 +190,7 @@
 		{
 			id: "5106000000000A00"
 			x: 8.0d
-			y: 2.0d
+			y: -4.0d
 			icon: "mekanism:alloy_atomic"
 			title: "Refined Obsidian i Atomic Alloy"
 			description: [
@@ -211,7 +211,7 @@
 		{
 			id: "5106000000000B00"
 			x: 10.0d
-			y: 2.0d
+			y: -4.0d
 			icon: "mekanism:digital_miner"
 			title: "Kopanie na prąd"
 			description: [
@@ -231,7 +231,7 @@
 		{
 			id: "5106000000000C00"
 			x: 10.0d
-			y: -2.0d
+			y: 2.0d
 			icon: "mekanism:pressurized_reaction_chamber"
 			title: "Etylen i tworzywo"
 			description: [
@@ -319,7 +319,7 @@
 		{
 			id: "5106000000001000"
 			x: 18.0d
-			y: 0.0d
+			y: 1.5d
 			icon: "mekanism:mekasuit_bodyarmor"
 			title: "Polon i MekaSuit"
 			description: [
