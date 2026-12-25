@@ -5359,6 +5359,10 @@ hash = "6d9d00dd70c0b9721c006f8a890dbcd3b249fb45538c039c32a7c65f84cbd28e"
 metafile = true
 
 [[files]]
+file = "mods/spawnerfix-1.0.0.jar"
+hash = "4eb95882519690d3d52e531c127bdc08b6ef4a2a7bc051f70755fdd7fa6ff164"
+
+[[files]]
 file = "mods/spirit.pw.toml"
 hash = "dafeda8ba53414304cde3ee4418dba90670c1e306f2d879f2f86c7976bec5086"
 metafile = true

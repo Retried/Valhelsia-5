@@ -21,6 +21,7 @@
 !/mods/leakfix-*.jar
 !/mods/vividcolors-*.jar
 !/mods/backupfix-*.jar
+!/mods/spawnerfix-*.jar
 /mods/*.jar.disabled
 
 # Build output of our own add-ons

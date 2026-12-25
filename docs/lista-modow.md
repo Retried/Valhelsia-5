@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko dziesięć plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `multiblocklistfix`, `leakfix`, `backupfix` i `vividcolors`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko dwanaście plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `oldworldfix`, `multiblocklistfix`, `leakfix`, `backupfix`, `spawnerfix` i `vividcolors`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 362 mody (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -119,6 +119,8 @@ To samo dotyczy [`oldworldfix`](../addons/old-world-fix/README.md), który przen
 [`leakfix`](../addons/memory-leak-fix/README.md) usuwa wycieki pamięci (zamknięte światy, stare modele, rozkłady pociągów Create) i zawieszanie się gry przez Applied Energistics 2 przy ponownym wejściu do świata. Jest po obu stronach, bo wyciek z pociągów dotyczy też serwera.
 
 [`backupfix`](../addons/backup-chunk-fix/README.md) sprawia, że Simple Backups przed kopią zapisuje na dysk wszystkie zmienione chunki. Bez niego Smooth Chunk Save pomija ten zapis i kopia może zawierać skrzynie starsze niż ekwipunek graczy. Działa tylko z Simple Backups 1.19.1-2.1.15.
+
+[`spawnerfix`](../addons/spawner-forceload-fix/README.md) zatrzymuje na forceloadowanych chunkach moby ze spawnerów, gdy gracz jest daleko, i ładuje te chunki od razu po restarcie serwera. Spawnery przestają też tworzyć moby, gdy w kwadracie 3×3 chunków jest ich już 100. Działa tylko z Open Parties and Claims 0.34.x.
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
