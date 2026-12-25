@@ -16,9 +16,149 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "supplementaries:sign_post_oak"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5103000000000110", type: "checkmark" }]
+			title: "Drogowskaz"
+			description: [
+				"Ten rozdział pokazuje mody, dzięki którym baza nie będzie sześcianem z desek. Gałęzie są niezależne, więc zacznij od tej, która cię ciekawi. Na początek wystarczą drewno i trochę żelaza."
+				""
+				"Pierwsza ozdoba to &6Sign Post&r z moda Supplementaries. Kliknij nim płot, a powstanie drogowskaz. Na jednym słupku mieszczą się dwie tabliczki."
+				""
+				"Kliknij tabliczkę, żeby wpisać tekst. Kucnij i kliknij pustą ręką, żeby ją odwrócić. Zwykły kompas ustawi ją w stronę spawnu świata."
+			]
+			tasks: [
+				{ id: "5103000000000110", type: "item", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "supplementaries:sign_posts" } }, title: "Dowolny Sign Post", icon: "supplementaries:sign_post_oak" }
+			]
+			rewards: [{ id: "5103000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5103000000000200"
+			x: 2.0d
+			y: -3.0d
+			title: "Mur pruski"
+			description: [
+				"&6Timber Frame&r z Supplementaries to pusta drewniana rama. Postaw ją i kliknij pełnym blokiem, a blok wypełni środek. Tak powstaje ściana z widocznymi belkami."
+				""
+				"Wersje Timber Brace i Timber Cross Brace mają belki na ukos. Jeśli włożysz do ramy &6Daub&r, dostaniesz jasną ścianę jak w starej chacie."
+				""
+				"Nie podoba ci się efekt? Kliknij ramę siekierą. Rama odpadnie, a blok ze środka zostanie."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000210", type: "item", item: "supplementaries:timber_frame" }
+			]
+			rewards: [{ id: "5103000000000220", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5103000000000300"
+			x: 2.0d
+			y: -1.5d
+			title: "Dłuto i wzory"
+			description: [
+				"&6Chisel&r z moda Rechiseled zmienia wygląd zwykłych bloków. Z desek, kamienia czy piaskowca zrobisz kafelki, belki, mozaiki i wiele innych wzorów."
+				""
+				"Weź dłuto do ręki i kliknij prawym przyciskiem. Włóż bloki, wybierz wzór i obejrzyj podgląd. Część wzorów ma opcję Connected textures, wtedy sąsiednie bloki łączą się w jedną dużą powierzchnię."
+				""
+				"Nic nie ryzykujesz, bo ten sam blok możesz potem przerobić na inny wzór."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000310", type: "item", item: "rechiseled:chisel" }
+			]
+			rewards: [{ id: "5103000000000320", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5103000000000400"
+			x: 2.0d
+			y: 0.0d
+			title: "Pionowe płyty i kielnia"
+			description: [
+				"Quark dodaje &6Vertical Slab&r, czyli płytę postawioną na sztorc. Przydaje się do cienkich ścian, wnęk i ram okiennych. Zrobisz ją ze zwykłych płyt."
+				""
+				"&6Trowel&r to kielnia, która stawia losowy blok z twojego paska. Połóż na nim na przykład Stone Bricks, Cracked Stone Bricks i Mossy Stone Bricks, a mur od razu będzie wyglądał na stary."
+				""
+				"Kielnia losuje spośród wszystkich bloków na pasku. Zabierz z niego skrzynie i pochodnie, zanim zaczniesz."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000410", type: "item", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "quark:vertical_slabs" } }, title: "Dowolny Vertical Slab", icon: "quark:oak_vertical_slab" }
+				{ id: "5103000000000411", type: "item", item: "quark:trowel" }
+			]
+			rewards: [{ id: "5103000000000420", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5103000000000500"
+			x: 2.0d
+			y: 1.5d
+			title: "Bloki w przebraniu"
+			description: [
+				"FramedBlocks daje bloki o nietypowych kształtach, które przejmują wygląd innego bloku. Dzięki nim zrobisz skośny dach z dowolnego materiału."
+				""
+				"Zacznij od &6Framed Cube&r, bo z niego powstają pozostałe kształty. Pierwszym będzie &6Framed Slope&r, czyli skos."
+				""
+				"Postaw skos i kliknij go zwykłym blokiem, na przykład Bricks. Zużyjesz jeden blok, a skos będzie wyglądał jak z cegły. Skrzynie i maszyny nie nadają się na przebranie."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000510", type: "item", item: "framedblocks:framed_cube" }
+				{ id: "5103000000000511", type: "item", item: "framedblocks:framed_slope" }
+			]
+			rewards: [{ id: "5103000000000520", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5103000000000600"
+			x: 4.0d
+			y: 1.5d
+			title: "Warsztat kształtów"
+			description: [
+				"&6Framing Saw&r to stół do wycinania kształtów. Włóż Framed Cube i wybierz kształt z listy, zamiast układać każdy w siatce."
+				""
+				"&6Framed Hammer&r zdejmuje przebranie. Kliknij nim blok, a materiał wróci do ekwipunku. Potem możesz włożyć inny."
+				""
+				"Kliknij ramę pyłem Glowstone Dust, a zacznie świecić. To dobry sposób na ukryte oświetlenie."
+			]
+			dependencies: ["5103000000000500"]
+			tasks: [
+				{ id: "5103000000000610", type: "item", item: "framedblocks:framing_saw" }
+				{ id: "5103000000000611", type: "item", item: "framedblocks:framed_hammer" }
+			]
+			rewards: [{ id: "5103000000000620", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5103000000000700"
+			x: 2.0d
+			y: 3.0d
+			title: "Aparat"
+			description: [
+				"Mod Exposure dodaje prawdziwy aparat na kliszę. Pochwal się budowlą albo zrób zdjęcie całej ekipy i powieś je na ścianie."
+				""
+				"Zrób &6Camera&r i kliszę. Na początek wybierz Black and White Film, bo najłatwiej ją wywołać. Kucnij i kliknij aparatem, żeby włożyć kliszę."
+				""
+				"Kliknij, żeby spojrzeć przez wizjer, i jeszcze raz, żeby zrobić zdjęcie. W ciemności pomoże lampa błyskowa: włóż do aparatu Redstone Lamp."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000710", type: "item", item: "exposure:camera" }
+				{ id: "5103000000000711", type: "item", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "exposure:film_rolls" } }, title: "Dowolna klisza", icon: "exposure:black_and_white_film" }
+			]
+			rewards: [{ id: "5103000000000720", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5103000000000800"
+			x: 4.0d
+			y: 3.0d
+			title: "Ciemnia"
+			description: [
+				"Wyjmij z aparatu kliszę ze zdjęciami i wywołaj ją w siatce rzemieślniczej. Do czarno-białej wystarczy butelka wody. Kolorowa wymaga trzech mikstur: Awkward, Thick i Mundane."
+				""
+				"Włóż wywołaną kliszę do bloku &6Lightroom&r. Dodaj papier i czarny barwnik, a do kolorowych zdjęć także Cyan, Magenta i Yellow Dye. Wybierz klatkę i kliknij Print."
+				""
+				"Gotowe &6Photograph&r możesz powiesić na ścianie albo włożyć do Photo Album."
+			]
+			dependencies: ["5103000000000700"]
+			tasks: [
+				{ id: "5103000000000810", type: "item", item: "exposure:lightroom" }
+				{ id: "5103000000000811", type: "item", item: "exposure:photograph" }
+			]
+			rewards: [{ id: "5103000000000820", type: "xp", xp: 30 }]
 		}
 	]
 	quest_links: [ ]
