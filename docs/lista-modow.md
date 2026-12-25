@@ -3,7 +3,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko osiem plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `multiblocklistfix` i `backupfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 357 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -74,6 +74,18 @@ Te trzy mody zmieniaj razem. Oficjalne EMI 1.1.24, ostatnie dla 1.19.2, działa 
 
 Na liście jest beta 0.8.4, najnowsza dla 1.19.2. Wymagana biblioteka DragonLib 2.2.24 jest wbudowana w plik moda, więc nie trzeba jej dodawać osobno. To inna biblioteka niż Create: Dragon Lib (`create_dragon_lib`), którą dołącza Create Enchantment Industry.
 
+## Exposure
+
+Aparat na kliszę, na liście jest 1.6.0, najnowsze wydanie dla 1.19.2. Zdjęcia zapisują się w folderze świata (`data/exposures`), osobny plik na każdą klatkę, więc kopia zapasowa świata je obejmuje. Gdy gracz ogląda własne zdjęcie, gra zapisuje je też jako PNG w folderze `exposures` jego instancji; wyłącza to `SavePhotographs` w `config/exposure-client.toml`.
+
+## Jedzenie i ME Requester
+
+Create: Central Kitchen 1.3.11.c używa w recepturach przedmiotu `seasonals:roasted_pumpkin`, którego nowsze Seasonals nie ma. Sześć poprawionych receptur z `seasonals:pumpkin_puree` jest w `kubejs/data/create_central_kitchen` i `kubejs/data/seasonals`.
+
+Twilight's Flavors & Delight powstało dla innej wersji Neapolitan, więc jego cztery kotły z koktajlami nie miały modeli. Poprawione pliki są w `config/openloader/resources/Log Fixes/assets/twilightdelight`.
+
+ME Requester działa z własnym buildem AE2 12.10.0. `packwiz curseforge add` przy modach do AE2 potrafi podmienić ten build na oficjalne AE2 12.9.12, więc po dodaniu takiego moda przywróć `mods/applied-energistics-2.pw.toml`.
+
 ## Klient i serwer
 
 Pole `side` mówi, gdzie mod jest potrzebny:
@@ -102,7 +114,7 @@ Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
 ## Mody wydajnościowe
 
-DoesPotatoTick zatrzymuje stworzenia dalej niż 4 chunki od gracza (2 w pionie). `config/doespotatotick-common.toml` dodaje do wyjątków MineColonies, Little Logistics, More Minecarts, Steam 'n' Rails, Create Big Cannons, Immersive Aircraft i zwykłe wagoniki, bo inaczej mieszkańcy kolonii i transport stają, gdy gracz odejdzie. Nowy mod z pojazdami lub pracującymi mobami trzeba tam dopisać. `config/defaultoptions/extra/config/doespotatotick-client.toml` wyłącza ukrywanie zatrzymanych stworzeń.
+DoesPotatoTick zatrzymuje stworzenia dalej niż 4 chunki od gracza (2 w pionie). `config/doespotatotick-common.toml` dodaje do wyjątków MineColonies, Little Logistics, More Minecarts, Steam 'n' Rails, Create Big Cannons, Immersive Aircraft, Man of Many Planes i zwykłe wagoniki, bo inaczej mieszkańcy kolonii i transport stają, gdy gracz odejdzie. Nowy mod z pojazdami lub pracującymi mobami trzeba tam dopisać. `config/defaultoptions/extra/config/doespotatotick-client.toml` wyłącza ukrywanie zatrzymanych stworzeń.
 
 Alternate Current przelicza pył redstone po swojemu. Układy, które zależą od kolejności aktualizacji, mogą działać inaczej niż w zwykłym Minecrafcie.
 
