@@ -1,8 +1,8 @@
 name = "Embeddium"
-filename = "embeddium-0.3.43+mc1.19.2.jar"
+filename = "embeddium-0.3.44+mc1.19.2.jar"
 side = "client"
 
 [download]
-url = "https://github.com/Retried/embeddium/releases/download/0.3.43-mc1.19.2/embeddium-0.3.43%2Bmc1.19.2.jar"
+url = "https://github.com/Retried/embeddium/releases/download/0.3.44-mc1.19.2/embeddium-0.3.44%2Bmc1.19.2.jar"
 hash-format = "sha256"
-hash = "69420e356eea56cb28f32dfde1ec3c0f316dc8b3938af5529e6b3192c2a5fd7f"
+hash = "e64da6bac9d4352a16276eac39a22d89b0dfaafbf22e13f893271b76d729a770"
