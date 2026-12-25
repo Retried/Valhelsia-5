@@ -16,9 +16,182 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "ad_astra:tier_1_rocket"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5115000000000110", type: "checkmark" }]
+			title: "Kierunek: gwiazdy"
+			description: [
+				"W tym rozdziale zbudujesz rakietę i polecisz na Księżyc, a potem coraz dalej. Każda planeta ma swój metal, a z niego powstaje następna, lepsza rakieta."
+				""
+				"Potrzebujesz dużo &6stali&r. Zrobisz ją w Immersive Engineering albo w Mekanism, więc zacznij od jednego z tych rozdziałów."
+				""
+				"&6Compressor&r prasuje sztabki w płyty, a &6Coal Generator&r daje mu prąd z węgla. Postaw je obok siebie. Szczegóły znajdziesz w podręczniku &6Astrodux&r."
+			]
+			tasks: [
+				{ id: "5115000000000110", type: "item", item: "ad_astra:compressor" }
+				{ id: "5115000000000111", type: "item", item: "ad_astra:coal_generator" }
+			]
+			rewards: [{ id: "5115000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5115000000000200"
+			x: 2.0d
+			y: 0.0d
+			title: "Pierwsza rakieta"
+			description: [
+				"Rakiety składa się w &6Nasa Workbench&r. Najpierw zrób części: nos, stateczniki, zbiorniki i silnik, a do tego bloki stali na kadłub."
+				""
+				"&6Launch Pad&r połóż pod gołym niebem i postaw rakietę na jego środku. Prawy przycisk to wejście do środka, a kucnięcie i prawy przycisk otwiera schowek i zbiornik paliwa."
+				""
+				"Jeszcze nie startuj! Bez paliwa rakieta nie ruszy, a bez skafandra zginiesz."
+			]
+			dependencies: ["5115000000000100"]
+			tasks: [
+				{ id: "5115000000000210", type: "item", item: "ad_astra:nasa_workbench" }
+				{ id: "5115000000000211", type: "item", item: "ad_astra:launch_pad" }
+				{ id: "5115000000000212", type: "item", item: "ad_astra:tier_1_rocket" }
+			]
+			rewards: [{ id: "5115000000000220", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5115000000000300"
+			x: 2.0d
+			y: 1.5d
+			title: "Paliwo na dwie strony"
+			description: [
+				"Ropa tryska z szybów na oceanach i bagnach. Nabierz jej wiadrami i przerób w &6Fuel Refinery&r na paliwo. Rafineria potrzebuje prądu."
+				""
+				"Jeden start zużywa &63 wiadra&r, więc na lot tam i z powrotem przygotuj 6. Trzy wlej do rakiety, a trzy włóż do jej schowka."
+				""
+				"Rakieta przyjmie też diesel z Immersive Petroleum i Create Diesel Generators."
+			]
+			dependencies: ["5115000000000100"]
+			tasks: [
+				{ id: "5115000000000310", type: "item", item: "ad_astra:fuel_refinery" }
+				{ id: "5115000000000311", type: "item", item: "ad_astra:fuel_bucket" }
+			]
+			rewards: [{ id: "5115000000000320", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5115000000000400"
+			x: 2.0d
+			y: -1.5d
+			title: "Czym oddychać"
+			description: [
+				"W kosmosie bez tlenu szybko zginiesz. Chroni cię tylko &6cały skafander&r: hełm, tors, spodnie i buty, z tlenem w środku."
+				""
+				"&6Oxygen Loader&r zamienia wodę w tlen. Zużywa jej bardzo dużo, więc najlepiej doprowadź ją rurami. Włóż do niego &6Space Suit&r, żeby go napełnić."
+				""
+				"Zapas w skafandrze jest mały. Weź kilka pełnych &6Oxygen Tank&r. Prawy przycisk przelewa z nich tlen do założonego skafandra."
+			]
+			dependencies: ["5115000000000100"]
+			tasks: [
+				{ id: "5115000000000410", type: "item", item: "ad_astra:oxygen_loader" }
+				{ id: "5115000000000411", type: "item", item: "ad_astra:oxygen_tank" }
+				{ id: "5115000000000412", type: "advancement", advancement: "ad_astra:space_suit", criterion: "", icon: "ad_astra:space_suit", title: "Zbierz cały skafander" }
+			]
+			rewards: [{ id: "5115000000000420", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5115000000000500"
+			x: 4.0d
+			y: 0.0d
+			icon: "ad_astra:moon_stone"
+			title: "Mały krok"
+			description: [
+				"&cSprawdź przed startem:&r pełny skafander, zapas tlenu, 3 wiadra paliwa na powrót, drugi &6Launch Pad&r, jedzenie, kilof i broń. Bez paliwa i platformy utkniesz na Księżycu."
+				""
+				"Wsiądź i naciśnij skok. Po odliczaniu rakieta wzleci i pokaże wybór planet. Przy lądowaniu &6trzymaj skok&r, żeby wyhamować, bo inaczej lądownik się rozbije. Rakietę i bagaż wyjmiesz z niego, gdy kucniesz i klikniesz prawym."
+				""
+				"Pod ziemią szukaj rudy &6Desh&r. Zwykłe pochodnie tu gasną, więc świeć pochodniami dusz."
+			]
+			dependencies: ["5115000000000200", "5115000000000300", "5115000000000400"]
+			tasks: [
+				{ id: "5115000000000510", type: "dimension", dimension: "ad_astra:moon", icon: "ad_astra:moon_stone", title: "Wyląduj na Księżycu" }
+				{ id: "5115000000000511", type: "item", item: "ad_astra:raw_desh" }
+			]
+			rewards: [{ id: "5115000000000520", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5115000000000600"
+			x: 6.0d
+			y: -1.5d
+			title: "Dom bez skafandra"
+			description: [
+				"&6Oxygen Distributor&r wypełnia tlenem szczelne pomieszczenie. Możesz w nim zdjąć skafander, więc to podstawa bazy na każdej planecie."
+				""
+				"Maszyna potrzebuje prądu i wody. Wodę dostarczy &6Water Pump&r postawiony nad jej źródłem, a prąd &6Solar Panel&r. Przycisk „Show” w oknie maszyny pokazuje, dokąd sięga tlen."
+				""
+				"Jeśli w ścianie jest dziura, okno maszyny cię ostrzeże. Nie zdejmuj hełmu, dopóki jej nie załatasz."
+			]
+			dependencies: ["5115000000000500"]
+			tasks: [
+				{ id: "5115000000000610", type: "item", item: "ad_astra:oxygen_distributor" }
+				{ id: "5115000000000611", type: "item", item: "ad_astra:water_pump" }
+				{ id: "5115000000000612", type: "item", item: "ad_astra:solar_panel" }
+			]
+			rewards: [{ id: "5115000000000620", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5115000000000700"
+			x: 6.0d
+			y: 0.0d
+			icon: "ad_astra:mars_stone"
+			title: "Czerwona planeta"
+			description: [
+				"Przywieź z Księżyca dużo Deshu. Z niego zrobisz zbiorniki, silnik i kadłub &6Tier 2 Rocket&r, która doleci na Marsa."
+				""
+				"Przygotowania są takie same: skafander, tlen, paliwo i platforma na powrót. Pod ziemią szukaj rudy &6Ostrum&r."
+				""
+				"Pod powierzchnią Marsa i Księżyca leży też &6Ice Shard&r. Przyda się w następnym kroku, więc zbieraj go po drodze."
+			]
+			dependencies: ["5115000000000500"]
+			tasks: [
+				{ id: "5115000000000710", type: "item", item: "ad_astra:tier_2_rocket" }
+				{ id: "5115000000000711", type: "dimension", dimension: "ad_astra:mars", icon: "ad_astra:mars_stone", title: "Wyląduj na Marsie" }
+				{ id: "5115000000000712", type: "item", item: "ad_astra:raw_ostrum" }
+			]
+			rewards: [{ id: "5115000000000720", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5115000000000800"
+			x: 8.0d
+			y: 0.0d
+			icon: "ad_astra:venus_stone"
+			title: "Gorące planety"
+			description: [
+				"&6Tier 3 Rocket&r z Ostrum doleci na Wenus i Merkurego. &cZwykły skafander tam nie wystarczy, spłoniesz.&r Zrób z Ostrum i netherytowej zbroi cały &6Netherite Space Suit&r."
+				""
+				"&6Cryo Freezer&r zamienia Ice Shard w lepsze paliwo. Na jeden start wystarczy 1 wiadro zamiast 3."
+				""
+				"Na Wenus szukaj rudy &6Calorite&r. Pada tam kwaśny deszcz, który rani mimo skafandra, więc chowaj się pod dachem."
+			]
+			dependencies: ["5115000000000700"]
+			tasks: [
+				{ id: "5115000000000810", type: "advancement", advancement: "ad_astra:netherite_space_suit", criterion: "", icon: "ad_astra:netherite_space_suit", title: "Zbierz cały netherytowy skafander" }
+				{ id: "5115000000000811", type: "item", item: "ad_astra:cryo_freezer" }
+				{ id: "5115000000000812", type: "item", item: "ad_astra:tier_3_rocket" }
+				{ id: "5115000000000813", type: "dimension", dimension: "ad_astra:venus", icon: "ad_astra:venus_stone", title: "Wyląduj na Wenus" }
+				{ id: "5115000000000814", type: "item", item: "ad_astra:raw_calorite" }
+			]
+			rewards: [{ id: "5115000000000820", type: "xp", xp: 80 }]
+		}
+		{
+			id: "5115000000000900"
+			x: 10.0d
+			y: 0.0d
+			icon: "ad_astra:glacio_stone"
+			title: "Inny układ słoneczny"
+			description: [
+				"Z Calorite zbudujesz &6Tier 4 Rocket&r, najlepszą rakietę w modzie. Poleci do układu Proxima Centauri, na lodową planetę &6Glacio&r."
+				""
+				"Glacio ma tlen, więc na miejscu możesz oddychać bez skafandra. Paliwo i platformę na powrót i tak zabierz."
+				""
+				"To ostatnia planeta. Jeśli zostanie ci Calorite, zrób &6Jet Suit&r, czyli skafander, w którym się lata. Ładuje się go w &6Energizer&r."
+			]
+			dependencies: ["5115000000000800"]
+			tasks: [
+				{ id: "5115000000000910", type: "item", item: "ad_astra:tier_4_rocket" }
+				{ id: "5115000000000911", type: "dimension", dimension: "ad_astra:glacio", icon: "ad_astra:glacio_stone", title: "Wyląduj na Glacio" }
+			]
+			rewards: [{ id: "5115000000000920", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]
