@@ -15,10 +15,208 @@
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
-			icon: "sophisticatedbackpacks:backpack"
+			icon: "akashictome:tome"
 			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5101000000000110", type: "checkmark" }]
+			description: [
+				"Ten rozdział pokazuje wygodne rzeczy, które przydają się od pierwszego dnia: plecak, szuflady, teleporty i ochronę własnego terenu. Nic nie musisz przygotowywać."
+				""
+				"Przy pierwszym wejściu do świata dostajesz &6Akashic Tome&r. To jedna księga z podręcznikami kilkunastu modów. Kliknij prawym, żeby wybrać podręcznik, a lewym w powietrze, żeby zamienić go z powrotem w Akashic Tome."
+				""
+				"Jeśli księga zginie, zrób nową &6z czterech półek na książki&r. Wersja z jedną półką jest pusta. Kolejny podręcznik dołożysz, łącząc go z księgą w siatce wytwarzania."
+			]
+			tasks: [{ id: "5101000000000110", type: "item", item: "akashictome:tome" }]
+			rewards: [{ id: "5101000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5101000000000200"
+			x: 2.0d
+			y: 0.0d
+			icon: "minecraft:crafting_table"
+			title: "Skąd wziąć recepturę"
+			description: [
+				"Lista przedmiotów obok ekwipunku to &6EMI&r. Najedź na przedmiot i naciśnij &6R&r, żeby zobaczyć, jak go zrobić, albo &6U&r, żeby zobaczyć, do czego służy."
+				""
+				"Przycisk z plusem przy recepturze układa składniki w siatce za ciebie. Wpisz w wyszukiwarkę &6@create&r, żeby zobaczyć tylko przedmioty z moda Create. Tak samo działa to z innymi modami."
+				""
+				"W tej książce też możesz kliknąć przedmiot w zadaniu, żeby otworzyć jego recepturę."
+			]
+			dependencies: ["5101000000000100"]
+			tasks: [{ id: "5101000000000210", type: "checkmark", title: "Umiem sprawdzić recepturę" }]
+			rewards: [{ id: "5101000000000220", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5101000000000300"
+			x: 2.0d
+			y: -2.0d
+			icon: "minecraft:chest"
+			title: "Przenieś skrzynię w rękach"
+			description: [
+				"Dzięki &6Carry On&r nie musisz opróżniać skrzyni przed przeprowadzką. Opróżnij obie ręce, kucnij i kliknij skrzynię prawym. Podniesiesz ją razem z zawartością. Kliknij prawym na ziemię, żeby ją odstawić."
+				""
+				"Tak samo przeniesiesz piec, a nawet krowę albo innego gracza. Im cięższy ładunek, tym wolniej idziesz. Niektórych bloków nie da się podnieść, na przykład maszyn z Create i sterów statków."
+			]
+			dependencies: ["5101000000000200"]
+			tasks: [{ id: "5101000000000310", type: "checkmark", title: "Skrzynia przeniesiona" }]
+			rewards: [{ id: "5101000000000320", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5101000000000400"
+			x: 2.0d
+			y: 2.0d
+			title: "Znajdź swój biom"
+			description: [
+				"&6Nature's Compass&r szuka biomów. Kliknij nim prawym, wybierz biom z listy i zacznij szukanie. Gdy kompas go znajdzie, wskaże kierunek i pokaże odległość."
+				""
+				"W paczce jest bardzo dużo biomów, a część drewna, roślin i zwierząt występuje tylko w niektórych z nich. Zrób kompas, zanim wybierzesz miejsce na bazę."
+			]
+			dependencies: ["5101000000000200"]
+			tasks: [{ id: "5101000000000410", type: "item", item: "naturescompass:naturescompass" }]
+			rewards: [{ id: "5101000000000420", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5101000000000500"
+			x: 4.0d
+			y: -4.0d
+			title: "Pierwszy plecak"
+			description: [
+				"&6Backpack&r daje 27 dodatkowych miejsc, czyli tyle, ile zwykła skrzynia. Zrób go jak najwcześniej, bo w paczce jest mnóstwo rodzajów przedmiotów i ekwipunek szybko się zapełnia."
+				""
+				"Włóż plecak do miejsca na plecy w oknie Curios i otwieraj go klawiszem &6B&r. Kucnij i kliknij prawym, żeby postawić go na ziemi jak skrzynię."
+			]
+			dependencies: ["5101000000000200"]
+			tasks: [{ id: "5101000000000510", type: "item", item: "sophisticatedbackpacks:backpack" }]
+			rewards: [{ id: "5101000000000520", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5101000000000600"
+			x: 6.0d
+			y: -4.0d
+			icon: "sophisticatedbackpacks:pickup_upgrade"
+			title: "Plecak, który sam zbiera"
+			description: [
+				"Plecak ma miejsca na ulepszenia. Prawie wszystkie powstają z &6Upgrade Base&r, więc zrób od razu kilka sztuk."
+				""
+				"Zacznij od &6Pickup Upgrade&r. Podnoszone przedmioty trafiają wtedy prosto do plecaka, a filtr w oknie ulepszenia ustala, które z nich. Później przerobisz je na Magnet Upgrade, który przyciąga przedmioty z okolicy."
+				""
+				"Przydatne są też Crafting Upgrade, czyli stół rzemieślniczy w plecaku, i Feeding Upgrade, które samo cię karmi."
+			]
+			dependencies: ["5101000000000500"]
+			tasks: [{ id: "5101000000000610", type: "item", item: "sophisticatedbackpacks:upgrade_base" }, { id: "5101000000000611", type: "item", item: "sophisticatedbackpacks:pickup_upgrade" }]
+			rewards: [{ id: "5101000000000620", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5101000000000700"
+			x: 8.0d
+			y: -4.0d
+			title: "Więcej ulepszeń naraz"
+			description: [
+				"W tej paczce lepszy plecak nie ma więcej miejsca na przedmioty, tylko &6więcej miejsc na ulepszenia&r. Zwykły ma jedno, żelazny dwa, złoty trzy, diamentowy pięć, a netherytowy siedem."
+				""
+				"Ulepszaj ten sam plecak, bo zawartość zostaje w środku. Gdy brakuje ci miejsca, dołóż &6Stack Upgrade&r, który powiększa stosy w plecaku."
+			]
+			dependencies: ["5101000000000600"]
+			tasks: [{ id: "5101000000000710", type: "item", item: "sophisticatedbackpacks:iron_backpack" }]
+			rewards: [{ id: "5101000000000720", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5101000000000800"
+			x: 4.0d
+			y: -2.0d
+			icon: "storagedrawers:oak_full_drawers_2"
+			title: "Szuflady zamiast skrzyń"
+			description: [
+				"Szuflada ze &6Storage Drawers&r trzyma dużo przedmiotów jednego rodzaju i pokazuje je z przodu. Idealnie nadaje się na bruk, ziemię, drewno i sztabki."
+				""
+				"Prawy przycisk wkłada stos z ręki, a szybkie podwójne kliknięcie wszystkie takie same przedmioty z ekwipunku. Lewy wyjmuje jedną sztukę, a lewy z kucaniem cały stos."
+				""
+				"Szuflady mają od jednej do czterech przegródek. Im mniej przegródek, tym więcej mieści każda z nich."
+			]
+			dependencies: ["5101000000000200"]
+			tasks: [{ id: "5101000000000810", type: "item", title: "Dowolne szuflady", icon: "storagedrawers:oak_full_drawers_2", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "storagedrawers:drawers" } } }]
+			rewards: [{ id: "5101000000000820", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5101000000000900"
+			x: 6.0d
+			y: -2.0d
+			title: "Jeden blok do całego magazynu"
+			description: [
+				"&6Drawer Controller&r łączy ścianę szuflad w jeden magazyn. Postaw go tak, żeby dotykał szuflad. Szuflady muszą też stykać się ze sobą."
+				""
+				"Kliknij kontroler prawym z przedmiotem w ręku, a trafi on do właściwej szuflady. Podwójne kliknięcie rozkłada cały ekwipunek, ale tylko to, co ma już swoją szufladę."
+				""
+				"Kontroler współpracuje też z lejami i rurami. Gdy magazyn zrobi się za duży, zajrzyj do rozdziału o Applied Energistics 2."
+			]
+			dependencies: ["5101000000000800"]
+			tasks: [{ id: "5101000000000910", type: "item", item: "storagedrawers:controller" }]
+			rewards: [{ id: "5101000000000920", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5101000000000A00"
+			x: 4.0d
+			y: 0.0d
+			icon: "waystones:warp_stone"
+			title: "Kamień do teleportacji"
+			description: [
+				"&6Waystones&r to kamienie, między którymi się teleportujesz. Często stoją w wioskach. Kliknij taki kamień prawym, żeby go zapamiętać."
+				""
+				"&6Warp Stone&r przenosi cię do dowolnego zapamiętanego kamienia. Przytrzymaj prawy przycisk i wybierz cel z listy. Potem musisz odczekać pięć minut."
+				""
+				"Podróż kosztuje poziomy doświadczenia: im dalej, tym więcej, ale najwyżej trzy. Zacznij od Warp Dust z pereł Endu i ametystu, a potem zrób z niego Warp Stone."
+			]
+			dependencies: ["5101000000000200"]
+			tasks: [{ id: "5101000000000A10", type: "item", item: "waystones:warp_dust" }, { id: "5101000000000A11", type: "item", item: "waystones:warp_stone" }]
+			rewards: [{ id: "5101000000000A20", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5101000000000B00"
+			x: 6.0d
+			y: 0.0d
+			title: "Waystone przy domu"
+			description: [
+				"Postaw własny &6Waystone&r w bazie i nadaj mu nazwę. Kliknięcie go prawym otwiera listę kamieni, więc na miejscu nie potrzebujesz Warp Stone. Kolejne ustaw przy kopalni i portalu do Netheru."
+				""
+				"Uwaga: receptura zużywa Warp Stone, więc zrób drugi, jeśli chcesz mieć go przy sobie."
+				""
+				"Na wyprawy zabieraj tani &6Return Scroll&r. To jednorazowy zwój, który przenosi do najbliższego zapamiętanego kamienia."
+			]
+			dependencies: ["5101000000000A00"]
+			tasks: [{ id: "5101000000000B10", type: "item", item: "waystones:waystone" }]
+			rewards: [{ id: "5101000000000B20", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5101000000000C00"
+			x: 4.0d
+			y: 2.0d
+			icon: "minecraft:filled_map"
+			title: "Zajmij swój teren"
+			description: [
+				"&6Open Parties and Claims&r chroni bazę. Na zajętym terenie obcy gracze nie mogą niszczyć ani stawiać bloków, ani otwierać twoich skrzyń."
+				""
+				"Naciśnij &6M&r, żeby otworzyć mapę. Przytrzymaj prawy przycisk, zaznacz obszar i wybierz &6Claim Selected&r. Musisz stać blisko, bo zajmiesz teren najwyżej pięć chunków od siebie. Masz limit 500 chunków."
+				""
+				"Teren oddasz tak samo, opcją Unclaim Selected. Grasz solo? Możesz tylko odhaczyć to zadanie."
+			]
+			dependencies: ["5101000000000200"]
+			tasks: [{ id: "5101000000000C10", type: "checkmark", title: "Baza jest zajęta" }]
+			rewards: [{ id: "5101000000000C20", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5101000000000D00"
+			x: 6.0d
+			y: 2.0d
+			icon: "minecraft:white_banner"
+			title: "Graj w drużynie"
+			description: [
+				"Drużyna ma &6wspólny postęp w tej książce&r. Załóż ją poleceniem &6/ftbteams party create Nazwa&r, a potem zaproś znajomych przez &6/ftbteams party invite Nick&r."
+				""
+				"Uwaga: kto jest w twojej drużynie, ma dostęp do twojego zajętego terenu, także do skrzyń. Zapraszaj tylko osoby, którym ufasz."
+				""
+				"Grasz solo? Odhacz zadanie i wybierz następny rozdział. Dobrym wyborem jest &6Jedzenie&r albo &6Create&r."
+			]
+			dependencies: ["5101000000000C00"]
+			tasks: [{ id: "5101000000000D10", type: "checkmark", title: "Drużyna gotowa albo gram solo" }]
+			rewards: [{ id: "5101000000000D20", type: "xp", xp: 10 }]
 		}
 	]
 	quest_links: [ ]
