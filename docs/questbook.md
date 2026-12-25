@@ -3,31 +3,29 @@
 Poradnik, który prowadzi gracza przez większość modów w paczce. Działa na FTB Quests. Pliki są w `config/ftbquests/quests/`:
 
 - `data.snbt` i `chapter_groups.snbt`: ustawienia książki i trzy grupy rozdziałów. Autorzy rozdziałów ich nie zmieniają.
-- `chapters/<nazwa>.snbt`: jeden rozdział, razem z tekstami. Rozdziały powstają równolegle, więc **zmieniaj tylko plik swojego rozdziału**.
+- `chapters/<nazwa>.snbt`: jeden rozdział, razem z tekstami.
 
-Dopóki książka powstaje, folder `chapters` jest wpisany w `.packwizignore`. Gracze dostają pustą książkę, a instalacja z `main` działa bez zmian. Dlatego w PR z rozdziałem **nie uruchamiaj `packwiz refresh` i nie zmieniaj `index.toml` ani `pack.toml`**. Ostatni PR usunie ten wpis i odświeży indeks dla całości.
+Po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `config`.
 
 ## Rozdziały
 
 | NN | Plik | Mody | Questów |
 |---|---|---|---|
-| 01 | `start` | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims | 10 |
-| 02 | `jedzenie` | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan | 8 |
-| 03 | `budowanie` | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure | 5 |
-| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons | 20 |
-| 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 10 |
-| 06 | `mekanism` | Mekanism, Generators, Tools | 12 |
-| 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 6 |
-| 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester | 12 |
-| 09 | `automatyzacja` | Integrated Dynamics i Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked | 8 |
-| 10 | `magia` | Ars Nouveau z Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 20 |
-| 11 | `swiat_i_walka` | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation | 8 |
-| 12 | `kolonie` | MineColonies | 5 |
-| 13 | `statki` | Valkyrien Skies z Eureką, Valkyrien Sails, Immersive Aircraft, Man of Many Planes | 8 |
-| 14 | `wymiary` | Twilight Forest, Aether, Blue Skies, Deeper and Darker | 12 |
-| 15 | `kosmos` | Ad Astra | 6 |
-
-Liczba questów to cel, nie limit. Kilka więcej lub mniej jest w porządku.
+| 01 | `start` | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims | 13 |
+| 02 | `jedzenie` | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan | 10 |
+| 03 | `budowanie` | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure | 8 |
+| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons | 25 |
+| 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 13 |
+| 06 | `mekanism` | Mekanism, Generators, Tools | 16 |
+| 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 10 |
+| 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester | 15 |
+| 09 | `automatyzacja` | Integrated Dynamics i Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked | 11 |
+| 10 | `magia` | Ars Nouveau z Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 25 |
+| 11 | `swiat_i_walka` | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation | 12 |
+| 12 | `kolonie` | MineColonies | 7 |
+| 13 | `statki` | Valkyrien Skies z Eureką, Valkyrien Sails, Immersive Aircraft, Man of Many Planes | 11 |
+| 14 | `wymiary` | Twilight Forest, Aether, Blue Skies, Deeper and Darker | 18 |
+| 15 | `kosmos` | Ad Astra | 9 |
 
 ## Format
 
@@ -124,8 +122,6 @@ Każdy quest musi dać się ukończyć w trybie przetrwania.
 
 Folder `--data` to spis z działającego serwera paczki: `items.tsv` (przedmioty i nazwy), `recipes.tsv`, `loot.tsv`, `tags.tsv`, `entities.txt`, `dimensions.txt` i `advancements.txt`. Nie ma go w repozytorium, bo zmienia się z każdym modem. Przedmiot znajdziesz poleceniem `python3 tools/questbook.py find "water wheel" --data <folder>`.
 
-## Zmiany w gotowej książce
-
-Gdy książka jest już w paczce (folderu `chapters` nie ma w `.packwizignore`), po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `config`.
+## Edytor w grze
 
 Nie zapisuj książki edytorem w grze prosto do repozytorium. Edytor zmienia kolejność pól we wszystkich plikach.
