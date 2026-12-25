@@ -18,6 +18,7 @@
 !/mods/environmentalfix-*.jar
 !/mods/multiblocklistfix-*.jar
 !/mods/leakfix-*.jar
+!/mods/vividcolors-*.jar
 !/mods/backupfix-*.jar
 /mods/*.jar.disabled
 

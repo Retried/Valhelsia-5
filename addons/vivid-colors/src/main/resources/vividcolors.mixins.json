@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.vividcolors.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "vividcolors.refmap.json",
+  "client": [
+    "GameRendererMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
