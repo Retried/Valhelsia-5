@@ -3,7 +3,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko osiem plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `multiblocklistfix` i `backupfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 352 mody (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -73,6 +73,10 @@ Te trzy mody zmieniaj razem. Oficjalne EMI 1.1.24, ostatnie dla 1.19.2, działa 
 ## Create Railways Navigator
 
 Na liście jest beta 0.8.4, najnowsza dla 1.19.2. Wymagana biblioteka DragonLib 2.2.24 jest wbudowana w plik moda, więc nie trzeba jej dodawać osobno. To inna biblioteka niż Create: Dragon Lib (`create_dragon_lib`), którą dołącza Create Enchantment Industry.
+
+## Exposure
+
+Aparat na kliszę, na liście jest 1.6.0, najnowsze wydanie dla 1.19.2. Zdjęcia zapisują się w folderze świata (`data/exposures`), osobny plik na każdą klatkę, więc kopia zapasowa świata je obejmuje. Oglądane zdjęcie zapisuje się też u gracza jako PNG w folderze `exposures` instancji; wyłącza to `SavePhotographs` w `config/exposure-client.toml`.
 
 ## Klient i serwer
 
