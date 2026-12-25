@@ -16,9 +16,485 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "ars_nouveau:novice_spell_book"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5110000000000110", type: "checkmark" }]
+			title: "Pięć szkół magii"
+			description: [
+				"W tej paczce jest kilka modów o magii i każdy działa po swojemu. Zacznij od jednego, a resztę poznaj później. Wszystkie pięć linii możesz rozwijać w dowolnej kolejności."
+				""
+				"&6Ars Nouveau&r: składasz własne czary z gotowych części."
+				"&6Botania&r: kwiaty produkują manę, a mana napędza maszyny i narzędzia."
+				"&6Malum&r: zbierasz dusze pokonanych mobów i przetapiasz je na ekwipunek."
+				"&6Iron's Spells 'n Spellbooks&r: szukasz zwojów w lochach i walczysz czarami."
+				"&6Forbidden \\& Arcanus&r: budujesz kuźnię i odprawiasz w niej rytuały."
+				""
+				"Na start wystarczą żelazo, złoto i kilka książek. Podręczniki do Ars Nouveau, Botanii i Iron's Spells masz w &6Akashic Tome&r."
+			]
+			tasks: [{ id: "5110000000000110", type: "checkmark", title: "Wybieram swoją szkołę" }]
+			rewards: [{ id: "5110000000000120", type: "xp", xp: 5 }]
+		}
+		{
+			id: "5110000000000200"
+			x: 2.0d
+			y: -4.0d
+			title: "Pierwsza księga czarów"
+			description: [
+				"&6Novice Spell Book&r to podstawa Ars Nouveau. Każdy czar zaczyna się od formy, na przykład Projectile, Touch albo Self. Za nią dokładasz efekty, na przykład Harm. Czary zużywają manę, która odnawia się sama."
+				""
+				"Czar układasz w oknie księgi. W tej paczce klawisz, który je otwiera, &cnie jest przypisany&r. Wejdź w ustawienia sterowania, znajdź kategorię Ars Nouveau i ustaw &6Open Book&r. Gotowy czar rzucasz prawym przyciskiem z księgą w ręce."
+				""
+				"Resztę opisuje Worn Notebook z Akashic Tome."
+			]
+			dependencies: ["5110000000000100"]
+			tasks: [{ id: "5110000000000210", type: "item", item: "ars_nouveau:novice_spell_book" }]
+			rewards: [{ id: "5110000000000220", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5110000000000300"
+			x: 4.0d
+			y: -4.0d
+			title: "Source Gem"
+			description: [
+				"&6Source&r to energia, którą zasilasz urządzenia Ars Nouveau. Kryształy &6Source Gem&r są składnikiem prawie wszystkich dalszych receptur."
+				""
+				"Znajdź drzewo Archwood. Rośnie rzadko, ale w każdym biomie, i ma kolorowe liście. Z jego desek zrób &6Imbuement Chamber&r, włóż do niej Amethyst Shard albo Lapis Lazuli i poczekaj. Komora działa sama, tylko powoli. Source z pobliskiego słoja ją przyspiesza."
+			]
+			dependencies: ["5110000000000200"]
+			tasks: [
+				{ id: "5110000000000310", type: "item", item: "ars_nouveau:imbuement_chamber" }
+				{ id: "5110000000000311", type: "item", item: "ars_nouveau:source_gem", count: 8L }
+			]
+			rewards: [{ id: "5110000000000320", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5110000000000400"
+			x: 4.0d
+			y: -6.0d
+			title: "Nowe glify"
+			description: [
+				"Każdą część czaru, czyli &6glif&r, trzeba najpierw poznać. Służy do tego &6Scribe's Table&r."
+				""
+				"Kliknij stół księgą, wybierz glif z listy i wrzuć na blat pokazane przedmioty. Stół pobierze też twoje doświadczenie. Potem użyj gotowego glifu, żeby się go nauczyć. Na początek przydaje się Break, który kopie bloki na odległość."
+				""
+				"Każdy poznany glif zwiększa też twoją manę."
+			]
+			dependencies: ["5110000000000200"]
+			tasks: [{ id: "5110000000000410", type: "item", item: "ars_nouveau:scribes_table" }]
+			rewards: [{ id: "5110000000000420", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5110000000000500"
+			x: 6.0d
+			y: -4.0d
+			title: "Zapas Source"
+			description: [
+				"Komora i większość urządzeń bierze energię ze słojów. &6Source Jar&r ją przechowuje, a &6Sourcelink&r produkuje."
+				""
+				"&6Agronomic Sourcelink&r zbiera Source z roślin, które rosną w pobliżu. Postaw go przy farmie, a słój obok niego. Mączka kostna nic nie da, bo liczy się tylko naturalny wzrost. Podręcznik opisuje też inne odmiany, na przykład Volcanic Sourcelink na paliwo."
+			]
+			dependencies: ["5110000000000300"]
+			tasks: [
+				{ id: "5110000000000510", type: "item", item: "ars_nouveau:source_jar" }
+				{ id: "5110000000000511", type: "item", item: "ars_nouveau:agronomic_sourcelink" }
+			]
+			rewards: [{ id: "5110000000000520", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5110000000000600"
+			x: 8.0d
+			y: -4.0d
+			title: "Enchanting Apparatus"
+			description: [
+				"Na tym stanowisku powstają najciekawsze rzeczy z Ars Nouveau: szaty, pierścienie, różdżki i przywoływane stworzenia."
+				""
+				"Postaw &6Arcane Core&r, a na nim &6Enchanting Apparatus&r. Dookoła, najwyżej 3 bloki dalej, ustaw &6Arcane Pedestal&r. Połóż składniki na postumentach, a na końcu kliknij aparat głównym przedmiotem. Jeśli receptura wymaga Source, trzymaj blisko pełny słój."
+				""
+				"Dobry pierwszy cel to Magebloom Seed. Z tej rośliny robi się szaty, które zwiększają manę. Potem spróbuj &6Starbuncle Charm&r: to zwierzątko przenosi przedmioty między skrzyniami."
+			]
+			dependencies: ["5110000000000500"]
+			tasks: [
+				{ id: "5110000000000610", type: "item", item: "ars_nouveau:arcane_core" }
+				{ id: "5110000000000611", type: "item", item: "ars_nouveau:enchanting_apparatus" }
+				{ id: "5110000000000612", type: "item", item: "ars_nouveau:arcane_pedestal", count: 4L }
+			]
+			rewards: [{ id: "5110000000000620", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5110000000000700"
+			x: 8.0d
+			y: -6.0d
+			icon: "ars_elemental:lesser_fire_focus"
+			title: "Mag jednego żywiołu"
+			description: [
+				"Dodatek &6Ars Elemental&r pozwala wybrać specjalizację: ogień, wodę, powietrze albo ziemię. Noszony &6Focus&r wzmacnia czary swojego żywiołu i obniża ich koszt."
+				""
+				"Zacznij od wersji Lesser. Powstaje w Imbuement Chamber, gdy na postumentach tuż obok leżą esencje wybranego żywiołu i złoto. Ma jednak wadę: osłabia czary pozostałych żywiołów. Pełny Focus tej wady nie ma, ale potrzebuje trofeum z Wilden Chimera."
+			]
+			dependencies: ["5110000000000600"]
+			tasks: [{ id: "5110000000000710", type: "item", title: "Dowolny Focus", icon: "ars_elemental:lesser_fire_focus", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "curios:an_focus" } } }]
+			rewards: [{ id: "5110000000000720", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5110000000000800"
+			x: 6.0d
+			y: -6.0d
+			title: "Drugi stopień magii"
+			description: [
+				"&6Mage's Spell Book&r odblokowuje glify drugiego stopnia i dłuższe czary. Daje też więcej many."
+				""
+				"Księgę ulepszasz w zwykłym stole rzemieślniczym. Będziesz potrzebować diamentów i Blaze Rod, więc czeka cię wyprawa do Netheru. Poznane glify i zapisane czary przechodzą do nowej księgi."
+				""
+				"Glify drugiego stopnia, na przykład Blink do krótkiej teleportacji, poznajesz tak samo jak wcześniej, na Scribe's Table."
+			]
+			dependencies: ["5110000000000400"]
+			tasks: [{ id: "5110000000000810", type: "item", item: "ars_nouveau:apprentice_spell_book" }]
+			rewards: [{ id: "5110000000000820", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5110000000000900"
+			x: 10.0d
+			y: -4.0d
+			title: "Wilden Chimera"
+			description: [
+				"To boss Ars Nouveau. Przywołasz go rytuałem, więc przygotuj &6Ritual Brazier&r i tabliczkę &6Summon Wilden&r."
+				""
+				"Połóż tabliczkę na palenisku i dorzuć na nie Wilden Spike, Wilden Horn i Wilden Wing. Wypadają z Wildenów, które nocą pojawiają się w lasach i zimnych biomach. Bez tych trzech dodatków przyjdą tylko zwykłe Wildeny. Rytuał zaczyna się, gdy klikniesz palenisko pustą ręką."
+				""
+				"&cWalcz daleko od bazy.&r Rytuał i sama Chimera niszczą bloki. Przyda się ekwipunek i czary drugiego stopnia. W nagrodę dostaniesz &6Wilden Tribute&r, potrzebny do Archmage Spell Book."
+			]
+			dependencies: ["5110000000000600", "5110000000000800"]
+			tasks: [
+				{ id: "5110000000000910", type: "item", item: "ars_nouveau:ritual_brazier" }
+				{ id: "5110000000000911", type: "item", item: "ars_nouveau:ritual_wilden_summon" }
+				{ id: "5110000000000912", type: "kill", entity: "ars_nouveau:wilden_boss", value: 1L }
+			]
+			rewards: [{ id: "5110000000000920", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5110000000000A00"
+			x: 2.0d
+			y: -2.0d
+			title: "Pure Daisy"
+			description: [
+				"W Botanii wszystko zaczyna się od świecących kwiatów &6Mystical Flower&r, które rosną na powierzchni. Przerób je na płatki i zrób &6Petal Apothecary&r."
+				""
+				"Wlej do niej wiadro wody, wrzuć białe płatki, a na końcu dowolne nasiona. Wyjdzie &6Pure Daisy&r. Posadź ją i obstaw kamieniem oraz kłodami. Po około minucie zmienią się w &6Livingrock&r i &6Livingwood&r, czyli główne materiały tego moda."
+				""
+				"Brakuje ci jakiegoś koloru? Zakop płatek w ziemi i użyj na nim mączki kostnej. Podręcznik to Lexica Botania w Akashic Tome."
+			]
+			dependencies: ["5110000000000100"]
+			tasks: [
+				{ id: "5110000000000A10", type: "item", item: "botania:apothecary_default" }
+				{ id: "5110000000000A11", type: "item", item: "botania:pure_daisy" }
+				{ id: "5110000000000A12", type: "item", item: "botania:livingrock", count: 8L }
+				{ id: "5110000000000A13", type: "item", item: "botania:livingwood_log", count: 8L }
+			]
+			rewards: [{ id: "5110000000000A20", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5110000000000B00"
+			x: 4.0d
+			y: -2.0d
+			title: "Pierwsza mana"
+			description: [
+				"Mana płynie zawsze tą samą drogą: kwiat ją tworzy, &6Mana Spreader&r wystrzeliwuje, a &6Mana Pool&r przechowuje."
+				""
+				"Najłatwiej zacząć od &6Endoflame&r, który spala węgiel i inne paliwo leżące na ziemi obok niego. Kwiat sam łączy się z najbliższym Spreaderem. Spreader wyceluj w Pool różdżką &6Wand of the Forest&r: kucnij i kliknij Spreader, a potem Pool. Tryb różdżki zmieniasz, klikając z kucnięciem w powietrze."
+				""
+				"Najechanie różdżką na blok pokazuje, ile jest w nim many."
+			]
+			dependencies: ["5110000000000A00"]
+			tasks: [
+				{ id: "5110000000000B10", type: "item", item: "botania:twig_wand" }
+				{ id: "5110000000000B11", type: "item", item: "botania:endoflame" }
+				{ id: "5110000000000B12", type: "item", item: "botania:mana_spreader" }
+				{ id: "5110000000000B13", type: "item", item: "botania:mana_pool" }
+			]
+			rewards: [{ id: "5110000000000B20", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5110000000000C00"
+			x: 6.0d
+			y: -2.0d
+			title: "Manasteel i runy"
+			description: [
+				"Wrzuć żelazo do Mana Pool, a zmieni się w &6Manasteel&r. Tak samo z Ender Pearl zrobisz Mana Pearl, a z diamentu Mana Diamond."
+				""
+				"Teraz zbuduj &6Runic Altar&r. Połóż na nim składniki i skieruj na niego Mana Spreader. Gdy ołtarz zbierze dość many, dorzuć Livingrock i kliknij różdżką. Zacznij od czterech run żywiołów oraz &6Rune of Mana&r, bo wszystkie pięć będzie potrzebne za chwilę."
+				""
+				"Z Manasteel zrobisz też narzędzia, które naprawiają się maną z noszonego zapasu, na przykład z Mana Tablet."
+			]
+			dependencies: ["5110000000000B00"]
+			tasks: [
+				{ id: "5110000000000C10", type: "item", item: "botania:manasteel_ingot", count: 8L }
+				{ id: "5110000000000C11", type: "item", item: "botania:runic_altar" }
+				{ id: "5110000000000C12", type: "item", item: "botania:rune_water" }
+				{ id: "5110000000000C13", type: "item", item: "botania:rune_fire" }
+				{ id: "5110000000000C14", type: "item", item: "botania:rune_earth" }
+				{ id: "5110000000000C15", type: "item", item: "botania:rune_air" }
+				{ id: "5110000000000C16", type: "item", item: "botania:rune_mana" }
+			]
+			rewards: [{ id: "5110000000000C20", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5110000000000D00"
+			x: 8.0d
+			y: -2.0d
+			title: "Terrasteel"
+			description: [
+				"&6Terrasteel&r to mocny stop, z którego powstają między innymi Terra Blade i Terra Shatterer. Jedna sztabka kosztuje mniej więcej pół pełnego Mana Pool, więc najpierw rozbuduj produkcję many."
+				""
+				"Ułóż kwadrat 3x3 z Lapis Lazuli Block i Livingrock w szachownicę. Układ pokazuje Lexica Botania. Na środku postaw &6Terrestrial Agglomeration Plate&r. Połóż jeden &6Spark&r nad płytą, a drugi nad Mana Pool, żeby mana płynęła sama."
+				""
+				"Potem wrzuć na płytę Manasteel Ingot, Mana Pearl i Mana Diamond. Nie podnoś ich w trakcie, bo stracisz całą wlaną manę."
+			]
+			dependencies: ["5110000000000C00"]
+			tasks: [
+				{ id: "5110000000000D10", type: "item", item: "botania:terra_plate" }
+				{ id: "5110000000000D11", type: "item", item: "botania:spark", count: 2L }
+				{ id: "5110000000000D12", type: "item", item: "botania:terrasteel_ingot" }
+			]
+			rewards: [{ id: "5110000000000D20", type: "xp", xp: 70 }]
+		}
+		{
+			id: "5110000000000E00"
+			x: 10.0d
+			y: -2.0d
+			title: "Handel z elfami"
+			description: [
+				"Portal do Alfheimu nie przeniesie ciebie, ale przeniesie przedmioty. Elfy wymieniają się na lepsze materiały, na przykład dwie sztabki Manasteel na jedną &6Elementium&r."
+				""
+				"Zbuduj ramę z Livingwood według Lexica Botania i wstaw w nią &6Elven Gateway Core&r. W pobliżu ustaw co najmniej dwa pełne Mana Pool, a nad każdym &6Natura Pylon&r. Portal otwierasz różdżką i wrzucasz przedmioty do środka."
+				""
+				"Wrzuć też samą Lexica Botania. Wróci z nowymi rozdziałami, w tym o Guardian of Gaia, czyli bossie tego moda. &cJest trudniejszy od Withera&r, więc poczekaj z nim na dobry ekwipunek."
+			]
+			dependencies: ["5110000000000D00"]
+			tasks: [
+				{ id: "5110000000000E10", type: "item", item: "botania:alfheim_portal" }
+				{ id: "5110000000000E11", type: "item", item: "botania:natura_pylon", count: 2L }
+				{ id: "5110000000000E12", type: "item", item: "botania:elementium_ingot" }
+			]
+			rewards: [{ id: "5110000000000E20", type: "xp", xp: 90 }]
+		}
+		{
+			id: "5110000000000F00"
+			x: 2.0d
+			y: 2.0d
+			title: "Kosa na dusze"
+			description: [
+				"W Malum surowcem są &6duchy&r, czyli kryształy z dusz pokonanych mobów. Zwykły miecz ich nie wydobędzie."
+				""
+				"Wykop pod ziemią &6Soulstone&r i przetop go w piecu. Potem zrób &6Crude Scythe&r i podręcznik &6Encyclopedia Arcana&r. Nie ma go w Akashic Tome, ale możesz go tam dołożyć."
+				""
+				"Moby zabite kosą zostawiają różne duchy. Zombie da Wicked i Earthen, szkielet głównie Arcane, a krowa Sacred i Earthen."
+			]
+			dependencies: ["5110000000000100"]
+			tasks: [
+				{ id: "5110000000000F10", type: "item", item: "malum:processed_soulstone", count: 4L }
+				{ id: "5110000000000F11", type: "item", item: "malum:crude_scythe" }
+				{ id: "5110000000000F12", type: "item", item: "malum:encyclopedia_arcana" }
+			]
+			rewards: [{ id: "5110000000000F20", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5110000000001000"
+			x: 4.0d
+			y: 2.0d
+			title: "Spirit Altar"
+			description: [
+				"Na &6Spirit Altar&r łączysz duchy z przedmiotami. Połóż na ołtarzu główny przedmiot, a potem dodaj duchy."
+				""
+				"Dodatkowe składniki kładź na Runewood Item Stand albo Runewood Item Pedestal, najwyżej 4 bloki od ołtarza. Drzewa Runewood rosną na równinach, a rzadziej w lasach."
+				""
+				"Zacznij od &6Hex Ash&r z prochu i ducha Arcane. Ten pył jest składnikiem wielu dalszych receptur."
+			]
+			dependencies: ["5110000000000F00"]
+			tasks: [
+				{ id: "5110000000001010", type: "item", item: "malum:spirit_altar" }
+				{ id: "5110000000001011", type: "item", item: "malum:runewood_item_stand", count: 2L }
+				{ id: "5110000000001012", type: "item", item: "malum:hex_ash" }
+			]
+			rewards: [{ id: "5110000000001020", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5110000000001100"
+			x: 6.0d
+			y: 2.0d
+			title: "Soulstained Steel"
+			description: [
+				"Z żelaza, Soulstone i duchów powstaje &6Soulstained Steel&r. Broń i narzędzia z tego metalu też wydobywają duchy, więc nie musisz już walczyć pierwszą kosą."
+				""
+				"Ulepsz ją na ołtarzu do &6Soulstained Steel Scythe&r. Jeśli chcesz się bronić, a nie tylko atakować, zrób z tej stali zbroję."
+				""
+				"Drugi metal Malum to Hallowed Gold. Zrobisz z niego Spirit Jar, który mieści ogromną liczbę duchów jednego rodzaju."
+			]
+			dependencies: ["5110000000001000"]
+			tasks: [
+				{ id: "5110000000001110", type: "item", item: "malum:soul_stained_steel_ingot", count: 4L }
+				{ id: "5110000000001111", type: "item", item: "malum:soul_stained_steel_scythe" }
+			]
+			rewards: [{ id: "5110000000001120", type: "xp", xp: 45 }]
+		}
+		{
+			id: "5110000000001200"
+			x: 8.0d
+			y: 2.0d
+			title: "Totemy i rytuały"
+			description: [
+				"Totem działa na okolicę: leczy, przyspiesza wzrost roślin albo kopie bloki. Do jego podstawy potrzebny jest duch Eldritch, który wypada z Endermana."
+				""
+				"Postaw &6Runewood Totem Base&r, a na niej słup z kłód Runewood. Kliknij każdą kłodę duchem, a potem podstawę pustą ręką. Na próbę ustaw od dołu Arcane, Sacred, Sacred. Taki totem powoli leczy wszystkich w pobliżu."
+				""
+				"&cPięć duchów Arcane pod rząd to Undirected Rite.&r Zmienia totem w Soulwood, a bloki wokół w skażoną ziemię. Soulwood otwiera dalszą część moda, ale odpraw ten rytuał z dala od domu."
+			]
+			dependencies: ["5110000000001100"]
+			tasks: [
+				{ id: "5110000000001210", type: "item", item: "malum:runewood_totem_base" }
+				{ id: "5110000000001211", type: "checkmark", title: "Uruchom dowolny totem" }
+			]
+			rewards: [{ id: "5110000000001220", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5110000000001300"
+			x: 2.0d
+			y: 4.0d
+			title: "Zwoje i księga"
+			description: [
+				"W Iron's Spells 'n Spellbooks nie wymyślasz czarów, tylko je znajdujesz. &6Scroll&r trafia się w skrzyniach w lochach i u wrogich magów. Zwój użyty z ręki znika, więc lepiej wpisać go do księgi."
+				""
+				"Zrób &6Ironbound Tome&r i &6Inscription Table&r. Połóż na stole księgę i zwój, wybierz miejsce i zapisz czar. Zwój można później odzyskać."
+				""
+				"Załóż księgę w jej miejscu w ekwipunku Curios. Domyślnie klawisz R wybiera czar, a V go rzuca. W tej paczce V bywa zajęty przez inne mody, więc w razie potrzeby zmień go w ustawieniach sterowania."
+			]
+			dependencies: ["5110000000000100"]
+			tasks: [
+				{ id: "5110000000001310", type: "item", title: "Dowolny Scroll", item: "irons_spellbooks:scroll" }
+				{ id: "5110000000001311", type: "item", item: "irons_spellbooks:inscription_table" }
+				{ id: "5110000000001312", type: "item", item: "irons_spellbooks:iron_spell_book" }
+			]
+			rewards: [{ id: "5110000000001320", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5110000000001400"
+			x: 4.0d
+			y: 4.0d
+			title: "Scroll Forge"
+			description: [
+				"&6Scroll Forge&r tworzy zwoje na zamówienie, więc nie musisz już liczyć na szczęście. Potrzebujesz papieru, atramentu i przedmiotu szkoły magii. Blaze Rod oznacza ogień, a Ender Pearl szkołę Ender. Pozostałe opisuje podręcznik."
+				""
+				"Atrament decyduje o rzadkości, a więc i o poziomie czaru. Znajdziesz go w skrzyniach i u magów, tak samo jak &6Arcane Essence&r."
+				""
+				"Z esencji zrobisz też lepszą księgę i ulepszysz skórzaną zbroję w Smithing Table. Taka zbroja zwiększa manę."
+			]
+			dependencies: ["5110000000001300"]
+			tasks: [
+				{ id: "5110000000001410", type: "item", item: "irons_spellbooks:scroll_forge" }
+				{ id: "5110000000001411", type: "item", item: "irons_spellbooks:arcane_essence", count: 8L }
+			]
+			rewards: [{ id: "5110000000001420", type: "xp", xp: 35 }]
+		}
+		{
+			id: "5110000000001500"
+			x: 6.0d
+			y: 4.0d
+			title: "The Dead King"
+			description: [
+				"&6Wayward Compass&r prowadzi do katakumb, w których śpi &6The Dead King&r. Po drodze czekają nieumarli i skrzynie pełne zwojów."
+				""
+				"Król wygląda jak martwy szkielet. Obudzi się dopiero, gdy go klikniesz, więc najpierw oczyść okolicę i przygotuj jedzenie oraz mikstury. &cWalka ma dwa etapy&r, a on sam używa magii krwi."
+				""
+				"Daje mnóstwo Arcane Essence i dobre zwoje. Może też zostawić własną księgę albo laskę."
+			]
+			dependencies: ["5110000000001400"]
+			tasks: [
+				{ id: "5110000000001510", type: "item", item: "irons_spellbooks:wayward_compass" }
+				{ id: "5110000000001511", type: "kill", entity: "irons_spellbooks:dead_king", value: 1L }
+			]
+			rewards: [{ id: "5110000000001520", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5110000000001600"
+			x: 6.0d
+			y: 5.5d
+			title: "Arcane Anvil"
+			description: [
+				"Na &6Arcane Anvil&r podnosisz poziom zwojów. Połącz zwój z atramentem o rzadkości następnego poziomu. Na tym kowadle wpiszesz też czar w broń, a zbroję i księgę ulepszysz kulami Upgrade Orb."
+				""
+				"W tej paczce kowadło wymaga netherytu."
+				""
+				"Do kul potrzebujesz Arcane Debris z głębi świata, które wykopie tylko netherytowy kilof, oraz Cinder Essence z Ancient Knight. Ci rycerze śpią w stosach zbroi w Netherze."
+			]
+			dependencies: ["5110000000001400"]
+			tasks: [{ id: "5110000000001610", type: "item", item: "irons_spellbooks:arcane_anvil" }]
+			rewards: [{ id: "5110000000001620", type: "xp", xp: 70 }]
+		}
+		{
+			id: "5110000000001700"
+			x: 2.0d
+			y: 7.5d
+			title: "Mundabitur Dust"
+			description: [
+				"Forbidden \\& Arcanus nie ma podręcznika, więc zaglądaj do EMI. Podstawą jest &6Arcane Crystal&r, rudę znajdziesz pod ziemią."
+				""
+				"Pokrusz kryształ, a z pyłu zrób &6Mundabitur Dust&r. Służy do uruchamiania większych budowli. Potrzebujesz do niego między innymi Phantom Membrane i Blaze Powder."
+				""
+				"Z obu pyłów i złota powstaje &6Deorum Ingot&r, główny metal tego moda. Zbieraj też ciemny kamień &6Darkstone&r, bo następny krok zużywa go bardzo dużo."
+			]
+			dependencies: ["5110000000000100"]
+			tasks: [
+				{ id: "5110000000001710", type: "item", item: "forbidden_arcanus:arcane_crystal", count: 4L }
+				{ id: "5110000000001711", type: "item", item: "forbidden_arcanus:mundabitur_dust" }
+				{ id: "5110000000001712", type: "item", item: "forbidden_arcanus:deorum_ingot", count: 2L }
+			]
+			rewards: [{ id: "5110000000001720", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5110000000001800"
+			x: 4.0d
+			y: 7.5d
+			icon: "forbidden_arcanus:hephaestus_forge"
+			title: "Hephaestus Forge"
+			description: [
+				"Ta kuźnia nie ma receptury. Musisz ułożyć okrągłą platformę o średnicy 9 bloków, a nad nią zostawić pustą przestrzeń. &6P&r to Polished Darkstone, &6A&r to Arcane Chiseled Polished Darkstone, &6C&r to Chiseled Arcane Polished Darkstone, a &8X&r to miejsce poza platformą."
+				""
+				"&8X&r &8X&r &8X&r P P P &8X&r &8X&r &8X&r"
+				"&8X&r P P P A P P P &8X&r"
+				"&8X&r P A P P P A P &8X&r"
+				"P P P P C P P P P"
+				"P A P C A C P A P"
+				"P P P P C P P P P"
+				"&8X&r P A P P P A P &8X&r"
+				"&8X&r P P P A P P P &8X&r"
+				"&8X&r &8X&r &8X&r P P P &8X&r &8X&r &8X&r"
+				""
+				"Na środku platformy postaw Smithing Table i kliknij go Mundabitur Dust. Uderzy piorun, a stół zmieni się w &6Hephaestus Forge&r. Piorun jest niegroźny."
+			]
+			dependencies: ["5110000000001700"]
+			tasks: [
+				{ id: "5110000000001810", type: "item", item: "forbidden_arcanus:polished_darkstone", count: 48L }
+				{ id: "5110000000001811", type: "item", item: "forbidden_arcanus:arcane_chiseled_polished_darkstone", count: 9L }
+				{ id: "5110000000001812", type: "item", item: "forbidden_arcanus:chiseled_arcane_polished_darkstone", count: 4L }
+				{ id: "5110000000001813", type: "checkmark", title: "Kuźnia stoi i działa" }
+			]
+			rewards: [{ id: "5110000000001820", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5110000000001900"
+			x: 6.0d
+			y: 7.5d
+			title: "Rytuał w kuźni"
+			description: [
+				"Rytuał wymaga czterech esencji: aurealu, dusz, krwi i doświadczenia. Aureal daje &6Aureal Bottle&r, a dusze wydobywasz z Soul Sand narzędziem &6Soul Extractor&r. Krew zbiera się sama, gdy coś traci zdrowie blisko kuźni."
+				""
+				"Ustaw wokół kuźni &6Darkstone Pedestal&r i rozłóż na nich składniki tak, jak pokazuje EMI. Główny przedmiot włóż do kuźni, a potem kliknij ją młotem &6Blacksmith Gavel&r."
+				""
+				"Celem jest &6Eternal Stella&r. Połączona w Smithing Table z narzędziem sprawia, że już się nie zużywa. Składnik Stellarite Piece wypada z rudy Stella Arcanum. &cTa ruda wybucha przy kopaniu.&r"
+			]
+			dependencies: ["5110000000001800"]
+			tasks: [
+				{ id: "5110000000001910", type: "item", item: "forbidden_arcanus:darkstone_pedestal", count: 4L }
+				{ id: "5110000000001911", type: "item", item: "forbidden_arcanus:soul_extractor" }
+				{ id: "5110000000001912", type: "item", item: "forbidden_arcanus:eternal_stella" }
+			]
+			rewards: [{ id: "5110000000001920", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]
