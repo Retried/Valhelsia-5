@@ -150,7 +150,7 @@ hash = "dbe1ba9e4c207ff58e3ccab2431a42051a6ec067ba13c88fc750cdf67d7f0842"
 
 [[files]]
 file = "config/doespotatotick-common.toml"
-hash = "a6e311627bf90384a3a68e487bf00c28c15ec1023c24c653dbf2217c7cba02af"
+hash = "e6780584290aa265afa8ef064b4938d4c3b849ec48c617cf5e0fbea614018e7f"
 
 [[files]]
 file = "config/domestication-innovation.toml"
@@ -1175,6 +1175,22 @@ hash = "7ad35acc3f6b35b7a291131d5ba63f79711fd3c2f9792f112325e252ca69f576"
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/trolldom/textures/mob_effect/water_charge.png"
 hash = "ef216ff9110a1343d670b58f122e9151a7cf7518d7817d8079f05fed3a816b5b"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/twilightdelight/blockstates/aurora_milkshake_cauldron.json"
+hash = "3f09fb9f4e6bd84e3c082b66d7c960d30af465800e3e11786dc8df7565b7024a"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/twilightdelight/blockstates/glacier_milkshake_cauldron.json"
+hash = "3d9ec178ec51efb5cf090d7801bb7d69d1f72d1942308e0f9861f8e93006dc6e"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/twilightdelight/blockstates/phytochemical_milkshake_cauldron.json"
+hash = "99fd98b623faee1a8f793951745a4c923957c119a08094483230a1262ec8a4d6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/twilightdelight/blockstates/torchberry_milkshake_cauldron.json"
+hash = "e82e31ff8f9b2580b6efa738fd50fb10e2ab266d0ded6395b97e89899bbda9c2"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/valhelsia_structures/blockstates/cut_stripped_lapidified_jungle_post.json"
@@ -3481,6 +3497,26 @@ file = "kubejs/data/biomesoplenty/advancements/biomesoplenty/all_biomes.json"
 hash = "bbd84df1819d30c169e4acc101ce8b01713c80b7d5b1752dcf1c9d26c096d3be"
 
 [[files]]
+file = "kubejs/data/create_central_kitchen/recipes/compacting/pumpkin_cake.json"
+hash = "e90256e0360c6ec85e1611758a68487cb6ce72e1997e87bc52f1b46aa610bb71"
+
+[[files]]
+file = "kubejs/data/create_central_kitchen/recipes/crafting/chocolate_pumpkin_muffin_from_dough.json"
+hash = "1f07c20f0a14651678dedd0ee1266623bcd363279117323fdf6bd410e68bfdbf"
+
+[[files]]
+file = "kubejs/data/create_central_kitchen/recipes/mixing/chocolate_pumpkin_muffin.json"
+hash = "d03c512819e922629efe698435707ec6794fed4ca6dea776bd5efb4ec4d8a4d7"
+
+[[files]]
+file = "kubejs/data/create_central_kitchen/recipes/mixing/pumpkin_ice_cream.json"
+hash = "a64925b43287f14175df5927b97e4e7b22f115d9647f2c14cd6a48d502c75030"
+
+[[files]]
+file = "kubejs/data/create_central_kitchen/recipes/mixing/pumpkin_milkshake.json"
+hash = "29e0d912a857edb6ac3e1fbd7405071cb184636ad2417d0e50ee310c734bf2e7"
+
+[[files]]
 file = "kubejs/data/environmental/forge/biome_modifier/remove_spawn/chicken.json"
 hash = "8fd00d4ac4c1fe988b0ef8e3706ffe52de95187c381050e241a3705627f96e86"
 
@@ -3495,6 +3531,10 @@ hash = "8fd00d4ac4c1fe988b0ef8e3706ffe52de95187c381050e241a3705627f96e86"
 [[files]]
 file = "kubejs/data/environmental/forge/biome_modifier/remove_spawn/sheep.json"
 hash = "8fd00d4ac4c1fe988b0ef8e3706ffe52de95187c381050e241a3705627f96e86"
+
+[[files]]
+file = "kubejs/data/seasonals/recipes/chocolate_pumpkin_muffin.json"
+hash = "17d87ac017851fa49d4b809675caaf186aac159611907599d7bf0b23ba7c280c"
 
 [[files]]
 file = "kubejs/server_scripts/advancements/remove.js"
@@ -4071,6 +4111,11 @@ hash = "ff54075e027c8b92cd02c42e5030108cffb34358b92fd3ab4adcaf47c9d5b898"
 metafile = true
 
 [[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "25b2eca5e2daab8114f81a6b0a64b85e80d252c84b75173829041919d32e02c6"
+metafile = true
+
+[[files]]
 file = "mods/copycats.pw.toml"
 hash = "574596b6cd1e6a36e1284a612ceda6605375c08f04cfaa6d7a598398ffee35ed"
 metafile = true
@@ -4093,6 +4138,11 @@ metafile = true
 [[files]]
 file = "mods/create-big-cannons.pw.toml"
 hash = "393280e2b18f284d6e7f9fac5606a2893ffe50440033a7cf0551d1eca20605dd"
+metafile = true
+
+[[files]]
+file = "mods/create-central-kitchen.pw.toml"
+hash = "289657e3473dfc22ba077229f980aee79c99f68957de99281ad3e85209208565"
 metafile = true
 
 [[files]]
@@ -4771,6 +4821,11 @@ hash = "1fa206fe672858fd1f7be5b09572566c103f6740d3cede8fcbcadb9340151d45"
 metafile = true
 
 [[files]]
+file = "mods/man-of-many-planes.pw.toml"
+hash = "bdd8f41e5ddac9bf3a17453c35974edaa2f947c1cffa18fe86dc74e4ce98f39c"
+metafile = true
+
+[[files]]
 file = "mods/max-health-fix.pw.toml"
 hash = "1a68e6d0ffd704bb3c7cdde74568b841cd110b82c39d3beebc63886156f3da7b"
 metafile = true
@@ -4798,6 +4853,11 @@ metafile = true
 [[files]]
 file = "mods/melody.pw.toml"
 hash = "385f69fd067848088bb1c7ac4689d19baf034dae29bb637cd21cf81994cfd1fd"
+metafile = true
+
+[[files]]
+file = "mods/merequester.pw.toml"
+hash = "a18b83ec24d1efa94e5dbada05b5eef1d8e82bfc6dc3d501368ff180097374de"
 metafile = true
 
 [[files]]
@@ -5331,6 +5391,11 @@ metafile = true
 [[files]]
 file = "mods/twilightforestfix-1.0.0.jar"
 hash = "fde93b2a09feab93795d7679a94f9d2bd7901d783fe88579e485a2fb9f05b1a7"
+
+[[files]]
+file = "mods/twilights-flavors-delight.pw.toml"
+hash = "39198b6b9022e2842aedb25c8c3ce3fe2b082f1af45933aa81bfb946b88c3d6a"
+metafile = true
 
 [[files]]
 file = "mods/upgrade-aquatic.pw.toml"
