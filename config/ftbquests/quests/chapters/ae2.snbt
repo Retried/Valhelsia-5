@@ -16,9 +16,295 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "ae2:controller"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5108000000000110", type: "checkmark" }]
+			title: "Zacznij od korby"
+			description: [
+				"&6Applied Energistics 2&r zamienia salę pełną skrzyń w jeden cyfrowy magazyn, a potem sam wytwarza w nim przedmioty. Do startu wystarczą żelazo, miedź i patyki."
+				""
+				"&6Charger&r ładuje przedmioty energią. Postaw go, przyłóż &6Wooden Crank&r z góry lub z dołu i kręć prawym przyciskiem myszy. Prąd z innych modów nie jest jeszcze potrzebny."
+				""
+				"Podręcznik moda, &6Guide&r, znajdziesz w Akashic Tome."
+			]
+			tasks: [
+				{ id: "5108000000000110", type: "item", item: "ae2:charger" }
+				{ id: "5108000000000111", type: "item", item: "ae2:crank" }
+			]
+			rewards: [{ id: "5108000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5108000000000200"
+			x: 2.0d
+			y: 0.0d
+			title: "Kompas na meteoryt"
+			description: [
+				"Nowoczesne części AE2 pochodzą z meteorytów. Włóż zwykły kompas do &6Chargera&r i kręć korbą, aż zamieni się w &6Meteorite Compass&r."
+				""
+				"Idź tam, gdzie wskazuje. Meteoryty są tylko w Overworldzie, często pod ziemią. Gdy igła szybko się kręci, kop w tym miejscu. Gdy kręci się powoli, w pobliżu nic nie ma, więc szukaj na nowych terenach."
+				""
+				"Weź żelazny kilof lub lepszy, bo słabszym nie zbierzesz &6Sky Stone&r."
+			]
+			dependencies: ["5108000000000100"]
+			tasks: [
+				{ id: "5108000000000210", type: "item", item: "ae2:meteorite_compass" }
+			]
+			rewards: [{ id: "5108000000000220", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5108000000000300"
+			x: 4.0d
+			y: 0.0d
+			icon: "ae2:silicon_press"
+			title: "Serce meteorytu"
+			description: [
+				"Przekop się do środka meteorytu i rozbij &6Mysterious Cube&r. Wypadną z niego cztery prasy, wzorce do robienia procesorów. Nie używaj Silk Touch, bo dostaniesz sam sześcian. Możesz go wtedy postawić i rozbić zwykłym kilofem."
+				""
+				"Zabierz też dużo &6Sky Stone&r oraz kwarc ze środka. Budding Certus Quartz na razie zostaw na miejscu."
+				""
+				"Jeden komplet pras wystarczy, bo każdą można skopiować w Inscriberze."
+			]
+			dependencies: ["5108000000000200"]
+			tasks: [
+				{ id: "5108000000000310", type: "item", item: "ae2:silicon_press" }
+				{ id: "5108000000000311", type: "item", item: "ae2:logic_processor_press" }
+				{ id: "5108000000000312", type: "item", item: "ae2:calculation_processor_press" }
+				{ id: "5108000000000313", type: "item", item: "ae2:engineering_processor_press" }
+			]
+			rewards: [{ id: "5108000000000320", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5108000000000400"
+			x: 6.0d
+			y: -1.0d
+			icon: "ae2:engineering_processor"
+			title: "Procesory"
+			description: [
+				"&6Inscriber&r drukuje układy scalone. Prasa w górnym polu odciska obwód na materiale i nie zużywa się. Drugi krok łączy gotowy obwód, redstone i &6Printed Silicon&r w procesor."
+				""
+				"Są trzy rodzaje: Logic, Calculation i Engineering. Trafiają do prawie każdej maszyny AE2, więc zrób zapas."
+				""
+				"Korba działa także na Inscriberze. Kliknij przedmiot w zadaniu, żeby zobaczyć kolejne kroki."
+			]
+			dependencies: ["5108000000000300"]
+			tasks: [
+				{ id: "5108000000000410", type: "item", item: "ae2:inscriber" }
+				{ id: "5108000000000411", type: "item", item: "ae2:logic_processor" }
+				{ id: "5108000000000412", type: "item", item: "ae2:calculation_processor" }
+				{ id: "5108000000000413", type: "item", item: "ae2:engineering_processor" }
+			]
+			rewards: [{ id: "5108000000000420", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5108000000000500"
+			x: 6.0d
+			y: 1.0d
+			icon: "ae2:fluix_crystal"
+			title: "Fluix"
+			description: [
+				"Naładuj &6Certus Quartz Crystal&r w Chargerze. Potem wrzuć do jednej kałuży wody naładowany kryształ, redstone i zwykły Nether Quartz. Po chwili zmienią się w &6Fluix Crystal&r."
+				""
+				"Z fluixu powstają kable i większość urządzeń sieci. Certus Quartz zbierzesz w meteorycie, a stałe źródło opisuje quest „Farma kwarcu”."
+			]
+			dependencies: ["5108000000000300"]
+			tasks: [
+				{ id: "5108000000000510", type: "item", item: "ae2:charged_certus_quartz_crystal" }
+				{ id: "5108000000000511", type: "item", item: "ae2:fluix_crystal" }
+			]
+			rewards: [{ id: "5108000000000520", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5108000000000600"
+			x: 6.0d
+			y: 3.0d
+			title: "Farma kwarcu"
+			description: [
+				"&6Budding Certus Quartz&r działa jak budding amethyst: rosną na nim kryształy. Zbieraj tylko w pełni wyrośnięte, bo pąki dają sam pył."
+				""
+				"&6Crystal Growth Accelerator&r postawiony obok przyspiesza wzrost. Potrzebuje prądu z sieci albo korby."
+				""
+				"Blok z czasem się zużywa. Odnowisz go, gdy wykopiesz go z Silk Touch i wrzucisz do wody z naładowanym kryształem. Tylko &6Flawless&r jest wieczny, ale wykopany zawsze traci jakość, nawet z Silk Touch. Zbuduj farmę przy nim."
+			]
+			dependencies: ["5108000000000500"]
+			tasks: [
+				{ id: "5108000000000610", type: "item", item: "ae2:quartz_growth_accelerator" }
+			]
+			rewards: [{ id: "5108000000000620", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5108000000000700"
+			x: 8.0d
+			y: 0.0d
+			icon: "ae2:energy_acceptor"
+			title: "Prąd dla sieci"
+			description: [
+				"Sieć ME cały czas zużywa energię. &6Energy Acceptor&r przyjmuje prąd z innych modów, na przykład z Mekanism albo Immersive Engineering, i zamienia go na energię AE."
+				""
+				"Nie masz jeszcze prądu? &6Vibration Chamber&r spala węgiel i zasila sieć bezpośrednio."
+				""
+				"Urządzenia łączysz przez &6Fluix ME Glass Cable&r. Gdy zabraknie energii, terminal przestanie działać, ale przedmioty nie przepadną."
+			]
+			dependencies: ["5108000000000400", "5108000000000500"]
+			tasks: [
+				{ id: "5108000000000710", type: "item", item: "ae2:energy_acceptor" }
+				{ id: "5108000000000711", type: "item", item: "ae2:fluix_glass_cable" }
+			]
+			rewards: [{ id: "5108000000000720", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5108000000000800"
+			x: 10.0d
+			y: 0.0d
+			icon: "ae2:drive"
+			title: "Pierwszy magazyn"
+			description: [
+				"Połącz kablem trzy rzeczy: zasilanie, &6ME Drive&r i &6ME Crafting Terminal&r. Do Drive'a włóż &6ME Item Storage Cell&r. Od teraz wszystko, co odłożysz w terminalu, leży w tej komórce, a Ty masz wyszukiwarkę i stół rzemieślniczy w jednym oknie."
+				""
+				"Komórka mieści najwyżej 63 rodzaje przedmiotów, niezależnie od rozmiaru. Kilka małych bywa więc lepszych niż jedna duża."
+				""
+				"Wyjęta komórka zachowuje zawartość. Nie zgub jej!"
+			]
+			dependencies: ["5108000000000700"]
+			tasks: [
+				{ id: "5108000000000810", type: "item", item: "ae2:drive" }
+				{ id: "5108000000000811", type: "item", item: "ae2:item_storage_cell_1k" }
+				{ id: "5108000000000812", type: "item", item: "ae2:crafting_terminal" }
+			]
+			rewards: [{ id: "5108000000000820", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5108000000000900"
+			x: 12.0d
+			y: 0.0d
+			icon: "ae2:controller"
+			title: "Kanały i kontroler"
+			description: [
+				"Większość urządzeń zajmuje jeden &6kanał&r. Sieć bez kontrolera obsłuży osiem takich urządzeń, a przy dziewiątym wszystkie przestaną działać."
+				""
+				"&6ME Controller&r znosi ten limit. Każda jego ściana daje osobną linię: zwykły kabel niesie 8 kanałów, a &6Fluix ME Dense Covered Cable&r 32. Prowadź kable jak gałęzie drzewa, bez pętli."
+				""
+				"Bloki kontrolera muszą się stykać, a w jednej sieci może być tylko jeden kontroler."
+			]
+			dependencies: ["5108000000000800"]
+			tasks: [
+				{ id: "5108000000000910", type: "item", item: "ae2:controller" }
+				{ id: "5108000000000911", type: "item", item: "ae2:fluix_covered_dense_cable" }
+			]
+			rewards: [{ id: "5108000000000920", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5108000000000A00"
+			x: 12.0d
+			y: -2.0d
+			icon: "ae2:storage_bus"
+			title: "Magazyn sam się obsługuje"
+			description: [
+				"&6ME Import Bus&r wyciąga przedmioty z maszyny lub skrzyni do sieci. &6ME Export Bus&r wysyła z sieci to, co ustawisz w jego oknie."
+				""
+				"&6ME Storage Bus&r pokazuje w terminalu zawartość podłączonej skrzyni albo szuflad ze Storage Drawers, bez przenoszenia czegokolwiek. To dobry sposób na masowe surowce, takie jak bruk."
+				""
+				"Każda z tych części zajmuje kanał."
+			]
+			dependencies: ["5108000000000800"]
+			tasks: [
+				{ id: "5108000000000A10", type: "item", item: "ae2:import_bus" }
+				{ id: "5108000000000A11", type: "item", item: "ae2:export_bus" }
+				{ id: "5108000000000A12", type: "item", item: "ae2:storage_bus" }
+			]
+			rewards: [{ id: "5108000000000A20", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5108000000000B00"
+			x: 14.0d
+			y: 0.0d
+			icon: "ae2:pattern_provider"
+			title: "Wzory"
+			description: [
+				"W &6ME Pattern Encoding Terminal&r zapisujesz receptury na pustych wzorach (&6Blank Pattern&r). Tryb Crafting służy do stołu rzemieślniczego, a Processing do maszyn."
+				""
+				"Gotowy wzór włóż do &6ME Pattern Providera&r. Obok postaw &6Molecular Assembler&r, który sam złoży przedmiot i odda go do sieci."
+				""
+				"Dla wzorów Processing zamiast Assemblera postaw maszynę, na przykład piec. Jej wynik musi wrócić do sieci, choćby przez Import Bus."
+			]
+			dependencies: ["5108000000000900"]
+			tasks: [
+				{ id: "5108000000000B10", type: "item", item: "ae2:pattern_encoding_terminal" }
+				{ id: "5108000000000B11", type: "item", item: "ae2:pattern_provider" }
+				{ id: "5108000000000B12", type: "item", item: "ae2:molecular_assembler" }
+			]
+			rewards: [{ id: "5108000000000B20", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5108000000000C00"
+			x: 16.0d
+			y: 0.0d
+			title: "Wytwarzanie na zamówienie"
+			description: [
+				"Zleceniami steruje &6Crafting CPU&r. Najmniejszy to jeden blok &6Crafting Storage&r podłączony do sieci. Większy musi być pełnym prostopadłościanem. &6Crafting Co-Processing Unit&r pozwala robić kilka kroków naraz."
+				""
+				"Teraz kliknij w terminalu przedmiot, który ma wzór, i podaj liczbę. Jeśli masz go już w zapasie, użyj środkowego przycisku myszy. Sieć zrobi też wszystkie półprodukty, do których ma wzory."
+				""
+				"Jeden CPU prowadzi jedno zlecenie."
+			]
+			dependencies: ["5108000000000B00"]
+			tasks: [
+				{ id: "5108000000000C10", type: "item", item: "ae2:1k_crafting_storage" }
+			]
+			rewards: [{ id: "5108000000000C20", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5108000000000D00"
+			x: 18.0d
+			y: 0.0d
+			title: "Stały zapas"
+			description: [
+				"&6ME Requester&r pilnuje, żeby ważnych rzeczy nigdy nie zabrakło. Wybierz przedmiot i liczbę do utrzymania, a on sam zleci brakujące sztuki. Dobrze zacząć od procesorów i kabli."
+				""
+				"Przedmiot musi mieć wzór w sieci, a zlecenie zajmuje jeden Crafting CPU. Dołóż więc osobny CPU, żeby nie blokować własnych zamówień."
+				""
+				"Zniszczony Requester traci ustawienia. Skopiujesz je wcześniej na &6Memory Card&r."
+			]
+			dependencies: ["5108000000000C00"]
+			tasks: [
+				{ id: "5108000000000D10", type: "item", item: "merequester:requester" }
+			]
+			rewards: [{ id: "5108000000000D20", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5108000000000E00"
+			x: 14.0d
+			y: -2.0d
+			icon: "ae2:wireless_crafting_terminal"
+			title: "Magazyn w kieszeni"
+			description: [
+				"&6Wireless Crafting Terminal&r otwiera magazyn z daleka. Naładuj go w Chargerze i połącz z siecią w &6ME Security Terminalu&r. W sieci musi też stać &6ME Wireless Access Point&r, a &6Wireless Booster&r zwiększa jego zasięg."
+				""
+				"&cUwaga:&r po postawieniu Security Terminala z sieci korzysta tylko jego właściciel. Znajomym daj dostęp przez &6Biometric Card&r. Pusta karta ustala uprawnienia dla wszystkich pozostałych."
+				""
+				"Dodatek Wireless Terminals ma też terminal do wzorów i &6Magnet Card&r."
+			]
+			dependencies: ["5108000000000900"]
+			tasks: [
+				{ id: "5108000000000E10", type: "item", item: "ae2:wireless_access_point" }
+				{ id: "5108000000000E11", type: "item", item: "ae2:security_station" }
+				{ id: "5108000000000E12", type: "item", item: "ae2:wireless_crafting_terminal" }
+			]
+			rewards: [{ id: "5108000000000E20", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5108000000000F00"
+			x: 14.0d
+			y: 2.0d
+			title: "Gazy z Mekanism"
+			description: [
+				"Dzięki &6Applied Mekanistics&r sieć przechowuje też chemikalia z Mekanism, na przykład wodór i tlen. Włóż &6ME Chemical Storage Cell&r do Drive'a, a pojawią się w zwykłym terminalu."
+				""
+				"Import Bus, Export Bus i wzory Processing działają z nimi tak samo jak z przedmiotami."
+				""
+				"Substancji radioaktywnych ta komórka nie przyjmie. Trzymaj je w pojemnikach z Mekanism."
+			]
+			dependencies: ["5108000000000900"]
+			tasks: [
+				{ id: "5108000000000F10", type: "item", item: "appmek:chemical_storage_cell_1k" }
+			]
+			rewards: [{ id: "5108000000000F20", type: "xp", xp: 30 }]
 		}
 	]
 	quest_links: [ ]
