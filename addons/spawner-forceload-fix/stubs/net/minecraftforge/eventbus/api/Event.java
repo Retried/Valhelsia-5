@@ -7,4 +7,7 @@ public class Event {
 
     public void setResult(Result result) {
     }
+
+    public void setCanceled(boolean canceled) {
+    }
 }

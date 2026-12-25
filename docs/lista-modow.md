@@ -120,7 +120,7 @@ To samo dotyczy [`oldworldfix`](../addons/old-world-fix/README.md), który przen
 
 [`backupfix`](../addons/backup-chunk-fix/README.md) sprawia, że Simple Backups przed kopią zapisuje na dysk wszystkie zmienione chunki. Bez niego Smooth Chunk Save pomija ten zapis i kopia może zawierać skrzynie starsze niż ekwipunek graczy. Działa tylko z Simple Backups 1.19.1-2.1.15.
 
-[`spawnerfix`](../addons/spawner-forceload-fix/README.md) zatrzymuje na forceloadowanych chunkach moby ze spawnerów, gdy gracz jest daleko, i ładuje te chunki od razu po restarcie serwera. Działa tylko z Open Parties and Claims 0.34.x.
+[`spawnerfix`](../addons/spawner-forceload-fix/README.md) zatrzymuje na forceloadowanych chunkach moby ze spawnerów, gdy gracz jest daleko, i ładuje te chunki od razu po restarcie serwera. Spawnery przestają też tworzyć moby, gdy w kwadracie 3×3 chunków jest ich już 100. Działa tylko z Open Parties and Claims 0.34.x.
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 

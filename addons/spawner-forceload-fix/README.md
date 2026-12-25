@@ -10,6 +10,8 @@ Dotyczy chunków oznaczonych do forceloadu w Open Parties and Claims i komendą 
 
 **Forceload po restarcie serwera.** Open Parties and Claims 0.34.1 wczytuje działki, zanim powstaną wymiary, więc nie może załadować chunków. Robi to dopiero, gdy właściciel się zaloguje. Dodatek odświeża je zaraz po starcie. Nadal decydują ustawienia działek: chunki gracza offline ładują się tylko z włączonym `offlineForceload`.
 
+**Zapchane farmy.** Spawnery liczą tylko moby tuż obok siebie, a Loonium nie liczy ich wcale. Farma, która odprowadza moby dalej, mogła więc zapełniać się bez końca. Z dodatkiem nowe moby ze spawnerów nie pojawiają się, jeśli w którymś kwadracie 3×3 chunków w tym miejscu jest ich już 100. Limit działa wszędzie, także bez działki. Nie usuwa mobów, które już są w świecie. Nie obejmuje naturalnie pojawiających się mobów ani spawnerów, które mają zapisane własne dane moba (na przykład ekwipunek), bo gra nie oznacza takich mobów jako pochodzących ze spawnera.
+
 ## Czego nie zmienia
 
 - Zwykły spawner potrzebuje gracza w odległości 16 bloków, a Soul Cage poziomów 1, 2 i 3 w odległości 16, 24 i 32 bloków.

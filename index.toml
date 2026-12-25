@@ -5360,7 +5360,7 @@ metafile = true
 
 [[files]]
 file = "mods/spawnerfix-1.0.0.jar"
-hash = "9d06ea98cf2a00b113cebb3fe738c753a38bd8f11faa5ad90b6a5cc9d4fa1cb3"
+hash = "4eb95882519690d3d52e531c127bdc08b6ef4a2a7bc051f70755fdd7fa6ff164"
 
 [[files]]
 file = "mods/spirit.pw.toml"

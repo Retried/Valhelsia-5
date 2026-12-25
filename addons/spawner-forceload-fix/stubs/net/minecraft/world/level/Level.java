@@ -1,5 +1,8 @@
 package net.minecraft.world.level;
 
+import java.util.List;
+import java.util.function.Predicate;
+import net.minecraft.world.phys.AABB;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.world.entity.Entity;
@@ -16,5 +19,17 @@ public abstract class Level {
 
     public ResourceKey<Level> m_46472_() { // dimension
         return null;
+    }
+
+    public <T extends Entity> List<T> m_6443_(Class<T> type, AABB area, Predicate<? super T> filter) { // getEntitiesOfClass
+        return null;
+    }
+
+    public int m_141937_() { // getMinBuildHeight
+        return 0;
+    }
+
+    public int m_151558_() { // getMaxBuildHeight
+        return 0;
     }
 }
