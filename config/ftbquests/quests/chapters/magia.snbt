@@ -366,7 +366,7 @@
 			]
 			dependencies: ["5110000000000100"]
 			tasks: [
-				{ id: "5110000000001310", type: "item", item: "irons_spellbooks:scroll" }
+				{ id: "5110000000001310", type: "item", title: "Dowolny Scroll", item: "irons_spellbooks:scroll" }
 				{ id: "5110000000001311", type: "item", item: "irons_spellbooks:inscription_table" }
 				{ id: "5110000000001312", type: "item", item: "irons_spellbooks:iron_spell_book" }
 			]
@@ -412,8 +412,8 @@
 		}
 		{
 			id: "5110000000001600"
-			x: 8.0d
-			y: 4.0d
+			x: 6.0d
+			y: 5.5d
 			title: "Arcane Anvil"
 			description: [
 				"Na &6Arcane Anvil&r podnosisz poziom zwojów. Połącz zwój z atramentem o rzadkości następnego poziomu. Na tym kowadle wpiszesz też czar w broń, a zbroję i księgę ulepszysz kulami Upgrade Orb."
@@ -429,7 +429,7 @@
 		{
 			id: "5110000000001700"
 			x: 2.0d
-			y: 6.0d
+			y: 7.5d
 			title: "Mundabitur Dust"
 			description: [
 				"Forbidden \\& Arcanus nie ma podręcznika, więc zaglądaj do EMI. Podstawą jest &6Arcane Crystal&r, rudę znajdziesz pod ziemią."
@@ -449,7 +449,7 @@
 		{
 			id: "5110000000001800"
 			x: 4.0d
-			y: 6.0d
+			y: 7.5d
 			icon: "forbidden_arcanus:hephaestus_forge"
 			title: "Hephaestus Forge"
 			description: [
@@ -479,7 +479,7 @@
 		{
 			id: "5110000000001900"
 			x: 6.0d
-			y: 6.0d
+			y: 7.5d
 			title: "Rytuał w kuźni"
 			description: [
 				"Rytuał wymaga czterech esencji: aurealu, dusz, krwi i doświadczenia. Aureal daje &6Aureal Bottle&r, a dusze wydobywasz z Soul Sand narzędziem &6Soul Extractor&r. Krew zbiera się sama, gdy coś traci zdrowie blisko kuźni."
