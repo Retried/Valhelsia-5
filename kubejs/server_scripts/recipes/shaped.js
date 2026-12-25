@@ -341,10 +341,20 @@ ServerEvents.recipes(event => {
 
   // Immersive Engineering
   shaped3x3('immersiveengineering:storage_silver', '#forge:ingots/silver', 'silver_block_from_silver_ingots');
-  shaped3x3('immersiveengineering:storage_steel', '#forge:ingots/steel', 'steel_block_from_steel_ingots');
+  shaped3x3('mekanism:block_steel', '#forge:ingots/steel', 'steel_block_from_steel_ingots');
   shaped3x3('immersiveengineering:ingot_silver', '#forge:nuggets/silver', 'silver_ingot_from_silver_nuggets');
 
   // Iron's Spellbooks
+  event.shaped('irons_spellbooks:arcane_anvil', [
+    'AAA',
+    ' D ',
+    'VNV'
+  ], {
+    A: '#forge:storage_blocks/amethyst',
+    D: '#forge:gems/diamond',
+    V: 'minecraft:anvil',
+    N: '#forge:ingots/netherite'
+  }).id(`${ID_PREFIX}arcane_anvil`);
   ring('irons_spellbooks:silver_ring', '#forge:ingots/silver', 'silver_ring');
 
   // Mekanism Tools
@@ -358,6 +368,20 @@ ServerEvents.recipes(event => {
     C: 'immersiveengineering:shovel_steel',
     D: 'minecraft:iron_ingot'
   }).id(`${ID_PREFIX}steel_paxel`);
+
+  // Peculiars
+  // The mod still asks for the old ID of the Passion Fruit.
+  event.shaped('peculiars:passionfruit_cake', [
+    'MPM',
+    'SES',
+    'WPW'
+  ], {
+    M: '#forge:milk',
+    P: 'atmospheric:passion_fruit',
+    S: 'minecraft:sugar',
+    E: '#forge:eggs',
+    W: 'minecraft:wheat'
+  }).id(`${ID_PREFIX}passionfruit_cake`);
 
   // Supplementaries
   event.shaped('supplementaries:quiver', [

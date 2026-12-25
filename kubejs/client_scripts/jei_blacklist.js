@@ -103,6 +103,11 @@ JEIEvents.hideItems(event => {
     'create:golden_sheet', // Using Immersive Engineering version.
     'create:iron_sheet', // Using Immersive Engineering version.
 
+    // Create Big Cannons
+    'createbigcannons:cast_iron_block', // Using Create Deco version.
+    'createbigcannons:cast_iron_ingot', // Using Create Deco version.
+    'createbigcannons:cast_iron_nugget', // Using Create Deco version.
+
     // Create Crafts & Additions
     'createaddition:diamond_grit', // Using Mekanism version.
     'createaddition:electrum_ingot', // Using Immersive Engineering version.

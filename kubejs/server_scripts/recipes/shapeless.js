@@ -62,6 +62,34 @@ ServerEvents.recipes(event => {
     '#valhelsia:cooked_proteins',
   ]).id(`${ID_PREFIX}stuffed_potato`);
 
+  // Neapolitan
+  // Create: Central Kitchen turns this recipe off.
+  event.shapeless('4x neapolitan:chocolate_bar', [
+    '#forge:milk',
+    'minecraft:cocoa_beans',
+    'minecraft:cocoa_beans',
+    'minecraft:sugar'
+  ]).id(`${ID_PREFIX}chocolate_bar`);
+
+  // Peculiars
+  // The mod still asks for the old ID of the Passion Fruit.
+  event.shapeless('peculiars:passionfruit_ice_cream', [
+    'minecraft:bowl',
+    'atmospheric:passion_fruit',
+    '#forge:milk',
+    'neapolitan:ice_cubes',
+    'minecraft:sugar'
+  ]).id(`${ID_PREFIX}passionfruit_ice_cream`);
+
+  event.shapeless('peculiars:tropical_salad', [
+    'atmospheric:aloe_leaves',
+    'atmospheric:aloe_leaves',
+    'atmospheric:yucca_fruit',
+    'atmospheric:passion_fruit',
+    'minecraft:bowl',
+    'minecraft:sugar'
+  ]).id(`${ID_PREFIX}tropical_salad`);
+
   // Quark
   event.shapeless('2x quark:myalite', ['minecraft:cobblestone', 'minecraft:amethyst_block', 'quark:myalite_crystal']).id(`${ID_PREFIX}myalite`);
   event.shapeless('quark:dusky_myalite', ['ars_nouveau:sourcestone', 'quark:myalite']).id(`${ID_PREFIX}dusky_myalite`);

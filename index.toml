@@ -125,6 +125,10 @@ file = "config/create-client.toml"
 hash = "cafce50cace493d1e3fa788c0433c5ca7c638fb4de215417e6bb38abaa6e0f0d"
 
 [[files]]
+file = "config/create_central_kitchen-common.toml"
+hash = "60f0c3c66da3d670188b2d9506ccce05c8208254c88003ba11434636b40c2abf"
+
+[[files]]
 file = "config/createaddition-common.toml"
 hash = "3e7a5c325cf4bc9e54427d644077d2e236c47d63f808bb9f680077194f5bf455"
 
@@ -3458,7 +3462,7 @@ hash = "0a8fe3d4dedea91eadb11380e57f1103d50784049cef9bf7c2b46df326673bb8"
 
 [[files]]
 file = "kubejs/client_scripts/jei_blacklist.js"
-hash = "bc17c1042150b9fd0a11acd2c0d515ba651668cd81a5ffd3548574ecb025085f"
+hash = "7efbeb93570942ac1fbc7d870a4fd2a18b6de6e96297844b72f9650e8cf7b914"
 
 [[files]]
 file = "kubejs/client_scripts/jei_information.js"
@@ -3533,6 +3537,10 @@ file = "kubejs/data/environmental/forge/biome_modifier/remove_spawn/sheep.json"
 hash = "8fd00d4ac4c1fe988b0ef8e3706ffe52de95187c381050e241a3705627f96e86"
 
 [[files]]
+file = "kubejs/data/environmental/recipes/truffle_pie.json"
+hash = "40a5c4a07e995e3007f249257adc2a700614bd4c41e232c98ddfb4fcd11f5fa8"
+
+[[files]]
 file = "kubejs/data/seasonals/recipes/chocolate_pumpkin_muffin.json"
 hash = "17d87ac017851fa49d4b809675caaf186aac159611907599d7bf0b23ba7c280c"
 
@@ -3589,6 +3597,10 @@ file = "kubejs/server_scripts/recipes/botania.js"
 hash = "9930d57b79e212cf958f0a8834881b938c99b0dfcff506983a989b0a9836e661"
 
 [[files]]
+file = "kubejs/server_scripts/recipes/chipwood.js"
+hash = "28c93fca5f88b6892f1ab5c88e54e182d8f1f9b5ff6c8166073d9303c95871bc"
+
+[[files]]
 file = "kubejs/server_scripts/recipes/create.js"
 hash = "71455b501b0ec9df183ae5762beb4dd5de8c84234e9998e7e4f2972312aa62d5"
 
@@ -3626,15 +3638,15 @@ hash = "ce09abab42e7d6c0bca0771c7cb2b1b65f9a849e2a6ca925bf2577260e8adde9"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/pressing.js"
-hash = "062037f8daa5ddfbe52c77263da2b33b03f3a32829fd0881b9b111651607343a"
+hash = "9f8d2680727f237170cdf82807d38c94a01098be997533c11efd1b55c612fe1a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "86499507128733228df4f5d94711bb6c738567efbbbc236b9467f692fbbcaf0f"
+hash = "05ee3116ea2bd224ad2a6b0c75e408006fef9daec6bc04aade4e251524caf27d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
-hash = "05ddbfdf4e08ce26a1d9db23183d76dab3dd3daf9116fc0fe2cf348f5da19b87"
+hash = "007d615a749142433053dcba8454bbe74a1477bd45e7fdb6c319a95a0c2e8e8e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/sawing.js"
@@ -3642,11 +3654,11 @@ hash = "f522bf5b7aa79a39d39723e5214a4718a2b35c1b2cff26eb2ad37f4f501c2a04"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shaped.js"
-hash = "ec85b944df3e2af232943d6ff43b4e7cdebec66824d0d0786aa89fdd1754b936"
+hash = "20d38b18d5e6c3c11fca27828ff643e83c91ecb3923665465dcc9c85238f59ad"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
-hash = "6b98693fb50ea085e9b2e7e88a27325d71ff0f239eca75b54351ba6e91a3261c"
+hash = "12ca3a09faaac60c54828f1296037adeb2c66c7d7a3757738e15b78da7a0bab7"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/smelting.js"
