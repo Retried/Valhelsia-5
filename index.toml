@@ -125,6 +125,10 @@ file = "config/createaddition-common.toml"
 hash = "3e7a5c325cf4bc9e54427d644077d2e236c47d63f808bb9f680077194f5bf455"
 
 [[files]]
+file = "config/defaultoptions/extra/config/doespotatotick-client.toml"
+hash = "31254d0c2073af862dbab003159e0fb8bc1134b0b75d7833ba9e8bbd1b4957d7"
+
+[[files]]
 file = "config/defaultoptions/extra/config/embeddium-options.json"
 hash = "2ed3324bf9754834f1af3502e80f039f953a1408156e33769431f350a99ef346"
 
@@ -139,6 +143,10 @@ hash = "7cf6949ac46e9e6ca82a082b23e2a8ab6609e31442f778950c32d6302b994dc3"
 [[files]]
 file = "config/defaultoptions/options.txt"
 hash = "dbe1ba9e4c207ff58e3ccab2431a42051a6ec067ba13c88fc750cdf67d7f0842"
+
+[[files]]
+file = "config/doespotatotick-common.toml"
+hash = "a6e311627bf90384a3a68e487bf00c28c15ec1023c24c653dbf2217c7cba02af"
 
 [[files]]
 file = "config/domestication-innovation.toml"
@@ -3692,6 +3700,11 @@ hash = "2c59220b3f9e2374168c615890a6f3ea0444a1f55e18e05d9d2682e3722cf4b3"
 metafile = true
 
 [[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "d83fccfbefa34aae187e64c16dd91a4416a276de4603397a94b2706ccc2667a8"
+metafile = true
+
+[[files]]
 file = "mods/ambient-environment.pw.toml"
 hash = "c9e266f2021268c9629473a3f92edd5866c7154ec349bb12daf6e0b383d36644"
 metafile = true
@@ -3785,6 +3798,10 @@ metafile = true
 file = "mods/autumnity.pw.toml"
 hash = "0998e316d4a99d0befb6acd637ac1bf715bbf56f1a46ac21e88df0358792e840"
 metafile = true
+
+[[files]]
+file = "mods/backupfix-1.0.0.jar"
+hash = "384dd6607089a6f66fec94553b566787ec57ebfc24a3171f75a63988e5361928"
 
 [[files]]
 file = "mods/bad-wither-no-cookie-reloaded.pw.toml"
@@ -4433,11 +4450,6 @@ hash = "4d845d5140634048e523dcfabad12811a66473c186fa1168e404dcecd1588416"
 metafile = true
 
 [[files]]
-file = "mods/fps-reducer.pw.toml"
-hash = "966364d0645672cd48a2025362c6d1412c4b9186a42210135aa2d37c31db307c"
-metafile = true
-
-[[files]]
 file = "mods/framedblocks.pw.toml"
 hash = "15781aaeba7673898fdc7b29859886909748a520a22d382595717337186d1b56"
 metafile = true
@@ -4680,11 +4692,6 @@ metafile = true
 [[files]]
 file = "mods/lapis-reserve.pw.toml"
 hash = "92a593afc5f1c188a65c5cf451eeb9bfe0d34f4d5354258e337ada2c0d8b701f"
-metafile = true
-
-[[files]]
-file = "mods/lazy-dfu-forge.pw.toml"
-hash = "4197e21b90ffc991b42fb07a8e2c55824ba30f66185688a1e63ddbbecd10937e"
 metafile = true
 
 [[files]]
@@ -5193,6 +5200,11 @@ metafile = true
 [[files]]
 file = "mods/structure-gel-api.pw.toml"
 hash = "0b1cb023f725238fb401e700c8147b451af1217633eda07f126a0988723b70d0"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "8f42c4e88225232588b51f5448ebe81b32291363e4da717e00b61e7e856a5ecc"
 metafile = true
 
 [[files]]

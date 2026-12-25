@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko siedem plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix` i `multiblocklistfix`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko osiem plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `multiblocklistfix` i `backupfix`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 351 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -96,7 +96,17 @@ To samo dotyczy [`twilightforestfix`](../addons/twilight-forest-fix/README.md), 
 
 [`leakfix`](../addons/memory-leak-fix/README.md) usuwa wycieki pamięci (zamknięte światy, stare modele, rozkłady pociągów Create) i zawieszanie się gry przez Applied Energistics 2 przy ponownym wejściu do świata. Jest po obu stronach, bo wyciek z pociągów dotyczy też serwera.
 
+[`backupfix`](../addons/backup-chunk-fix/README.md) sprawia, że Simple Backups przed kopią zapisuje na dysk wszystkie zmienione chunki. Bez niego Smooth Chunk Save pomija ten zapis i kopia może zawierać skrzynie starsze niż ekwipunek graczy. Działa tylko z Simple Backups 1.19.1-2.1.15.
+
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
+
+## Mody wydajnościowe
+
+DoesPotatoTick zatrzymuje stworzenia dalej niż 4 chunki od gracza (2 w pionie). `config/doespotatotick-common.toml` dodaje do wyjątków MineColonies, Little Logistics, More Minecarts, Steam 'n' Rails, Create Big Cannons, Immersive Aircraft i zwykłe wagoniki, bo inaczej mieszkańcy kolonii i transport stają, gdy gracz odejdzie. Nowy mod z pojazdami lub pracującymi mobami trzeba tam dopisać. `config/defaultoptions/extra/config/doespotatotick-client.toml` wyłącza ukrywanie zatrzymanych stworzeń.
+
+Alternate Current przelicza pył redstone po swojemu. Układy, które zależą od kolejności aktualizacji, mogą działać inaczej niż w zwykłym Minecrafcie.
+
+Nie dodawaj z powrotem LazyDFU (ModernFix robi to samo) ani FPS Reducer (Dynamic FPS już ogranicza FPS w tle). Noisium i Put a Plug in It nadpisują te same metody co ModernFix i FerriteCore.
 
 ## Domyślne ustawienia grafiki
 
