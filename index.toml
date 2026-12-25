@@ -5438,6 +5438,10 @@ hash = "0933c751ef107dc173728e8456eca8a03f088e7ccce28233707a37acda8ede5c"
 metafile = true
 
 [[files]]
+file = "mods/vividcolors-1.0.0.jar"
+hash = "c21c00772e1700716c198ae7bab84844907754816f40ca5a0268b4f1c10e2b48"
+
+[[files]]
 file = "mods/vmod.pw.toml"
 hash = "5732ba5bf3aef226cc9580dc18eb5a7596dd4febff5205752105a44180bd7b8c"
 metafile = true

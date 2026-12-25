@@ -10,7 +10,7 @@ Pakiety zasobów w rodzaju Vibrant Vanilla mogą dodać taki efekt tylko w trybi
 
 ## Ustawienia
 
-Suwak "Vivid Colors" (po polsku "Żywe kolory") jest w ustawieniach grafiki Embeddium, na stronie Quality. 0% wyłącza efekt. Ta sama wartość jest w pliku `config/vividcolors-client.toml`.
+Suwak "Vivid Colors" (po polsku "Żywe kolory") jest w ustawieniach grafiki Embeddium, na stronie Quality. Domyślnie jest 25%. 0% wyłącza efekt. Ta sama wartość jest w pliku `config/vividcolors-client.toml`.
 
 Dodatek jest na licencji MIT i nie zawiera kodu Vibrant Vanilla.
 

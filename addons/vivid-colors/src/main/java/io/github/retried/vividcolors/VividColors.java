@@ -14,7 +14,7 @@ import net.minecraftforge.network.NetworkConstants;
 @Mod(VividColors.ID)
 public final class VividColors {
     public static final String ID = "vividcolors";
-    public static final int DEFAULT_STRENGTH = 50;
+    public static final int DEFAULT_STRENGTH = 25;
 
     static final ForgeConfigSpec CONFIG;
     static final ForgeConfigSpec.IntValue STRENGTH;

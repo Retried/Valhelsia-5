@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko osiem plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `multiblocklistfix` i `backupfix`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko dziesięć plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `multiblocklistfix`, `leakfix`, `backupfix` i `vividcolors`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 357 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -123,6 +123,8 @@ Nie dodawaj z powrotem LazyDFU (ModernFix robi to samo) ani FPS Reducer (Dynamic
 ## Domyślne ustawienia grafiki
 
 Default Options kopiuje ustawienia startowe do nowej instancji. `config/defaultoptions/options.txt` staje się plikiem `options.txt`, a pliki z `config/defaultoptions/extra/` trafiają pod tę samą ścieżkę w folderze gry, na przykład `extra/config/embeddium-options.json` do `config/embeddium-options.json`. Plik, który gracz już ma, nie jest zmieniany.
+
+Własny mod [`vividcolors`](../addons/vivid-colors/README.md) wzmacnia kolory świata w każdym trybie grafiki, domyślnie o 25%. Suwak jest w ustawieniach grafiki, na stronie Quality. Zastępuje pakiety w rodzaju Vibrant Vanilla, które wymagają trybu Fabulous. Działa tylko u gracza, a skrypty serwera usuwają ten plik.
 
 `extra/config/sodiumdynamiclights-client.toml` ustawia tryb `FAST` (światła odświeżane co 250 ms) i włącza światło stworzeń, przedmiotów, TNT i creeperów. Domyślny `REALTIME` (co 50 ms) przebudowuje teren około dwa razy częściej i powoduje zacięcia przy rzuconych pochodniach i odpalonym TNT.
 
