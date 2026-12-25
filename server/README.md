@@ -20,7 +20,7 @@ Jeśli Java 17 nie jest domyślna, ustaw zmienną `JAVA`, na przykład `JAVA=/us
 
 Zawsze pracuj na kopii. Świata otwartego w tej paczce nie da się bezpiecznie otworzyć z powrotem w oryginalnej Valhelsii 5.
 
-Przed pierwszym uruchomieniem sprawdź, czy w `mods` jest `environmentalfix`. Bez niego znikną dzikie pałki i wysokie suche krzaki, a w wodzie zostaną dziury, których później nie da się naprawić tym dodatkiem.
+Przed pierwszym uruchomieniem sprawdź, czy w `mods` są `environmentalfix` i `oldworldfix`. Bez pierwszego znikną dzikie pałki i wysokie suche krzaki, a w wodzie zostaną dziury. Bez drugiego nowy teren nie będzie pasował do starego, a część bloków, przedmiotów i zawartości bloków przepadnie. Dodatki nie naprawią tego później.
 
 Skopiuj ze starego serwera:
 

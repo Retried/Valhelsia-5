@@ -5030,6 +5030,10 @@ hash = "7bc26cb7026d2ad04304e3802cbdd274be75c646cdccbdb469a5ed7d63f25547"
 metafile = true
 
 [[files]]
+file = "mods/oldworldfix-1.0.0.jar"
+hash = "42f512821a30cb2e6462324522c7d4078d63742dd08b7aef9ee82842f4f30b73"
+
+[[files]]
 file = "mods/open-loader.pw.toml"
 hash = "85a191e6fdd48638d9757ad52fa2626221ba2604978ffa7673c22ed365720074"
 metafile = true

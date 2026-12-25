@@ -114,6 +114,8 @@ To samo dotyczy [`twilightforestfix`](../addons/twilight-forest-fix/README.md), 
 
 [`environmentalfix`](../addons/environmental-fix/README.md) zamienia rośliny usunięte z Environmental na obecne, gdy gra wczytuje stary teren. Musi być w paczce, zanim ktoś otworzy w niej stary świat, i zostaje na stałe.
 
+To samo dotyczy [`oldworldfix`](../addons/old-world-fix/README.md), który przenosi ze świata z Valhelsii 5 (5.3.0) resztę: dawny układ biomów, bloki i przedmioty bez odpowiednika oraz zawartość bloków o zmienionym zapisie. Wymaga dokładnie Blueprint 6.2.0 i TerraBlender 2.0.1.166.
+
 [`leakfix`](../addons/memory-leak-fix/README.md) usuwa wycieki pamięci (zamknięte światy, stare modele, rozkłady pociągów Create) i zawieszanie się gry przez Applied Energistics 2 przy ponownym wejściu do świata. Jest po obu stronach, bo wyciek z pociągów dotyczy też serwera.
 
 [`backupfix`](../addons/backup-chunk-fix/README.md) sprawia, że Simple Backups przed kopią zapisuje na dysk wszystkie zmienione chunki. Bez niego Smooth Chunk Save pomija ten zapis i kopia może zawierać skrzynie starsze niż ekwipunek graczy. Działa tylko z Simple Backups 1.19.1-2.1.15.

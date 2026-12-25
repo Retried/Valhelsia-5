@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.oldworldfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "oldworldfix.refmap.json",
+  "mixins": ["ChunkSerializerMixin", "InitialLayerMixin", "ModdedBiomeSlicesManagerMixin", "NbtUtilsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
