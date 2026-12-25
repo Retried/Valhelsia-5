@@ -15,7 +15,7 @@ Nowsze Environmental nie ma już kilku roślin, które stoją w starych światac
 
 Zamienia też przedmioty: pałkę, nasiona pałki, wysoki suchy krzak i szarlotkę (na tę z Farmer's Delight).
 
-Bez odpowiednika zostają skrzynka trufli, worek nasion pałki, purée i ciasto z trufli, mikstury witalności oraz byty `fennec_fox` i `zombie_deer`.
+Skrzynkę trufli, worek nasion pałki, purée i ciasto z trufli, mikstury witalności oraz byty `fennec_fox` i `zombie_deer` zamienia dodatek `oldworldfix`.
 
 ## Kiedy musi być w paczce
 

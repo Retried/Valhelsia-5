@@ -1,0 +1,65 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.+'
+}
+
+version = '1.0.0'
+group = 'io.github.retried'
+base.archivesName = 'oldworldfix'
+
+minecraft {
+    mappings channel: 'official', version: '1.19.2'
+}
+
+repositories {
+    maven { url = 'https://maven.minecraftforge.net/' }
+    ivy {
+        name = 'CurseForge files, Blueprint'
+        url = 'https://mediafilez.forgecdn.net/files/4749/0/'
+        patternLayout { artifact '[module]-1.19.2-[revision].[ext]' }
+        metadataSources { artifact() }
+        content { includeGroup 'blueprint' }
+    }
+    ivy {
+        name = 'CurseForge files, TerraBlender'
+        url = 'https://mediafilez.forgecdn.net/files/4618/490/'
+        patternLayout { artifact '[module]-forge-1.19.2-[revision].[ext]' }
+        metadataSources { artifact() }
+        content { includeGroup 'terrablender' }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.19.2-43.5.2'
+    compileOnly fg.deobf('blueprint:blueprint:6.2.0')
+    compileOnly fg.deobf('terrablender:TerraBlender:2.0.1.166')
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+// The game runs with SRG names. The Mixin annotation processor writes the refmap that translates the names used in annotations.
+compileJava {
+    dependsOn 'createMcpToSrg'
+    def srg = tasks.named('createMcpToSrg').flatMap { it.output }
+    inputs.file(srg)
+    def refmap = layout.buildDirectory.file('refmap/oldworldfix.refmap.json')
+    outputs.file(refmap)
+    options.encoding = 'UTF-8'
+    options.release = 17
+    doFirst {
+        options.compilerArgs += [
+            "-AreobfTsrgFile=${srg.get().asFile}",
+            "-AoutRefMapFile=${refmap.get().asFile}",
+            '-AdefaultObfuscationEnv=searge',
+            '-AmappingTypes=tsrg'
+        ]
+    }
+}
+
+jar {
+    from layout.buildDirectory.dir('refmap')
+    from('LICENSE') { rename { 'LICENSE_oldworldfix' } }
+    manifest.attributes('MixinConfigs': 'oldworldfix.mixins.json', 'Implementation-Version': project.version)
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    finalizedBy 'reobfJar'
+}

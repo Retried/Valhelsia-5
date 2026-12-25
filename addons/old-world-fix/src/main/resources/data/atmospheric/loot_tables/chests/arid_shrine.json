@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:loot_table", "name": "minecraft:chests/desert_pyramid" }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "atmospheric:rosewood_sapling" },
+        { "type": "minecraft:item", "name": "atmospheric:morado_sapling" },
+        { "type": "minecraft:item", "name": "atmospheric:aspen_sapling" }
+      ]
+    }
+  ]
+}
