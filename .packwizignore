@@ -4,6 +4,3 @@
 /addons/
 /server/
 /tools/
-
-# Quest chapters are written in parallel. Remove this line and run "packwiz refresh" when the book is finished.
-/config/ftbquests/quests/chapters/
