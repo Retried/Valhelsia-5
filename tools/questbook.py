@@ -124,6 +124,16 @@ def table(folder, name):
     return [l.split("\t") for l in (folder / name).read_text(encoding="utf-8").splitlines()]
 
 
+# FTB Library pokazuje cały wiersz jako czerwony błąd, gdy trafi na zły znak & albo {.
+BAD_FORMAT = re.compile(r"(?<!\\)[&§](?!#[0-9A-Fa-f]{6}|[0-9a-fk-or])|(?<!\\)\{")
+
+
+def check_text(texts, where, errors):
+    for t in texts:
+        if isinstance(t, str) and not re.fullmatch(r"\{(@pagebreak|image:[^{}]+)\}", t) and BAD_FORMAT.search(t):
+            errors.append(f"{where}: zwykły znak & lub {{ zapisz jako \\\\& lub \\\\{{ w {t!r}")
+
+
 class Data:
     def __init__(self, folder):
         self.items = {r[0]: r[1:] for r in table(folder, "items.tsv")}
@@ -161,6 +171,7 @@ def check(name, data):
         return i
 
     item(c.get("icon", ""), "ikona rozdziału")
+    check_text([c.get("title"), *c.get("subtitle", [])], "rozdział", errors)
     quests, seen, deps, places = c.get("quests", []), set(), {}, {}
     for q in quests:
         qid = str(q.get("id", ""))
@@ -177,6 +188,7 @@ def check(name, data):
         if not q.get("title"):
             errors.append(f"{where}: brak tytułu")
         text = q.get("description")
+        check_text([q.get("title"), q.get("subtitle"), *(text or []), *(t.get("title") for t in q.get("tasks", []))], where, errors)
         if not isinstance(text, list) or not any(isinstance(t, str) and t.strip() for t in text):
             errors.append(f"{where}: brak opisu")
         elif PLACEHOLDER in text:

@@ -77,6 +77,7 @@ Dowolny przedmiot z tagu: `item: { id: "itemfilters:tag", Count: 1b, tag: { valu
 - Pisz po polsku, na „ty”, prostymi zdaniami. Zakładaj, że gracz zna Minecrafta, ale nie zna tego moda.
 - Quest odpowiada na trzy pytania: co to jest, po co to robić i jaki jest następny krok. Wystarczy 2–5 zdań.
 - Nazwy przedmiotów, bloków i modów podawaj po angielsku, dokładnie jak w grze. Większość modów nie ma polskiego tłumaczenia, a tak samo nazywają się na wiki i w podręcznikach.
+- Zwykły znak `&` zapisuj jako `\\&` (na przykład `"Crafts \\& Additions"`), a `{` jako `\\{`. Inaczej gra pokaże zamiast wiersza czerwony komunikat o błędzie.
 - Nie przepisuj receptur ani liczb z nich. Gracz klika przedmiot w zadaniu, żeby zobaczyć recepturę, a paczka zmienia część receptur.
 - Odsyłaj do podręcznika moda, jeśli go ma. Gracz dostaje go w Akashic Tome. Przedmioty z Create mają samouczki w grze (przytrzymaj W na przedmiocie).
 - W pierwszym queście napisz, o czym jest rozdział i czego potrzeba, żeby zacząć.
