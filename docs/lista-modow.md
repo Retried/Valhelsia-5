@@ -76,7 +76,7 @@ Na liście jest beta 0.8.4, najnowsza dla 1.19.2. Wymagana biblioteka DragonLib 
 
 ## Exposure
 
-Aparat na kliszę, na liście jest 1.6.0, najnowsze wydanie dla 1.19.2. Zdjęcia zapisują się w folderze świata (`data/exposures`), osobny plik na każdą klatkę, więc kopia zapasowa świata je obejmuje. Oglądane zdjęcie zapisuje się też u gracza jako PNG w folderze `exposures` instancji; wyłącza to `SavePhotographs` w `config/exposure-client.toml`.
+Aparat na kliszę, na liście jest 1.6.0, najnowsze wydanie dla 1.19.2. Zdjęcia zapisują się w folderze świata (`data/exposures`), osobny plik na każdą klatkę, więc kopia zapasowa świata je obejmuje. Gdy gracz ogląda własne zdjęcie, gra zapisuje je też jako PNG w folderze `exposures` jego instancji; wyłącza to `SavePhotographs` w `config/exposure-client.toml`.
 
 ## Klient i serwer
 
