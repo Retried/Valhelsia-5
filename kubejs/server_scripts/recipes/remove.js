@@ -89,6 +89,20 @@ ServerEvents.recipes(event => {
     'create:crushing/tuff',
     'create:crushing/veridium',
 
+    // These also accept slabs and bricks, which cost fewer shards than the recipes return.
+    'create:crushing/compat/galosphere/allurite',
+    'create:crushing/compat/galosphere/amethyst',
+    'create:crushing/compat/galosphere/lumiere',
+
+    // Create Big Cannons
+    // Redundant Cast Iron Recipes (Create Deco has the same ones)
+    'createbigcannons:compacting/iron_to_cast_iron_block',
+    'createbigcannons:compacting/iron_to_cast_iron_ingot',
+    'minecraft:cast_iron_block',
+    'minecraft:cast_iron_ingot_from_block',
+    'minecraft:cast_iron_ingot_from_nuggets',
+    'minecraft:cast_iron_nugget',
+
     // Create Crafts & Additions
     'createaddition:crafting/electrum_ingot', // Using Immersive Engineering version.
     'createaddition:crafting/electrum_nugget', // Using Immersive Engineering version.
@@ -183,6 +197,9 @@ ServerEvents.recipes(event => {
     'immersivepetroleum:oxidized_cut_copper_stairs_paraffin_waxed',
     'immersivepetroleum:weathered_cut_copper_stairs_paraffin_waxed',
 
+    // Iron's Spellbooks
+    'irons_spellbooks:arcane_anvil', // Replaced with the original recipe, which needs Netherite.
+
     // Malum
     'malum:lead_from_sapballs', // Redundant - vanilla Lead recipe has changed.
     'malum:sticky_piston_from_sapballs', // Redundant - vanilla Sticky Piston recipe has changed.
@@ -219,6 +236,9 @@ ServerEvents.recipes(event => {
     'minecolonies:chainmailchestplate', // Replaced with a different recipe.
     'minecolonies:chainmailleggings', // Replaced with a different recipe.
     'minecolonies:chainmailboots', // Replaced with a different recipe.
+
+    // Peculiars
+    'peculiars:passionfruit_cake', // Replaced with a recipe that needs Passion Fruit again.
 
     // Quark
     'quark:building/crafting/oak_bookshelf', // Duplicate recipe.

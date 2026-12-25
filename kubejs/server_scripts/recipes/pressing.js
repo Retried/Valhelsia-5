@@ -50,8 +50,9 @@ ServerEvents.recipes(event => {
    * 
    * @param {(string|Item)} output Resulting hammered item.
    * @param {(string|Item)} input Ingredient to be hammered.
+   * @param {(string|Item)} adAstraInput Ingredient for the Ad Astra recipe.
    */
-  const hammering = (output, input) => {
+  const hammering = (output, input, adAstraInput) => {
     let itemID = `${OutputItem.of(output).item.id.replace(':', '/')}_from_${InputItem.of(input).ingredient.first.id.replace(':', '_')}`;
 
     // Ad Astra
@@ -61,7 +62,7 @@ ServerEvents.recipes(event => {
         {
           item: 'ad_astra:hammer'
         }, 
-        Item.of(input).toJson()
+        Item.of(adAstraInput).toJson()
       ],
       result: Item.of(output).toJson(),
     }).id(`${ID_PREFIX}ad_astra_hammering/${itemID}`);
@@ -75,8 +76,9 @@ ServerEvents.recipes(event => {
    * 
    * @param {(string|Item)} output The resulting pressed item(s).
    * @param {(string|InputItem)} input A single ingredient to press.
+   * @param {string} [adAstraInput] Item for the Ad Astra recipes, which don't support tags. Defaults to the first item of the input.
    */
-  const press = (output, input) => {
+  const press = (output, input, adAstraInput) => {
     let itemID = `${OutputItem.of(output).item.id.replace(':', '/')}_from_${InputItem.of(input).ingredient.first.id.replace(':', '_')}`;
 
     // Create Pressing
@@ -86,10 +88,10 @@ ServerEvents.recipes(event => {
     event.recipes.immersiveengineering.metal_press(output, input, 'immersiveengineering:mold_plate').id(`${ID_PREFIX}immersiveengineering_metal_press/${itemID}`);
 
     // Hammering (in crafting grid)
-    hammering(output, input);
+    hammering(output, input, adAstraInput || input);
 
     // Ad Astra Compressor
-    compressor(output, input);
+    compressor(output, adAstraInput || input);
   };
 
   // Remove unused pressing.
@@ -171,7 +173,7 @@ ServerEvents.recipes(event => {
   press('createaddition:zinc_sheet', '#forge:ingots/zinc');
 
   // Create Deco
-  press('createdeco:cast_iron_sheet', '#forge:ingots/cast_iron');
+  press('createdeco:cast_iron_sheet', '#forge:ingots/cast_iron', 'createdeco:cast_iron_ingot');
   press('createdeco:netherite_sheet', '#forge:ingots/netherite');
 
   // Dark Utilities

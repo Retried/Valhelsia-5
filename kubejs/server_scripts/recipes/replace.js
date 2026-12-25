@@ -82,6 +82,20 @@ ServerEvents.recipes(event => {
   replaceInputID('minecraft:beacon', 'enlightened_end:xenon_jar', '#forge:obsidian');
   replaceInputID('minecraft:ender_chest', 'enlightened_end:malachite', '#forge:obsidian');
 
+  // Vertical slabs made from slabs instead of full blocks return twice the material.
+  [
+    ['pine', 'pine_planks'],
+    ['willow', 'willow_planks'],
+    ['cherry', 'cherry_planks'],
+    ['wisteria', 'wisteria_planks'],
+    ['grass_thatch', 'grass_thatch'],
+    ['cattail_thatch', 'cattail_thatch'],
+    ['duckweed_thatch', 'duckweed_thatch'],
+    ['dirt_tile', 'dirt_tiles'],
+    ['dirt_brick', 'dirt_bricks'],
+    ['smooth_mud', 'smooth_mud'],
+  ].forEach(([name, block]) => replaceInputID(`environmental:${name}_vertical_slab`, `environmental:${name}_slab`, `environmental:${block}`));
+
   // ----- Compatibility -----
   // Use tags instead of items for all dye colours.
   COLORS.forEach((color) => replaceInput(`minecraft:${color}_dye`, `#forge:dyes/${color}`));
@@ -90,6 +104,7 @@ ServerEvents.recipes(event => {
   replaceInput('ad_astra:calorite_ingot', '#forge:ingots/calorite');
   replaceInput('ad_astra:desh_ingot', '#forge:ingots/desh');
   replaceInput('ad_astra:steel_ingot', '#forge:ingots/steel');
+  replaceInput('createdeco:cast_iron_ingot', '#forge:ingots/cast_iron');
   replaceInput('forbidden_arcanus:deorum_ingot', '#forge:ingots/deorum');
   replaceInput('forbidden_arcanus:obsidian_ingot', '#forge:ingots/obsidian');
   replaceInput('galosphere:silver_ingot', '#forge:ingots/silver');
@@ -103,6 +118,7 @@ ServerEvents.recipes(event => {
   replaceInput('create:golden_sheet', '#forge:plates/gold');
 
   // Nugget Compatibility
+  replaceInput('createdeco:cast_iron_nugget', '#forge:nuggets/cast_iron');
   replaceInput('galosphere:silver_nugget', '#forge:nuggets/silver');
   replaceInput('immersiveengineering:nugget_silver', '#forge:nuggets/silver');
 
@@ -111,6 +127,7 @@ ServerEvents.recipes(event => {
   replaceInput('immersiveengineering:raw_silver', '#forge:raw_materials/silver');
 
   // Storage Block Compatibility
+  replaceInput('createdeco:cast_iron_block', '#createbigcannons:block_cast_iron');
   replaceInput('galosphere:silver_block', '#forge:storage_blocks/silver');
   replaceInput('immersiveengineering:storage_silver', '#forge:storage_blocks/silver');
   replaceInput('immersiveengineering:raw_block_silver', '#forge:storage_blocks/raw_silver');
@@ -417,6 +434,7 @@ ServerEvents.recipes(event => {
 
   // Nuggets
   replaceOutput('createaddition:electrum_nugget', 'immersiveengineering:nugget_electrum');
+  replaceOutput('createbigcannons:cast_iron_nugget', 'createdeco:cast_iron_nugget');
   replaceOutput('galosphere:silver_nugget', 'immersiveengineering:nugget_silver');
   replaceOutput('immersiveengineering:nugget_copper', 'create:copper_nugget');
   replaceOutput('immersiveengineering:nugget_lead', 'mekanism:nugget_lead');
@@ -424,6 +442,7 @@ ServerEvents.recipes(event => {
   replaceOutput('immersiveengineering:nugget_uranium', 'mekanism:nugget_uranium');
 
   // Ingots
+  replaceOutput('createbigcannons:cast_iron_ingot', 'createdeco:cast_iron_ingot');
   replaceOutput('darkerdepths:silver_ingot', 'immersiveengineering:ingot_silver');
   replaceOutput('galosphere:silver_ingot', 'immersiveengineering:ingot_silver');
   replaceOutput('immersiveengineering:ingot_lead', 'mekanism:ingot_lead');
