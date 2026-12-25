@@ -121,7 +121,7 @@
 			y: 1.5d
 			title: "Lot siłą mięśni"
 			description: [
-				"&6Gyrodyne&r to najtańszy pojazd z Immersive Aircraft. Nie potrzebuje silnika ani paliwa, ale szybko robisz się w nim głodny. Zabierz jedzenie, bo z prawie pustym paskiem głodu wirnik przestaje działać."
+				"&6Gyrodyne&r to najtańszy pojazd z Immersive Aircraft. Nie potrzebuje silnika ani paliwa, ale szybko robisz się w nim głodny. Zabierz jedzenie, bo gdy na pasku głodu zostanie mniej niż trzy udka, wirnik przestaje działać."
 				""
 				"Postaw go na ziemi i wsiądź prawym przyciskiem. Trzymaj klawisz ruchu do przodu, aż licznik mocy dojdzie do 100%, a potem wznoś się spacją i opadaj Shiftem."
 				""

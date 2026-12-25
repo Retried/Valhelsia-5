@@ -298,7 +298,7 @@ hash = "92cce9c1f8fdb93aacab0c529f3697252b24db26963379fa8a7c7fb76ed2d5dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magia.snbt"
-hash = "2eaaa7eaa9fb40255a807af14d699b5d4d0663c67f4d3cabb5fde03f6113e7df"
+hash = "74196090d7c221db33764c8614df497bb0b6a8793456a12ece73bb6587bec733"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
@@ -306,15 +306,15 @@ hash = "47b6a20eedf71c13085a9aee8704bbf277129616c9472e398a8b25e263f9878d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pneumaticcraft.snbt"
-hash = "a02548a4bf9d7bbfe4b2a9ed8dfc30619b696520f86aff9493146623dc308330"
+hash = "70417a14f4e90c3706e947b6d227f1c55297d1d4f7d1ede8174a49798e979fea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
-hash = "5209d13f0e0580bf28f19c7e1c1a8236a79545c05d0411f8345382c314dac644"
+hash = "9089c38f03c87349a83fd7a0ff943db187365474572784e5f906bab3d4e85e47"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/statki.snbt"
-hash = "6888dec970ed45a13d685973adf175abdeab123444b91cd2febb84c2efdfc87c"
+hash = "d60ba2303b2940f6a1b0352cbba335d15e7b6977f84c6459011d29fed243896d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/swiat_i_walka.snbt"
