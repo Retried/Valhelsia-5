@@ -156,7 +156,7 @@
 			description: [
 				"To boss Ars Nouveau. Przywołasz go rytuałem, więc przygotuj &6Ritual Brazier&r i tabliczkę &6Summon Wilden&r."
 				""
-				"Połóż tabliczkę na palenisku i dorzuć na nie Wilden Spike, Wilden Horn i Wilden Wing. Wypadają z Wildenów, które nocą pojawiają się w lasach i zimnych biomach. Bez tych trzech dodatków przyjdą tylko zwykłe Wildeny. Rytuał zaczyna się, gdy klikniesz palenisko pustą ręką."
+				"Połóż tabliczkę na palenisku i dorzuć na nie Wilden Spike, Wilden Horn i Wilden Wing. Wypadają z trzech rodzajów Wildenów. Nocą pilnują one swoich legowisk w lasach, także iglastych. Nie możesz ich znaleźć? Odpraw rytuał bez dodatków, a przyjdą zwykłe Wildeny. Rytuał zaczyna się, gdy klikniesz palenisko pustą ręką."
 				""
 				"&cWalcz daleko od bazy.&r Rytuał i sama Chimera niszczą bloki. Przyda się ekwipunek i czary drugiego stopnia. W nagrodę dostaniesz &6Wilden Tribute&r, potrzebny do Archmage Spell Book."
 			]
@@ -482,7 +482,7 @@
 			y: 7.5d
 			title: "Rytuał w kuźni"
 			description: [
-				"Rytuał wymaga czterech esencji: aurealu, dusz, krwi i doświadczenia. Aureal daje &6Aureal Bottle&r, a dusze wydobywasz z Soul Sand narzędziem &6Soul Extractor&r. Krew zbiera się sama, gdy coś traci zdrowie blisko kuźni."
+				"Rytuał wymaga czterech esencji: aurealu, dusz, krwi i doświadczenia. Aureal daje &6Aureal Bottle&r, a dusze wydobywasz z Soul Sand narzędziem &6Soul Extractor&r. Potrzebujesz do niego drewna Edelwood, które rośnie tylko w Dark Forest. Krew zbiera się sama, gdy coś traci zdrowie blisko kuźni."
 				""
 				"Ustaw wokół kuźni &6Darkstone Pedestal&r i rozłóż na nich składniki tak, jak pokazuje EMI. Główny przedmiot włóż do kuźni, a potem kliknij ją młotem &6Blacksmith Gavel&r."
 				""

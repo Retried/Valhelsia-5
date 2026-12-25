@@ -103,7 +103,7 @@
 			y: 0.0d
 			title: "Szukanie ropy"
 			description: [
-				"Do dalszej drogi potrzebujesz plastiku, a plastik powstaje z ropy. Jej jeziora leżą głównie głęboko pod ziemią. Klikaj grunt &6Seismic Sensor&r, aż pokaże ropę pod spodem."
+				"Do dalszej drogi potrzebujesz plastiku, a plastik powstaje z ropy. Jej jeziora leżą głównie pod ziemią. Klikaj grunt &6Seismic Sensor&r, aż pokaże ropę pod spodem."
 				""
 				"W tym miejscu postaw &6Gas Lift&r, włóż do niego &6Drill Pipe&r i podłącz sprężone powietrze. Im głębiej leży ropa, tym więcej rur i wyższego ciśnienia potrzeba."
 				""
