@@ -15,10 +15,193 @@
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
-			icon: "modularrouters:modular_router"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5109000000000110", type: "checkmark" }]
+			title: "Zacznij od lejka"
+			description: [
+				"Ten rozdział jest o przenoszeniu rzeczy bez twojego udziału: przedmiotów, energii i sygnałów. Najprostsze takie urządzenie znasz z gry podstawowej. &6Hopper&r zbiera przedmioty i wkłada je do skrzyni."
+				""
+				"Lejek jest jednak wolny i sięga tylko do sąsiedniego bloku. Mody z tego rozdziału robią to samo szybciej, dalej i według twoich zasad. Każda gałąź to inny mod i żadna nie wymaga pozostałych, więc wybierz tę, która rozwiązuje twój problem."
+			]
+			tasks: [{ id: "5109000000000110", type: "item", item: "minecraft:hopper" }]
+			rewards: [{ id: "5109000000000120", type: "xp", xp: 5 }]
+		}
+		{
+			id: "5109000000000200"
+			x: 2.0d
+			y: -3.0d
+			title: "Lejek z modułami"
+			description: [
+				"&6Modular Router&r to blok z miejscem na jeden stos przedmiotów. Sam nic nie robi. O jego pracy decydują moduły, które wkładasz do środka: jeden router mieści ich dziewięć i uruchamia je po kolei, od lewej do prawej."
+				""
+				"Każdy moduł powstaje z &6Blank Module&r. Zrób ich od razu kilka. Pełny opis modułów znajdziesz w podręczniku Modular Routers w Akashic Tome."
+			]
+			dependencies: ["5109000000000100"]
+			tasks: [{ id: "5109000000000210", type: "item", item: "modularrouters:modular_router" }]
+			rewards: [{ id: "5109000000000220", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5109000000000300"
+			x: 4.0d
+			y: -3.0d
+			icon: "modularrouters:sender_module_1"
+			title: "Weź i wyślij"
+			description: [
+				"&6Puller Module Mk1&r wyciąga przedmioty ze skrzyni obok routera, a &6Sender Module Mk1&r wysyła je do innej, oddalonej o kilka bloków. Skrzynia docelowa musi stać w prostej linii i nic nie może jej zasłaniać."
+				""
+				"Kliknij moduł prawym przyciskiem w dłoni, żeby ustawić kierunek i filtr. Nowy moduł ma pustą czarną listę, więc przepuszcza wszystko. Wpisz przedmioty i przełącz ją na białą listę, a przeniesie tylko to, co wybierzesz."
+				""
+				"Później dołóż &6Vacuum Module&r, który zbiera przedmioty z ziemi, i ulepszenie &6Speed Upgrade&r."
+			]
+			dependencies: ["5109000000000200"]
+			tasks: [
+				{ id: "5109000000000310", type: "item", item: "modularrouters:puller_module_1" }
+				{ id: "5109000000000311", type: "item", item: "modularrouters:sender_module_1" }
+			]
+			rewards: [{ id: "5109000000000320", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5109000000000400"
+			x: 2.0d
+			y: -1.0d
+			title: "Jedna skrzynia w dwóch miejscach"
+			description: [
+				"&6Ender Chest&r z moda Ender Storage ma na wieku trzy kolorowe paski. Skrzynie z tym samym układem kolorów mają wspólną zawartość, także w innym wymiarze. Pasek przemalujesz, klikając go barwnikiem."
+				""
+				"Postaw jedną przy kopalni, a drugą w bazie i opróżniaj ją lejkiem albo routerem. To najprostszy transport na każdą odległość."
+				""
+				"&cUwaga:&r kolory są wspólne dla wszystkich graczy na serwerze. Kliknij zamek skrzyni diamentem, żeby korzystać z prywatnego układu. Tak samo działają &6Ender Tank&r na płyny i przenośny &6Ender Pouch&r."
+			]
+			dependencies: ["5109000000000100"]
+			tasks: [{ id: "5109000000000410", type: "item", item: "enderstorage:ender_chest" }]
+			rewards: [{ id: "5109000000000420", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5109000000000500"
+			x: 2.0d
+			y: 1.0d
+			title: "Pył spod obsydianu"
+			description: [
+				"Flux Networks przesyła energię bez kabli. Potrzebny jest do tego &6Flux Dust&r, którego nie zrobisz w stole rzemieślniczym."
+				""
+				"Zejdź do bedrocku. Zostaw nad nim jeden pusty blok, a nad tą przerwą postaw obsydian. Wrzuć w przerwę redstone i uderz obsydian lewym przyciskiem. Redstone zmieni się w pył."
+				""
+				"Wrzucaj cały stos naraz. Obsydian spada przy tym w przerwę i czasem zmienia się w bruk, więc weź kilka sztuk na zapas."
+			]
+			dependencies: ["5109000000000100"]
+			tasks: [{ id: "5109000000000510", type: "item", item: "fluxnetworks:flux_dust" }]
+			rewards: [{ id: "5109000000000520", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5109000000000600"
+			x: 4.0d
+			y: 1.0d
+			icon: "fluxnetworks:flux_point"
+			title: "Energia bez kabli"
+			description: [
+				"&6Flux Plug&r postaw przy generatorze lub baterii: zabiera stamtąd energię do sieci. &6Flux Point&r postaw przy maszynie: oddaje jej energię z sieci. Odległość nie ma znaczenia."
+				""
+				"Kliknij Plug prawym przyciskiem, utwórz sieć i nadaj jej nazwę. Potem otwórz Point i wybierz tę samą sieć. Bez tego nic nie popłynie. W ustawieniach sieci zdecydujesz też, kto może z niej korzystać."
+				""
+				"Jeśli maszyna daleko od ciebie staje, sprawdź, czy jej okolica jest wczytana. Plug i Point mają do tego opcję Chunk Loading."
+			]
+			dependencies: ["5109000000000500"]
+			tasks: [
+				{ id: "5109000000000610", type: "item", item: "fluxnetworks:flux_plug" }
+				{ id: "5109000000000611", type: "item", item: "fluxnetworks:flux_point" }
+			]
+			rewards: [{ id: "5109000000000620", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5109000000000700"
+			x: 2.0d
+			y: 3.0d
+			icon: "integrateddynamics:crystalized_menril_block"
+			title: "Żywica z niebieskiego drzewa"
+			description: [
+				"Integrated Dynamics buduje sieci, które odczytują stan świata i na niego reagują. Prawie wszystko robi się w nim z żywicy drzewa Menril. To wysokie, niebieskie drzewo ze świecącymi liśćmi, rzadkie w Overworldzie. Weź z niego sadzonki, żeby mieć własną uprawę."
+				""
+				"Połóż &6Menril Log&r na &6Squeezer&r i skacz po nim, aż się spłaszczy. Żywica spłynie do &6Drying Basin&r stojącego przy jego boku i tam zastygnie w blok. Prasę podniesiesz sygnałem redstone."
+			]
+			dependencies: ["5109000000000100"]
+			tasks: [
+				{ id: "5109000000000710", type: "item", item: "integrateddynamics:squeezer" }
+				{ id: "5109000000000711", type: "item", item: "integrateddynamics:drying_basin" }
+				{ id: "5109000000000712", type: "item", item: "integrateddynamics:crystalized_menril_block" }
+			]
+			rewards: [{ id: "5109000000000720", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5109000000000800"
+			x: 4.0d
+			y: 3.0d
+			icon: "integrateddynamics:logic_programmer"
+			title: "Pierwsza zmienna"
+			description: [
+				"&6Logic Cable&r łączy części w jedną sieć. &6Variable Card&r przechowuje wartość, na przykład liczbę, przedmiot albo prawdę i fałsz. Karty zapisujesz w &6Logic Programmer&r."
+				""
+				"Zrób kartę, która przyda się za chwilę: otwórz Logic Programmer, znajdź Boolean, ustaw wartość na prawdę i włóż pustą kartę."
+				""
+				"Karty mogą też pochodzić z czytników na kablu, na przykład z Inventory Reader. Mod ma własny samouczek w książce On the Dynamics of Integration, znajdziesz ją w Akashic Tome."
+			]
+			dependencies: ["5109000000000700"]
+			tasks: [
+				{ id: "5109000000000810", type: "item", item: "integrateddynamics:cable" }
+				{ id: "5109000000000811", type: "item", item: "integrateddynamics:variable" }
+				{ id: "5109000000000812", type: "item", item: "integrateddynamics:logic_programmer" }
+			]
+			rewards: [{ id: "5109000000000820", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5109000000000900"
+			x: 6.0d
+			y: 3.0d
+			icon: "integratedtunnels:part_exporter_item"
+			title: "Sieć, która nosi przedmioty"
+			description: [
+				"Integrated Tunnels dodaje do tych sieci transport. &6Item Interface&r podłącza skrzynię jako magazyn. &6Item Importer&r wciąga przedmioty z urządzenia do magazynu, a &6Item Exporter&r wydaje je z magazynu."
+				""
+				"Połącz kablem dwie skrzynie. Na docelowej umieść Interface, na źródłowej Importer. Otwórz Importer i włóż kartę z prawdą do pola Import All Items. Przedmioty zaczną płynąć."
+				""
+				"Karta z konkretnym przedmiotem w polu Import Item przeniesie tylko jego. W tej paczce sieci Integrated Dynamics nie zużywają energii."
+			]
+			dependencies: ["5109000000000800"]
+			tasks: [
+				{ id: "5109000000000910", type: "item", item: "integratedtunnels:part_interface_item" }
+				{ id: "5109000000000911", type: "item", item: "integratedtunnels:part_importer_item" }
+				{ id: "5109000000000912", type: "item", item: "integratedtunnels:part_exporter_item" }
+			]
+			rewards: [{ id: "5109000000000920", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5109000000000A00"
+			x: 2.0d
+			y: 5.0d
+			title: "Własny program"
+			description: [
+				"&6Computer&r z moda CC: Tweaked uruchamia programy w języku Lua. Może sterować redstone, wyświetlać dane na monitorze i obsługiwać urządzenia innych modów."
+				""
+				"Postaw go, kliknij prawym przyciskiem i wpisz &6help intro&r. Polecenie &6programs&r pokaże gotowe programy, a &6edit test&r otworzy edytor nowego pliku."
+				""
+				"Nadaj komputerowi nazwę poleceniem &6label set baza&r. Dzięki temu po zebraniu i ponownym postawieniu zachowa swoje pliki."
+			]
+			dependencies: ["5109000000000100"]
+			tasks: [{ id: "5109000000000A10", type: "item", item: "computercraft:computer_normal" }]
+			rewards: [{ id: "5109000000000A20", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5109000000000B00"
+			x: 4.0d
+			y: 5.0d
+			title: "Robot, który kopie"
+			description: [
+				"&6Turtle&r to komputer, który się porusza. Połącz go w stole rzemieślniczym z diamentowym kilofem, a będzie kopać. Z innymi narzędziami rąbie drewno, uprawia pole lub walczy."
+				""
+				"Ruch wymaga paliwa. Włóż węgiel do wybranego pola i wpisz &6refuel all&r. Potem &6excavate 3&r wykopie szyb 3 na 3 aż do bedrocku."
+				""
+				"&cUwaga:&r excavate kopie w dół wszystko na swojej drodze, więc nie uruchamiaj go w bazie. Robot staje, gdy jego okolica przestaje być wczytana, dlatego zostań w pobliżu."
+			]
+			dependencies: ["5109000000000A00"]
+			tasks: [{ id: "5109000000000B10", type: "item", item: "computercraft:turtle_normal" }]
+			rewards: [{ id: "5109000000000B20", type: "xp", xp: 30 }]
 		}
 	]
 	quest_links: [ ]
