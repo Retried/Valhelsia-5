@@ -16,9 +16,190 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "pneumaticcraft:pressure_chamber_wall"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5107000000000110", type: "checkmark" }]
+			title: "Skompresowane żelazo"
+			description: [
+				"PneumaticCraft zasila maszyny sprężonym powietrzem zamiast prądu. W tym rozdziale zbudujesz komorę ciśnieniową, przerobisz ropę na plastik i zaprogramujesz latającego drona."
+				""
+				"Na start potrzebujesz stosu żelaza, trochę kamienia i &6TNT&r. Wyrzuć &6Iron Ingots&r na ziemię i wysadź je. Wybuch zamieni je w &6Compressed Iron Ingots&r, ale około jednej piątej przepadnie."
+				""
+				"&cZrób to z dala od bazy i odejdź na bezpieczną odległość.&r Podręcznik moda znajdziesz w Akashic Tome."
+			]
+			tasks: [{ id: "5107000000000110", type: "item", item: "pneumaticcraft:ingot_iron_compressed", count: 16L }]
+			rewards: [{ id: "5107000000000120", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5107000000000200"
+			x: 2.0d
+			y: 0.0d
+			title: "Pierwsze ciśnienie"
+			description: [
+				"&6Air Compressor&r spala paliwo stałe, na przykład węgiel, i spręża powietrze. Do maszyn poprowadzisz je rurami &6Pressure Tube&r. Otwarty koniec rury syczy i gubi powietrze, więc podłącz do niego maszynę."
+				""
+				"&cPowyżej 5 barów zwykłe rury i pierwsze maszyny mogą wybuchnąć.&r Załóż na rurę &6Safety Tube Module&r. Wypuści nadmiar powietrza, zanim zrobi się groźnie. Ciśnienie sprawdzisz w oknie maszyny."
+			]
+			dependencies: ["5107000000000100"]
+			tasks: [
+				{ id: "5107000000000210", type: "item", item: "pneumaticcraft:pressure_tube", count: 8L }
+				{ id: "5107000000000211", type: "item", item: "pneumaticcraft:air_compressor" }
+				{ id: "5107000000000212", type: "item", item: "pneumaticcraft:safety_tube_module" }
+			]
+			rewards: [{ id: "5107000000000220", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5107000000000300"
+			x: 4.0d
+			y: 0.0d
+			icon: "pneumaticcraft:pressure_chamber_valve"
+			title: "Komora ciśnieniowa"
+			description: [
+				"W komorze ciśnieniowej powstaje większość części z tego moda. Skompresujesz w niej też żelazo, już bez strat."
+				""
+				"Zbuduj pustą w środku kostkę 3x3x3. Krawędzie i rogi zrób z &6Pressure Chamber Wall&r albo z &6Pressure Chamber Glass&r. W środek jednej ściany wstaw &6Pressure Chamber Valve&r i podłącz do niego rurę."
+				""
+				"W dwie inne ściany wstaw po jednym &6Pressure Chamber Interface&r. Ten z literą I na zewnątrz wkłada przedmioty, a ten z literą O je wyjmuje. Oba zużywają powietrze, więc gdy przestaną działać, poczekaj na wyższe ciśnienie."
+			]
+			dependencies: ["5107000000000200"]
+			tasks: [{ id: "5107000000000310", type: "advancement", advancement: "pneumaticcraft:pressure_chamber", criterion: "" }]
+			rewards: [{ id: "5107000000000320", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5107000000000400"
+			x: 2.0d
+			y: 2.0d
+			title: "Powietrze z obrotów"
+			description: [
+				"Mod Compressed Creativity łączy PneumaticCraft z Create. &6Rotational Compressor&r spręża powietrze siłą obrotową, więc koło wodne lub wiatrak zastąpi węgiel. Potrzebujesz do niego mosiądzu z rozdziału o Create."
+				""
+				"Kompresor działa tylko przy jednym kierunku obrotów. Gdy nie spręża powietrza, odwróć kierunek. Tu też załóż &6Safety Tube Module&r, bo maszyna może wybuchnąć."
+				""
+				"W drugą stronę działa &6Compressed Air Engine&r: zamienia ciśnienie na obroty. Przytrzymaj W na przedmiocie, żeby zobaczyć samouczek."
+			]
+			dependencies: ["5107000000000200"]
+			tasks: [{ id: "5107000000000410", type: "item", item: "compressedcreativity:rotational_compressor" }]
+			rewards: [{ id: "5107000000000420", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5107000000000500"
+			x: 4.0d
+			y: -2.0d
+			title: "Dron do zbiorów"
+			description: [
+				"Proste drony nie wymagają programowania. &6Harvesting Drone&r zbiera dojrzałe plony i ścina drzewa w pobliżu. Łopatki do jego wirników zrobisz w komorze ciśnieniowej."
+				""
+				"Najpierw naładuj drona powietrzem w &6Charging Station&r. Potem kucnij i kliknij nim skrzynię, w której leży tylko motyka, a dron będzie też sadził rośliny od nowa."
+				""
+				"Dron nie podnosi zbiorów. Zajmie się tym &6Collector Drone&r postawiony przy skrzyni. &6Guard Drone&r walczy z potworami bronią ze skrzyni."
+			]
+			dependencies: ["5107000000000300"]
+			tasks: [
+				{ id: "5107000000000510", type: "item", item: "pneumaticcraft:charging_station" }
+				{ id: "5107000000000511", type: "item", item: "pneumaticcraft:harvesting_drone" }
+			]
+			rewards: [{ id: "5107000000000520", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5107000000000600"
+			x: 6.0d
+			y: 0.0d
+			title: "Szukanie ropy"
+			description: [
+				"Do dalszej drogi potrzebujesz plastiku, a plastik powstaje z ropy. Jej jeziora leżą głównie głęboko pod ziemią. Klikaj grunt &6Seismic Sensor&r, aż pokaże ropę pod spodem."
+				""
+				"W tym miejscu postaw &6Gas Lift&r, włóż do niego &6Drill Pipe&r i podłącz sprężone powietrze. Im głębiej leży ropa, tym więcej rur i wyższego ciśnienia potrzeba."
+				""
+				"Ropę przewieziesz w &6Small Tank&r, który po rozbiciu zachowuje zawartość."
+			]
+			dependencies: ["5107000000000300"]
+			tasks: [
+				{ id: "5107000000000610", type: "item", item: "pneumaticcraft:seismic_sensor" }
+				{ id: "5107000000000611", type: "item", item: "pneumaticcraft:gas_lift" }
+				{ id: "5107000000000612", type: "item", item: "pneumaticcraft:drill_pipe", count: 16L }
+			]
+			rewards: [{ id: "5107000000000620", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5107000000000700"
+			x: 8.0d
+			y: 0.0d
+			icon: "pneumaticcraft:plastic"
+			title: "Rafineria i plastik"
+			description: [
+				"Postaw &6Refinery Controller&r, a na nim co najmniej dwa &6Refinery Output&r. Wlej ropę i ogrzej rafinerię powyżej 100°C, na przykład lawą obok. Lawa z czasem stygnie, a odsłonięte ściany tracą ciepło, więc zakryj je zwykłymi blokami."
+				""
+				"Z najwyższego bloku odbierz &6LPG&r. Wlej je do &6Thermopneumatic Processing Plant&r, dodaj węgiel i też ogrzej. Powstanie płynny plastik."
+				""
+				"Wylej go z wiadra na ziemię, a po chwili zastygnie w &6Plastic Sheet&r."
+			]
+			dependencies: ["5107000000000600"]
+			tasks: [
+				{ id: "5107000000000710", type: "item", item: "pneumaticcraft:refinery" }
+				{ id: "5107000000000711", type: "item", item: "pneumaticcraft:refinery_output", count: 2L }
+				{ id: "5107000000000712", type: "item", item: "pneumaticcraft:thermopneumatic_processing_plant" }
+				{ id: "5107000000000713", type: "item", item: "pneumaticcraft:plastic", count: 8L }
+			]
+			rewards: [{ id: "5107000000000720", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5107000000000800"
+			x: 10.0d
+			y: 0.0d
+			title: "Zakupy u Amadrona"
+			description: [
+				"&6Amadron Tablet&r to sklep z dostawą dronem. Kupisz w nim &6PCB Blueprint&r, którego nie da się wytworzyć, a jest potrzebny do produkcji elektroniki."
+				""
+				"Włóż szmaragdy do skrzyni i kliknij ją tabletem. Potem otwórz tablet, wybierz towar i złóż zamówienie. Jeden dron zabierze zapłatę, a drugi przywiezie zakupy do tej samej skrzyni. Tablet naładujesz w &6Charging Station&r."
+				""
+				"Brakuje ci szmaragdów? Amadron skupuje też ropę i paliwa."
+			]
+			dependencies: ["5107000000000700"]
+			tasks: [
+				{ id: "5107000000000810", type: "item", item: "pneumaticcraft:amadron_tablet" }
+				{ id: "5107000000000811", type: "item", item: "pneumaticcraft:pcb_blueprint" }
+			]
+			rewards: [{ id: "5107000000000820", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5107000000000900"
+			x: 12.0d
+			y: 0.0d
+			icon: "pneumaticcraft:printed_circuit_board"
+			title: "Płytka drukowana"
+			description: [
+				"W komorze ciśnieniowej zrób &6Empty PCB&r, &6Capacitor&r, &6Transistor&r i wiadro &6Etching Acid&r. &cKwas rani, więc nie rozlewaj go.&r"
+				""
+				"Naświetl płytkę w &6UV Light Box&r. Pełne naświetlenie trwa do 10 minut, ale daje pewny wynik. Potem włóż ją do &6Etching Tank&r z kwasem. Nieudaną płytkę odzyskasz w Blast Furnace."
+				""
+				"Na koniec złóż wytrawioną płytkę z kondensatorami i tranzystorami w &6Finished PCB&r. Z takich płytek powstaje też Pneumatic Armor, czyli pancerz z ulepszeniami."
+			]
+			dependencies: ["5107000000000800"]
+			tasks: [
+				{ id: "5107000000000910", type: "item", item: "pneumaticcraft:uv_light_box" }
+				{ id: "5107000000000911", type: "item", item: "pneumaticcraft:etching_tank" }
+				{ id: "5107000000000912", type: "item", item: "pneumaticcraft:printed_circuit_board" }
+			]
+			rewards: [{ id: "5107000000000920", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5107000000000A00"
+			x: 14.0d
+			y: 0.0d
+			icon: "pneumaticcraft:drone"
+			title: "Własny program"
+			description: [
+				"Zwykły &6Drone&r robi to, co mu zaprogramujesz: kopie, buduje, przenosi przedmioty albo walczy. Program układasz z puzzli w &6Programmer&r, bez pisania kodu."
+				""
+				"Zacznij od klocka Start i dołączaj kolejne pod nim. Miejsca pracy wskażesz przez &6GPS Tool&r i &6GPS Area Tool&r. Trzymaj przy sobie &6Programming Puzzle Pieces&r, włóż naładowanego drona do okna i kliknij strzałkę zapisu."
+				""
+				"Pierwszy program, kopanie wybranego obszaru, opisuje krok po kroku podręcznik w dziale o programowaniu."
+			]
+			dependencies: ["5107000000000900"]
+			tasks: [
+				{ id: "5107000000000A10", type: "item", item: "pneumaticcraft:programmer" }
+				{ id: "5107000000000A11", type: "item", item: "pneumaticcraft:programming_puzzle", count: 8L }
+				{ id: "5107000000000A12", type: "item", item: "pneumaticcraft:drone" }
+				{ id: "5107000000000A13", type: "advancement", advancement: "pneumaticcraft:program_drone", criterion: "" }
+			]
+			rewards: [{ id: "5107000000000A20", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]
