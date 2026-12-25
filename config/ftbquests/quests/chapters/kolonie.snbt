@@ -15,10 +15,123 @@
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.5d
-			icon: "minecolonies:blockhuttownhall"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5112000000000110", type: "checkmark" }]
+			icon: "minecolonies:supplycampdeployer"
+			title: "Zapasy na start"
+			description: [
+				"W &6MineColonies&r zakładasz osadę, a mieszkańcy budują, uprawiają pola i bronią jej za ciebie. Na początek wystarczy trochę drewna."
+				""
+				"Zrób &6Supply Camp&r i kliknij nim płaski, pusty teren albo zrób &6Supply Ship&r i postaw go na wodzie. W środku znajdziesz &6Town Hall&r i &6Build Tool&r."
+				""
+				"&cZapasy możesz postawić tylko raz w danym świecie&r, więc nie zostawiaj ich zawartości bez opieki."
+			]
+			tasks: [{ id: "5112000000000110", type: "advancement", advancement: "minecolonies:minecolonies/root", criterion: "", title: "Postaw Supply Camp lub Supply Ship", icon: "minecolonies:supplycampdeployer" }]
+			rewards: [{ id: "5112000000000120", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5112000000000200"
+			x: 2.0d
+			y: 0.0d
+			title: "Miejsce na osadę"
+			description: [
+				"&6Town Hall&r wyznacza środek kolonii. Znajdź rozległy, w miarę płaski teren, najlepiej na równinach, bo osada z czasem mocno się rozrośnie."
+				""
+				"Kliknij &6Build Tool&r w ziemię, wybierz styl budynków i postaw Town Hall. Potem kliknij go i wybierz &6Create new colony&r. Po chwili przyjdą pierwsi osadnicy."
+				""
+				"Możesz mieć tylko jedną kolonię, więc dobrze wybierz miejsce. Gdy trzymasz Build Tool, widzisz jej granice. Osiągnięcia z budowy dostaje tylko właściciel kolonii i jej oficerowie, więc nadaj znajomym rangę Officer w Town Hall."
+			]
+			dependencies: ["5112000000000100"]
+			tasks: [
+				{ id: "5112000000000210", type: "item", item: "structurize:sceptergold" }
+				{ id: "5112000000000211", type: "item", item: "minecolonies:blockhuttownhall" }
+			]
+			rewards: [{ id: "5112000000000220", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5112000000000300"
+			x: 4.0d
+			y: 0.0d
+			icon: "minecolonies:blockhutbuilder"
+			title: "Pierwszy budowniczy"
+			description: [
+				"Builder stawia wszystkie budynki w kolonii, więc zacznij od jego domu. Postaw &6Builder's Hut&r za pomocą Build Tool, kliknij chatę i wybierz &6Build Building&r."
+				""
+				"Builder poprosi o materiały i narzędzia. Kliknij go, żeby zobaczyć prośby i oddać mu przedmioty."
+				""
+				"Listę brakujących bloków pokaże &6Resource Scroll&r: kucnij i kliknij nim Builder's Hut. Budynku na wyższym poziomie niż własna chata Builder nie postawi, więc ją też ulepszaj."
+			]
+			dependencies: ["5112000000000200"]
+			tasks: [{ id: "5112000000000310", type: "advancement", advancement: "minecolonies:minecolonies/build_builder", criterion: "", title: "Ukończ budowę Builder's Hut", icon: "minecolonies:blockhutbuilder" }]
+			rewards: [{ id: "5112000000000320", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5112000000000400"
+			x: 6.0d
+			y: 0.0d
+			icon: "minecolonies:blockhuttavern"
+			title: "Dach nad głową"
+			description: [
+				"&6Tavern&r da łóżka czterem pierwszym osadnikom. Zaglądają do niej też goście, których możesz zatrudnić za przedmioty, o które poproszą."
+				""
+				"Gdy zabraknie miejsc, stawiaj budynki &6Residence&r. Każdy ich poziom to jedno łóżko więcej. Bez wolnych łóżek kolonia nie urośnie."
+			]
+			dependencies: ["5112000000000300"]
+			tasks: [{ id: "5112000000000410", type: "advancement", advancement: "minecolonies:minecolonies/build_tavern", criterion: "", title: "Ukończ budowę Tavern", icon: "minecolonies:blockhuttavern" }]
+			rewards: [{ id: "5112000000000420", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5112000000000500"
+			x: 8.0d
+			y: -1.5d
+			icon: "minecolonies:blockhutcook"
+			title: "Pełne brzuchy"
+			description: [
+				"Głodni mieszkańcy nie pracują. Na początku karm ich samodzielnie, a potem postaw &6Farm&r i &6Restaurant&r."
+				""
+				"Farmer potrzebuje pola: postaw blok &6Field&r, wybierz w nim nasiona i przypisz pole w oknie Farm. Kucharz z Restaurant piecze jedzenie i rozdaje je głodnym."
+			]
+			dependencies: ["5112000000000400"]
+			tasks: [
+				{ id: "5112000000000510", type: "advancement", advancement: "minecolonies:production/build_farmer", criterion: "", title: "Ukończ budowę Farm", icon: "minecolonies:blockhutfarmer" }
+				{ id: "5112000000000511", type: "advancement", advancement: "minecolonies:production/build_cook", criterion: "", title: "Ukończ budowę Restaurant", icon: "minecolonies:blockhutcook" }
+			]
+			rewards: [{ id: "5112000000000520", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5112000000000600"
+			x: 8.0d
+			y: 1.5d
+			icon: "minecolonies:blockhutguardtower"
+			title: "Obrona osady"
+			description: [
+				"Rosnąca kolonia przyciąga najeźdźców. &cNapadają nocą, zabijają mieszkańców i wyłamują drzwi&r, a z czasem jest ich coraz więcej. Gra napisze na czacie, skąd nadchodzą."
+				""
+				"Postaw &6Guard Tower&r, zanim osada będzie miała sześciu mieszkańców. Strażnik mieszka w wieży i walczy mieczem jako Knight albo łukiem jako Archer. Daj mu broń i zbroję."
+				""
+				"Wieża poszerza też granice kolonii. Większy oddział zatrudnisz później w &6Barracks&r."
+			]
+			dependencies: ["5112000000000400"]
+			tasks: [{ id: "5112000000000610", type: "advancement", advancement: "minecolonies:minecolonies/build_guard_tower", criterion: "", title: "Ukończ budowę Guard Tower", icon: "minecolonies:blockhutguardtower" }]
+			rewards: [{ id: "5112000000000620", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5112000000000700"
+			x: 10.0d
+			y: 0.0d
+			icon: "minecolonies:blockhutwarehouse"
+			title: "Osada działa sama"
+			description: [
+				"Dość noszenia materiałów do każdej chaty. &6Warehouse&r to wspólny magazyn, a kurier z &6Courier's Hut&r roznosi z niego rzeczy tym, którzy o nie proszą."
+				""
+				"Nie dostawiaj własnych stojaków ani nie przenoś tych z magazynu, bo kurierzy ich nie zobaczą. Więcej miejsca daje ulepszenie budynku."
+				""
+				"Potem buduj warsztaty, na przykład &6Sawmill&r, i ucz ich receptur. Wszystkie prośby z kolonii pokaże &6Clipboard&r, a &6University&r odblokuje badania."
+			]
+			dependencies: ["5112000000000500", "5112000000000600"]
+			tasks: [
+				{ id: "5112000000000710", type: "advancement", advancement: "minecolonies:production/build_warehouse", criterion: "", title: "Ukończ budowę Warehouse", icon: "minecolonies:blockhutwarehouse" }
+				{ id: "5112000000000711", type: "advancement", advancement: "minecolonies:production/build_delivery_person", criterion: "", title: "Ukończ budowę Courier's Hut", icon: "minecolonies:blockhutdeliveryman" }
+			]
+			rewards: [{ id: "5112000000000720", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]
