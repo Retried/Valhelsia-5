@@ -16,9 +16,184 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "vs_eureka:oak_ship_helm"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5113000000000110", type: "checkmark" }]
+			title: "Statki i samoloty"
+			description: [
+				"Ten rozdział pokaże ci dwa sposoby podróżowania w powietrzu i po wodzie."
+				""
+				"&6Statki&r (na górze) budujesz sam, z dowolnych bloków. Po ożywieniu cała konstrukcja pływa lub lata, razem ze skrzyniami i maszynami na pokładzie. &6Samoloty&r (na dole) to gotowe pojazdy, które składasz w Crafting Table i stawiasz na ziemi."
+				""
+				"Na start zbierz drewno, żelazo, trochę złota, wełnę i nici. Obie ścieżki są niezależne, więc zacznij od tej, która bardziej ci się podoba."
+			]
+			tasks: [{ id: "5113000000000110", type: "checkmark", title: "Wybieram kurs" }]
+			rewards: [{ id: "5113000000000120", type: "xp", xp: 5 }]
+		}
+		{
+			id: "5113000000000200"
+			x: 2.0d
+			y: -1.5d
+			title: "Pierwszy statek"
+			description: [
+				"Zbuduj mały kadłub i postaw na nim &6Ship Helm&r, patrząc w stronę dziobu. Kliknij ster prawym przyciskiem i wybierz &6Assemble&r. Wszystkie połączone bloki zamienią się w statek."
+				""
+				"&cUwaga:&r ster zabiera każdy blok, który styka się ze statkiem, także na ukos. Pomija tylko naturalny teren, na przykład ziemię, piasek i kamień. Nie buduj statku przy ścianie domu ani przy pomoście, bo odlecą razem z nim."
+				""
+				"Kliknij ster jeszcze raz, żeby usiąść i sterować klawiszami ruchu. Shift i prawy przycisk otwierają menu, w którym &6Disassemble&r zamienia statek z powrotem w zwykłe bloki. Rób to tam, gdzie jest wolne miejsce."
+			]
+			dependencies: ["5113000000000100"]
+			tasks: [{ id: "5113000000000210", type: "item", title: "Dowolny Ship Helm", icon: "vs_eureka:oak_ship_helm", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "vs_eureka:ship_helms" } } }]
+			rewards: [{ id: "5113000000000220", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5113000000000300"
+			x: 4.0d
+			y: -1.5d
+			title: "W powietrze"
+			description: [
+				"Sam ster wystarczy do pływania. Żeby statek latał, dobuduj do niego &6Balloon&r. Najlepiej ułóż z balonów duży sterowiec nad pokładem. Kolor nie ma znaczenia."
+				""
+				"Im cięższy statek, tym więcej balonów potrzebuje. Jeśli nie chce się wznieść, dołóż kolejne. Spacja unosi statek, a klawisz &6Descend&r (domyślnie V) go obniża. Sprawdź go w ustawieniach sterowania, w grupie Driving, bo może kolidować z innym modem."
+				""
+				"&cUwaga:&r strzały i inne pociski przebijają balony. Miej zapas i nie lataj nisko nad szkieletami."
+			]
+			dependencies: ["5113000000000200"]
+			tasks: [{ id: "5113000000000310", type: "item", title: "Dowolne Balloon", icon: "vs_eureka:balloon", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "vs_eureka:balloons" } }, count: 16L }]
+			rewards: [{ id: "5113000000000320", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5113000000000400"
+			x: 6.0d
+			y: -1.5d
+			title: "Silnik i kotwica"
+			description: [
+				"Statek bez napędu porusza się powoli. &6Ship Engine&r postawiony gdziekolwiek na pokładzie spala zwykłe paliwo, na przykład węgiel, i mocno go przyspiesza. Im cięższy statek, tym więcej silników warto dodać. Paliwo może dokładać lejek."
+				""
+				"&6Anchor&r zasilony redstone'em zatrzymuje statek w miejscu. Dodaj do niego dźwignię i włączaj ją, zanim zejdziesz z pokładu."
+				""
+				"Klawisz &6Cruise&r (domyślnie C) utrzymuje kurs i prędkość, więc nie musisz cały czas trzymać klawisza ruchu."
+			]
+			dependencies: ["5113000000000300"]
+			tasks: [
+				{ id: "5113000000000410", type: "item", item: "vs_eureka:engine" }
+				{ id: "5113000000000411", type: "item", item: "vs_eureka:anchor" }
+			]
+			rewards: [{ id: "5113000000000420", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5113000000000500"
+			x: 2.0d
+			y: -3.5d
+			icon: "vs_sails:white_sail"
+			title: "Pod żaglami"
+			description: [
+				"Valkyrien Sails to statki bez paliwa, napędzane wiatrem. Zbuduj kadłub wyraźnie dłuższy niż szerszy, bo mod uznaje dłuższy bok za kierunek płynięcia. Postaw podstawę steru (na przykład &6Spruce Helm Base&r), patrząc w stronę dziobu, i kliknij ją kołem &6Ship's Wheel&r."
+				""
+				"Żagle ustawione w poprzek kadłuba ciągną najmocniej, gdy wiatr wieje od rufy. Żagle ustawione wzdłuż kadłuba działają najlepiej przy wietrze z boku. Prosto pod wiatr prawie nie popłyniesz."
+				""
+				"&6Wind Flag&r na maszcie pokazuje, dokąd wieje. Kliknięcie żagla pustą ręką zwija go lub rozwija."
+			]
+			dependencies: ["5113000000000100"]
+			tasks: [
+				{ id: "5113000000000510", type: "item", item: "vs_sails:sail_block", count: 16L }
+				{ id: "5113000000000511", type: "item", title: "Dowolne Ship's Wheel", icon: "vs_sails:spruce_helm_wheel", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "minecraft:helm_wheels" } } }
+				{ id: "5113000000000512", type: "item", item: "vs_sails:wind_flag" }
+			]
+			rewards: [{ id: "5113000000000520", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5113000000000600"
+			x: 4.0d
+			y: -3.5d
+			title: "Wodowanie"
+			description: [
+				"Ster z Valkyrien Sails nie ma menu, więc żaglowiec ożywia się inaczej: kliknij kadłub butelką &6Dedication Bottle&r. Jeśli wcześniej nazwiesz ją w kowadle, statek dostanie tę nazwę."
+				""
+				"&cUwaga:&r butelka zabiera wszystko, co styka się z kadłubem, także ziemię i kamień. Zużywa się nawet wtedy, gdy wodowanie się nie uda. Zbuduj statek na wodzie tak, żeby nie dotykał dna, brzegu ani pomostu, i usuń rusztowania."
+				""
+				"Butelką nie zamienisz statku z powrotem w bloki, więc dokończ kadłub przed kliknięciem. Potem kliknij ster, żeby usiąść, i skręcaj klawiszami w lewo i w prawo. Statek skręca dopiero wtedy, gdy płynie."
+			]
+			dependencies: ["5113000000000500"]
+			tasks: [{ id: "5113000000000610", type: "item", item: "vs_sails:dedication_bottle" }]
+			rewards: [{ id: "5113000000000620", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5113000000000700"
+			x: 2.0d
+			y: 1.5d
+			title: "Lot siłą mięśni"
+			description: [
+				"&6Gyrodyne&r to najtańszy pojazd z Immersive Aircraft. Nie potrzebuje silnika ani paliwa, ale szybko robisz się w nim głodny. Zabierz jedzenie, bo z prawie pustym paskiem głodu wirnik przestaje działać."
+				""
+				"Postaw go na ziemi i wsiądź prawym przyciskiem. Trzymaj klawisz ruchu do przodu, aż licznik mocy dojdzie do 100%, a potem wznoś się spacją i opadaj Shiftem."
+				""
+				"Z każdego pojazdu z tego moda wysiadasz klawiszem R. W powietrzu trzeba nacisnąć go dwa razy, żeby nie wyskoczyć przez przypadek."
+			]
+			dependencies: ["5113000000000100"]
+			tasks: [{ id: "5113000000000710", type: "item", item: "immersive_aircraft:gyrodyne" }]
+			rewards: [{ id: "5113000000000720", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5113000000000800"
+			x: 4.0d
+			y: 1.5d
+			title: "Sterowiec"
+			description: [
+				"&6Airship&r jest powolny, ale bardzo łatwy w prowadzeniu, więc dobrze nadaje się na pierwszy pojazd z silnikiem. Shift i prawy przycisk otwierają jego ekwipunek. Włóż paliwo, na przykład węgiel, do miejsca na paliwo i sprawdź zapas przed każdym lotem."
+				""
+				"Sterowanie jest takie samo: spacja w górę, Shift w dół. Gdy paliwo się skończy, sterowiec zacznie spadać."
+				""
+				"Uszkodzony pojazd naprawisz, klikając go prawym przyciskiem. Możesz go też rozbić ciosami i zabrać jako przedmiot. Później przerobisz go na &6Cargo Airship&r z dużą ładownią."
+			]
+			dependencies: ["5113000000000700"]
+			tasks: [{ id: "5113000000000810", type: "item", item: "immersive_aircraft:airship" }]
+			rewards: [{ id: "5113000000000820", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5113000000000900"
+			x: 6.0d
+			y: 1.5d
+			title: "Prawdziwy samolot"
+			description: [
+				"&6Biplane&r jest szybki, ale wymaga rozbiegu, więc przygotuj długi, równy pas. Wsiądź, trzymaj spację, żeby dodać gazu, a gdy nabierzesz prędkości, pociągnij nos do góry klawiszem ruchu do tyłu. Klawisz ruchu do przodu pochyla nos w dół, a Shift zmniejsza gaz i hamuje."
+				""
+				"&cUwaga:&r uderzenie w ziemię lub ścianę uszkadza samolot i ciebie. Rozbity wybucha, choć nie niszczy bloków. Ląduj łagodnie, z małą prędkością."
+				""
+				"Do samolotu możesz też włożyć fajerwerki i odpalać je klawiszem B jako dopalacz."
+			]
+			dependencies: ["5113000000000800"]
+			tasks: [{ id: "5113000000000910", type: "item", item: "immersive_aircraft:biplane" }]
+			rewards: [{ id: "5113000000000920", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5113000000000A00"
+			x: 6.0d
+			y: 3.5d
+			title: "Ulepszenia"
+			description: [
+				"Większość pojazdów ma miejsca na ulepszenia. Otwórz ekwipunek pojazdu i włóż je do środka. &6Gyroscope&r to dobry początek, bo usuwa wpływ wiatru i pomaga utrzymać równy lot."
+				""
+				"&6Hull Reinforcement&r dodaje wytrzymałości, &6Industrial Gears&r oszczędza paliwo, a &6Enhanced Propeller&r zmniejsza opór powietrza. Każdy przedmiot ma w opisie dokładne działanie."
+				""
+				"Część pojazdów przyjmuje też broń, na przykład &6Heavy Crossbow&r na strzały albo &6Bomb Bay&r na TNT. Te bomby ranią moby, ale nie niszczą bloków."
+			]
+			dependencies: ["5113000000000800"]
+			tasks: [{ id: "5113000000000A10", type: "item", item: "immersive_aircraft:gyroscope" }]
+			rewards: [{ id: "5113000000000A20", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5113000000000B00"
+			x: 8.0d
+			y: 1.5d
+			title: "Większe maszyny"
+			description: [
+				"Man of Many Planes dodaje dwa większe samoloty. &6Economy Plane&r zabiera pasażera i spala mało paliwa, ale skręca wolniej i nie ma miejsca na broń. Potrzebuje też dużo wolnej przestrzeni na pasie."
+				""
+				"&6Scarlet Biplane&r powstaje z gotowego Biplane. Jest szybszy i wytrzymalszy, ma miejsce na dwie bronie, ale zużywa więcej paliwa."
+				""
+				"Oba prowadzisz tak samo jak Biplane. To ostatni przystanek w tym rozdziale."
+			]
+			dependencies: ["5113000000000900"]
+			tasks: [{ id: "5113000000000B10", type: "item", item: "man_of_many_planes:economy_plane" }]
+			rewards: [{ id: "5113000000000B20", type: "xp", xp: 50 }]
 		}
 	]
 	quest_links: [ ]
