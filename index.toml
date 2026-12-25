@@ -61,6 +61,10 @@ file = "config/artifacts-common.toml"
 hash = "c3e79ce2466b7a0e2fb0ccb67d74515b3817132755a9bbe091e3d86113fadf05"
 
 [[files]]
+file = "config/badoptimizations.txt"
+hash = "055c62bb70740b9886199f268f7aa95247f6ad4a489cb21e97841f5c16422d21"
+
+[[files]]
 file = "config/bcc-common.toml"
 hash = "4ecbd190d89b2bbfcbbc1301f4654ea4ebcb3cc322884da963944034bd5461cb"
 
