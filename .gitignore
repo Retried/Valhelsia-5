@@ -17,6 +17,7 @@
 !/mods/tradelistfix-*.jar
 !/mods/environmentalfix-*.jar
 !/mods/multiblocklistfix-*.jar
+!/mods/backupfix-*.jar
 /mods/*.jar.disabled
 
 # Build output of our own add-ons
