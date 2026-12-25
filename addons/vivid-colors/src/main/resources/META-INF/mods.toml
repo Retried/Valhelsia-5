@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[43,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Retried/Valhelsia-5/issues"
+
+[[mods]]
+modId = "vividcolors"
+version = "1.0.0"
+displayName = "Vivid Colors"
+authors = "Retried"
+description = '''Makes the colors of the world more vivid in every graphics mode, without shader packs. The strength slider is in Video Settings, Quality.'''
+
+[[dependencies.vividcolors]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.19.2]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.vividcolors]]
+modId = "embeddium"
+mandatory = false
+versionRange = "[0.3.43,)"
+ordering = "AFTER"
+side = "CLIENT"
