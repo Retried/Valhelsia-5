@@ -4378,6 +4378,11 @@ file = "mods/everycompfix-1.0.0.jar"
 hash = "29d542850bb2feaa7aec002057e7607d495a1cd30c17e68f572bbf02705f58ec"
 
 [[files]]
+file = "mods/exposure.pw.toml"
+hash = "3ce5eb67c6e2536bf060baf3e86e1a3f32ad7456bfbc74f65e7f3aac14fd3a4d"
+metafile = true
+
+[[files]]
 file = "mods/exquisito.pw.toml"
 hash = "fa0b0533d5458f074ad7833079af0c80fe4e63cfb12eacb7e783890c302ea569"
 metafile = true
