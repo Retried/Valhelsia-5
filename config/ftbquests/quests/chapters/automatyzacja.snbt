@@ -1,0 +1,25 @@
+{
+	id: "5109000000000000"
+	group: "5100000000000200"
+	order_index: 9
+	filename: "automatyzacja"
+	title: "Automatyzacja"
+	icon: "modularrouters:modular_router"
+	subtitle: ["Routery, sieci logiczne i komputery"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5109000000000100"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "modularrouters:modular_router"
+			title: "Zacznij tutaj"
+			description: ["Ten rozdział jest jeszcze pisany."]
+			tasks: [{ id: "5109000000000110", type: "checkmark" }]
+		}
+	]
+	quest_links: [ ]
+}

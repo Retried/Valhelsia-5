@@ -1,0 +1,25 @@
+{
+	id: "5111000000000000"
+	group: "5100000000000300"
+	order_index: 11
+	filename: "swiat_i_walka"
+	title: "Świat i walka"
+	icon: "minecraft:iron_sword"
+	subtitle: ["Zwierzęta, bossowie, artefakty i narzędzia"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5111000000000100"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "minecraft:iron_sword"
+			title: "Zacznij tutaj"
+			description: ["Ten rozdział jest jeszcze pisany."]
+			tasks: [{ id: "5111000000000110", type: "checkmark" }]
+		}
+	]
+	quest_links: [ ]
+}

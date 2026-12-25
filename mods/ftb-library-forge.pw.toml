@@ -1,0 +1,13 @@
+name = "FTB Library (Forge)"
+filename = "ftb-library-forge-1902.4.2-build.701.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2affb1a8d3ba9683bdc928a18e6b758118a4f6a9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8230545
+project-id = 404465

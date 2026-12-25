@@ -3,7 +3,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko dziesięć plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `multiblocklistfix`, `leakfix`, `backupfix` i `vividcolors`.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 357 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 362 mody (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -85,6 +85,14 @@ Create: Central Kitchen 1.3.11.c używa w recepturach przedmiotu `seasonals:roas
 Twilight's Flavors & Delight powstało dla innej wersji Neapolitan, więc jego cztery kotły z koktajlami nie miały modeli. Poprawione pliki są w `config/openloader/resources/Log Fixes/assets/twilightdelight`.
 
 ME Requester działa z własnym buildem AE2 12.10.0. `packwiz curseforge add` przy modach do AE2 potrafi podmienić ten build na oficjalne AE2 12.9.12, więc po dodaniu takiego moda przywróć `mods/applied-energistics-2.pw.toml`.
+
+## Książka z questami
+
+FTB Quests wymaga FTB Library, FTB Teams i Item Filters. FTB XMod Compat łączy książkę z JEI i EMI, żeby kliknięcie przedmiotu w zadaniu pokazywało recepturę. Wszystkie pięć musi być u graczy i na serwerze. Są na licencji All Rights Reserved, więc wpisy muszą wskazywać CurseForge.
+
+FTB Teams działa obok drużyn z Open Parties and Claims. Nie wyłączaj ich (`enabled` w `[serverConfig.parties]`), bo członkowie starych drużyn straciliby dostęp do swoich działek. Kto jest w drużynie FTB z danym graczem, ma dostęp także do jego działek. Nie dodawaj FTB Chunks, bo to drugi system działek.
+
+Treść książki: [questbook.md](questbook.md).
 
 ## Klient i serwer
 

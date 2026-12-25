@@ -1,0 +1,25 @@
+{
+	id: "5103000000000000"
+	group: "5100000000000100"
+	order_index: 3
+	filename: "budowanie"
+	title: "Budowanie i dekoracje"
+	icon: "supplementaries:sign_post_oak"
+	subtitle: ["Ozdoby, kształty bloków i aparat"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5103000000000100"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "supplementaries:sign_post_oak"
+			title: "Zacznij tutaj"
+			description: ["Ten rozdział jest jeszcze pisany."]
+			tasks: [{ id: "5103000000000110", type: "checkmark" }]
+		}
+	]
+	quest_links: [ ]
+}

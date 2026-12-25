@@ -1,0 +1,130 @@
+# Książka z questami
+
+Poradnik, który prowadzi gracza przez większość modów w paczce. Działa na FTB Quests. Pliki są w `config/ftbquests/quests/`:
+
+- `data.snbt` i `chapter_groups.snbt`: ustawienia książki i trzy grupy rozdziałów. Autorzy rozdziałów ich nie zmieniają.
+- `chapters/<nazwa>.snbt`: jeden rozdział, razem z tekstami. Rozdziały powstają równolegle, więc **zmieniaj tylko plik swojego rozdziału**.
+
+Dopóki książka powstaje, folder `chapters` jest wpisany w `.packwizignore`. Gracze dostają pustą książkę, a instalacja z `main` działa bez zmian. Dlatego w PR z rozdziałem **nie uruchamiaj `packwiz refresh` i nie zmieniaj `index.toml` ani `pack.toml`**. Ostatni PR usunie ten wpis i odświeży indeks dla całości.
+
+## Rozdziały
+
+| NN | Plik | Mody | Questów |
+|---|---|---|---|
+| 01 | `start` | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims | 10 |
+| 02 | `jedzenie` | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan | 8 |
+| 03 | `budowanie` | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure | 5 |
+| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons | 20 |
+| 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 10 |
+| 06 | `mekanism` | Mekanism, Generators, Tools | 12 |
+| 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 6 |
+| 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester | 12 |
+| 09 | `automatyzacja` | Integrated Dynamics i Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked | 8 |
+| 10 | `magia` | Ars Nouveau z Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 20 |
+| 11 | `swiat_i_walka` | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation | 8 |
+| 12 | `kolonie` | MineColonies | 5 |
+| 13 | `statki` | Valkyrien Skies z Eureką, Valkyrien Sails, Immersive Aircraft, Man of Many Planes | 8 |
+| 14 | `wymiary` | Twilight Forest, Aether, Blue Skies, Deeper and Darker | 12 |
+| 15 | `kosmos` | Ad Astra | 6 |
+
+Liczba questów to cel, nie limit. Kilka więcej lub mniej jest w porządku.
+
+## Format
+
+Nagłówek pliku (`id`, `group`, `order_index`, `filename`) zostaje bez zmian. Możesz poprawić `title`, `subtitle` i `icon` rozdziału. Quest wygląda tak:
+
+```
+{
+	id: "5104000000000200"
+	x: 2.0d
+	y: 0.0d
+	title: "Pierwszy obrót"
+	description: [
+		"Pierwszy akapit."
+		""
+		"Drugi akapit, z &6wyróżnionym&r słowem."
+	]
+	dependencies: ["5104000000000100"]
+	tasks: [{ id: "5104000000000210", type: "item", item: "create:water_wheel" }]
+	rewards: [{ id: "5104000000000220", type: "xp", xp: 20 }]
+}
+```
+
+**Identyfikatory** mają 16 znaków: `51` + `NN` + `00000000` + `QQ` + `KK`.
+
+- `NN` to numer rozdziału z tabeli, a `QQ` numer questa w rozdziale, szesnastkowo od `01`.
+- `KK` to `00` dla questa, `10`–`1F` dla jego zadań i `20`–`2F` dla nagród.
+- Nie zmieniaj identyfikatora questa, który jest już w `main`, bo gracze straciliby w nim postęp.
+
+**Zadania:**
+
+| `type` | Pola | Kiedy |
+|---|---|---|
+| `item` | `item`, opcjonalnie `count: 4L` | domyślny wybór, przedmiot wykrywa się sam i zostaje u gracza |
+| `kill` | `entity`, `value: 1L` | bossowie i moby |
+| `dimension` | `dimension` | wejście do wymiaru |
+| `advancement` | `advancement`, `criterion: ""` | gdy mod ma pasujące osiągnięcie |
+| `checkmark` | `title` | tylko gdy czynności nie da się wykryć; gracz sam odhacza |
+
+Dowolny przedmiot z tagu: `item: { id: "itemfilters:tag", Count: 1b, tag: { value: "minecraft:planks" } }`. Takie zadanie musi mieć własny `title` i `icon`.
+
+**Nagrody** to tylko doświadczenie, od 1 do 100 punktów. Książka uczy, a nie rozdaje przedmioty.
+
+**Układ:** pierwszy quest (`QQ` = `01`) leży w punkcie 0, 0 i jest jedynym bez zależności. Kolejne układaj w prawo co 2 jednostki, a odnogi w górę i w dół co 1,5–2. Questy nie mogą na siebie nachodzić. Zależności prowadzą tylko do questów z tego samego rozdziału.
+
+## Styl
+
+- Pisz po polsku, na „ty”, prostymi zdaniami. Zakładaj, że gracz zna Minecrafta, ale nie zna tego moda.
+- Quest odpowiada na trzy pytania: co to jest, po co to robić i jaki jest następny krok. Wystarczy 2–5 zdań.
+- Nazwy przedmiotów, bloków i modów podawaj po angielsku, dokładnie jak w grze. Większość modów nie ma polskiego tłumaczenia, a tak samo nazywają się na wiki i w podręcznikach.
+- Nie przepisuj receptur ani liczb z nich. Gracz klika przedmiot w zadaniu, żeby zobaczyć recepturę, a paczka zmienia część receptur.
+- Odsyłaj do podręcznika moda, jeśli go ma. Gracz dostaje go w Akashic Tome. Przedmioty z Create mają samouczki w grze (przytrzymaj W na przedmiocie).
+- W pierwszym queście napisz, o czym jest rozdział i czego potrzeba, żeby zacząć.
+- Ostrzegaj przed tym, co może zniszczyć bazę lub zabić gracza.
+
+## Wzory z innych paczek
+
+Wzorujemy się na **kolejności i układzie**: co jest pierwsze, od czego zależy, gdzie są odnogi. Teksty piszemy własne, bo questbooki innych paczek są zwykle chronione prawem autorskim. Nie kopiuj ich ani nie tłumacz.
+
+Warto przejrzeć paczki na 1.19.2 (questy są w zipie, w `overrides/config/ftbquests/quests/chapters`):
+
+- **E9**: [Enigmatica 9 1.27.0](https://mediafilez.forgecdn.net/files/8161/103/Enigmatica9-1.27.0.zip), najlepszy wzór dla modów technicznych. Pomijaj pliki `*_expert`.
+- **ATM8**: [All the Mods 8 1.0.23](https://mediafilez.forgecdn.net/files/4704/615/All%20the%20Mods%208-1.0.23.zip), dobry wzór dla magii i wymiarów.
+- **CK**: [Crafted Knowledge 1.0.10](https://mediafilez.forgecdn.net/files/4688/410/Crafted%20Knowledge-1.0.10.zip), paczka poradnikowa z krótkimi rozdziałami dla początkujących.
+- **CA**: [Create Airships 1.2.0](https://mediafilez.forgecdn.net/files/4719/34/create-airships-1.2.0.zip).
+
+| Rozdział | Co przejrzeć |
+|---|---|
+| `start` | CK `start`, `storage_beginner`; ATM8 `welcome`, `storage`; E9 `storage` |
+| `jedzenie` | CK `cooking`, `farming_beginner`; ATM8 `food_and_farming` |
+| `budowanie` | CK `building`; E9 `building` |
+| `create` | E9 `create`; CK `create_beginner`, `create_casual`, `create_advanced` |
+| `immersive_engineering` | E9 `immersive_engineering` |
+| `mekanism` | E9 `mekanism`; CK `mekanism_beginner`; ATM8 `mekanism_reactors` |
+| `pneumaticcraft` | E9 `pneumaticcraft_repressurized`; CK `pc_casual` |
+| `ae2` | E9 `applied_energistics_2`; CK `ae2_casual` |
+| `automatyzacja` | E9 `automation`; CK `id_beginner`, `computercraft_casual`, `ender_storage` |
+| `magia` | E9 i ATM8 `ars_nouveau`; ATM8 `botania`; CK `botania_beginner` |
+| `swiat_i_walka` | CK `mobs`; E9 `adventure`, `tools` |
+| `statki` | CA `getting_started` |
+| `wymiary` | ATM8 `twilight_forest`, `blue_skies` |
+| `kosmos` | CK `ad_astra_casual` |
+
+Dla `kolonie` te paczki nie mają wzoru, więc idź za kolejnością z podręcznika MineColonies. Samą kolejność, bez tekstów, wypisze `python3 tools/questbook.py outline PLIK.snbt`.
+
+## Sprawdzanie
+
+Każdy quest musi dać się ukończyć w trybie przetrwania.
+
+1. Uruchom `python3 tools/questbook.py check <rozdział> --data <folder>`. Skrypt sprawdza format, identyfikatory, zależności, układ oraz to, czy przedmioty, moby, wymiary i osiągnięcia istnieją w paczce. Nie może być żadnego błędu.
+2. Ostrzeżenie „nie ma receptury” sprawdź ręcznie: czy przedmiot wypada z moba, leży w skrzyni albo rośnie w świecie. Jeśli nie wiesz, skąd go wziąć, zmień zadanie. Przedmiotów tylko z trybu kreatywnego nie używaj.
+3. Sama receptura nie wystarczy. Przejrzyj w `recipes.tsv`, z czego powstaje przedmiot, i sprawdź zmiany paczki w `kubejs/server_scripts/recipes` i `kubejs/data`.
+4. Sprawdź w podręczniku lub na wiki, czy opis pasuje do wersji moda z `mods/`. W nowszych wersjach wiele modów działa inaczej.
+
+Folder `--data` to spis z działającego serwera paczki: `items.tsv` (przedmioty i nazwy), `recipes.tsv`, `loot.tsv`, `tags.tsv`, `entities.txt`, `dimensions.txt` i `advancements.txt`. Nie ma go w repozytorium, bo zmienia się z każdym modem. Przedmiot znajdziesz poleceniem `python3 tools/questbook.py find "water wheel" --data <folder>`.
+
+## Zmiany w gotowej książce
+
+Gdy książka jest już w paczce (folderu `chapters` nie ma w `.packwizignore`), po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `config`.
+
+Nie zapisuj książki edytorem w grze prosto do repozytorium. Edytor zmienia kolejność pól we wszystkich plikach.
