@@ -1,0 +1,40 @@
+modLoader = "lowcodefml"
+loaderVersion = "[43,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Retried/Valhelsia-5/issues"
+
+[[mods]]
+modId = "leakfix"
+version = "1.0.0"
+displayName = "Leak Fix"
+authors = "Retried"
+description = '''Unofficial add-on. Stops memory leaks (closed worlds, reloaded models, Create train schedules) and a hang when a world with Applied Energistics 2 is reopened.'''
+displayTest = "IGNORE_ALL_VERSION"
+
+[[dependencies.leakfix]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.19.2]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.leakfix]]
+modId = "create"
+mandatory = false
+versionRange = "[0.5.1,0.5.2)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.leakfix]]
+modId = "tetra"
+mandatory = false
+versionRange = "[5.6.0,6)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.leakfix]]
+modId = "ae2"
+mandatory = false
+versionRange = "[12.9,13)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.leakfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "CraftingCalculationMixin",
+    "PlayerAdvancementsMixin",
+    "ScheduleRuntimeMixin",
+    "ServerLifecycleHooksMixin",
+    "TickHandlerMixin"
+  ],
+  "client": ["ModelManagerMixin", "ModularModelLoaderInvoker"],
+  "injectors": {"defaultRequire": 1}
+}

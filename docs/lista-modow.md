@@ -94,6 +94,8 @@ To samo dotyczy [`twilightforestfix`](../addons/twilight-forest-fix/README.md), 
 
 [`environmentalfix`](../addons/environmental-fix/README.md) zamienia rośliny usunięte z Environmental na obecne, gdy gra wczytuje stary teren. Musi być w paczce, zanim ktoś otworzy w niej stary świat, i zostaje na stałe.
 
+[`leakfix`](../addons/memory-leak-fix/README.md) usuwa wycieki pamięci (zamknięte światy, stare modele, rozkłady pociągów Create) i zawieszanie się gry przez Applied Energistics 2 przy ponownym wejściu do świata. Jest po obu stronach, bo wyciek z pociągów dotyczy też serwera.
+
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
 ## Domyślne ustawienia grafiki
