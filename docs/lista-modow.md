@@ -100,7 +100,7 @@ Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
 Default Options kopiuje ustawienia startowe do nowej instancji. `config/defaultoptions/options.txt` staje się plikiem `options.txt`, a pliki z `config/defaultoptions/extra/` trafiają pod tę samą ścieżkę w folderze gry, na przykład `extra/config/embeddium-options.json` do `config/embeddium-options.json`. Plik, który gracz już ma, nie jest zmieniany.
 
-`extra/config/sodiumdynamiclights-client.toml` ustawia tryb `FAST` (światła odświeżane co 250 ms) i włącza światło stworzeń, przedmiotów, TNT i creeperów. Tryb jest taki jak w oryginalnej Valhelsii 5. Domyślny `REALTIME` (co 50 ms) przebudowuje teren około dwa razy częściej i powoduje zacięcia przy rzuconych pochodniach i odpalonym TNT.
+`extra/config/sodiumdynamiclights-client.toml` ustawia tryb `FAST` (światła odświeżane co 250 ms) i włącza światło stworzeń, przedmiotów, TNT i creeperów. Domyślny `REALTIME` (co 50 ms) przebudowuje teren około dwa razy częściej i powoduje zacięcia przy rzuconych pochodniach i odpalonym TNT.
 
 Nie dodawaj `config/embeddium-options.json`, `config/sodiumdynamiclights-client.toml` ani `options.txt` bezpośrednio do paczki, bo aktualizacja nadpisałaby ustawienia graczy.
 
