@@ -1,0 +1,25 @@
+{
+	id: "5112000000000000"
+	group: "5100000000000300"
+	order_index: 12
+	filename: "kolonie"
+	title: "Kolonie"
+	icon: "minecolonies:blockhuttownhall"
+	subtitle: ["Własna osada w MineColonies"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5112000000000100"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "minecolonies:blockhuttownhall"
+			title: "Zacznij tutaj"
+			description: ["Ten rozdział jest jeszcze pisany."]
+			tasks: [{ id: "5112000000000110", type: "checkmark" }]
+		}
+	]
+	quest_links: [ ]
+}

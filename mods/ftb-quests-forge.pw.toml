@@ -1,0 +1,13 @@
+name = "FTB Quests (Forge)"
+filename = "ftb-quests-forge-1902.5.10-build.497.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d9147ce97502a3768012a3323582ab7bd2b11550"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6130546
+project-id = 289412

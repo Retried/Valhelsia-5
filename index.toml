@@ -261,6 +261,14 @@ file = "config/forge-client.toml"
 hash = "466697f1bb5630e7728bf99cdeaadc128caf79f7d3512e92d780418e8415b7f7"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "ba2ff9a51ffd434b326d4032c2572f1d0d8e2b8dd723584509807b9db860952b"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "af3592c1cc5e1e1fb7354aa5e63c8fd16d6efbb0df40e1296ae174d4ed5c5968"
+
+[[files]]
 file = "config/galosphere-common.toml"
 hash = "0fd55a98e69cf11d193dc1b8b2522f76452918e83a6fe28707f6910db25619c9"
 
@@ -4534,6 +4542,26 @@ hash = "15781aaeba7673898fdc7b29859886909748a520a22d382595717337186d1b56"
 metafile = true
 
 [[files]]
+file = "mods/ftb-library-forge.pw.toml"
+hash = "30c45263d929de92dcf1d962b8d919cb0c1b890e1cf1274ed8d938be973eaea1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-forge.pw.toml"
+hash = "7e8ff6adbb75025b16fe0cb9bdf8080edb1c832dc23449c9d4878bce42c2137b"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-forge.pw.toml"
+hash = "c0405f2f156703f6c5a181c18e96dfdbad8760c04ff3be8c088853c7b14572df"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "37aab98aeda32b1c8223495bb54c4aae4acb2948f95ad9847f478712f72a7a7e"
+metafile = true
+
+[[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "6e0220076643d368bc4cb78da499547fc66c10a33d8744cc0d54c0e3eb29327d"
 metafile = true
@@ -4646,6 +4674,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "c56c4c91b0c81bce838550256e72ba7afb8bd8b9affc1d06e38925fe7d099c53"
+metafile = true
+
+[[files]]
+file = "mods/item-filters.pw.toml"
+hash = "e00e666fc6f0726fcca0f74f9252ba4b1022326ee65433b5aaa08bcd14f4390b"
 metafile = true
 
 [[files]]

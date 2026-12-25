@@ -1,0 +1,25 @@
+{
+	id: "5105000000000000"
+	group: "5100000000000200"
+	order_index: 5
+	filename: "immersive_engineering"
+	title: "Immersive Engineering"
+	icon: "immersiveengineering:hammer"
+	subtitle: ["Prąd, wielkie maszyny i ropa"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5105000000000100"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "immersiveengineering:hammer"
+			title: "Zacznij tutaj"
+			description: ["Ten rozdział jest jeszcze pisany."]
+			tasks: [{ id: "5105000000000110", type: "checkmark" }]
+		}
+	]
+	quest_links: [ ]
+}

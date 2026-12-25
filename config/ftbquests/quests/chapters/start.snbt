@@ -1,0 +1,25 @@
+{
+	id: "5101000000000000"
+	group: "5100000000000100"
+	order_index: 1
+	filename: "start"
+	title: "Pierwsze kroki"
+	icon: "sophisticatedbackpacks:backpack"
+	subtitle: ["Plecaki, teleporty, skrzynie i własny teren"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5101000000000100"
+			x: 0.0d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.5d
+			icon: "sophisticatedbackpacks:backpack"
+			title: "Zacznij tutaj"
+			description: ["Ten rozdział jest jeszcze pisany."]
+			tasks: [{ id: "5101000000000110", type: "checkmark" }]
+		}
+	]
+	quest_links: [ ]
+}
