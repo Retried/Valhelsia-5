@@ -98,7 +98,7 @@ hash = "a0cfa288244b91c15a869290e75841baa0150f2f0f7c052b4ca8805c4736c305"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "3d855d063d58d25e7c6b7aa3c068d832c6f6b032c7fcb1b6a72567c34959d543"
+hash = "15e4ca1bfb5db5878a1e42a2a201346dd8607318cab25cd6b2b7f14dbb34f375"
 
 [[files]]
 file = "config/citadel-common.toml"
