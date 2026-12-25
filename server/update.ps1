@@ -72,7 +72,7 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 # Zwykly plik na liscie packwiz nie moze miec strony "client", a te dodatki dzialaja tylko u gracza.
-Remove-Item -ErrorAction SilentlyContinue mods/fancymenufix-*.jar, mods/tradelistfix-*.jar, mods/multiblocklistfix-*.jar, mods/vividcolors-*.jar
+Remove-Item -ErrorAction SilentlyContinue mods/fancymenufix-*.jar, mods/tradelistfix-*.jar, mods/multiblocklistfix-*.jar, mods/vividcolors-*.jar
 
 Set-Content -Encoding ascii .installer/forge-version.txt $Forge
 Write-Host 'Gotowe. Uruchom serwer: start.bat'
