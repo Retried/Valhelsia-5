@@ -4695,6 +4695,10 @@ hash = "92a593afc5f1c188a65c5cf451eeb9bfe0d34f4d5354258e337ada2c0d8b701f"
 metafile = true
 
 [[files]]
+file = "mods/leakfix-1.0.0.jar"
+hash = "099f960724d52ec4527eef84e08fd7c3cbb7db47b6512bda80a62f2ba9fc8047"
+
+[[files]]
 file = "mods/leaky.pw.toml"
 hash = "f8b582821d5e88506623f53d8ec4c81032a0c3b0a5df81f782e86cd1b47b345e"
 metafile = true
