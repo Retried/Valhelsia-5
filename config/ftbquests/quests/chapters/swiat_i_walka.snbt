@@ -16,9 +16,191 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "minecraft:iron_sword"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5111000000000110", type: "checkmark" }]
+			title: "Przygotuj się do drogi"
+			description: [
+				"Ten rozdział ma cztery ścieżki: modułowa broń z &6Tetra&r, magiczne przedmioty z &6Artifacts&r, zwierzęta z &6Alex's Mobs&r i lodowy ocean z &6Aquamirae&r. Możesz iść nimi w dowolnej kolejności."
+				""
+				"Na początek zrób żelazny miecz i tarczę. Zabieraj je na każdą wyprawę razem z jedzeniem i łóżkiem."
+			]
+			tasks: [
+				{ id: "5111000000000110", type: "item", item: "minecraft:iron_sword" }
+				{ id: "5111000000000111", type: "item", item: "minecraft:shield" }
+			]
+			rewards: [{ id: "5111000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5111000000000200"
+			x: 2.0d
+			y: -2.0d
+			icon: "tetra:basic_workbench"
+			title: "Warsztat Tetra"
+			description: [
+				"W &6Tetra&r broń i narzędzia składają się z części, które możesz osobno wymieniać i ulepszać. Zacznij od młotka z desek i patyków. Za pierwszy dostaniesz &6Holosphere&r, czyli spis wszystkich części i materiałów."
+				""
+				"Kliknij młotkiem prawym na zwykły Crafting Table, a zmieni się w &6Workbench&r z Tetra. Ten blok służy tylko do ulepszania, więc obok postaw drugi Crafting Table do zwykłych receptur."
+			]
+			dependencies: ["5111000000000100"]
+			tasks: [
+				{ id: "5111000000000210", type: "advancement", advancement: "tetra:upgrades/root", criterion: "", title: "Zrób młotek z Tetra" }
+				{ id: "5111000000000211", type: "advancement", advancement: "tetra:upgrades/workbench", criterion: "", title: "Kliknij młotkiem Crafting Table", icon: "tetra:basic_workbench" }
+			]
+			rewards: [{ id: "5111000000000220", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5111000000000300"
+			x: 4.0d
+			y: -2.0d
+			title: "Miecz z części"
+			description: [
+				"Połóż zwykły miecz na Workbench z Tetra i wybierz część, na przykład ostrze. Zobaczysz listę ulepszeń, potrzebne materiały i to, jak zmienią się statystyki. Do lepszych materiałów potrzebny jest lepszy młotek."
+				""
+				"Pilnuj wartości &6Integrity&r: mocniejsze części ją zużywają, a rękojeść ją daje. Ulepszony miecz naprawiasz na tym samym stole. Kilofy, topory, łuki i tarcze ulepszasz tak samo."
+			]
+			dependencies: ["5111000000000200"]
+			tasks: [{ id: "5111000000000310", type: "advancement", advancement: "tetra:upgrades/sword_upgrade", criterion: "", title: "Ulepsz miecz na Workbench" }]
+			rewards: [{ id: "5111000000000320", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5111000000000400"
+			x: 4.0d
+			y: -3.5d
+			title: "Pas na narzędzia"
+			description: [
+				"&6Toolbelt&r z Tetra trzyma narzędzia poza ekwipunkiem. Załóż go w miejscu na pas w oknie &6Curios&r, które otwiera przycisk obok postaci w ekwipunku."
+				""
+				"Z pasem w ręce kliknij prawym, żeby włożyć do niego przedmioty. Klawisz do szybkiego wyciągania ustawisz w opcjach sterowania. Na Workbench dodasz do pasa kolejne kieszenie, na przykład na mikstury i strzały."
+			]
+			dependencies: ["5111000000000200"]
+			tasks: [{ id: "5111000000000410", type: "advancement", advancement: "tetra:upgrades/toolbelt", criterion: "", title: "Zrób Toolbelt" }]
+			rewards: [{ id: "5111000000000420", type: "xp", xp: 15 }]
+		}
+		{
+			id: "5111000000000500"
+			x: 2.0d
+			y: 0.0d
+			icon: "artifacts:cloud_in_a_bottle"
+			title: "Pierwszy artefakt"
+			description: [
+				"&6Artifacts&r to przedmioty z wyjątkowymi mocami, na przykład podwójnym skokiem albo widzeniem w ciemności. Nie da się ich wytworzyć. Szukaj ich w skrzyniach: w wioskach, kopalniach, świątyniach, wrakach i ruinach pod wodą."
+				""
+				"Większość działa dopiero po założeniu w oknie &6Curios&r. Każda część ciała ma tam osobne miejsce, więc możesz nosić kilka artefaktów naraz."
+			]
+			dependencies: ["5111000000000100"]
+			tasks: [{ id: "5111000000000510", type: "advancement", advancement: "artifacts:amateur_archaeologist", criterion: "", title: "Znajdź dowolny artefakt", icon: "artifacts:cloud_in_a_bottle" }]
+			rewards: [{ id: "5111000000000520", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5111000000000600"
+			x: 4.0d
+			y: 0.0d
+			icon: "minecraft:chest"
+			title: "Skrzynia, która gryzie"
+			description: [
+				"W jaskiniach trafisz na małe obozowiska ze skrzynią. Część tych skrzyń to &6Mimic&r, potwór, który udaje skrzynię i atakuje, gdy podejdziesz."
+				""
+				"Każdy pokonany Mimic zostawia artefakt, więc warto na nie polować. Walcz mieczem, bo strzały ranią go tylko w skoku. &cZałóż zbroję, zanim podejdziesz do skrzyni w obozowisku.&r"
+			]
+			dependencies: ["5111000000000500"]
+			tasks: [{ id: "5111000000000610", type: "kill", entity: "artifacts:mimic", value: 1L }]
+			rewards: [{ id: "5111000000000620", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5111000000000700"
+			x: 2.0d
+			y: 2.0d
+			icon: "alexsmobs:animal_dictionary"
+			title: "Księga zwierząt"
+			description: [
+				"&6Alex's Mobs&r dodaje do świata dziesiątki zwierząt i potworów. &6Animal Dictionary&r opisuje, gdzie żyją, czym je oswoić i co z nich wypada."
+				""
+				"Masz ją już w &6Akashic Tome&r: kliknij Tome prawym i wybierz tę księgę. Możesz też zrobić osobny egzemplarz z trofeum po jednym ze zwierząt."
+				""
+				"&cNie podchodź bez przygotowania do niedźwiedzi i krokodyli.&r Są silniejsze od większości zwykłych potworów."
+			]
+			dependencies: ["5111000000000100"]
+			tasks: [{ id: "5111000000000710", type: "item", item: "alexsmobs:animal_dictionary" }]
+			rewards: [{ id: "5111000000000720", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5111000000000800"
+			x: 4.0d
+			y: 2.0d
+			icon: "minecraft:bone"
+			title: "Pierwszy towarzysz"
+			description: [
+				"Oswój dowolne zwierzę. Najłatwiej o wilka, któremu dajesz kości. Z Alex's Mobs dobry na początek jest &6Crow&r: rzuć mu na ziemię Pumpkin Seeds i odsuń się. Może się udać dopiero po kilku próbach."
+				""
+				"Oswojony kruk umie zbierać przedmioty i odnosić je do skrzyni, na której wisi ramka z takim samym przedmiotem. Klikaj swoje zwierzę prawym, żeby kazać mu iść za tobą, zostać albo chodzić swobodnie."
+			]
+			dependencies: ["5111000000000700"]
+			tasks: [{ id: "5111000000000810", type: "advancement", advancement: "minecraft:husbandry/tame_an_animal", criterion: "", title: "Oswój dowolne zwierzę", icon: "minecraft:bone" }]
+			rewards: [{ id: "5111000000000820", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5111000000000900"
+			x: 6.0d
+			y: 2.0d
+			icon: "domesticationinnovation:collar_tag"
+			title: "Obroża i legowisko"
+			description: [
+				"&6Domestication Innovation&r pilnuje, żeby zwierzak nie zginął na zawsze. Postaw &6Pet Bed&r i poczekaj, aż zwierzak na nim stanie i pojawią się literki Z. Jeśli potem zginie, wróci na legowisku następnego ranka."
+				""
+				"&6Collar Tag&r zaklinasz jak miecz, a potem klikasz nim zwierzaka. Są zaklęcia na więcej zdrowia, odporność na ogień czy teleport razem z tobą. &cNie niszcz legowiska&r, bo zwierzak straci miejsce odrodzenia."
+			]
+			dependencies: ["5111000000000800"]
+			tasks: [
+				{ id: "5111000000000910", type: "item", item: "domesticationinnovation:collar_tag" }
+				{ id: "5111000000000911", type: "item", title: "Dowolne legowisko (Pet Bed)", icon: "domesticationinnovation:pet_bed_red", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "domesticationinnovation:pet_beds" } } }
+			]
+			rewards: [{ id: "5111000000000920", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5111000000000A00"
+			x: 2.0d
+			y: 4.0d
+			icon: "minecraft:blue_ice"
+			title: "Lodowy labirynt"
+			description: [
+				"&6Aquamirae&r zmienia biom &6Deep Frozen Ocean&r w labirynt lodowych ścian z wrakami statków. Znajdziesz go przez &6Nature's Compass&r."
+				""
+				"&cWoda szybko tu zamraża i zadaje obrażenia.&r Załóż choć jeden element skórzanej zbroi, który chroni przed mrozem, i pływaj łodzią. Pod wodą czekają groźne stwory, a statków pilnują Pillagers i Vindicators."
+			]
+			dependencies: ["5111000000000100"]
+			tasks: [{ id: "5111000000000A10", type: "advancement", advancement: "aquamirae:adventure/find_ice_maze", criterion: "", title: "Wejdź do Deep Frozen Ocean", icon: "minecraft:blue_ice" }]
+			rewards: [{ id: "5111000000000A20", type: "xp", xp: 25 }]
+		}
+		{
+			id: "5111000000000B00"
+			x: 4.0d
+			y: 4.0d
+			icon: "aquamirae:shell_horn"
+			title: "Kapitan Cornelia"
+			description: [
+				"Znajdź w labiryncie zamarznięty statek i pokonaj kapitana załogi. To Pillager, który trzyma w ręce &6Shell Horn&r, i to z niego wypadnie róg. Użyj rogu na lodzie tuż przy głębokiej wodzie, a przywołasz &6Captain Cornelia&r. Róg znika po udanym przywołaniu."
+				""
+				"&cTo trudny boss.&r Przyjdź w co najmniej diamentowej zbroi, z tarczą, łukiem i jedzeniem, najlepiej ze znajomymi. Zostawi klucz i mapę, potrzebne w następnym queście."
+			]
+			dependencies: ["5111000000000A00"]
+			tasks: [
+				{ id: "5111000000000B10", type: "item", item: "aquamirae:shell_horn" }
+				{ id: "5111000000000B11", type: "kill", entity: "aquamirae:captain_cornelia", value: 1L }
+			]
+			rewards: [{ id: "5111000000000B20", type: "xp", xp: 100 }]
+		}
+		{
+			id: "5111000000000C00"
+			x: 6.0d
+			y: 4.0d
+			icon: "aquamirae:rune_of_the_storm"
+			title: "Zamarznięta skrzynia"
+			description: [
+				"&6Ice Maze Shelter Map&r od Captain Cornelia prowadzi do kryjówki ukrytej pod lodem. Zejdź tunelem i otwórz &6Frozen Chest&r, klikając ją z &6Frozen Key&r w ręce. Klucz działa raz. &cKryjówki pilnują Pillagers, Tortured Souls i ogromny Eel.&r"
+				""
+				"W skrzyni zawsze jest &6Rune of the Storm&r. Weź miecz do lewej ręki, runę do prawej i użyj jej, a miecz będzie mocniejszy w zimnych biomach."
+			]
+			dependencies: ["5111000000000B00"]
+			tasks: [{ id: "5111000000000C10", type: "item", item: "aquamirae:rune_of_the_storm" }]
+			rewards: [{ id: "5111000000000C20", type: "xp", xp: 100 }]
 		}
 	]
 	quest_links: [ ]
