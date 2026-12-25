@@ -16,9 +16,461 @@
 			shape: "hexagon"
 			size: 1.5d
 			icon: "create:cogwheel"
-			title: "Zacznij tutaj"
-			description: ["Ten rozdział jest jeszcze pisany."]
-			tasks: [{ id: "5104000000000110", type: "checkmark" }]
+			title: "Zacznij od stopu"
+			description: [
+				"Create to mod o maszynach napędzanych &6obrotami&r zamiast prądem. W tym rozdziale przejdziesz od pierwszego koła wodnego do pociągów, wierteł i dział."
+				""
+				"Na start wystarczy andezyt i trochę żelaza albo cynku. Zrób z nich Andesite Alloy, podstawowy materiał całego moda. Od razu rozglądaj się pod ziemią za rudą cynku, bo później potrzebujesz jej dużo."
+				""
+				"Prawie każdy przedmiot z Create ma samouczek: najedź na niego i przytrzymaj &6W&r."
+			]
+			tasks: [{ id: "5104000000000110", type: "item", item: "create:andesite_alloy", count: 8L }]
+			rewards: [{ id: "5104000000000120", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5104000000000200"
+			x: 2.0d
+			y: 0.0d
+			title: "Pierwszy obrót"
+			description: [
+				"Postaw Water Wheel tak, żeby opływała je woda. Koło zacznie się kręcić, a Shaft i Cogwheel przeniosą obroty dalej."
+				""
+				"Każda maszyna obciąża napęd. Gdy obciążenie przekroczy to, co daje koło, cała sieć staje. Wtedy dostaw kolejne koło albo odłącz część maszyn."
+				""
+				"Duże koło zębate zazębione po skosie z małym podwaja prędkość małego. Tak sterujesz tempem pracy."
+			]
+			dependencies: ["5104000000000100"]
+			tasks: [
+				{ id: "5104000000000210", type: "item", item: "create:water_wheel" }
+				{ id: "5104000000000211", type: "item", item: "create:shaft" }
+				{ id: "5104000000000212", type: "item", item: "create:cogwheel" }
+				{ id: "5104000000000213", type: "item", item: "create:large_cogwheel" }
+			]
+			rewards: [{ id: "5104000000000220", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5104000000000300"
+			x: 4.0d
+			y: 0.0d
+			title: "Prasa"
+			description: [
+				"Andesite Casing to obudowa większości prostych maszyn. Nie robisz jej w stole: kliknij stopem Andesite Alloy w &6okorowany pień&r postawiony na ziemi."
+				""
+				"Mechanical Press wyciska sztabki w blachy, które są w prawie każdej dalszej recepturze. Ustaw prasę dwa bloki nad Depot, połóż sztabkę na Depot i doprowadź obroty."
+			]
+			dependencies: ["5104000000000200"]
+			tasks: [
+				{ id: "5104000000000310", type: "item", item: "create:andesite_casing" }
+				{ id: "5104000000000311", type: "item", item: "create:mechanical_press" }
+				{ id: "5104000000000312", type: "item", item: "create:depot" }
+			]
+			rewards: [{ id: "5104000000000320", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5104000000000400"
+			x: 4.0d
+			y: -2.0d
+			title: "Okulary i klucz"
+			description: [
+				"Engineer's Goggles pokazują, ile mocy ma sieć i ile zużywa maszyna, na którą patrzysz. To najszybszy sposób, żeby sprawdzić, czemu coś stoi."
+				""
+				"Wrench obraca elementy, a kliknięty z Shiftem zdejmuje je od razu do ekwipunku. Noś oba przedmioty zawsze przy sobie."
+			]
+			dependencies: ["5104000000000300"]
+			tasks: [
+				{ id: "5104000000000410", type: "item", item: "create:goggles" }
+				{ id: "5104000000000411", type: "item", item: "create:wrench" }
+			]
+			rewards: [{ id: "5104000000000420", type: "xp", xp: 10 }]
+		}
+		{
+			id: "5104000000000500"
+			x: 2.0d
+			y: 2.0d
+			title: "Taśmociągi"
+			description: [
+				"Mechanical Belt przenosi przedmioty, moby i Ciebie. Postaw dwa wały w jednej linii i kliknij oba przedmiotem Mechanical Belt. Suszone wodorosty na taśmy zbierzesz w oceanie, warto założyć ich małą farmę."
+				""
+				"Andesite Funnel wkłada przedmioty z taśmy do skrzyni albo maszyny lub wyjmuje je na taśmę. Chute zrzuca je pionowo w dół. Z tych trzech części zbudujesz pierwszą linię produkcyjną."
+			]
+			dependencies: ["5104000000000200"]
+			tasks: [
+				{ id: "5104000000000510", type: "item", item: "create:belt_connector" }
+				{ id: "5104000000000511", type: "item", item: "create:andesite_funnel" }
+				{ id: "5104000000000512", type: "item", item: "create:chute" }
+			]
+			rewards: [{ id: "5104000000000520", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5104000000000600"
+			x: 6.0d
+			y: 2.0d
+			title: "Wentylator zamiast pieca"
+			description: [
+				"Encased Fan dmucha lub zasysa, zależnie od kierunku obrotów. Ciekawie robi się, gdy powietrze przechodzi przez jakiś blok:"
+				""
+				"- &6lawa&r przepala przedmioty jak piec hutniczy,"
+				"- &6ogień&r wędzi jedzenie,"
+				"- &6woda&r płucze, na przykład żwir i pokruszone rudy."
+				""
+				"Przetwarza całe stosy naraz. Prędkość wydłuża tylko zasięg. Nie wchodź w strumień z lawy, bo Cię podpali."
+			]
+			dependencies: ["5104000000000300"]
+			tasks: [{ id: "5104000000000610", type: "item", item: "create:encased_fan" }]
+			rewards: [{ id: "5104000000000620", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5104000000000700"
+			x: 6.0d
+			y: -2.0d
+			title: "Wiatrak"
+			description: [
+				"Wiatrak daje więcej mocy niż koło wodne i nie potrzebuje wody. Do Windmill Bearing przyczep konstrukcję z żaglami i kliknij łożysko, żeby ruszyła. Najmniejszy wiatrak ma &68 żagli&r, a im ich więcej, tym szybciej się kręci."
+				""
+				"Super Glue skleja bloki w jedną ruchomą całość: kliknij dwa przeciwległe rogi obszaru. Zostaw wokół skrzydeł wolne miejsce, bo obracające się bloki popychają graczy i moby."
+			]
+			dependencies: ["5104000000000300"]
+			tasks: [
+				{ id: "5104000000000710", type: "item", item: "create:windmill_bearing" }
+				{ id: "5104000000000711", type: "item", item: "create:white_sail", count: 8L }
+				{ id: "5104000000000712", type: "item", item: "create:super_glue" }
+			]
+			rewards: [{ id: "5104000000000720", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5104000000000800"
+			x: 8.0d
+			y: -2.0d
+			title: "Maszyny, które się ruszają"
+			description: [
+				"Sklejone bloki mogą pracować w ruchu. Mechanical Bearing kręci całą konstrukcją, a zamontowane na niej narzędzia robią swoje po drodze."
+				""
+				"Zacznij od farmy: na obracającym się ramieniu przyklej kilka Mechanical Harvester. Zbiorą dojrzałe zboże i od razu je zasadzą. Skrzynia przyklejona do ramienia zbierze plony."
+				""
+				"Tak samo działa Mechanical Drill do kopania. Uważaj, wiertła ranią wszystko, czego dotkną."
+			]
+			dependencies: ["5104000000000700"]
+			tasks: [
+				{ id: "5104000000000810", type: "item", item: "create:mechanical_bearing" }
+				{ id: "5104000000000811", type: "item", item: "create:mechanical_harvester" }
+				{ id: "5104000000000812", type: "item", item: "create:mechanical_drill" }
+			]
+			rewards: [{ id: "5104000000000820", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5104000000000900"
+			x: 6.0d
+			y: 0.0d
+			title: "Mieszadło i misa"
+			description: [
+				"Basin to misa na składniki. Mechanical Mixer ustawiony nad nią miesza je w stopy i płyny, a także wykonuje receptury bezkształtne ze stołu."
+				""
+				"Nad tą samą misą możesz ustawić prasę. Wtedy ubija zawartość, na przykład dziewięć sztabek w blok."
+				""
+				"Część przepisów wymaga podgrzania misy od spodu. Tym zajmiesz się w następnym kroku."
+			]
+			dependencies: ["5104000000000300"]
+			tasks: [
+				{ id: "5104000000000910", type: "item", item: "create:basin" }
+				{ id: "5104000000000911", type: "item", item: "create:mechanical_mixer" }
+			]
+			rewards: [{ id: "5104000000000920", type: "xp", xp: 20 }]
+		}
+		{
+			id: "5104000000000A00"
+			x: 8.0d
+			y: 0.0d
+			title: "Płomyk do pracy"
+			description: [
+				"Zrób Empty Blaze Burner i idź do Netheru. Kliknij nim Blaze'a albo jego spawner, a płomyk zamieszka w środku. Weź odporność na ogień i tarczę."
+				""
+				"Blaze Burner stawiasz pod misą. Płomyk grzeje, gdy dostaje paliwo: drewno, węgiel i podobne. Złap od razu kilka, bo przydadzą się też do silników parowych i zaklinania."
+			]
+			dependencies: ["5104000000000900"]
+			tasks: [{ id: "5104000000000A10", type: "item", item: "create:blaze_burner" }]
+			rewards: [{ id: "5104000000000A20", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5104000000000B00"
+			x: 10.0d
+			y: -4.0d
+			title: "Silnik parowy"
+			description: [
+				"Pierwsze naprawdę mocne źródło obrotów. Zbiornik z Fluid Tank zamienia się w kocioł, gdy przyczepisz do niego Steam Engine, dolejesz wodę i podgrzejesz go od dołu. Potem kliknij silnik wałem."
+				""
+				"Minimum to cztery zbiorniki. Większy kocioł, więcej wody i więcej Blaze Burnerów pod spodem dają wyższy poziom i pozwalają dołożyć silniki. Poziom kotła i to, czego mu brakuje, zobaczysz przez okulary."
+			]
+			dependencies: ["5104000000000A00"]
+			tasks: [
+				{ id: "5104000000000B10", type: "item", item: "create:fluid_tank", count: 4L }
+				{ id: "5104000000000B11", type: "item", item: "create:steam_engine" }
+				{ id: "5104000000000B12", type: "item", item: "create:mechanical_pump" }
+			]
+			rewards: [{ id: "5104000000000B20", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5104000000000C00"
+			x: 10.0d
+			y: 0.0d
+			title: "Mosiądz"
+			description: [
+				"Mosiądz powstaje z miedzi i cynku w podgrzanej misie. Otwiera drugi etap moda: precyzyjne maszyny, filtry i automatykę."
+				""
+				"Brass Casing robisz tak samo jak andezytową obudowę, klikając sztabką w okorowany pień. Przygotuj spory zapas, bo mosiądz idzie prawie do wszystkiego, co będzie dalej."
+			]
+			dependencies: ["5104000000000A00"]
+			tasks: [
+				{ id: "5104000000000C10", type: "item", item: "create:brass_ingot", count: 16L }
+				{ id: "5104000000000C11", type: "item", item: "create:brass_casing" }
+			]
+			rewards: [{ id: "5104000000000C20", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5104000000000D00"
+			x: 12.0d
+			y: 0.0d
+			title: "Mechaniczna ręka"
+			description: [
+				"Deployer robi to, co gracz: stawia bloki, używa przedmiotów, a po przełączeniu kluczem także uderza. Nad taśmą lub Depot dokłada trzymany przedmiot do tego, co leży pod nim."
+				""
+				"Do niego i wielu innych maszyn potrzebujesz Electron Tube. Rose Quartz zrobisz z kwarcu i redstone'u, a potem wygładzisz go papierem ściernym Sand Paper."
+			]
+			dependencies: ["5104000000000C00"]
+			tasks: [
+				{ id: "5104000000000D10", type: "item", item: "create:electron_tube" }
+				{ id: "5104000000000D11", type: "item", item: "create:deployer" }
+			]
+			rewards: [{ id: "5104000000000D20", type: "xp", xp: 30 }]
+		}
+		{
+			id: "5104000000000E00"
+			x: 14.0d
+			y: 0.0d
+			title: "Mechanizm precyzyjny"
+			description: [
+				"Precision Mechanism składa się etapami: na złotą blachę Deployery dokładają kolejno części, i tak przez kilka okrążeń. Najwygodniej zrobić pętlę z taśmy i trzy Deployery. Czasem zamiast mechanizmu wypadnie złom, to normalne."
+				""
+				"Mechanical Arm przenosi przedmioty między wieloma miejscami naraz. &6Zanim go postawisz&r, klikaj nim bloki, żeby wybrać wejścia i wyjścia."
+			]
+			dependencies: ["5104000000000D00"]
+			tasks: [
+				{ id: "5104000000000E10", type: "item", item: "create:precision_mechanism" }
+				{ id: "5104000000000E11", type: "item", item: "create:mechanical_arm" }
+			]
+			rewards: [{ id: "5104000000000E20", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5104000000000F00"
+			x: 14.0d
+			y: 2.0d
+			title: "Stół większy niż 3 na 3"
+			description: [
+				"Mechanical Crafter to jedno pole stołu rzemieślniczego. Ustaw ich kilka obok siebie i kluczem skieruj strzałki tak, żeby wszystkie schodziły się w jednym wyjściu."
+				""
+				"Dzięki temu zrobisz receptury większe niż w zwykłym stole, nawet 5 na 5. Puste miejsca zasłoń Slot Cover, a niepełny układ uruchom impulsem redstone."
+				""
+				"Te wielkie receptury potrzebne są do kół kruszących, prądnicy, wiertnicy i szybu naftowego."
+			]
+			dependencies: ["5104000000000D00"]
+			tasks: [{ id: "5104000000000F10", type: "item", item: "create:mechanical_crafter", count: 9L }]
+			rewards: [{ id: "5104000000000F20", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5104000000001000"
+			x: 16.0d
+			y: 2.0d
+			title: "Koła kruszące"
+			description: [
+				"Dwa Crushing Wheel ustawione obok siebie, z jednym blokiem przerwy, mielą wszystko, co wpadnie z góry. Muszą kręcić się &6do siebie&r."
+				""
+				"Z rudy dostaniesz więcej metalu niż z pieca. Pokruszoną rudę przepłucz wentylatorem przez wodę albo po prostu przetop."
+				""
+				"Nie wpadnij między koła, bo zabijają graczy tak samo jak moby. Osłoń wlot i nie stawiaj ich przy przejściu."
+			]
+			dependencies: ["5104000000000F00"]
+			tasks: [{ id: "5104000000001010", type: "item", item: "create:crushing_wheel", count: 2L }]
+			rewards: [{ id: "5104000000001020", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5104000000001100"
+			x: 18.0d
+			y: 2.0d
+			title: "Wytrzymała blacha"
+			description: [
+				"Sturdy Sheet to materiał na pociągi, wiertnicę i książkę do zaklinania. Zmiel obsydian w kołach kruszących na Powdered Obsidian, a potem polej go lawą i dwa razy sprasuj."
+				""
+				"Lawę poleje Spout, czyli dysza ustawiona dwa bloki nad Depot lub taśmą. Doprowadź ją rurami Fluid Pipe z pompą. Otwarty koniec rury wylewa lawę, więc najpierw domknij układ."
+			]
+			dependencies: ["5104000000001000"]
+			tasks: [
+				{ id: "5104000000001110", type: "item", item: "create:powdered_obsidian" }
+				{ id: "5104000000001111", type: "item", item: "create:spout" }
+				{ id: "5104000000001112", type: "item", item: "create:sturdy_sheet" }
+			]
+			rewards: [{ id: "5104000000001120", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5104000000001200"
+			x: 20.0d
+			y: 0.0d
+			title: "Pierwszy pociąg"
+			description: [
+				"Ułóż tory Train Track. Kliknij istniejący tor, a potem miejsce dalej, a gra sama poprowadzi zakręt lub podjazd. Przy torze ustaw Train Station."
+				""
+				"W oknie stacji włącz tryb budowy, postaw wózki z Train Casing na torze i przyklej do nich resztę wagonu klejem Super Glue. Każdy pociąg potrzebuje Train Controls. Zatwierdź budowę i w drogę."
+				""
+				"Paliwo włóż do skrzyni na pokładzie, wtedy pociąg jedzie szybciej. Nie stój na torach."
+			]
+			dependencies: ["5104000000000E00", "5104000000001100"]
+			tasks: [
+				{ id: "5104000000001210", type: "item", item: "create:track", count: 32L }
+				{ id: "5104000000001211", type: "item", item: "create:track_station" }
+				{ id: "5104000000001212", type: "item", item: "create:controls" }
+				{ id: "5104000000001213", type: "advancement", title: "Zbuduj pociąg", icon: "create:controls", advancement: "create:train", criterion: "" }
+			]
+			rewards: [{ id: "5104000000001220", type: "xp", xp: 80 }]
+		}
+		{
+			id: "5104000000001300"
+			x: 22.0d
+			y: 0.0d
+			title: "Konduktor i rozkład"
+			description: [
+				"Pociąg może jeździć sam. Wpisz trasę w Train Schedule i daj go kierowcy, który siedzi przed Train Controls. Może nim być mob albo Blaze Burner."
+				""
+				"Steam 'n' Rails dodaje do tego konduktora. Kliknij czapką Conductor's Cap w postawiony Andesite Casing, a blok ożyje."
+				""
+				"Gdy po torach jeżdżą co najmniej dwa pociągi, podziel trasę sygnałami Train Signal. Dzięki nim się nie zderzą."
+			]
+			dependencies: ["5104000000001200"]
+			tasks: [
+				{ id: "5104000000001310", type: "item", item: "create:schedule" }
+				{ id: "5104000000001311", type: "item", title: "Dowolna Conductor's Cap", icon: "railways:blue_conductor_cap", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "railways:conductor_caps" } } }
+				{ id: "5104000000001312", type: "item", item: "create:track_signal" }
+			]
+			rewards: [{ id: "5104000000001320", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5104000000001400"
+			x: 20.0d
+			y: 2.0d
+			title: "Wiertnica"
+			description: [
+				"Create Ore Excavation pozwala wydobywać rudę bez kopania tuneli. Kliknij Ore Vein Finder, żeby sprawdzić, czy pod Twoim chunkiem albo w pobliżu jest żyła. Do jego receptury potrzebujesz bloku rudy redstone, więc weź kilof z Silk Touch."
+				""
+				"W chunku z żyłą postaw Drilling Machine, włóż do niej wiertło i doprowadź mocny napęd. Urobek odbierzesz lejkiem. Silnik parowy bardzo się tu przyda."
+			]
+			dependencies: ["5104000000000E00", "5104000000001100"]
+			tasks: [
+				{ id: "5104000000001410", type: "item", item: "createoreexcavation:vein_finder" }
+				{ id: "5104000000001411", type: "item", item: "createoreexcavation:drilling_machine" }
+				{ id: "5104000000001412", type: "item", item: "createoreexcavation:drill" }
+			]
+			rewards: [{ id: "5104000000001420", type: "xp", xp: 80 }]
+		}
+		{
+			id: "5104000000001500"
+			x: 20.0d
+			y: 4.0d
+			title: "Zaklinanie w fabryce"
+			description: [
+				"Create Enchantment Industry zamienia doświadczenie w płyn. Disenchanter zdejmuje zaklęcia z przedmiotów i zbiera je jako płynne doświadczenie. &6Nie stawaj na nim&r, bo zabierze też Twoje poziomy."
+				""
+				"W Enchanting Guide ustaw zaklęcie z książki, a potem kliknij nim z Shiftem w Blaze Burner. Powstanie Blaze Enchanter. Doprowadź do niego płynne doświadczenie, a będzie zaklinał przedmioty wybranym zaklęciem."
+			]
+			dependencies: ["5104000000001100"]
+			tasks: [
+				{ id: "5104000000001510", type: "item", item: "create_enchantment_industry:disenchanter" }
+				{ id: "5104000000001511", type: "item", item: "create_enchantment_industry:enchanting_guide" }
+				{ id: "5104000000001512", type: "advancement", title: "Zrób Blaze Enchantera", icon: "create_enchantment_industry:enchanting_guide", advancement: "create_enchantment_industry:blazes_new_job", criterion: "" }
+			]
+			rewards: [{ id: "5104000000001520", type: "xp", xp: 60 }]
+		}
+		{
+			id: "5104000000001600"
+			x: 6.0d
+			y: 4.0d
+			title: "Walcarka i sprężyny"
+			description: [
+				"Rolling Mill z Crafts \\& Additions walcuje sztabki w pręty, a blachy w druty. Przyda się do elektryki i maszyn z Vintage Improvements."
+				""
+				"Spring Coiling Machine zwija pręt w sprężynę. Z nią zrobisz Centrifuge, która rozdziela mieszaniny. Do pracy potrzebuje czterech mis Basin."
+				""
+				"Belt Grinder to szlifierka na stałe. Wygładzi Rose Quartz bez ręcznego papieru ściernego, byle kręciła się powoli."
+			]
+			dependencies: ["5104000000000300"]
+			tasks: [
+				{ id: "5104000000001610", type: "item", item: "createaddition:rolling_mill" }
+				{ id: "5104000000001611", type: "item", item: "vintageimprovements:spring_coiling_machine" }
+				{ id: "5104000000001612", type: "item", item: "vintageimprovements:belt_grinder" }
+				{ id: "5104000000001613", type: "item", item: "vintageimprovements:centrifuge" }
+			]
+			rewards: [{ id: "5104000000001620", type: "xp", xp: 40 }]
+		}
+		{
+			id: "5104000000001700"
+			x: 16.0d
+			y: 4.0d
+			title: "Obroty na prąd i z powrotem"
+			description: [
+				"Alternator zamienia obroty w prąd (FE), a Electric Motor robi odwrotnie. Tak połączysz Create z Mekanism, Immersive Engineering i innymi modami technicznymi."
+				""
+				"Alternator rusza dopiero od 32 obrotów na minutę. Prędkość silnika ustawisz na jego tylnej ściance, a im szybciej się kręci, tym więcej zużywa."
+				""
+				"Nie napędzaj alternatora silnikiem z tego samego obwodu. Część energii zawsze się traci."
+			]
+			dependencies: ["5104000000000F00", "5104000000001600"]
+			tasks: [
+				{ id: "5104000000001710", type: "item", item: "createaddition:alternator" }
+				{ id: "5104000000001711", type: "item", item: "createaddition:electric_motor" }
+			]
+			rewards: [{ id: "5104000000001720", type: "xp", xp: 50 }]
+		}
+		{
+			id: "5104000000001800"
+			x: 16.0d
+			y: -2.0d
+			title: "Ropa i silnik Diesla"
+			description: [
+				"Kliknij Oil Detector, żeby sprawdzić, czy w chunku jest ropa. Jeśli tak, poprowadź pionową rurę aż do bedrocka, na niej postaw Pumpjack Hole i zbuduj kiwon. Samouczek pod &6W&r pokazuje cały układ. Złoże kiedyś się skończy."
+				""
+				"Distillation Controller przyczepiony do zbiornika robi z niego wieżę: podgrzana ropa rozdziela się na Diesel i Gasoline. Paliwo doprowadź rurą do Diesel Engine."
+				""
+				"Paliwa są łatwopalne i wybuchają, więc trzymaj ogień z dala."
+			]
+			dependencies: ["5104000000000F00"]
+			tasks: [
+				{ id: "5104000000001810", type: "item", item: "createdieselgenerators:oil_scanner" }
+				{ id: "5104000000001811", type: "item", item: "createdieselgenerators:pumpjack_hole" }
+				{ id: "5104000000001812", type: "item", item: "createdieselgenerators:pumpjack_bearing" }
+				{ id: "5104000000001813", type: "item", item: "createdieselgenerators:pumpjack_crank" }
+				{ id: "5104000000001814", type: "item", item: "createdieselgenerators:pumpjack_head" }
+				{ id: "5104000000001815", type: "item", item: "createdieselgenerators:distillation_controller" }
+				{ id: "5104000000001816", type: "item", item: "createdieselgenerators:diesel_engine" }
+			]
+			rewards: [{ id: "5104000000001820", type: "xp", xp: 80 }]
+		}
+		{
+			id: "5104000000001900"
+			x: 10.0d
+			y: -2.0d
+			title: "Pierwsze działo"
+			description: [
+				"Create Big Cannons dodaje działa budowane z bloków. Ustaw na Cannon Mount lufę: zamknięty koniec Wrought Iron Cannon End i dwa Wrought Iron Cannon Chamber przed nim. Nie rób dłuższej, bo słaby ładunek może nie wypchnąć pocisku."
+				""
+				"Do lufy włóż najpierw Powder Charge, potem Solid Shot. Sygnał redstone na jednej ściance podstawy składa działo, a na drugiej strzela."
+				""
+				"Działo z kutego żelaza wytrzymuje &6jeden ładunek&r. Więcej może je rozerwać. Drewniane Log Cannon może pęknąć już przy pierwszym. Odpalaj z daleka i nie celuj w bazę."
+			]
+			dependencies: ["5104000000000900"]
+			tasks: [
+				{ id: "5104000000001910", type: "item", item: "createbigcannons:cannon_mount" }
+				{ id: "5104000000001911", type: "item", item: "createbigcannons:wrought_iron_cannon_end" }
+				{ id: "5104000000001912", type: "item", item: "createbigcannons:wrought_iron_cannon_chamber", count: 2L }
+				{ id: "5104000000001913", type: "item", item: "createbigcannons:powder_charge" }
+				{ id: "5104000000001914", type: "item", item: "createbigcannons:solid_shot" }
+			]
+			rewards: [{ id: "5104000000001920", type: "xp", xp: 50 }]
 		}
 	]
 	quest_links: [ ]
