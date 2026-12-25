@@ -129,6 +129,10 @@ file = "config/defaultoptions/extra/config/embeddium-options.json"
 hash = "2ed3324bf9754834f1af3502e80f039f953a1408156e33769431f350a99ef346"
 
 [[files]]
+file = "config/defaultoptions/extra/config/sodiumdynamiclights-client.toml"
+hash = "443e30b8b1c13439d798304d2aa51b01b9b9cfde823bf882a712e18abc1b198e"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "7cf6949ac46e9e6ca82a082b23e2a8ab6609e31442f778950c32d6302b994dc3"
 
