@@ -589,6 +589,14 @@ file = "config/openloader/resources/Log Fixes/assets/irons_spellbooks/sounds/dea
 hash = "784e57919a0eba2ba82db2187a3e73f5b07de91a48544869d5890d3765d33319"
 
 [[files]]
+file = "config/openloader/resources/Log Fixes/assets/jei/textures/gui/gui_vanilla.png"
+hash = "1705843c5b5d822addb4728cab1b2325e3fd005e643565e8ba3e7e7ff0470e5a"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/jei/textures/gui/slot.png"
+hash = "e7bba48e51b49054abd626c661a27c10f1901cc07d42dd1974d43cb8f639f7b9"
+
+[[files]]
 file = "config/openloader/resources/Log Fixes/assets/malum/models/item/creative_scythe.json"
 hash = "65626168aedf73a738161ddcab534c2b0daf0d50b44055b5106c9f4c19e6e1f2"
 
