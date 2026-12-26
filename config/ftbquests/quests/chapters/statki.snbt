@@ -25,7 +25,10 @@
 				"Na start zbierz drewno, żelazo, trochę złota, wełnę i nici. Obie ścieżki są niezależne, więc zacznij od tej, która bardziej ci się podoba."
 			]
 			tasks: [{ id: "5113000000000110", type: "checkmark", title: "Wybieram kurs" }]
-			rewards: [{ id: "5113000000000120", type: "xp", xp: 5 }]
+			rewards: [
+				{ id: "5113000000000121", type: "item", item: "farmersdelight:kelp_roll_slice", count: 8 }
+				{ id: "5113000000000122", type: "item", item: "minecraft:iron_ingot", count: 8 }
+			]
 		}
 		{
 			id: "5113000000000200"
@@ -41,7 +44,10 @@
 			]
 			dependencies: ["5113000000000100"]
 			tasks: [{ id: "5113000000000210", type: "item", title: "Dowolny Ship Helm", icon: "vs_eureka:oak_ship_helm", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "vs_eureka:ship_helms" } } }]
-			rewards: [{ id: "5113000000000220", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5113000000000221", type: "item", item: "minecraft:white_wool", count: 16 }
+				{ id: "5113000000000222", type: "item", item: "vs_eureka:floater", count: 8 }
+			]
 		}
 		{
 			id: "5113000000000300"
@@ -57,7 +63,11 @@
 			]
 			dependencies: ["5113000000000200"]
 			tasks: [{ id: "5113000000000310", type: "item", title: "Dowolne Balloon", icon: "vs_eureka:balloon", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "vs_eureka:balloons" } }, count: 16L }]
-			rewards: [{ id: "5113000000000320", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5113000000000321", type: "item", item: "minecraft:blast_furnace" }
+				{ id: "5113000000000322", type: "item", item: "minecraft:iron_ingot", count: 4 }
+				{ id: "5113000000000323", type: "item", item: "minecraft:coal_block", count: 4 }
+			]
 		}
 		{
 			id: "5113000000000400"
@@ -76,7 +86,10 @@
 				{ id: "5113000000000410", type: "item", item: "vs_eureka:engine" }
 				{ id: "5113000000000411", type: "item", item: "vs_eureka:anchor" }
 			]
-			rewards: [{ id: "5113000000000420", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5113000000000421", type: "item", item: "vs_eureka:floater", count: 16 }
+				{ id: "5113000000000422", type: "item", item: "vs_eureka:ballast", count: 4 }
+			]
 		}
 		{
 			id: "5113000000000500"
@@ -97,7 +110,11 @@
 				{ id: "5113000000000511", type: "item", title: "Dowolne Ship's Wheel", icon: "vs_sails:spruce_helm_wheel", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "minecraft:helm_wheels" } } }
 				{ id: "5113000000000512", type: "item", item: "vs_sails:wind_flag" }
 			]
-			rewards: [{ id: "5113000000000520", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5113000000000521", type: "item", item: "vs_sails:rope" }
+				{ id: "5113000000000522", type: "item", item: "minecraft:apple" }
+				{ id: "5113000000000523", type: "item", item: "vs_sails:sail_block", count: 16 }
+			]
 		}
 		{
 			id: "5113000000000600"
@@ -113,7 +130,10 @@
 			]
 			dependencies: ["5113000000000500"]
 			tasks: [{ id: "5113000000000610", type: "item", item: "vs_sails:dedication_bottle" }]
-			rewards: [{ id: "5113000000000620", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5113000000000621", type: "item", item: "vs_sails:magic_ballast_block", count: 4 }
+				{ id: "5113000000000622", type: "item", item: "vs_sails:sail_block", count: 16 }
+			]
 		}
 		{
 			id: "5113000000000700"
@@ -129,7 +149,10 @@
 			]
 			dependencies: ["5113000000000100"]
 			tasks: [{ id: "5113000000000710", type: "item", item: "immersive_aircraft:gyrodyne" }]
-			rewards: [{ id: "5113000000000720", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5113000000000721", type: "item", item: "immersive_aircraft:sail", count: 6 }
+				{ id: "5113000000000722", type: "item", item: "immersive_aircraft:hull" }
+			]
 		}
 		{
 			id: "5113000000000800"
@@ -145,7 +168,10 @@
 			]
 			dependencies: ["5113000000000700"]
 			tasks: [{ id: "5113000000000810", type: "item", item: "immersive_aircraft:airship" }]
-			rewards: [{ id: "5113000000000820", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5113000000000821", type: "item", item: "immersive_aircraft:hull", count: 2 }
+				{ id: "5113000000000822", type: "item", item: "minecraft:coal_block", count: 4 }
+			]
 		}
 		{
 			id: "5113000000000900"
@@ -161,7 +187,11 @@
 			]
 			dependencies: ["5113000000000800"]
 			tasks: [{ id: "5113000000000910", type: "item", item: "immersive_aircraft:biplane" }]
-			rewards: [{ id: "5113000000000920", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5113000000000921", type: "item", item: "immersive_aircraft:propeller", count: 2 }
+				{ id: "5113000000000922", type: "item", item: "immersive_aircraft:hull", count: 2 }
+				{ id: "5113000000000923", type: "item", item: "minecraft:coal_block", count: 4 }
+			]
 		}
 		{
 			id: "5113000000000A00"
@@ -177,7 +207,12 @@
 			]
 			dependencies: ["5113000000000800"]
 			tasks: [{ id: "5113000000000A10", type: "item", item: "immersive_aircraft:gyroscope" }]
-			rewards: [{ id: "5113000000000A20", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5113000000000A21", type: "item", item: "immersive_aircraft:heavy_crossbow" }
+				{ id: "5113000000000A22", type: "item", item: "minecraft:arrow", count: 32 }
+				{ id: "5113000000000A23", type: "item", item: "immersive_aircraft:telescope" }
+				{ id: "5113000000000A24", type: "item", item: "immersive_aircraft:hull_reinforcement" }
+			]
 		}
 		{
 			id: "5113000000000B00"
@@ -193,7 +228,10 @@
 			]
 			dependencies: ["5113000000000900"]
 			tasks: [{ id: "5113000000000B10", type: "item", item: "man_of_many_planes:economy_plane" }]
-			rewards: [{ id: "5113000000000B20", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5113000000000B21", type: "item", item: "immersive_aircraft:nether_engine" }
+				{ id: "5113000000000B22", type: "item", item: "immersive_aircraft:rotary_cannon" }
+			]
 		}
 	]
 	quest_links: [ ]

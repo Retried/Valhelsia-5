@@ -266,63 +266,63 @@ hash = "ba2ff9a51ffd434b326d4032c2572f1d0d8e2b8dd723584509807b9db860952b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
-hash = "42cc19ec8e7ff2112f7ce9074a850eb359a9d164fb15c0081285973a7f541c64"
+hash = "2f830f6215d3609693cc57394d3dc80a76b9f65f1c076a8584b166b48fe30d24"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/automatyzacja.snbt"
-hash = "2bcdf3a428945e5df2fa4a8f062a784ebceed189e9b5a6c2baadb431505a6cca"
+hash = "2b5f2ac2deed3707734f4c65a86bf15b1682253027b59bfef98f0df89fae3523"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/budowanie.snbt"
-hash = "58ca6ed480cc5b3216a4cc70ee3768d204040814589f3411ee8b7cb3c632afb8"
+hash = "724bd4702780cc2edafd38c75f61863fa42517fc06732e06d324496f44b8d196"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "bf7c693962500598eff585878d9589eda1b8bb1f3ba38ea75bed39b0976270e4"
+hash = "26666ea7be840729910912dce7f6abeb70e07235df633d9f77317c3862a8b2ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "5f5edc03b455265947afe5ec918a06b3c881391b3b5479538a3504f4842415f6"
+hash = "d41574df0e3dbefb4aacdc9b3898785327aa44a8001bc9fe795d309ab447aa3c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/jedzenie.snbt"
-hash = "ebbba33492e6fc17e5f4540d7ae94a4812d14ad2f7c27ef3f42330a3eb91680f"
+hash = "ed77a43066464ae72faaca3fb7ac624d7b02bedade774e77667cb86e1c966816"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kolonie.snbt"
-hash = "3d9840e0740f56f46f974ab958603e5c01085dac6d41796dab9df9a9e67346ab"
+hash = "8354b697cbdc758ce5c049e40628873130a2ad38bfbd421a69841192166f242c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kosmos.snbt"
-hash = "92cce9c1f8fdb93aacab0c529f3697252b24db26963379fa8a7c7fb76ed2d5dc"
+hash = "dca848965c0d58e9611dbd0adea018badc7c98886c9a63b27a23390cc970b114"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magia.snbt"
-hash = "74196090d7c221db33764c8614df497bb0b6a8793456a12ece73bb6587bec733"
+hash = "313777b1d0e1230449780774c89fafa6edec2cabc1fb3ffc34d4632dd476d67b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "47b6a20eedf71c13085a9aee8704bbf277129616c9472e398a8b25e263f9878d"
+hash = "3e9f9adf9051bc795b20f5949d073ede8ce30957534ea3f77e4fbebebe8204b1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pneumaticcraft.snbt"
-hash = "70417a14f4e90c3706e947b6d227f1c55297d1d4f7d1ede8174a49798e979fea"
+hash = "bdda78034fdb2d4a093876272baa41ddc1e22d1fa4952edfd51197731ff00e2a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
-hash = "9089c38f03c87349a83fd7a0ff943db187365474572784e5f906bab3d4e85e47"
+hash = "f7c537d7fc9470dcefd68926c0fdc98097131276362faa06d68b8fcd1020a421"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/statki.snbt"
-hash = "d60ba2303b2940f6a1b0352cbba335d15e7b6977f84c6459011d29fed243896d"
+hash = "cc10b9d70eecd1dbe0214306b613afe036273519e2892997c3bd06912178e57a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/swiat_i_walka.snbt"
-hash = "f10a1184dac21e82f0e5e1805f9d15631c4fee598b822de552e5207c2bc6a239"
+hash = "66ccecdf0eda3c435d54e53634a790eccd2ea530c1beaec3b018d4c7a8c7e4f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wymiary.snbt"
-hash = "a94964c0eae6b7f8f3c196c1b79edc9f93d48317d1e3386286470f581c1970d1"
+hash = "55b3fb0f779c6d062548801069609fd4f66ddfc82fcba70244f6109e3dbd0449"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

@@ -25,7 +25,10 @@
 				"Prawie każdy przedmiot z Create ma samouczek: najedź na niego i przytrzymaj &6W&r."
 			]
 			tasks: [{ id: "5104000000000110", type: "item", item: "create:andesite_alloy", count: 8L }]
-			rewards: [{ id: "5104000000000120", type: "xp", xp: 10 }]
+			rewards: [
+				{ id: "5104000000000121", type: "item", item: "create:andesite_alloy", count: 8 }
+				{ id: "5104000000000122", type: "item", item: "create:hand_crank" }
+			]
 		}
 		{
 			id: "5104000000000200"
@@ -46,7 +49,10 @@
 				{ id: "5104000000000212", type: "item", item: "create:cogwheel" }
 				{ id: "5104000000000213", type: "item", item: "create:large_cogwheel" }
 			]
-			rewards: [{ id: "5104000000000220", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5104000000000221", type: "item", item: "minecraft:iron_ingot", count: 9 }
+				{ id: "5104000000000222", type: "item", item: "create:gearbox", count: 2 }
+			]
 		}
 		{
 			id: "5104000000000300"
@@ -64,7 +70,10 @@
 				{ id: "5104000000000311", type: "item", item: "create:mechanical_press" }
 				{ id: "5104000000000312", type: "item", item: "create:depot" }
 			]
-			rewards: [{ id: "5104000000000320", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5104000000000321", type: "item", item: "create:propeller" }
+				{ id: "5104000000000322", type: "item", item: "create:water_wheel" }
+			]
 		}
 		{
 			id: "5104000000000400"
@@ -81,7 +90,11 @@
 				{ id: "5104000000000410", type: "item", item: "create:goggles" }
 				{ id: "5104000000000411", type: "item", item: "create:wrench" }
 			]
-			rewards: [{ id: "5104000000000420", type: "xp", xp: 10 }]
+			rewards: [
+				{ id: "5104000000000421", type: "item", item: "create:speedometer" }
+				{ id: "5104000000000422", type: "item", item: "create:stressometer" }
+				{ id: "5104000000000423", type: "item", item: "create:brown_toolbox" }
+			]
 		}
 		{
 			id: "5104000000000500"
@@ -99,7 +112,10 @@
 				{ id: "5104000000000511", type: "item", item: "create:andesite_funnel" }
 				{ id: "5104000000000512", type: "item", item: "create:chute" }
 			]
-			rewards: [{ id: "5104000000000520", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5104000000000521", type: "item", item: "create:item_vault", count: 4 }
+				{ id: "5104000000000522", type: "item", item: "create:smart_chute" }
+			]
 		}
 		{
 			id: "5104000000000600"
@@ -117,7 +133,10 @@
 			]
 			dependencies: ["5104000000000300"]
 			tasks: [{ id: "5104000000000610", type: "item", item: "create:encased_fan" }]
-			rewards: [{ id: "5104000000000620", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5104000000000621", type: "item", item: "create:nozzle" }
+				{ id: "5104000000000622", type: "item", item: "create:encased_fan" }
+			]
 		}
 		{
 			id: "5104000000000700"
@@ -135,7 +154,11 @@
 				{ id: "5104000000000711", type: "item", item: "create:white_sail", count: 8L }
 				{ id: "5104000000000712", type: "item", item: "create:super_glue" }
 			]
-			rewards: [{ id: "5104000000000720", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5104000000000721", type: "item", item: "create:iron_sheet", count: 2 }
+				{ id: "5104000000000722", type: "item", item: "create:andesite_alloy", count: 4 }
+				{ id: "5104000000000723", type: "item", item: "create:white_sail", count: 8 }
+			]
 		}
 		{
 			id: "5104000000000800"
@@ -155,7 +178,10 @@
 				{ id: "5104000000000811", type: "item", item: "create:mechanical_harvester" }
 				{ id: "5104000000000812", type: "item", item: "create:mechanical_drill" }
 			]
-			rewards: [{ id: "5104000000000820", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5104000000000821", type: "item", item: "create:rope_pulley" }
+				{ id: "5104000000000822", type: "item", item: "create:sticky_mechanical_piston" }
+			]
 		}
 		{
 			id: "5104000000000900"
@@ -174,7 +200,10 @@
 				{ id: "5104000000000910", type: "item", item: "create:basin" }
 				{ id: "5104000000000911", type: "item", item: "create:mechanical_mixer" }
 			]
-			rewards: [{ id: "5104000000000920", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5104000000000921", type: "item", item: "create:empty_blaze_burner" }
+				{ id: "5104000000000922", type: "item", item: "create:filter" }
+			]
 		}
 		{
 			id: "5104000000000A00"
@@ -188,7 +217,11 @@
 			]
 			dependencies: ["5104000000000900"]
 			tasks: [{ id: "5104000000000A10", type: "item", item: "create:blaze_burner" }]
-			rewards: [{ id: "5104000000000A20", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5104000000000A21", type: "item", item: "create:zinc_ingot", count: 8 }
+				{ id: "5104000000000A22", type: "item", item: "minecraft:copper_ingot", count: 8 }
+				{ id: "5104000000000A23", type: "item", item: "create:blaze_cake", count: 2 }
+			]
 		}
 		{
 			id: "5104000000000B00"
@@ -206,7 +239,10 @@
 				{ id: "5104000000000B11", type: "item", item: "create:steam_engine" }
 				{ id: "5104000000000B12", type: "item", item: "create:mechanical_pump" }
 			]
-			rewards: [{ id: "5104000000000B20", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5104000000000B21", type: "item", item: "create:steam_whistle" }
+				{ id: "5104000000000B22", type: "item", item: "create:steam_engine" }
+			]
 		}
 		{
 			id: "5104000000000C00"
@@ -223,7 +259,10 @@
 				{ id: "5104000000000C10", type: "item", item: "create:brass_ingot", count: 16L }
 				{ id: "5104000000000C11", type: "item", item: "create:brass_casing" }
 			]
-			rewards: [{ id: "5104000000000C20", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5104000000000C21", type: "item", item: "create:polished_rose_quartz", count: 2 }
+				{ id: "5104000000000C22", type: "item", item: "create:brass_funnel", count: 2 }
+			]
 		}
 		{
 			id: "5104000000000D00"
@@ -240,7 +279,10 @@
 				{ id: "5104000000000D10", type: "item", item: "create:electron_tube" }
 				{ id: "5104000000000D11", type: "item", item: "create:deployer" }
 			]
-			rewards: [{ id: "5104000000000D20", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5104000000000D21", type: "item", item: "create:golden_sheet", count: 2 }
+				{ id: "5104000000000D22", type: "item", item: "create:deployer" }
+			]
 		}
 		{
 			id: "5104000000000E00"
@@ -257,7 +299,10 @@
 				{ id: "5104000000000E10", type: "item", item: "create:precision_mechanism" }
 				{ id: "5104000000000E11", type: "item", item: "create:mechanical_arm" }
 			]
-			rewards: [{ id: "5104000000000E20", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5104000000000E21", type: "item", item: "create:precision_mechanism" }
+				{ id: "5104000000000E22", type: "item", item: "create:rotation_speed_controller" }
+			]
 		}
 		{
 			id: "5104000000000F00"
@@ -273,7 +318,10 @@
 			]
 			dependencies: ["5104000000000D00"]
 			tasks: [{ id: "5104000000000F10", type: "item", item: "create:mechanical_crafter", count: 9L }]
-			rewards: [{ id: "5104000000000F20", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5104000000000F21", type: "item", item: "create:andesite_alloy", count: 16 }
+				{ id: "5104000000000F22", type: "item", item: "create:mechanical_crafter", count: 4 }
+			]
 		}
 		{
 			id: "5104000000001000"
@@ -289,7 +337,11 @@
 			]
 			dependencies: ["5104000000000F00"]
 			tasks: [{ id: "5104000000001010", type: "item", item: "create:crushing_wheel", count: 2L }]
-			rewards: [{ id: "5104000000001020", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5104000000001021", type: "item", item: "minecraft:obsidian", count: 2 }
+				{ id: "5104000000001022", type: "item", item: "create:brass_ingot", count: 8 }
+				{ id: "5104000000001023", type: "item", item: "create:smart_chute", count: 2 }
+			]
 		}
 		{
 			id: "5104000000001100"
@@ -307,7 +359,10 @@
 				{ id: "5104000000001111", type: "item", item: "create:spout" }
 				{ id: "5104000000001112", type: "item", item: "create:sturdy_sheet" }
 			]
-			rewards: [{ id: "5104000000001120", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5104000000001121", type: "item", item: "create:railway_casing", count: 3 }
+				{ id: "5104000000001122", type: "item", item: "create:track", count: 16 }
+			]
 		}
 		{
 			id: "5104000000001200"
@@ -328,7 +383,11 @@
 				{ id: "5104000000001212", type: "item", item: "create:controls" }
 				{ id: "5104000000001213", type: "advancement", title: "Zbuduj pociąg", icon: "create:controls", advancement: "create:train", criterion: "" }
 			]
-			rewards: [{ id: "5104000000001220", type: "xp", xp: 80 }]
+			rewards: [
+				{ id: "5104000000001221", type: "item", item: "create:sturdy_sheet" }
+				{ id: "5104000000001222", type: "item", item: "create:electron_tube" }
+				{ id: "5104000000001223", type: "item", item: "create:track", count: 32 }
+			]
 		}
 		{
 			id: "5104000000001300"
@@ -348,7 +407,11 @@
 				{ id: "5104000000001311", type: "item", title: "Dowolna Conductor's Cap", icon: "railways:blue_conductor_cap", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "railways:conductor_caps" } } }
 				{ id: "5104000000001312", type: "item", item: "create:track_signal" }
 			]
-			rewards: [{ id: "5104000000001320", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5104000000001321", type: "item", item: "create:portable_storage_interface", count: 2 }
+				{ id: "5104000000001322", type: "item", item: "create:track_signal", count: 2 }
+				{ id: "5104000000001323", type: "item", item: "railways:semaphore", count: 2 }
+			]
 		}
 		{
 			id: "5104000000001400"
@@ -366,7 +429,10 @@
 				{ id: "5104000000001411", type: "item", item: "createoreexcavation:drilling_machine" }
 				{ id: "5104000000001412", type: "item", item: "createoreexcavation:drill" }
 			]
-			rewards: [{ id: "5104000000001420", type: "xp", xp: 80 }]
+			rewards: [
+				{ id: "5104000000001421", type: "item", item: "createoreexcavation:diamond_drill" }
+				{ id: "5104000000001422", type: "item", item: "create:item_vault", count: 4 }
+			]
 		}
 		{
 			id: "5104000000001500"
@@ -384,7 +450,10 @@
 				{ id: "5104000000001511", type: "item", item: "create_enchantment_industry:enchanting_guide" }
 				{ id: "5104000000001512", type: "advancement", title: "Zrób Blaze Enchantera", icon: "create_enchantment_industry:enchanting_guide", advancement: "create_enchantment_industry:blazes_new_job", criterion: "" }
 			]
-			rewards: [{ id: "5104000000001520", type: "xp", xp: 60 }]
+			rewards: [
+				{ id: "5104000000001521", type: "item", item: "create_enchantment_industry:printer" }
+				{ id: "5104000000001522", type: "item", item: "create_enchantment_industry:hyper_experience_bottle", count: 4 }
+			]
 		}
 		{
 			id: "5104000000001600"
@@ -405,7 +474,10 @@
 				{ id: "5104000000001612", type: "item", item: "vintageimprovements:belt_grinder" }
 				{ id: "5104000000001613", type: "item", item: "vintageimprovements:centrifuge" }
 			]
-			rewards: [{ id: "5104000000001620", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5104000000001621", type: "item", item: "createaddition:copper_spool", count: 6 }
+				{ id: "5104000000001622", type: "item", item: "createaddition:capacitor", count: 2 }
+			]
 		}
 		{
 			id: "5104000000001700"
@@ -424,7 +496,10 @@
 				{ id: "5104000000001710", type: "item", item: "createaddition:alternator" }
 				{ id: "5104000000001711", type: "item", item: "createaddition:electric_motor" }
 			]
-			rewards: [{ id: "5104000000001720", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5104000000001721", type: "item", item: "createaddition:tesla_coil" }
+				{ id: "5104000000001722", type: "item", item: "createaddition:modular_accumulator" }
+			]
 		}
 		{
 			id: "5104000000001800"
@@ -448,7 +523,11 @@
 				{ id: "5104000000001815", type: "item", item: "createdieselgenerators:distillation_controller" }
 				{ id: "5104000000001816", type: "item", item: "createdieselgenerators:diesel_engine" }
 			]
-			rewards: [{ id: "5104000000001820", type: "xp", xp: 80 }]
+			rewards: [
+				{ id: "5104000000001821", type: "item", item: "createdieselgenerators:engine_turbocharger" }
+				{ id: "5104000000001822", type: "item", item: "createdieselgenerators:oil_barrel", count: 4 }
+				{ id: "5104000000001823", type: "item", item: "createdieselgenerators:canister" }
+			]
 		}
 		{
 			id: "5104000000001900"
@@ -470,7 +549,11 @@
 				{ id: "5104000000001913", type: "item", item: "createbigcannons:powder_charge" }
 				{ id: "5104000000001914", type: "item", item: "createbigcannons:solid_shot" }
 			]
-			rewards: [{ id: "5104000000001920", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5104000000001921", type: "item", item: "createbigcannons:cannon_carriage" }
+				{ id: "5104000000001922", type: "item", item: "createbigcannons:he_shell", count: 2 }
+				{ id: "5104000000001923", type: "item", item: "createbigcannons:impact_fuze", count: 2 }
+			]
 		}
 	]
 	quest_links: [ ]

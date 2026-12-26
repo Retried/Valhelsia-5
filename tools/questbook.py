@@ -22,6 +22,7 @@ CHAPTERS = {
     "statki": (13, 3), "wymiary": (14, 3), "kosmos": (15, 3),
 }
 TASKS = {"item", "checkmark", "kill", "dimension", "advancement"}
+MAX_REWARD = 32
 PLACEHOLDER = "Ten rozdział jest jeszcze pisany."
 
 
@@ -142,7 +143,9 @@ class Data:
             self.recipes.setdefault(item, []).append((kind, recipe))
         for item, loot in table(folder, "loot.tsv"):
             self.loot.setdefault(item, []).append(loot)
-        self.tags = {r[0] for r in table(folder, "tags.tsv")}
+        self.tags = {}
+        for tag, item in table(folder, "tags.tsv"):
+            self.tags.setdefault(tag, set()).add(item)
         self.entities, self.dimensions, self.advancements = (
             {r[0] for r in table(folder, n + ".txt")} for n in ("entities", "dimensions", "advancements"))
 
@@ -226,9 +229,15 @@ def check(name, data):
                 if t.get(key) not in known:
                     errors.append(f"{where}: {key} {t.get(key)!r} nie istnieje")
         for r in q.get("rewards", []):
-            new_id(r.get("id"), r"(?!00)[0-9A-F]{2}2[0-9A-F]", "nagroda")
-            if r.get("type") != "xp" or not 0 < r.get("xp", 0) <= 100:
-                errors.append(f"{where}: nagrodą może być tylko type: \"xp\", od 1 do 100 punktów")
+            new_id(r.get("id"), r"(?!00)[0-9A-F]{2}2[1-9A-F]", "nagroda")
+            if r.get("type") != "item":
+                errors.append(f"{where}: nagrodą może być tylko type: \"item\"")
+                continue
+            item(r.get("item", ""), where + ", nagroda")
+            if not 1 <= r.get("count", 1) <= MAX_REWARD:
+                errors.append(f"{where}: nagroda może mieć od 1 do {MAX_REWARD} sztuk")
+        if not q.get("rewards"):
+            errors.append(f"{where}: brak nagrody")
 
     ids = {str(q.get("id")) for q in quests}
     done, active = set(), set()
@@ -254,6 +263,40 @@ def check(name, data):
     return errors, warnings, len(quests)
 
 
+def check_rewards(data):
+    """Nagroda nie może sama zaliczyć zadania z questa, którego gracz mógł jeszcze nie zrobić."""
+    quests = {}
+    for name in CHAPTERS:
+        for q in load(QUESTS / "chapters" / f"{name}.snbt").get("quests", []):
+            quests[q["id"]] = (name, q)
+
+    def finished(i, out):
+        if i in quests and i not in out:
+            out.add(i)
+            for d in quests[i][1].get("dependencies", []):
+                finished(d, out)
+        return out
+
+    tasks = []
+    for i, (name, q) in quests.items():
+        for t in q.get("tasks", []):
+            if t.get("type") == "item":
+                wanted = item_id(t["item"])
+                if wanted == "itemfilters:tag":
+                    accepted = data.tags.get(t["item"]["tag"]["value"], set()) if data else set()
+                else:
+                    accepted = {wanted}
+                tasks.append((i, f"{name} „{q.get('title')}”", accepted, t.get("count", 1)))
+    errors = []
+    for i, (name, q) in quests.items():
+        done = finished(i, set())
+        for r in q.get("rewards", []):
+            for other, where, accepted, count in tasks:
+                if other not in done and item_id(r.get("item", "")) in accepted and r.get("count", 1) >= count:
+                    errors.append(f"{name} „{q.get('title')}”: nagroda {item_id(r['item'])} sama zalicza zadanie z questa {where}")
+    return errors
+
+
 def cmd_check(args):
     data = Data(Path(args.data)) if args.data else None
     if not data:
@@ -269,6 +312,11 @@ def cmd_check(args):
             print("  BŁĄD ", line)
         for line in warnings:
             print("  UWAGA", line)
+    if not failed:
+        errors = check_rewards(data)
+        failed = bool(errors)
+        for line in errors:
+            print("BŁĄD ", line)
     sys.exit(failed)
 
 
