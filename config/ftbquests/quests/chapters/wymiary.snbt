@@ -251,7 +251,7 @@
 			]
 			dependencies: ["5114000000000C00"]
 			tasks: [{ id: "5114000000000D10", type: "dimension", dimension: "blue_skies:everbright" }]
-			rewards: [{ id: "5114000000000D21", type: "item", item: "blue_skies:pyrope_gem", count: 2 }]
+			rewards: [{ id: "5114000000000D21", type: "item", item: "blue_skies:pyrope_gem", count: 3 }]
 		}
 		{
 			id: "5114000000000E00"
@@ -268,7 +268,7 @@
 			]
 			dependencies: ["5114000000000C00"]
 			tasks: [{ id: "5114000000000E10", type: "dimension", dimension: "blue_skies:everdawn" }]
-			rewards: [{ id: "5114000000000E21", type: "item", item: "blue_skies:pyrope_gem", count: 2 }]
+			rewards: [{ id: "5114000000000E21", type: "item", item: "blue_skies:pyrope_gem", count: 3 }]
 		}
 		{
 			id: "5114000000000F00"

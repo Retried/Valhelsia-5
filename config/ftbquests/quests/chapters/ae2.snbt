@@ -68,7 +68,7 @@
 				{ id: "5108000000000312", type: "item", item: "ae2:calculation_processor_press" }
 				{ id: "5108000000000313", type: "item", item: "ae2:engineering_processor_press" }
 			]
-			rewards: [{ id: "5108000000000321", type: "item", item: "ae2:silicon", count: 4 }]
+			rewards: [{ id: "5108000000000321", type: "item", item: "ae2:silicon", count: 3 }]
 		}
 		{
 			id: "5108000000000400"
@@ -90,7 +90,12 @@
 				{ id: "5108000000000412", type: "item", item: "ae2:calculation_processor" }
 				{ id: "5108000000000413", type: "item", item: "ae2:engineering_processor" }
 			]
-			rewards: [{ id: "5108000000000421", type: "item", item: "ae2:quartz_glass", count: 2 }]
+			rewards: [
+				{ id: "5108000000000421", type: "item", item: "ae2:quartz_glass", count: 2 }
+				{ id: "5108000000000422", type: "item", item: "minecraft:sticky_piston", count: 2 }
+				{ id: "5108000000000423", type: "item", item: "minecraft:iron_ingot", count: 5 }
+				{ id: "5108000000000424", type: "item", item: "minecraft:copper_ingot" }
+			]
 		}
 		{
 			id: "5108000000000500"
@@ -108,7 +113,11 @@
 				{ id: "5108000000000510", type: "item", item: "ae2:charged_certus_quartz_crystal" }
 				{ id: "5108000000000511", type: "item", item: "ae2:fluix_crystal" }
 			]
-			rewards: [{ id: "5108000000000521", type: "item", item: "ae2:quartz_fiber", count: 2 }]
+			rewards: [
+				{ id: "5108000000000521", type: "item", item: "ae2:quartz_fiber" }
+				{ id: "5108000000000522", type: "item", item: "minecraft:iron_ingot", count: 5 }
+				{ id: "5108000000000523", type: "item", item: "minecraft:copper_ingot", count: 2 }
+			]
 		}
 		{
 			id: "5108000000000600"

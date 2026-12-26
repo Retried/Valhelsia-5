@@ -45,7 +45,7 @@
 				{ id: "5111000000000211", type: "advancement", advancement: "tetra:upgrades/workbench", criterion: "", title: "Kliknij młotkiem Crafting Table", icon: "tetra:basic_workbench" }
 			]
 			rewards: [
-				{ id: "5111000000000221", type: "item", item: "minecraft:leather", count: 2 }
+				{ id: "5111000000000221", type: "item", item: "minecraft:string", count: 4 }
 				{ id: "5111000000000222", type: "item", item: "minecraft:iron_ingot", count: 2 }
 			]
 		}
@@ -122,7 +122,7 @@
 			]
 			dependencies: ["5111000000000100"]
 			tasks: [{ id: "5111000000000710", type: "item", item: "alexsmobs:animal_dictionary" }]
-			rewards: [{ id: "5111000000000721", type: "item", item: "minecraft:bone", count: 3 }]
+			rewards: [{ id: "5111000000000721", type: "item", item: "minecraft:bone", count: 2 }]
 		}
 		{
 			id: "5111000000000800"

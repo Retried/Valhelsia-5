@@ -25,7 +25,7 @@
 				"&cZrób to z dala od bazy i odejdź na bezpieczną odległość.&r Podręcznik moda znajdziesz w Akashic Tome."
 			]
 			tasks: [{ id: "5107000000000110", type: "item", item: "pneumaticcraft:ingot_iron_compressed", count: 16L }]
-			rewards: [{ id: "5107000000000121", type: "item", item: "pneumaticcraft:reinforced_stone", count: 8 }]
+			rewards: [{ id: "5107000000000121", type: "item", item: "pneumaticcraft:reinforced_bricks", count: 6 }]
 		}
 		{
 			id: "5107000000000200"
@@ -156,7 +156,11 @@
 				{ id: "5107000000000810", type: "item", item: "pneumaticcraft:amadron_tablet" }
 				{ id: "5107000000000811", type: "item", item: "pneumaticcraft:pcb_blueprint" }
 			]
-			rewards: [{ id: "5107000000000821", type: "item", item: "pneumaticcraft:empty_pcb", count: 2 }]
+			rewards: [
+				{ id: "5107000000000821", type: "item", item: "pneumaticcraft:empty_pcb" }
+				{ id: "5107000000000822", type: "item", item: "pneumaticcraft:transistor" }
+				{ id: "5107000000000823", type: "item", item: "pneumaticcraft:capacitor" }
+			]
 		}
 		{
 			id: "5107000000000900"

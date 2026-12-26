@@ -101,7 +101,7 @@
 				{ id: "5103000000000510", type: "item", item: "framedblocks:framed_cube" }
 				{ id: "5103000000000511", type: "item", item: "framedblocks:framed_slope" }
 			]
-			rewards: [{ id: "5103000000000521", type: "item", item: "framedblocks:framed_cube", count: 4 }]
+			rewards: [{ id: "5103000000000521", type: "item", item: "framedblocks:framed_cube", count: 5 }]
 		}
 		{
 			id: "5103000000000600"
@@ -141,7 +141,7 @@
 			]
 			rewards: [
 				{ id: "5103000000000721", type: "item", item: "minecraft:lantern" }
-				{ id: "5103000000000722", type: "item", item: "minecraft:paper", count: 3 }
+				{ id: "5103000000000722", type: "item", item: "minecraft:paper" }
 			]
 		}
 		{

@@ -41,7 +41,7 @@
 			]
 			dependencies: ["5113000000000100"]
 			tasks: [{ id: "5113000000000210", type: "item", title: "Dowolny Ship Helm", icon: "vs_eureka:oak_ship_helm", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "vs_eureka:ship_helms" } } }]
-			rewards: [{ id: "5113000000000221", type: "item", item: "minecraft:string", count: 6 }]
+			rewards: [{ id: "5113000000000221", type: "item", item: "minecraft:white_wool", count: 4 }]
 		}
 		{
 			id: "5113000000000300"
@@ -97,7 +97,10 @@
 				{ id: "5113000000000511", type: "item", title: "Dowolne Ship's Wheel", icon: "vs_sails:spruce_helm_wheel", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "minecraft:helm_wheels" } } }
 				{ id: "5113000000000512", type: "item", item: "vs_sails:wind_flag" }
 			]
-			rewards: [{ id: "5113000000000521", type: "item", item: "vs_sails:rope", count: 2 }]
+			rewards: [
+				{ id: "5113000000000521", type: "item", item: "vs_sails:rope" }
+				{ id: "5113000000000522", type: "item", item: "minecraft:apple" }
+			]
 		}
 		{
 			id: "5113000000000600"

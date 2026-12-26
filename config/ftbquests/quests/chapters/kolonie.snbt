@@ -76,7 +76,7 @@
 			]
 			dependencies: ["5112000000000300"]
 			tasks: [{ id: "5112000000000410", type: "advancement", advancement: "minecolonies:minecolonies/build_tavern", criterion: "", title: "Ukończ budowę Tavern", icon: "minecolonies:blockhuttavern" }]
-			rewards: [{ id: "5112000000000421", type: "item", item: "minecolonies:compost", count: 8 }]
+			rewards: [{ id: "5112000000000421", type: "item", item: "minecolonies:blockhutfield" }]
 		}
 		{
 			id: "5112000000000500"
@@ -111,7 +111,7 @@
 			]
 			dependencies: ["5112000000000400"]
 			tasks: [{ id: "5112000000000610", type: "advancement", advancement: "minecolonies:minecolonies/build_guard_tower", criterion: "", title: "Ukończ budowę Guard Tower", icon: "minecolonies:blockhutguardtower" }]
-			rewards: [{ id: "5112000000000621", type: "item", item: "minecraft:lantern", count: 4 }]
+			rewards: [{ id: "5112000000000621", type: "item", item: "minecraft:bow" }]
 		}
 		{
 			id: "5112000000000700"

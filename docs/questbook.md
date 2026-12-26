@@ -69,6 +69,8 @@ Dowolny przedmiot z tagu: `item: { id: "itemfilters:tag", Count: 1b, tag: { valu
 **Nagrody** to zawsze przedmioty (`type: "item"`), bez doświadczenia. `count` pisz bez litery `L`, najwyżej 16 sztuk. Każdy członek drużyny odbiera swoją nagrodę.
 
 - W środku ścieżki daj trochę materiału albo jedną część, która przyda się w następnym queście. Nagroda ma go ułatwić, a nie zrobić za gracza.
+- Licz sztuki z receptury lub budowli: daj najwyżej tyle, ile następny quest naprawdę zużyje, żeby resztki nie zaśmiecały ekwipunku.
+- Gdy taka nagroda jest mało warta, dołóż dokładny zestaw części na drugą sztukę maszyny z tego questa, na przykład drugi Inscriber.
 - Prosty quest, zwłaszcza na początku, może dać małą porcję ciekawego jedzenia. Bez zup, napojów, lodów i patyczków: po zjedzeniu nie może zostać miska, butelka ani patyk.
 - Ostatni quest odnogi lub rozdziału daje ważny element z moda, najlepiej taki, którego książka jeszcze nie pokazała. Gracz ma pomyśleć „co fajnego można z tym zrobić?”.
 - Nagroda nie może sama zaliczyć zadania z innego questa. Pilnuje tego `check`; bez `--data` nie sprawdza zadań na tag.

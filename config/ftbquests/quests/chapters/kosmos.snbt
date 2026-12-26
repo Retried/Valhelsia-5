@@ -67,7 +67,7 @@
 				{ id: "5115000000000310", type: "item", item: "ad_astra:fuel_refinery" }
 				{ id: "5115000000000311", type: "item", item: "ad_astra:fuel_bucket" }
 			]
-			rewards: [{ id: "5115000000000321", type: "item", item: "ad_astra:fuel_bucket" }]
+			rewards: [{ id: "5115000000000321", type: "item", item: "ad_astra:rocket_fin", count: 2 }]
 		}
 		{
 			id: "5115000000000400"

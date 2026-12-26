@@ -246,7 +246,7 @@
 				{ id: "5105000000000C10", type: "advancement", title: "Zbuduj Derrick", icon: "immersivepetroleum:derrick", advancement: "immersivepetroleum:main/mb_derrick", criterion: "" }
 				{ id: "5105000000000C11", type: "advancement", title: "Zbuduj Pumpjack", icon: "immersivepetroleum:pumpjack", advancement: "immersivepetroleum:main/mb_pumpjack", criterion: "" }
 			]
-			rewards: [{ id: "5105000000000C21", type: "item", item: "immersiveengineering:light_engineering", count: 2 }]
+			rewards: [{ id: "5105000000000C21", type: "item", item: "immersiveengineering:heavy_engineering", count: 2 }]
 		}
 		{
 			id: "5105000000000D00"

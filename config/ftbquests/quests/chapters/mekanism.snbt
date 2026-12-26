@@ -27,7 +27,10 @@
 			tasks: [
 				{ id: "5106000000000110", type: "item", item: "mekanism:raw_osmium", count: 8L }
 			]
-			rewards: [{ id: "5106000000000121", type: "item", item: "minecraft:redstone", count: 4 }]
+			rewards: [
+				{ id: "5106000000000121", type: "item", item: "minecraft:furnace" }
+				{ id: "5106000000000122", type: "item", item: "minecraft:redstone", count: 2 }
+			]
 		}
 		{
 			id: "5106000000000200"
@@ -44,7 +47,13 @@
 			tasks: [
 				{ id: "5106000000000210", type: "item", item: "mekanismgenerators:heat_generator" }
 			]
-			rewards: [{ id: "5106000000000221", type: "item", item: "mekanism:enriched_carbon", count: 2 }]
+			rewards: [
+				{ id: "5106000000000221", type: "item", item: "mekanism:enriched_carbon" }
+				{ id: "5106000000000222", type: "item", item: "minecraft:furnace" }
+				{ id: "5106000000000223", type: "item", item: "minecraft:iron_ingot", count: 3 }
+				{ id: "5106000000000224", type: "item", item: "minecraft:copper_ingot", count: 2 }
+				{ id: "5106000000000225", type: "item", item: "mekanism:ingot_osmium" }
+			]
 		}
 		{
 			id: "5106000000000300"
@@ -61,7 +70,10 @@
 			tasks: [
 				{ id: "5106000000000310", type: "item", item: "mekanism:metallurgic_infuser" }
 			]
-			rewards: [{ id: "5106000000000321", type: "item", item: "mekanism:enriched_redstone", count: 2 }]
+			rewards: [
+				{ id: "5106000000000321", type: "item", item: "mekanism:enriched_redstone" }
+				{ id: "5106000000000322", type: "item", item: "minecraft:iron_ingot", count: 4 }
+			]
 		}
 		{
 			id: "5106000000000400"
@@ -185,7 +197,7 @@
 				{ id: "5106000000000911", type: "item", item: "mekanism:chemical_infuser" }
 				{ id: "5106000000000912", type: "item", item: "mekanism:chemical_injection_chamber" }
 			]
-			rewards: [{ id: "5106000000000921", type: "item", item: "mekanism:fluorite_gem", count: 4 }]
+			rewards: [{ id: "5106000000000921", type: "item", item: "mekanism:fluorite_gem", count: 2 }]
 		}
 		{
 			id: "5106000000000A00"
@@ -294,7 +306,7 @@
 				{ id: "5106000000000E13", type: "item", item: "mekanism:hazmat_pants" }
 				{ id: "5106000000000E14", type: "item", item: "mekanism:hazmat_boots" }
 			]
-			rewards: [{ id: "5106000000000E21", type: "item", item: "mekanismgenerators:reactor_glass", count: 8 }]
+			rewards: [{ id: "5106000000000E21", type: "item", item: "mekanismgenerators:reactor_glass", count: 4 }]
 		}
 		{
 			id: "5106000000000F00"

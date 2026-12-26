@@ -25,7 +25,7 @@
 				"Prawie każdy przedmiot z Create ma samouczek: najedź na niego i przytrzymaj &6W&r."
 			]
 			tasks: [{ id: "5104000000000110", type: "item", item: "create:andesite_alloy", count: 8L }]
-			rewards: [{ id: "5104000000000121", type: "item", item: "create:andesite_alloy", count: 4 }]
+			rewards: [{ id: "5104000000000121", type: "item", item: "create:andesite_alloy", count: 2 }]
 		}
 		{
 			id: "5104000000000200"
