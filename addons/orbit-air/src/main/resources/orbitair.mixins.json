@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.orbitair.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["ModUtilsMixin", "OxygenDistributorBlockEntityMixin", "OxygenUtilsMixin"],
+  "injectors": {"defaultRequire": 1}
+}

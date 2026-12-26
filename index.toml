@@ -294,7 +294,7 @@ hash = "3d9840e0740f56f46f974ab958603e5c01085dac6d41796dab9df9a9e67346ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kosmos.snbt"
-hash = "92cce9c1f8fdb93aacab0c529f3697252b24db26963379fa8a7c7fb76ed2d5dc"
+hash = "6354672ae745e31ab47251549908a3863c8767d535e67c9155af8ec45227ebb9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magia.snbt"
@@ -5107,6 +5107,10 @@ metafile = true
 file = "mods/openblocks-elevator.pw.toml"
 hash = "1336857e4281effc5b92dd8586bb7551cdc646a77bfd142a81f69648fd1cd131"
 metafile = true
+
+[[files]]
+file = "mods/orbitair-1.0.0.jar"
+hash = "2dd87304c29751edcc438424c37929178a7cb8559ca9b80ebe9a1bcb9eb96357"
 
 [[files]]
 file = "mods/paintings.pw.toml"

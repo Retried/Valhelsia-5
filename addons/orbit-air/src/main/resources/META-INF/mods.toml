@@ -1,0 +1,19 @@
+modLoader = "lowcodefml"
+loaderVersion = "[43,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Retried/Valhelsia-5/issues"
+
+[[mods]]
+modId = "orbitair"
+version = "1.0.0"
+displayName = "Orbit Air"
+authors = "Retried"
+displayTest = "IGNORE_ALL_VERSION"
+description = '''Unofficial add-on for Ad Astra. Space stations always have air and a safe temperature, without an oxygen distributor. Planets are unchanged.'''
+
+[[dependencies.orbitair]]
+modId = "ad_astra"
+mandatory = true
+versionRange = "[1.12.7,1.13)"
+ordering = "AFTER"
+side = "BOTH"
