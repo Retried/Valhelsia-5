@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "CREDITS.txt"
+hash = "e580e823eb304e06362a4b589180b4072bfc19a7d46a24730c573a41953da698"
+
+[[files]]
 file = "config/Advancedperipherals/world.toml"
 hash = "b9715f87afc918ae6b4f5eb3f0094d985f425f47b5fbdafcbf62eddd25cd5e78"
 
@@ -78,7 +82,7 @@ hash = "c16a5d6c1b55471b34912508d2d631f5abcc1b292fdf9c1669df612adc44df2c"
 
 [[files]]
 file = "config/bhmenu-client.toml"
-hash = "30944a66b28317ac16493094f5663e3f4e39c2e3d59423a4f564ec047f45b6c8"
+hash = "bc7de8a46a68ad74784b817f9bdd9a391b4c8ef308723b2c1139ac4585714ed2"
 
 [[files]]
 file = "config/biomesoplenty/biome_toggles.json"
@@ -150,7 +154,7 @@ hash = "7cf6949ac46e9e6ca82a082b23e2a8ab6609e31442f778950c32d6302b994dc3"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "dbe1ba9e4c207ff58e3ccab2431a42051a6ec067ba13c88fc750cdf67d7f0842"
+hash = "f8cb0dda3840cc671f0545d292c7c8bbf137da55e7173a95c50a95caafaacf98"
 
 [[files]]
 file = "config/doespotatotick-common.toml"
@@ -173,12 +177,12 @@ file = "config/fancymenu/customizablemenus.txt"
 hash = "33a7538189b104668ba576efd64da9f2dfba1a8ec5e63c99a95eb2085175633a"
 
 [[files]]
-file = "config/fancymenu/customization/valhelsia-ingame_menu.txt"
-hash = "5a0255d7d1c0bccde55c97b167f952a36169188eee4c23c97ba3da2a6e7842cd"
+file = "config/fancymenu/customization/ingame_menu.txt"
+hash = "3f85b340e1b318fc56387fc047fb0b4e8cf99db0d6982db7fa78666d5e28336e"
 
 [[files]]
-file = "config/fancymenu/customization/valhelsia-main_menu.txt"
-hash = "0f7dd53e559dbea1f389243ef3cc5ca57270a50d9f96a9e6c8e74cbfc4c7ea0d"
+file = "config/fancymenu/customization/main_menu.txt"
+hash = "6a955d7299c97a58c6e1d2b996be0ebade7ad64c58f9c0d96f98bed37cd8d2b9"
 
 [[files]]
 file = "config/fancymenu/extensions/fmaudio/config.cfg"
@@ -225,32 +229,32 @@ file = "config/fancymenu/options.txt"
 hash = "8d94b6a8e386fafa0e9f919aa0e91d9ad80634cee0cf1a7b00c2b47c5add7cf0"
 
 [[files]]
-file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_0.png"
+file = "config/fancymenu/panoramas/village/panorama/panorama_0.png"
 hash = "8818286937093a12d2739c6ee5aae672ce78902859ba98f7a032d0d9c6c9cd49"
 
 [[files]]
-file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_1.png"
+file = "config/fancymenu/panoramas/village/panorama/panorama_1.png"
 hash = "9c540646aa7b9a5ca473585cdaaf265bed20858d3c103effabfcbe40fd1509b9"
 
 [[files]]
-file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_2.png"
+file = "config/fancymenu/panoramas/village/panorama/panorama_2.png"
 hash = "e38c387ff82815a23fc83fd0aede0d382e6af70f041c8bfaec5ad7432f6b93c9"
 
 [[files]]
-file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_3.png"
+file = "config/fancymenu/panoramas/village/panorama/panorama_3.png"
 hash = "406b14b8eb0e3356125f2dd85deb28b74521fe061d0d419d98130ea889f91671"
 
 [[files]]
-file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_4.png"
+file = "config/fancymenu/panoramas/village/panorama/panorama_4.png"
 hash = "62c992150cd5db1ae38404520df89fd480a5e2bdaef4e8b0968ae671ea2ecd50"
 
 [[files]]
-file = "config/fancymenu/panoramas/valhelsia/panorama/panorama_5.png"
+file = "config/fancymenu/panoramas/village/panorama/panorama_5.png"
 hash = "a79c72bd938e1184cfdf557300a3ef6e225cb894b9941009c45c1555de3be311"
 
 [[files]]
-file = "config/fancymenu/panoramas/valhelsia/properties.txt"
-hash = "6539abce90303fee5ee48f5fb387f31fbfe0433686d7ca60ffbe4082848687d3"
+file = "config/fancymenu/panoramas/village/properties.txt"
+hash = "d85f983780304c0fd1c67206c1189077e6441e34537b833f33a5313af97c4897"
 
 [[files]]
 file = "config/fml.toml"
@@ -2986,7 +2990,7 @@ hash = "655fadf445076699d8855d9741b7c6524f880a2867e3f5df9a14a5c9e0dab6d4"
 
 [[files]]
 file = "config/simple-rpc/simple-rpc.toml"
-hash = "0d80511e578f49af2a62a3d545a733cb8513bb49f8da4c01e93a1d1ec091ae97"
+hash = "e957096a675b0223bc63a895a3646b8b1f077bb98dc273dd32245cd908993d30"
 
 [[files]]
 file = "config/simplebackups-common.toml"
@@ -3089,22 +3093,6 @@ file = "defaultconfigs/sophisticatedbackpacks-server.toml"
 hash = "431a21698496e32d8d321c357007ef2b367fc6b069a587cb26d017a174af2511"
 
 [[files]]
-file = "icon.png"
-hash = "6aee77ea38273c37954454a55a150929dd817c8f0046875ffdad294c8ba64058"
-
-[[files]]
-file = "icons/icon_16x16.png"
-hash = "88047570077136a146025d194049c49489cc0208d0a46eafb87d7fcb5d86cb67"
-
-[[files]]
-file = "icons/icon_256x256.png"
-hash = "ad0262a314026f5dd3f81b780d19d65592b7b77835d868ea31d0cfdc2ae557cb"
-
-[[files]]
-file = "icons/icon_32x32.png"
-hash = "186fcbfa8566e2620ae97724fa495612d699360b6c078bdc2532d76acffad231"
-
-[[files]]
 file = "kubejs/assets/ad_astra/models/item/aeronos_chest.json"
 hash = "94e90df5d573c8de412368c1f4de7fd8721ed57030c65f2bd51f2117fbff0070"
 
@@ -3157,28 +3145,12 @@ file = "kubejs/assets/custom-menu/textures/gui/accessibility-hover-button.png"
 hash = "f013040c4f270ccaa4fa62e38fce83619ef784cc3c37d5e0264f3a207f4c98b7"
 
 [[files]]
-file = "kubejs/assets/custom-menu/textures/gui/bisecthosting-button.png"
-hash = "d0ea10c1ec5cabd9af787c0b2d39cef342d9bb8f23a399958e4e08cbe947ea4d"
-
-[[files]]
-file = "kubejs/assets/custom-menu/textures/gui/bisecthosting-hover-button.png"
-hash = "a432514350553fc12dd2607e60bafee17d61b614ff417f4ec0cd55dd1a2e8ee0"
-
-[[files]]
 file = "kubejs/assets/custom-menu/textures/gui/catalogue_button.png"
 hash = "c9f9351068b6ef152dfe18e15b53a0898e73bdea898c2861ab2b324b21ffe3e2"
 
 [[files]]
 file = "kubejs/assets/custom-menu/textures/gui/catalogue_hover_button.png"
 hash = "634fa60bad45e423124ef3c2e41d5788a4e3a80469ca822cffd2144588f6401e"
-
-[[files]]
-file = "kubejs/assets/custom-menu/textures/gui/discord-button.png"
-hash = "8e5d1b63698d963b9a95ea3db40e9a1175713f85f45c848861219d5965b2a5fe"
-
-[[files]]
-file = "kubejs/assets/custom-menu/textures/gui/discord-hover-button.png"
-hash = "6b8607418c31095503b60b8d1cffa022ceff65c4145b6b0cb2a8d78ccd80f3aa"
 
 [[files]]
 file = "kubejs/assets/custom-menu/textures/gui/exit-button.png"
@@ -3203,6 +3175,14 @@ hash = "a9d5e4c89d5c2b8b2a6837f66ee839c9b489cbd70e16260fafdcf433d7ffcc06"
 [[files]]
 file = "kubejs/assets/custom-menu/textures/gui/mods-hover-button.png"
 hash = "0f9a948472b5724ea876c499908d4f1bfad8c8b3c24c13b1df466ad877918715"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/mods-wide-button.png"
+hash = "0ea6eeb42bb86d48fbf9848ff1bdb14669383882e5f2b557085ebe5f3c43625f"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/mods-wide-hover-button.png"
+hash = "44d22e05ea0c87b8c57039a76e85ed05908b256862275dd9946f3e559522d786"
 
 [[files]]
 file = "kubejs/assets/custom-menu/textures/gui/multiplayer-button.png"
@@ -3231,26 +3211,6 @@ hash = "98a76585a446635a3c36fbde81725657ec7e4c4142dab7d31882e72dfa8ac282"
 [[files]]
 file = "kubejs/assets/custom-menu/textures/gui/transparent-button.png"
 hash = "ee5c4eb36d66ce0b50b1f0f4546086b242e3c675b098a15684528ca354d9643e"
-
-[[files]]
-file = "kubejs/assets/custom-menu/textures/gui/twitter-button.png"
-hash = "6b1692d83a99cc64e9ddab6352998f4e7c2214fae14b90723a914f62160be877"
-
-[[files]]
-file = "kubejs/assets/custom-menu/textures/gui/twitter-hover-button.png"
-hash = "8094f0958b1ef658122b9d0c8b4d3e2b62efe1b00ba3c389a265d6f566f887ed"
-
-[[files]]
-file = "kubejs/assets/custom-menu/textures/gui/valhelsia-button.png"
-hash = "69c57b3432b9995ebe43df6b62bf3fd1e860680b9b9a7073f86ddf0b13343c23"
-
-[[files]]
-file = "kubejs/assets/custom-menu/textures/gui/valhelsia-hover-button.png"
-hash = "eda1d14f006fa179168bf241362a811a2f13262b6b453b6f931fa2eb35c3e5c4"
-
-[[files]]
-file = "kubejs/assets/custom-menu/textures/gui/valhelsia.png"
-hash = "fd4a9410dd8cd58cdd0e018209a8a8f88929a5ad0d9f219f9dfb321c19e56159"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/entity_chest.json"
@@ -3310,7 +3270,7 @@ hash = "bcfccc2818ed462ceebd776a6cbe9233beb81677c2cf9170a7a57628e57680dc"
 
 [[files]]
 file = "kubejs/assets/valhelsia/lang/en_us.json"
-hash = "84a50dd1db31fef9822bb563a603c1606589c0e8d1bb2907229882d5974fea62"
+hash = "250cf4ae23e8d40336db62ba8a47db720f11b00ba56d78780971e50149de1d8d"
 
 [[files]]
 file = "kubejs/assets/valhelsia/tips/abacus.json"
@@ -3554,15 +3514,11 @@ hash = "f84db3894022af2192e9e47839501026d1e6154aec99a873b612fcc95ed997d6"
 
 [[files]]
 file = "kubejs/config/client.properties"
-hash = "7af99fb1c36185e257b38e850200986d378dbca7ecef935e14a92afe027b4a5f"
+hash = "904dbb3d72d9a00fe2adb3b88cc34d261aff608cb3ac4b1edc90ac4865671103"
 
 [[files]]
 file = "kubejs/config/common.properties"
 hash = "aaca9a5309d5e05e1a1d2644666b1aadbd808a71917f66e9f36111bbaca9e9be"
-
-[[files]]
-file = "kubejs/config/packicon.png"
-hash = "0aed078448265d49eee7bb78d1edeb8e50060991208d906c97f432f4b167f37d"
 
 [[files]]
 file = "kubejs/data/biomesoplenty/advancements/biomesoplenty/all_biomes.json"
@@ -3634,7 +3590,7 @@ hash = "31435c753bea84ad6311f2151b22ebe7c884ac6543f51696d4985f7e598f3a4c"
 
 [[files]]
 file = "kubejs/server_scripts/first_start.js"
-hash = "11f1acad80065a204f79df22dc067c236986dd5058b68830a5c08abf51fee89c"
+hash = "a37ba5268efd18903ec377d95b9c67efcac4365564d068ad9c8edb9de36e23ea"
 
 [[files]]
 file = "kubejs/server_scripts/functions.js"
@@ -3670,7 +3626,7 @@ hash = "28c93fca5f88b6892f1ab5c88e54e182d8f1f9b5ff6c8166073d9303c95871bc"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create.js"
-hash = "71455b501b0ec9df183ae5762beb4dd5de8c84234e9998e7e4f2972312aa62d5"
+hash = "4a54f27da11e2f7a41d349062d68fdd59bb0e11f01dce6672e18ff7ae6f4f980"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/crushing.js"
@@ -3702,7 +3658,7 @@ hash = "62aad23096908c85dd42c7cdee21978471a3c2f9a64bc511d8b7878d32e76344"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/polishing.js"
-hash = "ce09abab42e7d6c0bca0771c7cb2b1b65f9a849e2a6ca925bf2577260e8adde9"
+hash = "a43ec9ef259893899c5d2e83d218c045512b9a9a679c59ac15165cf7490ca530"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/pressing.js"
@@ -3714,7 +3670,7 @@ hash = "05ee3116ea2bd224ad2a6b0c75e408006fef9daec6bc04aade4e251524caf27d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
-hash = "007d615a749142433053dcba8454bbe74a1477bd45e7fdb6c319a95a0c2e8e8e"
+hash = "264227c82f4672bd1604f12b5d9e8fe8b7ea7ef6dd2b0f9772843937664cccf1"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/sawing.js"
@@ -3722,15 +3678,15 @@ hash = "f522bf5b7aa79a39d39723e5214a4718a2b35c1b2cff26eb2ad37f4f501c2a04"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shaped.js"
-hash = "20d38b18d5e6c3c11fca27828ff643e83c91ecb3923665465dcc9c85238f59ad"
+hash = "c3f9b7ce62f58b011379d508b392a3e14e97fbf77b7179fc165a7ca0a96e3f1a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
-hash = "12ca3a09faaac60c54828f1296037adeb2c66c7d7a3757738e15b78da7a0bab7"
+hash = "77955d047a373be7991643c8f4c695c466eafb9feb3d80904d03e4ba77d48b37"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/smelting.js"
-hash = "1822f92937495e9e21afced7ccc9963aa8b15d5c7c1e1568e11ae89780085541"
+hash = "1192fe1f06edd6714a3ed676723dd14e6d1308064f3d8ef347e5e61aa4bc707f"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/smithing.js"
@@ -3758,7 +3714,7 @@ hash = "8b6b94fecef97823e7d73df12001b017c49144d802ac61691b7534032521c634"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "ea514a681e58bc9eb3f8c9bc4b2e2aba72c8db90e00e48a0eddba91e6e2f436d"
+hash = "e849caaeb5d1bf0c45036103a25320722b9e7ba445683514d744e4b4b93c5cb6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags_remove.js"
@@ -3774,7 +3730,7 @@ hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
 
 [[files]]
 file = "kubejs/startup_scripts/misc.js"
-hash = "c4e3628339d268d1f4f91d6d16e5fc6d66b1f824745f17658684885cc9e72029"
+hash = "611b5fe4c730a0b8aac050ccac0ffbed23871143b099216bc3a0656c14b4ccff"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
@@ -5635,12 +5591,12 @@ hash = "0dd0b6f1d75abd75149a05c216bcfd95ca4b15246e09aa490b4a21d7c9d23d31"
 metafile = true
 
 [[files]]
-file = "resourcepacks/Valhelsia Paintings.zip"
-hash = "1716c948f5c831c5e406f4625700f9d031597229ed4080f548912197d8362452"
+file = "resourcepacks/Extra Paintings.zip"
+hash = "62adb13620ed749781ecbda6593ba9f50ea703f7681da16a03d951e8fec278c9"
 
 [[files]]
-file = "resourcepacks/Valhelsia UI.zip"
-hash = "b96bebc7265e6c41da4f0bde0d512095e9a2d29087f5e0bc37bb789158598b41"
+file = "resourcepacks/Pack UI.zip"
+hash = "dc207724b88b409b613378036a81cdf1569b58abba737b763e72fd4d61357d03"
 
 [[files]]
 file = "resourcepacks/xalis-bushy-leaves.pw.toml"
@@ -5660,14 +5616,6 @@ metafile = true
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.1.1.zip.txt"
 hash = "3158e5ad0fa591a5a928d930489c209ed6561a996f528bbdd2b1081b5caefa4e"
-
-[[files]]
-file = "shaderpacks/ComplementaryShaders_r5.1.1+Valhelsia_r1.0.zip"
-hash = "fd30cd09331d4a616c126bd8192546c5b60bfb7c6477a8343fb5fe06a29f9dea"
-
-[[files]]
-file = "shaderpacks/ComplementaryShaders_r5.1.1+Valhelsia_r1.0.zip.txt"
-hash = "3beeb3e10816f4d972350431696fa51bad66008702bbf0d5305f07b8a767585b"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.1.1.zip.txt"

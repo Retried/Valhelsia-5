@@ -2,6 +2,8 @@
 
 Serwer instaluje się z tej samej listy co klient (`pack.toml` w tym repozytorium), więc ma te same wersje modów i tę samą konfigurację. Mody tylko dla gracza są pomijane, a kilka modów instaluje się wyłącznie na serwerze.
 
+Paczka powstała na podstawie [Valhelsia 5](https://www.curseforge.com/minecraft/modpacks/valhelsia-5) autorstwa ValhelsiaTeam.
+
 Potrzebujesz Javy 17 i około 8 GB wolnej pamięci RAM dla samego serwera.
 
 ## Pierwsza instalacja

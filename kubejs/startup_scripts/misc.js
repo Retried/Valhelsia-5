@@ -11,7 +11,10 @@
  * @copyright Valhelsia Inc 2023-2024
  */
 
-Platform.getInfo('valhelsia').name = 'Valhelsia';
-Platform.mods.kubejs.name = 'Valhelsia';
+// Shown in tooltips as the source of the pack's own content. tools/set-name.py changes it.
+const PACK_NAME = "Modpack";
+
+Platform.getInfo('valhelsia').name = PACK_NAME;
+Platform.mods.kubejs.name = PACK_NAME;
 Platform.mods.abnormals_delight.name = 'Abnormals\' Delight';
 Platform.mods.galosphere_delight.name = 'Galosphere Delight';
