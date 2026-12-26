@@ -25,7 +25,7 @@
 				"Jeśli księga zginie, zrób nową &6z czterech półek na książki&r. Wersja z jedną półką jest pusta. Kolejny podręcznik dołożysz, łącząc go z księgą w siatce wytwarzania."
 			]
 			tasks: [{ id: "5101000000000110", type: "item", item: "akashictome:tome" }]
-			rewards: [{ id: "5101000000000121", type: "item", item: "farmersdelight:honey_cookie", count: 4 }]
+			rewards: [{ id: "5101000000000121", type: "item", item: "farmersdelight:honey_cookie", count: 8 }]
 		}
 		{
 			id: "5101000000000200"
@@ -42,7 +42,10 @@
 			]
 			dependencies: ["5101000000000100"]
 			tasks: [{ id: "5101000000000210", type: "checkmark", title: "Umiem sprawdzić recepturę" }]
-			rewards: [{ id: "5101000000000221", type: "item", item: "neapolitan:strawberry_scones", count: 3 }]
+			rewards: [
+				{ id: "5101000000000221", type: "item", item: "neapolitan:strawberry_scones", count: 6 }
+				{ id: "5101000000000222", type: "item", item: "minecraft:torch", count: 16 }
+			]
 		}
 		{
 			id: "5101000000000300"
@@ -57,7 +60,10 @@
 			]
 			dependencies: ["5101000000000200"]
 			tasks: [{ id: "5101000000000310", type: "checkmark", title: "Skrzynia przeniesiona" }]
-			rewards: [{ id: "5101000000000321", type: "item", item: "farmersdelight:egg_sandwich", count: 2 }]
+			rewards: [
+				{ id: "5101000000000321", type: "item", item: "farmersdelight:egg_sandwich", count: 4 }
+				{ id: "5101000000000322", type: "item", item: "minecraft:chest", count: 2 }
+			]
 		}
 		{
 			id: "5101000000000400"
@@ -71,7 +77,10 @@
 			]
 			dependencies: ["5101000000000200"]
 			tasks: [{ id: "5101000000000410", type: "item", item: "naturescompass:naturescompass" }]
-			rewards: [{ id: "5101000000000421", type: "item", item: "minecraft:spyglass" }]
+			rewards: [
+				{ id: "5101000000000421", type: "item", item: "minecraft:spyglass" }
+				{ id: "5101000000000422", type: "item", item: "farmersdelight:mutton_wrap", count: 3 }
+			]
 		}
 		{
 			id: "5101000000000500"
@@ -88,6 +97,7 @@
 			rewards: [
 				{ id: "5101000000000521", type: "item", item: "minecraft:sticky_piston" }
 				{ id: "5101000000000522", type: "item", item: "minecraft:redstone", count: 3 }
+				{ id: "5101000000000523", type: "item", item: "sophisticatedbackpacks:crafting_upgrade" }
 			]
 		}
 		{
@@ -105,7 +115,10 @@
 			]
 			dependencies: ["5101000000000500"]
 			tasks: [{ id: "5101000000000610", type: "item", item: "sophisticatedbackpacks:upgrade_base" }, { id: "5101000000000611", type: "item", item: "sophisticatedbackpacks:pickup_upgrade" }]
-			rewards: [{ id: "5101000000000621", type: "item", item: "minecraft:iron_ingot", count: 4 }]
+			rewards: [
+				{ id: "5101000000000621", type: "item", item: "minecraft:iron_ingot", count: 8 }
+				{ id: "5101000000000622", type: "item", item: "sophisticatedbackpacks:stack_upgrade_starter_tier" }
+			]
 		}
 		{
 			id: "5101000000000700"
@@ -121,7 +134,10 @@
 			]
 			dependencies: ["5101000000000600"]
 			tasks: [{ id: "5101000000000710", type: "item", item: "sophisticatedbackpacks:iron_backpack" }]
-			rewards: [{ id: "5101000000000721", type: "item", item: "sophisticatedbackpacks:magnet_upgrade" }]
+			rewards: [
+				{ id: "5101000000000721", type: "item", item: "sophisticatedbackpacks:magnet_upgrade" }
+				{ id: "5101000000000722", type: "item", item: "sophisticatedbackpacks:feeding_upgrade" }
+			]
 		}
 		{
 			id: "5101000000000800"
@@ -138,7 +154,10 @@
 			]
 			dependencies: ["5101000000000200"]
 			tasks: [{ id: "5101000000000810", type: "item", title: "Dowolne szuflady", icon: "storagedrawers:oak_full_drawers_2", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "storagedrawers:drawers" } } }]
-			rewards: [{ id: "5101000000000821", type: "item", item: "minecraft:comparator" }]
+			rewards: [
+				{ id: "5101000000000821", type: "item", item: "minecraft:comparator", count: 2 }
+				{ id: "5101000000000822", type: "item", item: "storagedrawers:iron_storage_upgrade", count: 2 }
+			]
 		}
 		{
 			id: "5101000000000900"
@@ -154,7 +173,11 @@
 			]
 			dependencies: ["5101000000000800"]
 			tasks: [{ id: "5101000000000910", type: "item", item: "storagedrawers:controller" }]
-			rewards: [{ id: "5101000000000921", type: "item", item: "storagedrawers:compacting_drawers_3" }]
+			rewards: [
+				{ id: "5101000000000921", type: "item", item: "storagedrawers:compacting_drawers_3" }
+				{ id: "5101000000000922", type: "item", item: "storagedrawers:controller_slave" }
+				{ id: "5101000000000923", type: "item", item: "storagedrawers:drawer_key" }
+			]
 		}
 		{
 			id: "5101000000000A00"
@@ -171,7 +194,10 @@
 			]
 			dependencies: ["5101000000000200"]
 			tasks: [{ id: "5101000000000A10", type: "item", item: "waystones:warp_dust" }, { id: "5101000000000A11", type: "item", item: "waystones:warp_stone" }]
-			rewards: [{ id: "5101000000000A21", type: "item", item: "minecraft:obsidian", count: 2 }]
+			rewards: [
+				{ id: "5101000000000A21", type: "item", item: "minecraft:obsidian", count: 3 }
+				{ id: "5101000000000A22", type: "item", item: "waystones:return_scroll", count: 2 }
+			]
 		}
 		{
 			id: "5101000000000B00"
@@ -187,7 +213,10 @@
 			]
 			dependencies: ["5101000000000A00"]
 			tasks: [{ id: "5101000000000B10", type: "item", item: "waystones:waystone" }]
-			rewards: [{ id: "5101000000000B21", type: "item", item: "waystones:warp_plate", count: 2 }]
+			rewards: [
+				{ id: "5101000000000B21", type: "item", item: "waystones:warp_plate", count: 2 }
+				{ id: "5101000000000B22", type: "item", item: "waystones:warp_scroll", count: 2 }
+			]
 		}
 		{
 			id: "5101000000000C00"
@@ -204,7 +233,10 @@
 			]
 			dependencies: ["5101000000000200"]
 			tasks: [{ id: "5101000000000C10", type: "checkmark", title: "Baza jest zajęta" }]
-			rewards: [{ id: "5101000000000C21", type: "item", item: "farmersdelight:dumplings", count: 3 }]
+			rewards: [
+				{ id: "5101000000000C21", type: "item", item: "farmersdelight:dumplings", count: 6 }
+				{ id: "5101000000000C22", type: "item", item: "minecraft:lantern", count: 4 }
+			]
 		}
 		{
 			id: "5101000000000D00"
@@ -221,7 +253,10 @@
 			]
 			dependencies: ["5101000000000C00"]
 			tasks: [{ id: "5101000000000D10", type: "checkmark", title: "Drużyna gotowa albo gram solo" }]
-			rewards: [{ id: "5101000000000D21", type: "item", item: "minecraft:cake" }]
+			rewards: [
+				{ id: "5101000000000D21", type: "item", item: "minecraft:cake" }
+				{ id: "5101000000000D22", type: "item", item: "farmersdelight:hamburger", count: 4 }
+			]
 		}
 	]
 	quest_links: [ ]

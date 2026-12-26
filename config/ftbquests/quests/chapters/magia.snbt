@@ -29,7 +29,7 @@
 				"Na start wystarczą żelazo, złoto i kilka książek. Podręczniki do Ars Nouveau, Botanii i Iron's Spells masz w &6Akashic Tome&r."
 			]
 			tasks: [{ id: "5110000000000110", type: "checkmark", title: "Wybieram swoją szkołę" }]
-			rewards: [{ id: "5110000000000121", type: "item", item: "ars_nouveau:source_berry_roll", count: 2 }]
+			rewards: [{ id: "5110000000000121", type: "item", item: "ars_nouveau:source_berry_roll", count: 6 }]
 		}
 		{
 			id: "5110000000000200"
@@ -45,7 +45,10 @@
 			]
 			dependencies: ["5110000000000100"]
 			tasks: [{ id: "5110000000000210", type: "item", item: "ars_nouveau:novice_spell_book" }]
-			rewards: [{ id: "5110000000000221", type: "item", item: "ars_nouveau:archwood_planks", count: 4 }]
+			rewards: [
+				{ id: "5110000000000221", type: "item", item: "ars_nouveau:archwood_planks", count: 6 }
+				{ id: "5110000000000222", type: "item", item: "minecraft:gold_ingot", count: 2 }
+			]
 		}
 		{
 			id: "5110000000000300"
@@ -62,7 +65,10 @@
 				{ id: "5110000000000310", type: "item", item: "ars_nouveau:imbuement_chamber" }
 				{ id: "5110000000000311", type: "item", item: "ars_nouveau:source_gem", count: 8L }
 			]
-			rewards: [{ id: "5110000000000321", type: "item", item: "ars_nouveau:source_gem", count: 2 }]
+			rewards: [
+				{ id: "5110000000000321", type: "item", item: "ars_nouveau:source_gem", count: 2 }
+				{ id: "5110000000000322", type: "item", item: "minecraft:amethyst_shard", count: 8 }
+			]
 		}
 		{
 			id: "5110000000000400"
@@ -78,7 +84,11 @@
 			]
 			dependencies: ["5110000000000200"]
 			tasks: [{ id: "5110000000000410", type: "item", item: "ars_nouveau:scribes_table" }]
-			rewards: [{ id: "5110000000000421", type: "item", item: "minecraft:blaze_rod" }]
+			rewards: [
+				{ id: "5110000000000421", type: "item", item: "minecraft:blaze_rod", count: 2 }
+				{ id: "5110000000000422", type: "item", item: "minecraft:quartz_block", count: 2 }
+				{ id: "5110000000000423", type: "item", item: "ars_nouveau:glyph_amplify" }
+			]
 		}
 		{
 			id: "5110000000000500"
@@ -95,7 +105,11 @@
 				{ id: "5110000000000510", type: "item", item: "ars_nouveau:source_jar" }
 				{ id: "5110000000000511", type: "item", item: "ars_nouveau:agronomic_sourcelink" }
 			]
-			rewards: [{ id: "5110000000000521", type: "item", item: "ars_nouveau:sourcestone", count: 8 }]
+			rewards: [
+				{ id: "5110000000000521", type: "item", item: "ars_nouveau:sourcestone", count: 12 }
+				{ id: "5110000000000522", type: "item", item: "minecraft:gold_ingot", count: 4 }
+				{ id: "5110000000000523", type: "item", item: "ars_nouveau:source_jar" }
+			]
 		}
 		{
 			id: "5110000000000600"
@@ -115,7 +129,10 @@
 				{ id: "5110000000000611", type: "item", item: "ars_nouveau:enchanting_apparatus" }
 				{ id: "5110000000000612", type: "item", item: "ars_nouveau:arcane_pedestal", count: 4L }
 			]
-			rewards: [{ id: "5110000000000621", type: "item", item: "ars_nouveau:source_gem", count: 4 }]
+			rewards: [
+				{ id: "5110000000000621", type: "item", item: "ars_nouveau:source_gem", count: 4 }
+				{ id: "5110000000000622", type: "item", item: "ars_nouveau:arcane_pedestal", count: 4 }
+			]
 		}
 		{
 			id: "5110000000000700"
@@ -130,7 +147,10 @@
 			]
 			dependencies: ["5110000000000600"]
 			tasks: [{ id: "5110000000000710", type: "item", title: "Dowolny Focus", icon: "ars_elemental:lesser_fire_focus", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "curios:an_focus" } } }]
-			rewards: [{ id: "5110000000000721", type: "item", item: "ars_nouveau:spell_turret" }]
+			rewards: [
+				{ id: "5110000000000721", type: "item", item: "ars_nouveau:spell_turret" }
+				{ id: "5110000000000722", type: "item", item: "ars_nouveau:amulet_of_mana_regen" }
+			]
 		}
 		{
 			id: "5110000000000800"
@@ -146,7 +166,10 @@
 			]
 			dependencies: ["5110000000000400"]
 			tasks: [{ id: "5110000000000810", type: "item", item: "ars_nouveau:apprentice_spell_book" }]
-			rewards: [{ id: "5110000000000821", type: "item", item: "minecraft:lapis_block" }]
+			rewards: [
+				{ id: "5110000000000821", type: "item", item: "minecraft:lapis_block" }
+				{ id: "5110000000000822", type: "item", item: "ars_nouveau:amulet_of_mana_boost" }
+			]
 		}
 		{
 			id: "5110000000000900"
@@ -166,7 +189,7 @@
 				{ id: "5110000000000911", type: "item", item: "ars_nouveau:ritual_wilden_summon" }
 				{ id: "5110000000000912", type: "kill", entity: "ars_nouveau:wilden_boss", value: 1L }
 			]
-			rewards: [{ id: "5110000000000921", type: "item", item: "ars_nouveau:starbuncle_charm" }]
+			rewards: [{ id: "5110000000000921", type: "item", item: "ars_nouveau:starbuncle_charm", count: 2 }]
 		}
 		{
 			id: "5110000000000A00"
@@ -187,7 +210,12 @@
 				{ id: "5110000000000A12", type: "item", item: "botania:livingrock", count: 8L }
 				{ id: "5110000000000A13", type: "item", item: "botania:livingwood_log", count: 8L }
 			]
-			rewards: [{ id: "5110000000000A21", type: "item", item: "botania:brown_petal", count: 2 }]
+			rewards: [
+				{ id: "5110000000000A21", type: "item", item: "botania:brown_petal", count: 2 }
+				{ id: "5110000000000A22", type: "item", item: "botania:red_petal" }
+				{ id: "5110000000000A23", type: "item", item: "botania:light_gray_petal" }
+				{ id: "5110000000000A24", type: "item", item: "botania:livingrock", count: 5 }
+			]
 		}
 		{
 			id: "5110000000000B00"
@@ -208,7 +236,10 @@
 				{ id: "5110000000000B12", type: "item", item: "botania:mana_spreader" }
 				{ id: "5110000000000B13", type: "item", item: "botania:mana_pool" }
 			]
-			rewards: [{ id: "5110000000000B21", type: "item", item: "botania:mana_pearl" }]
+			rewards: [
+				{ id: "5110000000000B21", type: "item", item: "botania:mana_pearl", count: 2 }
+				{ id: "5110000000000B22", type: "item", item: "botania:endoflame", count: 2 }
+			]
 		}
 		{
 			id: "5110000000000C00"
@@ -232,7 +263,12 @@
 				{ id: "5110000000000C15", type: "item", item: "botania:rune_air" }
 				{ id: "5110000000000C16", type: "item", item: "botania:rune_mana" }
 			]
-			rewards: [{ id: "5110000000000C21", type: "item", item: "botania:mana_diamond" }]
+			rewards: [
+				{ id: "5110000000000C21", type: "item", item: "botania:mana_diamond" }
+				{ id: "5110000000000C22", type: "item", item: "botania:mana_pearl" }
+				{ id: "5110000000000C23", type: "item", item: "minecraft:lapis_block", count: 3 }
+				{ id: "5110000000000C24", type: "item", item: "botania:mana_tablet" }
+			]
 		}
 		{
 			id: "5110000000000D00"
@@ -252,7 +288,11 @@
 				{ id: "5110000000000D11", type: "item", item: "botania:spark", count: 2L }
 				{ id: "5110000000000D12", type: "item", item: "botania:terrasteel_ingot" }
 			]
-			rewards: [{ id: "5110000000000D21", type: "item", item: "botania:mana_pylon" }]
+			rewards: [
+				{ id: "5110000000000D21", type: "item", item: "botania:mana_pylon", count: 2 }
+				{ id: "5110000000000D22", type: "item", item: "minecraft:ender_eye", count: 2 }
+				{ id: "5110000000000D23", type: "item", item: "botania:mana_ring" }
+			]
 		}
 		{
 			id: "5110000000000E00"
@@ -272,7 +312,10 @@
 				{ id: "5110000000000E11", type: "item", item: "botania:natura_pylon", count: 2L }
 				{ id: "5110000000000E12", type: "item", item: "botania:elementium_ingot" }
 			]
-			rewards: [{ id: "5110000000000E21", type: "item", item: "botania:gaia_pylon" }]
+			rewards: [
+				{ id: "5110000000000E21", type: "item", item: "botania:gaia_pylon", count: 2 }
+				{ id: "5110000000000E22", type: "item", item: "botania:pixie_dust", count: 4 }
+			]
 		}
 		{
 			id: "5110000000000F00"
@@ -292,7 +335,11 @@
 				{ id: "5110000000000F11", type: "item", item: "malum:crude_scythe" }
 				{ id: "5110000000000F12", type: "item", item: "malum:encyclopedia_arcana" }
 			]
-			rewards: [{ id: "5110000000000F21", type: "item", item: "malum:runewood_planks", count: 4 }]
+			rewards: [
+				{ id: "5110000000000F21", type: "item", item: "malum:runewood_planks", count: 9 }
+				{ id: "5110000000000F22", type: "item", item: "minecraft:gold_ingot", count: 2 }
+				{ id: "5110000000000F23", type: "item", item: "malum:spirit_pouch" }
+			]
 		}
 		{
 			id: "5110000000001000"
@@ -312,7 +359,11 @@
 				{ id: "5110000000001011", type: "item", item: "malum:runewood_item_stand", count: 2L }
 				{ id: "5110000000001012", type: "item", item: "malum:hex_ash" }
 			]
-			rewards: [{ id: "5110000000001021", type: "item", item: "malum:hex_ash", count: 2 }]
+			rewards: [
+				{ id: "5110000000001021", type: "item", item: "malum:hex_ash", count: 2 }
+				{ id: "5110000000001022", type: "item", item: "malum:processed_soulstone", count: 4 }
+				{ id: "5110000000001023", type: "item", item: "malum:runewood_item_stand", count: 4 }
+			]
 		}
 		{
 			id: "5110000000001100"
@@ -331,7 +382,11 @@
 				{ id: "5110000000001110", type: "item", item: "malum:soul_stained_steel_ingot", count: 4L }
 				{ id: "5110000000001111", type: "item", item: "malum:soul_stained_steel_scythe" }
 			]
-			rewards: [{ id: "5110000000001121", type: "item", item: "malum:runewood_log", count: 4 }]
+			rewards: [
+				{ id: "5110000000001121", type: "item", item: "malum:runewood_log", count: 4 }
+				{ id: "5110000000001122", type: "item", item: "malum:hex_ash", count: 2 }
+				{ id: "5110000000001123", type: "item", item: "malum:spirit_jar" }
+			]
 		}
 		{
 			id: "5110000000001200"
@@ -350,7 +405,10 @@
 				{ id: "5110000000001210", type: "item", item: "malum:runewood_totem_base" }
 				{ id: "5110000000001211", type: "checkmark", title: "Uruchom dowolny totem" }
 			]
-			rewards: [{ id: "5110000000001221", type: "item", item: "malum:ring_of_curative_talent" }]
+			rewards: [
+				{ id: "5110000000001221", type: "item", item: "malum:ring_of_curative_talent" }
+				{ id: "5110000000001222", type: "item", item: "malum:runewood_totem_base", count: 2 }
+			]
 		}
 		{
 			id: "5110000000001300"
@@ -370,7 +428,11 @@
 				{ id: "5110000000001311", type: "item", item: "irons_spellbooks:inscription_table" }
 				{ id: "5110000000001312", type: "item", item: "irons_spellbooks:iron_spell_book" }
 			]
-			rewards: [{ id: "5110000000001321", type: "item", item: "minecraft:crying_obsidian", count: 2 }]
+			rewards: [
+				{ id: "5110000000001321", type: "item", item: "minecraft:crying_obsidian", count: 4 }
+				{ id: "5110000000001322", type: "item", item: "minecraft:polished_deepslate", count: 3 }
+				{ id: "5110000000001323", type: "item", item: "irons_spellbooks:uncommon_ink", count: 2 }
+			]
 		}
 		{
 			id: "5110000000001400"
@@ -390,8 +452,9 @@
 				{ id: "5110000000001411", type: "item", item: "irons_spellbooks:arcane_essence", count: 8L }
 			]
 			rewards: [
-				{ id: "5110000000001421", type: "item", item: "irons_spellbooks:arcane_essence", count: 2 }
+				{ id: "5110000000001421", type: "item", item: "irons_spellbooks:arcane_essence", count: 4 }
 				{ id: "5110000000001422", type: "item", item: "minecraft:soul_lantern" }
+				{ id: "5110000000001423", type: "item", item: "irons_spellbooks:mana_ring" }
 			]
 		}
 		{
@@ -411,7 +474,10 @@
 				{ id: "5110000000001510", type: "item", item: "irons_spellbooks:wayward_compass" }
 				{ id: "5110000000001511", type: "kill", entity: "irons_spellbooks:dead_king", value: 1L }
 			]
-			rewards: [{ id: "5110000000001521", type: "item", item: "irons_spellbooks:epic_ink" }]
+			rewards: [
+				{ id: "5110000000001521", type: "item", item: "irons_spellbooks:epic_ink", count: 2 }
+				{ id: "5110000000001522", type: "item", item: "irons_spellbooks:concentration_amulet" }
+			]
 		}
 		{
 			id: "5110000000001600"
@@ -427,7 +493,7 @@
 			]
 			dependencies: ["5110000000001400"]
 			tasks: [{ id: "5110000000001610", type: "item", item: "irons_spellbooks:arcane_anvil" }]
-			rewards: [{ id: "5110000000001621", type: "item", item: "irons_spellbooks:upgrade_orb" }]
+			rewards: [{ id: "5110000000001621", type: "item", item: "irons_spellbooks:upgrade_orb", count: 2 }]
 		}
 		{
 			id: "5110000000001700"
@@ -447,7 +513,7 @@
 				{ id: "5110000000001711", type: "item", item: "forbidden_arcanus:mundabitur_dust" }
 				{ id: "5110000000001712", type: "item", item: "forbidden_arcanus:deorum_ingot", count: 2L }
 			]
-			rewards: [{ id: "5110000000001721", type: "item", item: "forbidden_arcanus:darkstone", count: 8 }]
+			rewards: [{ id: "5110000000001721", type: "item", item: "forbidden_arcanus:darkstone", count: 32 }]
 		}
 		{
 			id: "5110000000001800"
@@ -477,7 +543,11 @@
 				{ id: "5110000000001812", type: "item", item: "forbidden_arcanus:chiseled_arcane_polished_darkstone", count: 4L }
 				{ id: "5110000000001813", type: "checkmark", title: "Kuźnia stoi i działa" }
 			]
-			rewards: [{ id: "5110000000001821", type: "item", item: "forbidden_arcanus:utrem_jar" }]
+			rewards: [
+				{ id: "5110000000001821", type: "item", item: "forbidden_arcanus:utrem_jar" }
+				{ id: "5110000000001822", type: "item", item: "forbidden_arcanus:arcane_crystal", count: 4 }
+				{ id: "5110000000001823", type: "item", item: "forbidden_arcanus:deorum_ingot", count: 2 }
+			]
 		}
 		{
 			id: "5110000000001900"
@@ -497,7 +567,10 @@
 				{ id: "5110000000001911", type: "item", item: "forbidden_arcanus:soul_extractor" }
 				{ id: "5110000000001912", type: "item", item: "forbidden_arcanus:eternal_stella" }
 			]
-			rewards: [{ id: "5110000000001921", type: "item", item: "forbidden_arcanus:quantum_catcher" }]
+			rewards: [
+				{ id: "5110000000001921", type: "item", item: "forbidden_arcanus:quantum_catcher" }
+				{ id: "5110000000001922", type: "item", item: "forbidden_arcanus:orb_of_temporary_flight" }
+			]
 		}
 	]
 	quest_links: [ ]

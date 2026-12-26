@@ -22,7 +22,7 @@ CHAPTERS = {
     "statki": (13, 3), "wymiary": (14, 3), "kosmos": (15, 3),
 }
 TASKS = {"item", "checkmark", "kill", "dimension", "advancement"}
-MAX_REWARD = 16
+MAX_REWARD = 32
 PLACEHOLDER = "Ten rozdział jest jeszcze pisany."
 
 
