@@ -44,14 +44,14 @@ Nagłówek pliku (`id`, `group`, `order_index`, `filename`) zostaje bez zmian. M
 	]
 	dependencies: ["5104000000000100"]
 	tasks: [{ id: "5104000000000210", type: "item", item: "create:water_wheel" }]
-	rewards: [{ id: "5104000000000220", type: "xp", xp: 20 }]
+	rewards: [{ id: "5104000000000221", type: "item", item: "minecraft:iron_ingot", count: 5 }]
 }
 ```
 
 **Identyfikatory** mają 16 znaków: `51` + `NN` + `00000000` + `QQ` + `KK`.
 
 - `NN` to numer rozdziału z tabeli, a `QQ` numer questa w rozdziale, szesnastkowo od `01`.
-- `KK` to `00` dla questa, `10`–`1F` dla jego zadań i `20`–`2F` dla nagród.
+- `KK` to `00` dla questa, `10`–`1F` dla jego zadań i `21`–`2F` dla nagród.
 - Nie zmieniaj identyfikatora questa, który jest już w `main`, bo gracze straciliby w nim postęp.
 
 **Zadania:**
@@ -66,7 +66,13 @@ Nagłówek pliku (`id`, `group`, `order_index`, `filename`) zostaje bez zmian. M
 
 Dowolny przedmiot z tagu: `item: { id: "itemfilters:tag", Count: 1b, tag: { value: "minecraft:planks" } }`. Takie zadanie musi mieć własny `title` i `icon`.
 
-**Nagrody** to tylko doświadczenie, od 1 do 100 punktów. Książka uczy, a nie rozdaje przedmioty.
+**Nagrody** to zawsze przedmioty (`type: "item"`), bez doświadczenia. `count` pisz bez litery `L`, najwyżej 16 sztuk. Każdy członek drużyny odbiera swoją nagrodę.
+
+- W środku ścieżki daj trochę materiału albo jedną część, która przyda się w następnym queście. Nagroda ma go ułatwić, a nie zrobić za gracza.
+- Prosty quest, zwłaszcza na początku, może dać małą porcję ciekawego jedzenia. Bez zup, napojów, lodów i patyczków: po zjedzeniu nie może zostać miska, butelka ani patyk.
+- Ostatni quest odnogi lub rozdziału daje ważny element z moda, najlepiej taki, którego książka jeszcze nie pokazała. Gracz ma pomyśleć „co fajnego można z tym zrobić?”.
+- Nagroda nie może sama zaliczyć zadania z innego questa. Pilnuje tego `check`; bez `--data` nie sprawdza zadań na tag.
+- Nowe nagrody numeruj od `21`. Numer `20` miały dawne nagrody z doświadczeniem, a kto je odebrał, nie dostałby przedmiotu.
 
 **Układ:** pierwszy quest (`QQ` = `01`) leży w punkcie 0, 0 i jest jedynym bez zależności. Kolejne układaj w prawo co 2 jednostki, a odnogi w górę i w dół co 1,5–2. Questy nie mogą na siebie nachodzić. Zależności prowadzą tylko do questów z tego samego rozdziału.
 

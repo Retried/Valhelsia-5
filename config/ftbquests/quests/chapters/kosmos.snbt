@@ -28,7 +28,7 @@
 				{ id: "5115000000000110", type: "item", item: "ad_astra:compressor" }
 				{ id: "5115000000000111", type: "item", item: "ad_astra:coal_generator" }
 			]
-			rewards: [{ id: "5115000000000120", type: "xp", xp: 10 }]
+			rewards: [{ id: "5115000000000121", type: "item", item: "ad_astra:steel_plate", count: 4 }]
 		}
 		{
 			id: "5115000000000200"
@@ -48,7 +48,7 @@
 				{ id: "5115000000000211", type: "item", item: "ad_astra:launch_pad" }
 				{ id: "5115000000000212", type: "item", item: "ad_astra:tier_1_rocket" }
 			]
-			rewards: [{ id: "5115000000000220", type: "xp", xp: 30 }]
+			rewards: [{ id: "5115000000000221", type: "item", item: "brewinandchewin:ham_and_cheese_sandwich", count: 2 }]
 		}
 		{
 			id: "5115000000000300"
@@ -67,7 +67,7 @@
 				{ id: "5115000000000310", type: "item", item: "ad_astra:fuel_refinery" }
 				{ id: "5115000000000311", type: "item", item: "ad_astra:fuel_bucket" }
 			]
-			rewards: [{ id: "5115000000000320", type: "xp", xp: 20 }]
+			rewards: [{ id: "5115000000000321", type: "item", item: "ad_astra:fuel_bucket" }]
 		}
 		{
 			id: "5115000000000400"
@@ -87,7 +87,7 @@
 				{ id: "5115000000000411", type: "item", item: "ad_astra:oxygen_tank" }
 				{ id: "5115000000000412", type: "advancement", advancement: "ad_astra:space_suit", criterion: "", icon: "ad_astra:space_suit", title: "Zbierz cały skafander" }
 			]
-			rewards: [{ id: "5115000000000420", type: "xp", xp: 20 }]
+			rewards: [{ id: "5115000000000421", type: "item", item: "ad_astra:white_flag" }]
 		}
 		{
 			id: "5115000000000500"
@@ -107,7 +107,7 @@
 				{ id: "5115000000000510", type: "dimension", dimension: "ad_astra:moon", icon: "ad_astra:moon_stone", title: "Wyląduj na Księżycu" }
 				{ id: "5115000000000511", type: "item", item: "ad_astra:raw_desh" }
 			]
-			rewards: [{ id: "5115000000000520", type: "xp", xp: 50 }]
+			rewards: [{ id: "5115000000000521", type: "item", item: "ad_astra:desh_plate", count: 2 }]
 		}
 		{
 			id: "5115000000000600"
@@ -127,7 +127,7 @@
 				{ id: "5115000000000611", type: "item", item: "ad_astra:water_pump" }
 				{ id: "5115000000000612", type: "item", item: "ad_astra:solar_panel" }
 			]
-			rewards: [{ id: "5115000000000620", type: "xp", xp: 40 }]
+			rewards: [{ id: "5115000000000621", type: "item", item: "ad_astra:oxygen_sensor" }]
 		}
 		{
 			id: "5115000000000700"
@@ -148,7 +148,7 @@
 				{ id: "5115000000000711", type: "dimension", dimension: "ad_astra:mars", icon: "ad_astra:mars_stone", title: "Wyląduj na Marsie" }
 				{ id: "5115000000000712", type: "item", item: "ad_astra:raw_ostrum" }
 			]
-			rewards: [{ id: "5115000000000720", type: "xp", xp: 60 }]
+			rewards: [{ id: "5115000000000721", type: "item", item: "ad_astra:ostrum_ingot", count: 4 }]
 		}
 		{
 			id: "5115000000000800"
@@ -171,7 +171,7 @@
 				{ id: "5115000000000813", type: "dimension", dimension: "ad_astra:venus", icon: "ad_astra:venus_stone", title: "Wyląduj na Wenus" }
 				{ id: "5115000000000814", type: "item", item: "ad_astra:raw_calorite" }
 			]
-			rewards: [{ id: "5115000000000820", type: "xp", xp: 80 }]
+			rewards: [{ id: "5115000000000821", type: "item", item: "ad_astra:calorite_ingot", count: 4 }]
 		}
 		{
 			id: "5115000000000900"
@@ -191,7 +191,7 @@
 				{ id: "5115000000000910", type: "item", item: "ad_astra:tier_4_rocket" }
 				{ id: "5115000000000911", type: "dimension", dimension: "ad_astra:glacio", icon: "ad_astra:glacio_stone", title: "Wyląduj na Glacio" }
 			]
-			rewards: [{ id: "5115000000000920", type: "xp", xp: 100 }]
+			rewards: [{ id: "5115000000000921", type: "item", item: "ad_astra:tier_1_rover" }]
 		}
 	]
 	quest_links: [ ]

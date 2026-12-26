@@ -32,7 +32,7 @@
 				}
 				{ id: "5102000000000111", type: "item", item: "farmersdelight:straw" }
 			]
-			rewards: [{ id: "5102000000000120", type: "xp", xp: 10 }]
+			rewards: [{ id: "5102000000000121", type: "item", item: "create:sweet_roll", count: 2 }]
 		}
 		{
 			id: "5102000000000200"
@@ -52,7 +52,7 @@
 				{ id: "5102000000000212", type: "item", item: "farmersdelight:tomato_seeds" }
 				{ id: "5102000000000213", type: "item", item: "farmersdelight:rice" }
 			]
-			rewards: [{ id: "5102000000000220", type: "xp", xp: 30 }]
+			rewards: [{ id: "5102000000000221", type: "item", item: "farmersdelight:tree_bark", count: 4 }]
 		}
 		{
 			id: "5102000000000300"
@@ -66,7 +66,7 @@
 			]
 			dependencies: ["5102000000000100"]
 			tasks: [{ id: "5102000000000310", type: "item", item: "farmersdelight:cutting_board" }]
-			rewards: [{ id: "5102000000000320", type: "xp", xp: 10 }]
+			rewards: [{ id: "5102000000000321", type: "item", item: "minecraft:brick", count: 2 }]
 		}
 		{
 			id: "5102000000000400"
@@ -84,7 +84,10 @@
 				{ id: "5102000000000410", type: "item", item: "farmersdelight:cooking_pot" }
 				{ id: "5102000000000411", type: "item", item: "farmersdelight:beef_stew" }
 			]
-			rewards: [{ id: "5102000000000420", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5102000000000421", type: "item", item: "minecraft:copper_ingot", count: 3 }
+				{ id: "5102000000000422", type: "item", item: "minecraft:honeycomb" }
+			]
 		}
 		{
 			id: "5102000000000500"
@@ -101,7 +104,7 @@
 				{ id: "5102000000000510", type: "item", item: "farmersdelight:organic_compost" }
 				{ id: "5102000000000511", type: "item", item: "farmersdelight:rich_soil" }
 			]
-			rewards: [{ id: "5102000000000520", type: "xp", xp: 40 }]
+			rewards: [{ id: "5102000000000521", type: "item", item: "farmersdelight:red_mushroom_colony" }]
 		}
 		{
 			id: "5102000000000600"
@@ -121,7 +124,7 @@
 				{ id: "5102000000000610", type: "item", item: "farmersrespite:kettle" }
 				{ id: "5102000000000611", type: "item", item: "farmersrespite:green_tea" }
 			]
-			rewards: [{ id: "5102000000000620", type: "xp", xp: 30 }]
+			rewards: [{ id: "5102000000000621", type: "item", item: "farmersrespite:coffee_beans", count: 4 }]
 		}
 		{
 			id: "5102000000000700"
@@ -141,7 +144,7 @@
 				{ id: "5102000000000710", type: "item", item: "brewinandchewin:keg" }
 				{ id: "5102000000000711", type: "item", item: "brewinandchewin:flaxen_cheese_wheel" }
 			]
-			rewards: [{ id: "5102000000000720", type: "xp", xp: 50 }]
+			rewards: [{ id: "5102000000000721", type: "item", item: "brewinandchewin:pizza" }]
 		}
 		{
 			id: "5102000000000800"
@@ -155,7 +158,7 @@
 			]
 			dependencies: ["5102000000000300"]
 			tasks: [{ id: "5102000000000810", type: "item", item: "neapolitan:neapolitan_ice_cream" }]
-			rewards: [{ id: "5102000000000820", type: "xp", xp: 40 }]
+			rewards: [{ id: "5102000000000821", type: "item", item: "neapolitan:mint_cake" }]
 		}
 		{
 			id: "5102000000000900"
@@ -173,7 +176,7 @@
 				{ id: "5102000000000910", type: "item", item: "cookingforblockheads:recipe_book" }
 				{ id: "5102000000000911", type: "item", item: "cookingforblockheads:cooking_table" }
 			]
-			rewards: [{ id: "5102000000000920", type: "xp", xp: 30 }]
+			rewards: [{ id: "5102000000000921", type: "item", item: "minecraft:iron_door" }]
 		}
 		{
 			id: "5102000000000A00"
@@ -192,7 +195,7 @@
 				{ id: "5102000000000A11", type: "item", item: "cookingforblockheads:sink" }
 				{ id: "5102000000000A12", type: "item", item: "cookingforblockheads:oven" }
 			]
-			rewards: [{ id: "5102000000000A20", type: "xp", xp: 40 }]
+			rewards: [{ id: "5102000000000A21", type: "item", item: "cookingforblockheads:cow_jar" }]
 		}
 	]
 	quest_links: [ ]

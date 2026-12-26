@@ -25,7 +25,7 @@
 				"&cZapasy możesz postawić tylko raz w danym świecie&r, więc nie zostawiaj ich zawartości bez opieki."
 			]
 			tasks: [{ id: "5112000000000110", type: "advancement", advancement: "minecolonies:minecolonies/root", criterion: "", title: "Postaw Supply Camp lub Supply Ship", icon: "minecolonies:supplycampdeployer" }]
-			rewards: [{ id: "5112000000000120", type: "xp", xp: 20 }]
+			rewards: [{ id: "5112000000000121", type: "item", item: "minecolonies:sugary_bread", count: 3 }]
 		}
 		{
 			id: "5112000000000200"
@@ -44,7 +44,7 @@
 				{ id: "5112000000000210", type: "item", item: "structurize:sceptergold" }
 				{ id: "5112000000000211", type: "item", item: "minecolonies:blockhuttownhall" }
 			]
-			rewards: [{ id: "5112000000000220", type: "xp", xp: 20 }]
+			rewards: [{ id: "5112000000000221", type: "item", item: "minecolonies:clipboard" }]
 		}
 		{
 			id: "5112000000000300"
@@ -61,7 +61,7 @@
 			]
 			dependencies: ["5112000000000200"]
 			tasks: [{ id: "5112000000000310", type: "advancement", advancement: "minecolonies:minecolonies/build_builder", criterion: "", title: "Ukończ budowę Builder's Hut", icon: "minecolonies:blockhutbuilder" }]
-			rewards: [{ id: "5112000000000320", type: "xp", xp: 40 }]
+			rewards: [{ id: "5112000000000321", type: "item", item: "minecraft:oak_log", count: 16 }]
 		}
 		{
 			id: "5112000000000400"
@@ -76,7 +76,7 @@
 			]
 			dependencies: ["5112000000000300"]
 			tasks: [{ id: "5112000000000410", type: "advancement", advancement: "minecolonies:minecolonies/build_tavern", criterion: "", title: "Ukończ budowę Tavern", icon: "minecolonies:blockhuttavern" }]
-			rewards: [{ id: "5112000000000420", type: "xp", xp: 40 }]
+			rewards: [{ id: "5112000000000421", type: "item", item: "minecolonies:compost", count: 8 }]
 		}
 		{
 			id: "5112000000000500"
@@ -94,7 +94,7 @@
 				{ id: "5112000000000510", type: "advancement", advancement: "minecolonies:production/build_farmer", criterion: "", title: "Ukończ budowę Farm", icon: "minecolonies:blockhutfarmer" }
 				{ id: "5112000000000511", type: "advancement", advancement: "minecolonies:production/build_cook", criterion: "", title: "Ukończ budowę Restaurant", icon: "minecolonies:blockhutcook" }
 			]
-			rewards: [{ id: "5112000000000520", type: "xp", xp: 60 }]
+			rewards: [{ id: "5112000000000521", type: "item", item: "minecolonies:blockminecoloniesrack", count: 2 }]
 		}
 		{
 			id: "5112000000000600"
@@ -111,7 +111,7 @@
 			]
 			dependencies: ["5112000000000400"]
 			tasks: [{ id: "5112000000000610", type: "advancement", advancement: "minecolonies:minecolonies/build_guard_tower", criterion: "", title: "Ukończ budowę Guard Tower", icon: "minecolonies:blockhutguardtower" }]
-			rewards: [{ id: "5112000000000620", type: "xp", xp: 60 }]
+			rewards: [{ id: "5112000000000621", type: "item", item: "minecraft:lantern", count: 4 }]
 		}
 		{
 			id: "5112000000000700"
@@ -131,7 +131,7 @@
 				{ id: "5112000000000710", type: "advancement", advancement: "minecolonies:production/build_warehouse", criterion: "", title: "Ukończ budowę Warehouse", icon: "minecolonies:blockhutwarehouse" }
 				{ id: "5112000000000711", type: "advancement", advancement: "minecolonies:production/build_delivery_person", criterion: "", title: "Ukończ budowę Courier's Hut", icon: "minecolonies:blockhutdeliveryman" }
 			]
-			rewards: [{ id: "5112000000000720", type: "xp", xp: 100 }]
+			rewards: [{ id: "5112000000000721", type: "item", item: "minecolonies:ancienttome" }]
 		}
 	]
 	quest_links: [ ]

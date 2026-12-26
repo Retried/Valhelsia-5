@@ -22,7 +22,7 @@
 				"Lejek jest jednak wolny i sięga tylko do sąsiedniego bloku. Mody z tego rozdziału robią to samo szybciej, dalej i według twoich zasad. Każda gałąź to inny mod i żadna nie wymaga pozostałych, więc wybierz tę, która rozwiązuje twój problem."
 			]
 			tasks: [{ id: "5109000000000110", type: "item", item: "minecraft:hopper" }]
-			rewards: [{ id: "5109000000000120", type: "xp", xp: 5 }]
+			rewards: [{ id: "5109000000000121", type: "item", item: "autumnity:pumpkin_bread", count: 2 }]
 		}
 		{
 			id: "5109000000000200"
@@ -36,7 +36,7 @@
 			]
 			dependencies: ["5109000000000100"]
 			tasks: [{ id: "5109000000000210", type: "item", item: "modularrouters:modular_router" }]
-			rewards: [{ id: "5109000000000220", type: "xp", xp: 10 }]
+			rewards: [{ id: "5109000000000221", type: "item", item: "modularrouters:blank_module", count: 2 }]
 		}
 		{
 			id: "5109000000000300"
@@ -56,7 +56,7 @@
 				{ id: "5109000000000310", type: "item", item: "modularrouters:puller_module_1" }
 				{ id: "5109000000000311", type: "item", item: "modularrouters:sender_module_1" }
 			]
-			rewards: [{ id: "5109000000000320", type: "xp", xp: 20 }]
+			rewards: [{ id: "5109000000000321", type: "item", item: "modularrouters:activator_module" }]
 		}
 		{
 			id: "5109000000000400"
@@ -72,7 +72,7 @@
 			]
 			dependencies: ["5109000000000100"]
 			tasks: [{ id: "5109000000000410", type: "item", item: "enderstorage:ender_chest" }]
-			rewards: [{ id: "5109000000000420", type: "xp", xp: 20 }]
+			rewards: [{ id: "5109000000000421", type: "item", item: "enderstorage:ender_pouch" }]
 		}
 		{
 			id: "5109000000000500"
@@ -88,7 +88,7 @@
 			]
 			dependencies: ["5109000000000100"]
 			tasks: [{ id: "5109000000000510", type: "item", item: "fluxnetworks:flux_dust" }]
-			rewards: [{ id: "5109000000000520", type: "xp", xp: 15 }]
+			rewards: [{ id: "5109000000000521", type: "item", item: "fluxnetworks:flux_core", count: 2 }]
 		}
 		{
 			id: "5109000000000600"
@@ -108,7 +108,7 @@
 				{ id: "5109000000000610", type: "item", item: "fluxnetworks:flux_plug" }
 				{ id: "5109000000000611", type: "item", item: "fluxnetworks:flux_point" }
 			]
-			rewards: [{ id: "5109000000000620", type: "xp", xp: 30 }]
+			rewards: [{ id: "5109000000000621", type: "item", item: "fluxnetworks:flux_controller" }]
 		}
 		{
 			id: "5109000000000700"
@@ -127,7 +127,7 @@
 				{ id: "5109000000000711", type: "item", item: "integrateddynamics:drying_basin" }
 				{ id: "5109000000000712", type: "item", item: "integrateddynamics:crystalized_menril_block" }
 			]
-			rewards: [{ id: "5109000000000720", type: "xp", xp: 20 }]
+			rewards: [{ id: "5109000000000721", type: "item", item: "integrateddynamics:crystalized_menril_chunk", count: 6 }]
 		}
 		{
 			id: "5109000000000800"
@@ -148,7 +148,7 @@
 				{ id: "5109000000000811", type: "item", item: "integrateddynamics:variable" }
 				{ id: "5109000000000812", type: "item", item: "integrateddynamics:logic_programmer" }
 			]
-			rewards: [{ id: "5109000000000820", type: "xp", xp: 20 }]
+			rewards: [{ id: "5109000000000821", type: "item", item: "integrateddynamics:variable_transformer_input" }]
 		}
 		{
 			id: "5109000000000900"
@@ -169,7 +169,10 @@
 				{ id: "5109000000000911", type: "item", item: "integratedtunnels:part_importer_item" }
 				{ id: "5109000000000912", type: "item", item: "integratedtunnels:part_exporter_item" }
 			]
-			rewards: [{ id: "5109000000000920", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5109000000000921", type: "item", item: "integrateddynamics:part_display_panel" }
+				{ id: "5109000000000922", type: "item", item: "integrateddynamics:part_inventory_reader" }
+			]
 		}
 		{
 			id: "5109000000000A00"
@@ -185,7 +188,7 @@
 			]
 			dependencies: ["5109000000000100"]
 			tasks: [{ id: "5109000000000A10", type: "item", item: "computercraft:computer_normal" }]
-			rewards: [{ id: "5109000000000A20", type: "xp", xp: 15 }]
+			rewards: [{ id: "5109000000000A21", type: "item", item: "minecraft:iron_ingot", count: 4 }]
 		}
 		{
 			id: "5109000000000B00"
@@ -201,7 +204,7 @@
 			]
 			dependencies: ["5109000000000A00"]
 			tasks: [{ id: "5109000000000B10", type: "item", item: "computercraft:turtle_normal" }]
-			rewards: [{ id: "5109000000000B20", type: "xp", xp: 30 }]
+			rewards: [{ id: "5109000000000B21", type: "item", item: "computercraft:wireless_modem_normal", count: 2 }]
 		}
 	]
 	quest_links: [ ]

@@ -28,7 +28,7 @@
 				{ id: "5108000000000110", type: "item", item: "ae2:charger" }
 				{ id: "5108000000000111", type: "item", item: "ae2:crank" }
 			]
-			rewards: [{ id: "5108000000000120", type: "xp", xp: 10 }]
+			rewards: [{ id: "5108000000000121", type: "item", item: "minecraft:compass" }]
 		}
 		{
 			id: "5108000000000200"
@@ -46,7 +46,7 @@
 			tasks: [
 				{ id: "5108000000000210", type: "item", item: "ae2:meteorite_compass" }
 			]
-			rewards: [{ id: "5108000000000220", type: "xp", xp: 10 }]
+			rewards: [{ id: "5108000000000221", type: "item", item: "farmersdelight:bacon_sandwich", count: 2 }]
 		}
 		{
 			id: "5108000000000300"
@@ -68,7 +68,7 @@
 				{ id: "5108000000000312", type: "item", item: "ae2:calculation_processor_press" }
 				{ id: "5108000000000313", type: "item", item: "ae2:engineering_processor_press" }
 			]
-			rewards: [{ id: "5108000000000320", type: "xp", xp: 30 }]
+			rewards: [{ id: "5108000000000321", type: "item", item: "ae2:silicon", count: 4 }]
 		}
 		{
 			id: "5108000000000400"
@@ -90,7 +90,7 @@
 				{ id: "5108000000000412", type: "item", item: "ae2:calculation_processor" }
 				{ id: "5108000000000413", type: "item", item: "ae2:engineering_processor" }
 			]
-			rewards: [{ id: "5108000000000420", type: "xp", xp: 30 }]
+			rewards: [{ id: "5108000000000421", type: "item", item: "ae2:quartz_glass", count: 2 }]
 		}
 		{
 			id: "5108000000000500"
@@ -108,7 +108,7 @@
 				{ id: "5108000000000510", type: "item", item: "ae2:charged_certus_quartz_crystal" }
 				{ id: "5108000000000511", type: "item", item: "ae2:fluix_crystal" }
 			]
-			rewards: [{ id: "5108000000000520", type: "xp", xp: 20 }]
+			rewards: [{ id: "5108000000000521", type: "item", item: "ae2:quartz_fiber", count: 2 }]
 		}
 		{
 			id: "5108000000000600"
@@ -126,7 +126,7 @@
 			tasks: [
 				{ id: "5108000000000610", type: "item", item: "ae2:quartz_growth_accelerator" }
 			]
-			rewards: [{ id: "5108000000000620", type: "xp", xp: 30 }]
+			rewards: [{ id: "5108000000000621", type: "item", item: "ae2:entropy_manipulator" }]
 		}
 		{
 			id: "5108000000000700"
@@ -146,7 +146,7 @@
 				{ id: "5108000000000710", type: "item", item: "ae2:energy_acceptor" }
 				{ id: "5108000000000711", type: "item", item: "ae2:fluix_glass_cable" }
 			]
-			rewards: [{ id: "5108000000000720", type: "xp", xp: 20 }]
+			rewards: [{ id: "5108000000000721", type: "item", item: "ae2:cell_component_1k" }]
 		}
 		{
 			id: "5108000000000800"
@@ -167,7 +167,7 @@
 				{ id: "5108000000000811", type: "item", item: "ae2:item_storage_cell_1k" }
 				{ id: "5108000000000812", type: "item", item: "ae2:crafting_terminal" }
 			]
-			rewards: [{ id: "5108000000000820", type: "xp", xp: 50 }]
+			rewards: [{ id: "5108000000000821", type: "item", item: "ae2:smooth_sky_stone_block", count: 2 }]
 		}
 		{
 			id: "5108000000000900"
@@ -187,7 +187,10 @@
 				{ id: "5108000000000910", type: "item", item: "ae2:controller" }
 				{ id: "5108000000000911", type: "item", item: "ae2:fluix_covered_dense_cable" }
 			]
-			rewards: [{ id: "5108000000000920", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5108000000000921", type: "item", item: "ae2:annihilation_core" }
+				{ id: "5108000000000922", type: "item", item: "ae2:formation_core" }
+			]
 		}
 		{
 			id: "5108000000000A00"
@@ -208,7 +211,10 @@
 				{ id: "5108000000000A11", type: "item", item: "ae2:export_bus" }
 				{ id: "5108000000000A12", type: "item", item: "ae2:storage_bus" }
 			]
-			rewards: [{ id: "5108000000000A20", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5108000000000A21", type: "item", item: "ae2:level_emitter" }
+				{ id: "5108000000000A22", type: "item", item: "ae2:speed_card" }
+			]
 		}
 		{
 			id: "5108000000000B00"
@@ -229,7 +235,7 @@
 				{ id: "5108000000000B11", type: "item", item: "ae2:pattern_provider" }
 				{ id: "5108000000000B12", type: "item", item: "ae2:molecular_assembler" }
 			]
-			rewards: [{ id: "5108000000000B20", type: "xp", xp: 50 }]
+			rewards: [{ id: "5108000000000B21", type: "item", item: "ae2:crafting_unit" }]
 		}
 		{
 			id: "5108000000000C00"
@@ -247,7 +253,7 @@
 			tasks: [
 				{ id: "5108000000000C10", type: "item", item: "ae2:1k_crafting_storage" }
 			]
-			rewards: [{ id: "5108000000000C20", type: "xp", xp: 50 }]
+			rewards: [{ id: "5108000000000C21", type: "item", item: "ae2:crafting_accelerator" }]
 		}
 		{
 			id: "5108000000000D00"
@@ -265,7 +271,7 @@
 			tasks: [
 				{ id: "5108000000000D10", type: "item", item: "merequester:requester" }
 			]
-			rewards: [{ id: "5108000000000D20", type: "xp", xp: 50 }]
+			rewards: [{ id: "5108000000000D21", type: "item", item: "ae2:quantum_link" }]
 		}
 		{
 			id: "5108000000000E00"
@@ -286,7 +292,7 @@
 				{ id: "5108000000000E11", type: "item", item: "ae2:security_station" }
 				{ id: "5108000000000E12", type: "item", item: "ae2:wireless_crafting_terminal" }
 			]
-			rewards: [{ id: "5108000000000E20", type: "xp", xp: 50 }]
+			rewards: [{ id: "5108000000000E21", type: "item", item: "ae2wtlib:magnet_card" }]
 		}
 		{
 			id: "5108000000000F00"
@@ -304,7 +310,7 @@
 			tasks: [
 				{ id: "5108000000000F10", type: "item", item: "appmek:chemical_storage_cell_1k" }
 			]
-			rewards: [{ id: "5108000000000F20", type: "xp", xp: 30 }]
+			rewards: [{ id: "5108000000000F21", type: "item", item: "ae2:cell_component_16k" }]
 		}
 	]
 	quest_links: [ ]
