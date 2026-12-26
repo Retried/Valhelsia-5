@@ -9,21 +9,10 @@
 
 # Mod files are downloaded from the list in mods/*.pw.toml
 /mods/*.jar
-# Our own add-ons, too small for separate releases
-!/mods/fancymenufix-*.jar
-!/mods/entitydataorder-*.jar
-!/mods/everycompfix-*.jar
-!/mods/twilightforestfix-*.jar
-!/mods/tradelistfix-*.jar
-!/mods/environmentalfix-*.jar
-!/mods/oldworldfix-*.jar
-!/mods/multiblocklistfix-*.jar
-!/mods/leakfix-*.jar
-!/mods/vividcolors-*.jar
-!/mods/backupfix-*.jar
-!/mods/spawnerfix-*.jar
+# Our own mod, built in addons/dryguy-essentials
+!/mods/dryguy_essentials-*.jar
 /mods/*.jar.disabled
 
-# Build output of our own add-ons
+# Build output of our own mod
 /addons/*/build/
 /addons/*/.gradle/

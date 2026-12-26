@@ -294,7 +294,7 @@ hash = "3d9840e0740f56f46f974ab958603e5c01085dac6d41796dab9df9a9e67346ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kosmos.snbt"
-hash = "92cce9c1f8fdb93aacab0c529f3697252b24db26963379fa8a7c7fb76ed2d5dc"
+hash = "6354672ae745e31ab47251549908a3863c8767d535e67c9155af8ec45227ebb9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magia.snbt"
@@ -3932,10 +3932,6 @@ hash = "0998e316d4a99d0befb6acd637ac1bf715bbf56f1a46ac21e88df0358792e840"
 metafile = true
 
 [[files]]
-file = "mods/backupfix-1.0.0.jar"
-hash = "384dd6607089a6f66fec94553b566787ec57ebfc24a3171f75a63988e5361928"
-
-[[files]]
 file = "mods/bad-wither-no-cookie-reloaded.pw.toml"
 hash = "5e6e9558ff14e40ea9b238c060467f9ac29578b1cff44fbb345de15457567bc3"
 metafile = true
@@ -4361,6 +4357,10 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
+file = "mods/dryguy_essentials-1.0.0.jar"
+hash = "02265a2856edcd1ba634966886a8d7126d93a73e63e89e96c8bb25131d82965f"
+
+[[files]]
 file = "mods/duplicationless.pw.toml"
 hash = "33eb8288e4cf45cd49187a009c7643ca28e226a070c4d8ea679523ea81b22570"
 metafile = true
@@ -4471,17 +4471,9 @@ hash = "30c94ab9f98e98a854c4c193d3d07d390e62de339145c7671db1c98b8863501a"
 metafile = true
 
 [[files]]
-file = "mods/entitydataorder-1.0.0.jar"
-hash = "be4265886e630fa13b33f6bb53d53914bf1a6f59611586c7c41e845bf16cc87d"
-
-[[files]]
 file = "mods/environmental.pw.toml"
 hash = "527e595e794e670d9c7bfefb05027d56c9f83250ff04bbc4697f3780da0cdae5"
 metafile = true
-
-[[files]]
-file = "mods/environmentalfix-1.0.0.jar"
-hash = "9ac98ed023d2f4b69d814d3d1ddebda6138e18884212a601590664396701d22d"
 
 [[files]]
 file = "mods/equipment-compare.pw.toml"
@@ -4502,10 +4494,6 @@ metafile = true
 file = "mods/every-compat.pw.toml"
 hash = "de693d01e9322159d8c84ce13e7b632716ebd2d97fb4e9319f938f89a8312ae2"
 metafile = true
-
-[[files]]
-file = "mods/everycompfix-1.0.0.jar"
-hash = "29d542850bb2feaa7aec002057e7607d495a1cd30c17e68f572bbf02705f58ec"
 
 [[files]]
 file = "mods/exposure.pw.toml"
@@ -4541,10 +4529,6 @@ metafile = true
 file = "mods/fancymenu.pw.toml"
 hash = "4206562f7ea19b9db665f4bc2ff87d7d835ba5e7f2aae354826351e030f6f31b"
 metafile = true
-
-[[files]]
-file = "mods/fancymenufix-1.0.0.jar"
-hash = "169bef51caee0ac1b7857a007faaa1bc85b873684853a3495341faf0e21d8d43"
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
@@ -4867,10 +4851,6 @@ hash = "92a593afc5f1c188a65c5cf451eeb9bfe0d34f4d5354258e337ada2c0d8b701f"
 metafile = true
 
 [[files]]
-file = "mods/leakfix-1.0.0.jar"
-hash = "099f960724d52ec4527eef84e08fd7c3cbb7db47b6512bda80a62f2ba9fc8047"
-
-[[files]]
 file = "mods/leaky.pw.toml"
 hash = "f8b582821d5e88506623f53d8ec4c81032a0c3b0a5df81f782e86cd1b47b345e"
 metafile = true
@@ -5011,10 +4991,6 @@ hash = "c4ce8a94f9b56c5afe792f655030f4a4dcf84de01443d40788d78c410377ac10"
 metafile = true
 
 [[files]]
-file = "mods/multiblocklistfix-1.0.0.jar"
-hash = "555addc0727dedf82dca9596b9f835b23ca47b395edec2be2e943ba1a7a9ffd2"
-
-[[files]]
 file = "mods/music-maker-mod.pw.toml"
 hash = "5b946c165aed5bb495a30c2bae2435785d0d2db3dcc51bb5daf67a24bb27f711"
 metafile = true
@@ -5088,10 +5064,6 @@ metafile = true
 file = "mods/observable.pw.toml"
 hash = "7bc26cb7026d2ad04304e3802cbdd274be75c646cdccbdb469a5ed7d63f25547"
 metafile = true
-
-[[files]]
-file = "mods/oldworldfix-1.0.0.jar"
-hash = "42f512821a30cb2e6462324522c7d4078d63742dd08b7aef9ee82842f4f30b73"
 
 [[files]]
 file = "mods/open-loader.pw.toml"
@@ -5359,10 +5331,6 @@ hash = "6d9d00dd70c0b9721c006f8a890dbcd3b249fb45538c039c32a7c65f84cbd28e"
 metafile = true
 
 [[files]]
-file = "mods/spawnerfix-1.0.0.jar"
-hash = "4eb95882519690d3d52e531c127bdc08b6ef4a2a7bc051f70755fdd7fa6ff164"
-
-[[files]]
 file = "mods/spirit.pw.toml"
 hash = "dafeda8ba53414304cde3ee4418dba90670c1e306f2d879f2f86c7976bec5086"
 metafile = true
@@ -5483,10 +5451,6 @@ hash = "fe61687a5ef675c3191aa4b3654759c138ba10dbcc3233baadfb4c46f83ba21a"
 metafile = true
 
 [[files]]
-file = "mods/tradelistfix-1.0.0.jar"
-hash = "96aaac11a8df642f55261047440b35798206ed3d073e9696d26bf5b4281b8e76"
-
-[[files]]
 file = "mods/transparent.pw.toml"
 hash = "0a8ee5773a4ab4ef5bf0a5188e95fddfcab806c1dfa7d6185acb76d6a4324198"
 metafile = true
@@ -5500,10 +5464,6 @@ metafile = true
 file = "mods/trolldom.pw.toml"
 hash = "9735d60391b95c7d3d45b8e04a5eba88625bed982e3e9fc69689ad9fc0144e11"
 metafile = true
-
-[[files]]
-file = "mods/twilightforestfix-1.0.0.jar"
-hash = "fde93b2a09feab93795d7679a94f9d2bd7901d783fe88579e485a2fb9f05b1a7"
 
 [[files]]
 file = "mods/twilights-flavors-delight.pw.toml"
@@ -5549,10 +5509,6 @@ metafile = true
 file = "mods/vertical-slabs-compat.pw.toml"
 hash = "0933c751ef107dc173728e8456eca8a03f088e7ccce28233707a37acda8ede5c"
 metafile = true
-
-[[files]]
-file = "mods/vividcolors-1.0.0.jar"
-hash = "c21c00772e1700716c198ae7bab84844907754816f40ca5a0268b4f1c10e2b48"
 
 [[files]]
 file = "mods/vmod.pw.toml"

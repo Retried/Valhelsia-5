@@ -1,6 +1,6 @@
 # Lista modów
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko dwanaście plików jar, wszystkie własne: `fancymenufix`, `entitydataorder`, `everycompfix`, `twilightforestfix`, `tradelistfix`, `environmentalfix`, `oldworldfix`, `multiblocklistfix`, `leakfix`, `backupfix`, `spawnerfix` i `vividcolors`.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: nasz mod Dryguy Essentials.
 
 - `pack.toml`: nazwa robocza i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 362 mody (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -54,7 +54,7 @@ Na liście jest oficjalne wydanie 1.6.1 z CurseForge, najnowsze dla Forge 1.19.2
 
 ## FancyMenu
 
-Na liście jest oficjalne FancyMenu 3.10.0 z CurseForge. Zmienionego pliku jar nie wolno przekazywać nikomu, dlatego poprawka awarii jest w osobnym dodatku: [`addons/fancymenu-empty-button-fix`](../addons/fancymenu-empty-button-fix/README.md). Gotowy plik to `mods/fancymenufix-1.0.0.jar`, instalowany razem z paczką. Bez niego gra może się wyłączyć, na przykład przy otwieraniu terminala AE2 Wireless Terminals.
+Na liście jest oficjalne FancyMenu 3.10.0 z CurseForge. Zmienionego pliku jar nie wolno przekazywać nikomu, dlatego poprawka awarii jest w naszym modzie [Dryguy Essentials](../addons/dryguy-essentials/docs/fancymenu.md). Bez niego gra może się wyłączyć, na przykład przy otwieraniu terminala AE2 Wireless Terminals.
 
 Nie aktualizuj FancyMenu do 3.11.0–3.11.2, bo te wersje nie uruchamiają się na 1.19.2. Wpis musi wskazywać CurseForge, a nie Modrinth. Inaczej eksport do formatu CurseForge dołączy plik jar do paczki, czego licencja zabrania.
 
@@ -106,21 +106,9 @@ Niektóre strony oznaczają jako serwerowe na przykład NetherPortalFix czy Let 
 
 Po dodaniu moda sprawdź pole `side`. packwiz przepisuje je ze strony moda, a tam bywa błędne. Mod z blokami, przedmiotami, mobami lub recepturami musi mieć `both`, bo inaczej gracze nie wejdą na serwer.
 
-Własny mod [`entitydataorder`](../addons/entity-data-order/README.md) musi być po obu stronach. Bez niego klient i serwer z różnymi zestawami modów inaczej numerują dane mobów.
+Własny mod [Dryguy Essentials](../addons/dryguy-essentials/README.md) (`mods/dryguy_essentials-*.jar`) musi być po obu stronach, w tej samej wersji. Zbiera wszystkie łatki paczki: przywraca bloki Every Compat, pilnuje starych światów, usuwa wycieki pamięci i tak dalej. Bez niego gracz nie wejdzie na serwer, a stary świat otwarty choć raz bez niego straci część bloków i przedmiotów.
 
-Po obu stronach musi być też [`everycompfix`](../addons/every-compat-fix/README.md). Przywraca bloki, które Every Compat przestał dodawać od wersji 2.5.32. Gracz bez tego moda nie wejdzie na serwer, który go ma.
-
-To samo dotyczy [`twilightforestfix`](../addons/twilight-forest-fix/README.md), czyli poprawek do Twilight Forest przeniesionych z nowszych wersji. Działa tylko z Twilight Forest 4.2.1518, więc przy zmianie wersji tego moda trzeba go usunąć albo dostosować.
-
-[`environmentalfix`](../addons/environmental-fix/README.md) zamienia rośliny usunięte z Environmental na obecne, gdy gra wczytuje stary teren. Musi być w paczce, zanim ktoś otworzy w niej stary świat, i zostaje na stałe.
-
-To samo dotyczy [`oldworldfix`](../addons/old-world-fix/README.md), który przenosi ze świata z Valhelsii 5 (5.3.0) resztę: dawny układ biomów, bloki i przedmioty bez odpowiednika oraz zawartość bloków o zmienionym zapisie. Wymaga dokładnie Blueprint 6.2.0 i TerraBlender 2.0.1.166.
-
-[`leakfix`](../addons/memory-leak-fix/README.md) usuwa wycieki pamięci (zamknięte światy, stare modele, rozkłady pociągów Create) i zawieszanie się gry przez Applied Energistics 2 przy ponownym wejściu do świata. Jest po obu stronach, bo wyciek z pociągów dotyczy też serwera.
-
-[`backupfix`](../addons/backup-chunk-fix/README.md) sprawia, że Simple Backups przed kopią zapisuje na dysk wszystkie zmienione chunki. Bez niego Smooth Chunk Save pomija ten zapis i kopia może zawierać skrzynie starsze niż ekwipunek graczy. Działa tylko z Simple Backups 1.19.1-2.1.15.
-
-[`spawnerfix`](../addons/spawner-forceload-fix/README.md) zatrzymuje na forceloadowanych chunkach moby ze spawnerów, gdy gracz jest daleko, i ładuje te chunki od razu po restarcie serwera. Spawnery przestają też tworzyć moby, gdy w kwadracie 3×3 chunków jest ich już 100. Działa tylko z Open Parties and Claims 0.34.x.
+Łatki pasują do konkretnych wersji modów, między innymi Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15 i Open Parties and Claims 0.34.x. Po zmianie takiej wersji gra może zatrzymać się przy starcie i podać, której oczekuje. Trzeba wtedy sprawdzić łatkę. Pełna tabela jest w opisie moda.
 
 Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
 
@@ -136,7 +124,7 @@ Nie dodawaj z powrotem LazyDFU (ModernFix robi to samo) ani FPS Reducer (Dynamic
 
 Default Options kopiuje ustawienia startowe do nowej instancji. `config/defaultoptions/options.txt` staje się plikiem `options.txt`, a pliki z `config/defaultoptions/extra/` trafiają pod tę samą ścieżkę w folderze gry, na przykład `extra/config/embeddium-options.json` do `config/embeddium-options.json`. Plik, który gracz już ma, nie jest zmieniany.
 
-Własny mod [`vividcolors`](../addons/vivid-colors/README.md) wzmacnia kolory świata w każdym trybie grafiki, domyślnie o 25%. Suwak jest w ustawieniach grafiki, na stronie Quality. Zastępuje pakiety w rodzaju Vibrant Vanilla, które wymagają trybu Fabulous. Działa tylko u gracza, a skrypty serwera usuwają ten plik.
+[Dryguy Essentials](../addons/dryguy-essentials/docs/vividcolors.md) wzmacnia kolory świata w każdym trybie grafiki, domyślnie o 25%. Suwak jest w ustawieniach grafiki, na stronie Quality. Zastępuje pakiety w rodzaju Vibrant Vanilla, które wymagają trybu Fabulous. Działa tylko u gracza.
 
 `extra/config/sodiumdynamiclights-client.toml` ustawia tryb `FAST` (światła odświeżane co 250 ms) i włącza światło stworzeń, przedmiotów, TNT i creeperów. Domyślny `REALTIME` (co 50 ms) przebudowuje teren około dwa razy częściej i powoduje zacięcia przy rzuconych pochodniach i odpalonym TNT.
 

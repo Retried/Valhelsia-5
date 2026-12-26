@@ -49,8 +49,5 @@ echo "Pobieram mody i konfigurację ($PACK_REF)"
     -g -s server "$PACK_URL" || fail "Instalacja nie powiodła się.
 Jeśli wyżej jest napis \"must be downloaded manually\", pobierz plik z podanego adresu, włóż go do folderu mods i uruchom skrypt ponownie."
 
-# Zwykły plik na liście packwiz nie może mieć strony "client", a te dodatki działają tylko u gracza.
-rm -f mods/fancymenufix-*.jar mods/tradelistfix-*.jar mods/multiblocklistfix-*.jar mods/vividcolors-*.jar
-
 echo "$FORGE" > .installer/forge-version.txt
 echo "Gotowe. Uruchom serwer: ./start.sh"

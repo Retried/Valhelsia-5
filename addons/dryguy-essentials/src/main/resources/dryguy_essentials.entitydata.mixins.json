@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.dryguyessentials.entitydata.mixin",
+  "plugin": "io.github.retried.dryguyessentials.entitydata.EntityDataOrderPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dryguy_essentials.refmap.json",
+  "mixins": ["EntityMarkerMixin"]
+}
