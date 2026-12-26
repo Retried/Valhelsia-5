@@ -134,12 +134,12 @@ ServerEvents.recipes(event => {
   replaceInput('immersiveengineering:storage_uranium', '#forge:storage_blocks/uranium');
 
   // Capacitor Compatibility
-  replaceInput('createaddition:capacitor', '#valhelsia:capacitors');
-  replaceInput('pneumaticcraft:capacitor', '#valhelsia:capacitors');
+  replaceInput('createaddition:capacitor', '#modpack:capacitors');
+  replaceInput('pneumaticcraft:capacitor', '#modpack:capacitors');
 
   // Cheese Compatibility
-  replaceInput('ad_astra:cheese', '#valhelsia:cheese');
-  replaceInput('brewinandchewin:flaxen_cheese_wedge', '#valhelsia:cheese');
+  replaceInput('ad_astra:cheese', '#modpack:cheese');
+  replaceInput('brewinandchewin:flaxen_cheese_wedge', '#modpack:cheese');
 
   // Cherry Compatibility
   replaceInput('blue_skies:cherry', '#forge:fruits/cherry');
@@ -150,8 +150,8 @@ ServerEvents.recipes(event => {
   replaceInput('create_connected:control_chip', '#forge:circuits/advanced');
 
   // Electron Tube Compatibility
-  replaceInput('create:electron_tube', '#valhelsia:electron_tubes');
-  replaceInput('immersiveengineering:electron_tube', '#valhelsia:electron_tubes');
+  replaceInput('create:electron_tube', '#modpack:electron_tubes');
+  replaceInput('immersiveengineering:electron_tube', '#modpack:electron_tubes');
 
   // Dough Compatibility
   replaceInput('create:dough', '#forge:dough/wheat');
@@ -162,13 +162,13 @@ ServerEvents.recipes(event => {
   replaceInput('pneumaticcraft:wheat_flour', '#forge:flour/wheat');
 
   // Rope Compatibility
-  replaceInput('farmersdelight:rope', '#valhelsia:ropes');
-  replaceInput('supplementaries:rope', '#valhelsia:ropes');
+  replaceInput('farmersdelight:rope', '#modpack:ropes');
+  replaceInput('supplementaries:rope', '#modpack:ropes');
 
   // Rose Quartz Compatibility
-  replaceInput('biomesoplenty:rose_quartz_shard', '#valhelsia:rose_quartz');
-  replaceInput('cave_enhancements:rose_quartz', '#valhelsia:rose_quartz');
-  replaceInput('create:rose_quartz', '#valhelsia:rose_quartz');
+  replaceInput('biomesoplenty:rose_quartz_shard', '#modpack:rose_quartz');
+  replaceInput('cave_enhancements:rose_quartz', '#modpack:rose_quartz');
+  replaceInput('create:rose_quartz', '#modpack:rose_quartz');
 
   // Wire Compatibility
   replaceInput('immersiveengineering:wire_copper', '#forge:wires/copper');
@@ -319,9 +319,9 @@ ServerEvents.recipes(event => {
   replaceInput('spirit:soul_powder', '#forge:dusts/soul');
 
   // Spool (or Coil) Compatibility
-  replaceInput('createaddition:copper_spool', '#valhelsia:spools/copper');
-  replaceInput('immersiveengineering:wirecoil_copper', '#valhelsia:spools/copper');
-  replaceInput('immersiveengineering:wirecoil_electrum', '#valhelsia:spools/electrum');
+  replaceInput('createaddition:copper_spool', '#modpack:spools/copper');
+  replaceInput('immersiveengineering:wirecoil_copper', '#modpack:spools/copper');
+  replaceInput('immersiveengineering:wirecoil_electrum', '#modpack:spools/electrum');
 
   // Stick / Rod Compatibility
   event.replaceInput({output:'#minecraft:arrows'}, 'minecraft:stick', '#forge:rods/wooden');
@@ -419,9 +419,9 @@ ServerEvents.recipes(event => {
     'sullysmod:waxed_exposed_copper_button_from_honeycomb',
     'sullysmod:waxed_weathered_copper_button_from_honeycomb',
     'sullysmod:waxed_oxidized_copper_button_from_honeycomb',
-  ], 'minecraft:honeycomb', '#valhelsia:wax');
+  ], 'minecraft:honeycomb', '#modpack:wax');
 
-  replaceInputID('forbidden_arcanus:purifying_soap', 'forbidden_arcanus:wax', '#valhelsia:wax');
+  replaceInputID('forbidden_arcanus:purifying_soap', 'forbidden_arcanus:wax', '#modpack:wax');
 
   ALL_VANILLA_WOOD_TYPES.forEach((wood_type) => {
     // Allow balanced crates to use any wooden chest, not just vanilla chests.
@@ -473,8 +473,8 @@ ServerEvents.recipes(event => {
   // ----- Gameplay Changes / Fixes -----
   // No idea why this is replacing a bunch of things that *aren't* in the '#forge:chests' tag.
   //replaceInput('#forge:chests', '#forge:chests/wooden'); // Prevent using Personal Chests and similar in chest recipes.
-  replaceInputID('create:crafting/kinetics/rope_pulley', '#minecraft:wool', '#valhelsia:ropes'); // Use rope instead of wool.
-  replaceInputID('tetra:modular_toolbelt', 'minecraft:string', '#valhelsia:ropes'); // Tetra Rope Toolbelt - now with rope!
+  replaceInputID('create:crafting/kinetics/rope_pulley', '#minecraft:wool', '#modpack:ropes'); // Use rope instead of wool.
+  replaceInputID('tetra:modular_toolbelt', 'minecraft:string', '#modpack:ropes'); // Tetra Rope Toolbelt - now with rope!
   replaceInputID('waystones:warp_dust', 'minecraft:ender_pearl', '#forge:dusts/ender_pearl'); // Makes more sense to use the dust form.
   replaceInputID('forbidden_arcanus:silver_dragon_scale', 'minecraft:iron_ingot', '#forge:ingots/silver'); // Silver Dragon Scales are now actually silver.
   replaceInputID('ars_nouveau:warp_scroll', 'minecraft:lapis_lazuli', '#forge:dusts/warp'); // Now even warpier!
