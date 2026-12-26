@@ -1,8 +1,0 @@
-{
-  "required": false,
-  "minVersion": "0.8.5",
-  "package": "io.github.retried.tradelistfix.mixin",
-  "compatibilityLevel": "JAVA_17",
-  "client": ["TradeListMixin"],
-  "injectors": {"defaultRequire": 1}
-}

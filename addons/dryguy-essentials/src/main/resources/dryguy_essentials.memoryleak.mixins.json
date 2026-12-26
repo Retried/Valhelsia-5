@@ -1,0 +1,17 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.dryguyessentials.memoryleak.mixin",
+  "plugin": "io.github.retried.dryguyessentials.FixMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dryguy_essentials.refmap.json",
+  "mixins": [
+    "CraftingCalculationMixin",
+    "PlayerAdvancementsMixin",
+    "ScheduleRuntimeMixin",
+    "ServerLifecycleHooksMixin",
+    "TickHandlerMixin"
+  ],
+  "client": ["ModelManagerMixin", "ModularModelLoaderInvoker"],
+  "injectors": {"defaultRequire": 1}
+}
