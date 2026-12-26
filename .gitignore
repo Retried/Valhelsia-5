@@ -22,6 +22,7 @@
 !/mods/vividcolors-*.jar
 !/mods/backupfix-*.jar
 !/mods/spawnerfix-*.jar
+!/mods/orbitair-*.jar
 /mods/*.jar.disabled
 
 # Build output of our own add-ons
