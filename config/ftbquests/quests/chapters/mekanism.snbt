@@ -28,9 +28,9 @@
 				{ id: "5106000000000110", type: "item", item: "mekanism:raw_osmium", count: 8L }
 			]
 			rewards: [
-				{ id: "5106000000000121", type: "item", item: "minecraft:furnace", count: 3 }
-				{ id: "5106000000000122", type: "item", item: "minecraft:iron_ingot", count: 7 }
-				{ id: "5106000000000123", type: "item", item: "minecraft:redstone", count: 2 }
+				{ id: "5106000000000121", type: "item", item: "minecraft:iron_ingot", count: 7 }
+				{ id: "5106000000000122", type: "item", item: "mekanism:ingot_osmium", count: 4 }
+				{ id: "5106000000000123", type: "item", item: "mekanism:energy_tablet" }
 			]
 		}
 		{
@@ -71,7 +71,7 @@
 			rewards: [
 				{ id: "5106000000000321", type: "item", item: "mekanism:enriched_redstone", count: 2 }
 				{ id: "5106000000000322", type: "item", item: "mekanism:ingot_osmium", count: 2 }
-				{ id: "5106000000000323", type: "item", item: "mekanism:upgrade_speed" }
+				{ id: "5106000000000323", type: "item", item: "mekanism:upgrade_energy", count: 2 }
 			]
 		}
 		{
@@ -119,8 +119,7 @@
 			]
 			rewards: [
 				{ id: "5106000000000521", type: "item", item: "mekanism:alloy_infused", count: 8 }
-				{ id: "5106000000000522", type: "item", item: "mekanism:upgrade_speed", count: 2 }
-				{ id: "5106000000000523", type: "item", item: "mekanism:upgrade_energy", count: 2 }
+				{ id: "5106000000000522", type: "item", item: "mekanism:upgrade_energy", count: 4 }
 			]
 		}
 		{
@@ -191,7 +190,7 @@
 			rewards: [
 				{ id: "5106000000000821", type: "item", item: "mekanism:thermal_evaporation_block", count: 9 }
 				{ id: "5106000000000822", type: "item", item: "mekanism:basic_mechanical_pipe", count: 8 }
-				{ id: "5106000000000823", type: "item", item: "mekanism:upgrade_speed", count: 2 }
+				{ id: "5106000000000823", type: "item", item: "mekanism:upgrade_energy", count: 4 }
 			]
 		}
 		{
@@ -216,7 +215,7 @@
 			rewards: [
 				{ id: "5106000000000921", type: "item", item: "mekanism:fluorite_gem", count: 2 }
 				{ id: "5106000000000922", type: "item", item: "mekanism:basic_pressurized_tube", count: 8 }
-				{ id: "5106000000000923", type: "item", item: "mekanism:upgrade_speed", count: 2 }
+				{ id: "5106000000000923", type: "item", item: "mekanism:upgrade_energy", count: 4 }
 			]
 		}
 		{
@@ -263,8 +262,7 @@
 			]
 			rewards: [
 				{ id: "5106000000000B21", type: "item", item: "mekanism:upgrade_anchor" }
-				{ id: "5106000000000B22", type: "item", item: "mekanism:upgrade_speed", count: 4 }
-				{ id: "5106000000000B23", type: "item", item: "mekanism:upgrade_energy", count: 4 }
+				{ id: "5106000000000B22", type: "item", item: "mekanism:upgrade_energy", count: 8 }
 			]
 		}
 		{
@@ -288,7 +286,7 @@
 			]
 			rewards: [
 				{ id: "5106000000000C21", type: "item", item: "mekanism:hdpe_sheet", count: 6 }
-				{ id: "5106000000000C22", type: "item", item: "mekanism:upgrade_speed", count: 2 }
+				{ id: "5106000000000C22", type: "item", item: "mekanism:upgrade_energy", count: 4 }
 			]
 		}
 		{
@@ -312,7 +310,8 @@
 			]
 			rewards: [
 				{ id: "5106000000000D21", type: "item", item: "mekanism:ingot_lead", count: 16 }
-				{ id: "5106000000000D22", type: "item", item: "mekanism:upgrade_speed", count: 2 }
+				{ id: "5106000000000D22", type: "item", item: "mekanism:upgrade_energy", count: 4 }
+				{ id: "5106000000000D23", type: "item", item: "mekanism:dosimeter" }
 			]
 		}
 		{

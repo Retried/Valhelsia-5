@@ -55,7 +55,7 @@
 			rewards: [
 				{ id: "5102000000000221", type: "item", item: "farmersdelight:tree_bark", count: 4 }
 				{ id: "5102000000000222", type: "item", item: "minecraft:bone_meal", count: 2 }
-				{ id: "5102000000000223", type: "item", item: "farmersdelight:rope", count: 4 }
+				{ id: "5102000000000223", type: "item", item: "farmersdelight:diamond_knife" }
 			]
 		}
 		{
@@ -179,7 +179,8 @@
 			tasks: [{ id: "5102000000000810", type: "item", item: "neapolitan:neapolitan_ice_cream" }]
 			rewards: [
 				{ id: "5102000000000821", type: "item", item: "neapolitan:mint_cake" }
-				{ id: "5102000000000822", type: "item", item: "neapolitan:ice_cubes", count: 8 }
+				{ id: "5102000000000822", type: "item", item: "neapolitan:chocolate_cake" }
+				{ id: "5102000000000823", type: "item", item: "neapolitan:ice_cubes", count: 8 }
 			]
 		}
 		{

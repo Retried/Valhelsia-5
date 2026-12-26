@@ -70,7 +70,8 @@ Dowolny przedmiot z tagu: `item: { id: "itemfilters:tag", Count: 1b, tag: { valu
 
 - W środku ścieżki daj porządną porcję materiałów do następnego questa. Nagroda ma być odczuwalna, ale gotowy przedmiot gracz robi sam.
 - Licz sztuki z receptury lub budowli: daj najwyżej tyle, ile następny quest naprawdę zużyje, żeby resztki nie zaśmiecały ekwipunku.
-- Dołóż coś, co pomaga używać rzeczy z tego questa: ulepszenie, narzędzie albo drugą maszynę, na przykład drugi Inscriber ze Speed Cards.
+- Dołóż coś, co pomaga używać rzeczy z tego questa: ulepszenie, narzędzie albo drugą maszynę, na przykład drugi Inscriber. Zamiast ulepszeń prędkości dawaj te, które oszczędzają lub magazynują energię, bo na początku gracz ma mało prądu.
+- Nie dawaj rzeczy bez wartości, takich jak bruk czy zwykłe piece, ani dużych ilości bloków maszyn, z których dałoby się budować ściany.
 - Prosty quest, zwłaszcza na początku, może dać porcję ciekawego jedzenia. Bez zup, napojów, lodów i patyczków: po zjedzeniu nie może zostać miska, butelka ani patyk.
 - Ostatni quest odnogi lub rozdziału daje ważny element z moda, najlepiej taki, którego książka jeszcze nie pokazała. Gracz ma pomyśleć „co fajnego można z tym zrobić?”.
 - Nagroda nie może sama zaliczyć zadania z innego questa. Pilnuje tego `check`; bez `--data` nie sprawdza zadań na tag.

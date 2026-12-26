@@ -28,7 +28,7 @@
 			]
 			rewards: [
 				{ id: "5111000000000121", type: "item", item: "farmersdelight:chicken_sandwich", count: 4 }
-				{ id: "5111000000000122", type: "item", item: "minecraft:torch", count: 32 }
+				{ id: "5111000000000122", type: "item", item: "minecraft:golden_apple" }
 			]
 		}
 		{
@@ -50,6 +50,7 @@
 			rewards: [
 				{ id: "5111000000000221", type: "item", item: "minecraft:string", count: 4 }
 				{ id: "5111000000000222", type: "item", item: "minecraft:iron_ingot", count: 4 }
+				{ id: "5111000000000223", type: "item", item: "tetra:pristine_lapis" }
 			]
 		}
 		{
@@ -137,6 +138,7 @@
 			rewards: [
 				{ id: "5111000000000721", type: "item", item: "minecraft:bone", count: 4 }
 				{ id: "5111000000000722", type: "item", item: "minecraft:pumpkin_seeds", count: 4 }
+				{ id: "5111000000000723", type: "item", item: "minecraft:saddle" }
 			]
 		}
 		{
@@ -155,7 +157,8 @@
 			rewards: [
 				{ id: "5111000000000821", type: "item", item: "minecraft:chain" }
 				{ id: "5111000000000822", type: "item", item: "minecraft:copper_ingot" }
-				{ id: "5111000000000823", type: "item", item: "minecraft:name_tag" }
+				{ id: "5111000000000823", type: "item", item: "minecraft:name_tag", count: 2 }
+				{ id: "5111000000000824", type: "item", item: "minecraft:lead", count: 2 }
 			]
 		}
 		{

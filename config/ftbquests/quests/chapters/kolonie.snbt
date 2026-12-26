@@ -28,6 +28,7 @@
 			rewards: [
 				{ id: "5112000000000121", type: "item", item: "minecolonies:sugary_bread", count: 6 }
 				{ id: "5112000000000122", type: "item", item: "minecraft:oak_planks", count: 14 }
+				{ id: "5112000000000123", type: "item", item: "minecraft:emerald", count: 4 }
 			]
 		}
 		{
@@ -49,7 +50,9 @@
 			]
 			rewards: [
 				{ id: "5112000000000221", type: "item", item: "minecolonies:clipboard" }
-				{ id: "5112000000000222", type: "item", item: "minecraft:oak_log", count: 32 }
+				{ id: "5112000000000222", type: "item", item: "minecraft:iron_axe" }
+				{ id: "5112000000000223", type: "item", item: "minecraft:iron_pickaxe" }
+				{ id: "5112000000000224", type: "item", item: "minecraft:iron_shovel" }
 			]
 		}
 		{
@@ -69,7 +72,7 @@
 			tasks: [{ id: "5112000000000310", type: "advancement", advancement: "minecolonies:minecolonies/build_builder", criterion: "", title: "Ukończ budowę Builder's Hut", icon: "minecolonies:blockhutbuilder" }]
 			rewards: [
 				{ id: "5112000000000321", type: "item", item: "minecolonies:resourcescroll" }
-				{ id: "5112000000000322", type: "item", item: "minecraft:oak_log", count: 32 }
+				{ id: "5112000000000322", type: "item", item: "minecraft:white_bed", count: 4 }
 			]
 		}
 		{
@@ -88,6 +91,7 @@
 			rewards: [
 				{ id: "5112000000000421", type: "item", item: "minecolonies:blockhutfield", count: 2 }
 				{ id: "5112000000000422", type: "item", item: "minecraft:iron_hoe" }
+				{ id: "5112000000000423", type: "item", item: "minecraft:golden_carrot", count: 8 }
 			]
 		}
 		{

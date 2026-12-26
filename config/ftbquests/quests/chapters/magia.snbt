@@ -29,7 +29,10 @@
 				"Na start wystarczą żelazo, złoto i kilka książek. Podręczniki do Ars Nouveau, Botanii i Iron's Spells masz w &6Akashic Tome&r."
 			]
 			tasks: [{ id: "5110000000000110", type: "checkmark", title: "Wybieram swoją szkołę" }]
-			rewards: [{ id: "5110000000000121", type: "item", item: "ars_nouveau:source_berry_roll", count: 6 }]
+			rewards: [
+				{ id: "5110000000000121", type: "item", item: "ars_nouveau:source_berry_roll", count: 6 }
+				{ id: "5110000000000122", type: "item", item: "minecraft:iron_ingot", count: 9 }
+			]
 		}
 		{
 			id: "5110000000000200"
@@ -215,6 +218,7 @@
 				{ id: "5110000000000A22", type: "item", item: "botania:red_petal" }
 				{ id: "5110000000000A23", type: "item", item: "botania:light_gray_petal" }
 				{ id: "5110000000000A24", type: "item", item: "botania:livingrock", count: 5 }
+				{ id: "5110000000000A25", type: "item", item: "botania:fertilizer", count: 8 }
 			]
 		}
 		{
@@ -513,7 +517,11 @@
 				{ id: "5110000000001711", type: "item", item: "forbidden_arcanus:mundabitur_dust" }
 				{ id: "5110000000001712", type: "item", item: "forbidden_arcanus:deorum_ingot", count: 2L }
 			]
-			rewards: [{ id: "5110000000001721", type: "item", item: "forbidden_arcanus:darkstone", count: 32 }]
+			rewards: [
+				{ id: "5110000000001721", type: "item", item: "forbidden_arcanus:darkstone", count: 32 }
+				{ id: "5110000000001722", type: "item", item: "forbidden_arcanus:arcane_crystal", count: 4 }
+				{ id: "5110000000001723", type: "item", item: "forbidden_arcanus:mundabitur_dust", count: 2 }
+			]
 		}
 		{
 			id: "5110000000001800"

@@ -44,7 +44,7 @@
 			tasks: [{ id: "5101000000000210", type: "checkmark", title: "Umiem sprawdzić recepturę" }]
 			rewards: [
 				{ id: "5101000000000221", type: "item", item: "neapolitan:strawberry_scones", count: 6 }
-				{ id: "5101000000000222", type: "item", item: "minecraft:torch", count: 16 }
+				{ id: "5101000000000222", type: "item", item: "minecraft:leather", count: 4 }
 			]
 		}
 		{
@@ -62,7 +62,7 @@
 			tasks: [{ id: "5101000000000310", type: "checkmark", title: "Skrzynia przeniesiona" }]
 			rewards: [
 				{ id: "5101000000000321", type: "item", item: "farmersdelight:egg_sandwich", count: 4 }
-				{ id: "5101000000000322", type: "item", item: "minecraft:chest", count: 2 }
+				{ id: "5101000000000322", type: "item", item: "minecraft:emerald", count: 2 }
 			]
 		}
 		{
@@ -235,7 +235,7 @@
 			tasks: [{ id: "5101000000000C10", type: "checkmark", title: "Baza jest zajęta" }]
 			rewards: [
 				{ id: "5101000000000C21", type: "item", item: "farmersdelight:dumplings", count: 6 }
-				{ id: "5101000000000C22", type: "item", item: "minecraft:lantern", count: 4 }
+				{ id: "5101000000000C22", type: "item", item: "minecraft:golden_apple" }
 			]
 		}
 		{

@@ -25,7 +25,10 @@
 				"Na start zbierz drewno, żelazo, trochę złota, wełnę i nici. Obie ścieżki są niezależne, więc zacznij od tej, która bardziej ci się podoba."
 			]
 			tasks: [{ id: "5113000000000110", type: "checkmark", title: "Wybieram kurs" }]
-			rewards: [{ id: "5113000000000121", type: "item", item: "farmersdelight:kelp_roll_slice", count: 8 }]
+			rewards: [
+				{ id: "5113000000000121", type: "item", item: "farmersdelight:kelp_roll_slice", count: 8 }
+				{ id: "5113000000000122", type: "item", item: "minecraft:iron_ingot", count: 8 }
+			]
 		}
 		{
 			id: "5113000000000200"
@@ -41,7 +44,10 @@
 			]
 			dependencies: ["5113000000000100"]
 			tasks: [{ id: "5113000000000210", type: "item", title: "Dowolny Ship Helm", icon: "vs_eureka:oak_ship_helm", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "vs_eureka:ship_helms" } } }]
-			rewards: [{ id: "5113000000000221", type: "item", item: "minecraft:white_wool", count: 16 }]
+			rewards: [
+				{ id: "5113000000000221", type: "item", item: "minecraft:white_wool", count: 16 }
+				{ id: "5113000000000222", type: "item", item: "vs_eureka:floater", count: 8 }
+			]
 		}
 		{
 			id: "5113000000000300"
@@ -60,7 +66,7 @@
 			rewards: [
 				{ id: "5113000000000321", type: "item", item: "minecraft:blast_furnace" }
 				{ id: "5113000000000322", type: "item", item: "minecraft:iron_ingot", count: 4 }
-				{ id: "5113000000000323", type: "item", item: "minecraft:coal", count: 16 }
+				{ id: "5113000000000323", type: "item", item: "minecraft:coal_block", count: 4 }
 			]
 		}
 		{
@@ -164,7 +170,7 @@
 			tasks: [{ id: "5113000000000810", type: "item", item: "immersive_aircraft:airship" }]
 			rewards: [
 				{ id: "5113000000000821", type: "item", item: "immersive_aircraft:hull", count: 2 }
-				{ id: "5113000000000822", type: "item", item: "minecraft:coal", count: 16 }
+				{ id: "5113000000000822", type: "item", item: "minecraft:coal_block", count: 4 }
 			]
 		}
 		{
@@ -184,7 +190,7 @@
 			rewards: [
 				{ id: "5113000000000921", type: "item", item: "immersive_aircraft:propeller", count: 2 }
 				{ id: "5113000000000922", type: "item", item: "immersive_aircraft:hull", count: 2 }
-				{ id: "5113000000000923", type: "item", item: "minecraft:coal", count: 16 }
+				{ id: "5113000000000923", type: "item", item: "minecraft:coal_block", count: 4 }
 			]
 		}
 		{

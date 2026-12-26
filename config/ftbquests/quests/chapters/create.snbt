@@ -339,7 +339,8 @@
 			tasks: [{ id: "5104000000001010", type: "item", item: "create:crushing_wheel", count: 2L }]
 			rewards: [
 				{ id: "5104000000001021", type: "item", item: "minecraft:obsidian", count: 2 }
-				{ id: "5104000000001022", type: "item", item: "create:smart_chute", count: 2 }
+				{ id: "5104000000001022", type: "item", item: "create:brass_ingot", count: 8 }
+				{ id: "5104000000001023", type: "item", item: "create:smart_chute", count: 2 }
 			]
 		}
 		{

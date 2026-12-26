@@ -29,6 +29,7 @@
 				{ id: "5107000000000121", type: "item", item: "pneumaticcraft:reinforced_bricks", count: 6 }
 				{ id: "5107000000000122", type: "item", item: "pneumaticcraft:pressure_gauge" }
 				{ id: "5107000000000123", type: "item", item: "pneumaticcraft:manometer" }
+				{ id: "5107000000000124", type: "item", item: "pneumaticcraft:ingot_iron_compressed", count: 8 }
 			]
 		}
 		{
@@ -50,7 +51,7 @@
 			rewards: [
 				{ id: "5107000000000221", type: "item", item: "pneumaticcraft:pressure_chamber_wall", count: 12 }
 				{ id: "5107000000000222", type: "item", item: "pneumaticcraft:pressure_chamber_interface", count: 2 }
-				{ id: "5107000000000223", type: "item", item: "pneumaticcraft:speed_upgrade", count: 2 }
+				{ id: "5107000000000223", type: "item", item: "pneumaticcraft:volume_upgrade", count: 2 }
 			]
 		}
 		{
@@ -111,7 +112,7 @@
 			]
 			rewards: [
 				{ id: "5107000000000521", type: "item", item: "pneumaticcraft:collector_drone" }
-				{ id: "5107000000000522", type: "item", item: "pneumaticcraft:speed_upgrade", count: 4 }
+				{ id: "5107000000000522", type: "item", item: "pneumaticcraft:volume_upgrade", count: 4 }
 			]
 		}
 		{

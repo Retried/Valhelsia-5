@@ -51,7 +51,7 @@
 			]
 			rewards: [
 				{ id: "5108000000000221", type: "item", item: "farmersdelight:bacon_sandwich", count: 4 }
-				{ id: "5108000000000222", type: "item", item: "minecraft:torch", count: 32 }
+				{ id: "5108000000000222", type: "item", item: "ae2:certus_quartz_crystal", count: 8 }
 			]
 		}
 		{
@@ -76,7 +76,7 @@
 			]
 			rewards: [
 				{ id: "5108000000000321", type: "item", item: "ae2:silicon", count: 8 }
-				{ id: "5108000000000322", type: "item", item: "minecraft:redstone", count: 8 }
+				{ id: "5108000000000322", type: "item", item: "minecraft:gold_ingot", count: 4 }
 			]
 		}
 		{
@@ -102,7 +102,7 @@
 			rewards: [
 				{ id: "5108000000000421", type: "item", item: "ae2:quartz_glass", count: 4 }
 				{ id: "5108000000000422", type: "item", item: "ae2:inscriber" }
-				{ id: "5108000000000423", type: "item", item: "ae2:speed_card", count: 2 }
+				{ id: "5108000000000423", type: "item", item: "ae2:vibration_chamber" }
 			]
 		}
 		{
@@ -124,6 +124,7 @@
 			rewards: [
 				{ id: "5108000000000521", type: "item", item: "ae2:quartz_fiber", count: 2 }
 				{ id: "5108000000000522", type: "item", item: "ae2:fluix_crystal", count: 4 }
+				{ id: "5108000000000523", type: "item", item: "ae2:certus_quartz_crystal", count: 8 }
 			]
 		}
 		{
@@ -240,7 +241,7 @@
 			]
 			rewards: [
 				{ id: "5108000000000A21", type: "item", item: "ae2:level_emitter" }
-				{ id: "5108000000000A22", type: "item", item: "ae2:speed_card", count: 2 }
+				{ id: "5108000000000A22", type: "item", item: "ae2:capacity_card" }
 				{ id: "5108000000000A23", type: "item", item: "ae2:fuzzy_card" }
 			]
 		}
@@ -266,7 +267,7 @@
 			rewards: [
 				{ id: "5108000000000B21", type: "item", item: "ae2:crafting_unit" }
 				{ id: "5108000000000B22", type: "item", item: "ae2:molecular_assembler" }
-				{ id: "5108000000000B23", type: "item", item: "ae2:speed_card", count: 4 }
+				{ id: "5108000000000B23", type: "item", item: "ae2:dense_energy_cell" }
 			]
 		}
 		{

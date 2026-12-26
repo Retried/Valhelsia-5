@@ -28,8 +28,8 @@
 				{ id: "5105000000000110", type: "item", item: "immersiveengineering:hammer" }
 			]
 			rewards: [
-				{ id: "5105000000000121", type: "item", item: "immersiveengineering:cokebrick", count: 12 }
-				{ id: "5105000000000122", type: "item", item: "minecraft:coal", count: 16 }
+				{ id: "5105000000000121", type: "item", item: "immersiveengineering:cokebrick", count: 14 }
+				{ id: "5105000000000122", type: "item", item: "minecraft:coal_block", count: 4 }
 			]
 		}
 		{

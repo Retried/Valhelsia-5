@@ -28,6 +28,7 @@
 			rewards: [
 				{ id: "5114000000000121", type: "item", item: "neapolitan:chocolate_strawberries", count: 8 }
 				{ id: "5114000000000122", type: "item", item: "minecraft:arrow", count: 32 }
+				{ id: "5114000000000123", type: "item", item: "minecraft:golden_apple" }
 			]
 		}
 		{
@@ -269,7 +270,10 @@
 			]
 			dependencies: ["5114000000000100"]
 			tasks: [{ id: "5114000000000C10", type: "item", item: "blue_skies:zeal_lighter" }]
-			rewards: [{ id: "5114000000000C21", type: "item", item: "blue_skies:pine_fruit", count: 8 }]
+			rewards: [
+				{ id: "5114000000000C21", type: "item", item: "blue_skies:pine_fruit", count: 8 }
+				{ id: "5114000000000C22", type: "item", item: "minecraft:golden_apple" }
+			]
 		}
 		{
 			id: "5114000000000D00"

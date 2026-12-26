@@ -41,7 +41,7 @@
 			tasks: [{ id: "5109000000000210", type: "item", item: "modularrouters:modular_router" }]
 			rewards: [
 				{ id: "5109000000000221", type: "item", item: "modularrouters:blank_module", count: 2 }
-				{ id: "5109000000000222", type: "item", item: "modularrouters:speed_upgrade", count: 2 }
+				{ id: "5109000000000222", type: "item", item: "modularrouters:stack_upgrade", count: 2 }
 			]
 		}
 		{

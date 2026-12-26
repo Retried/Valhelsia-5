@@ -48,7 +48,10 @@
 			tasks: [
 				{ id: "5103000000000210", type: "item", item: "supplementaries:timber_frame" }
 			]
-			rewards: [{ id: "5103000000000221", type: "item", item: "supplementaries:daub", count: 32 }]
+			rewards: [
+				{ id: "5103000000000221", type: "item", item: "supplementaries:daub", count: 32 }
+				{ id: "5103000000000222", type: "item", item: "supplementaries:wrench" }
+			]
 		}
 		{
 			id: "5103000000000300"
@@ -90,7 +93,7 @@
 			]
 			rewards: [
 				{ id: "5103000000000421", type: "item", item: "minecraft:mossy_stone_bricks", count: 32 }
-				{ id: "5103000000000422", type: "item", item: "minecraft:cracked_stone_bricks", count: 16 }
+				{ id: "5103000000000422", type: "item", item: "minecraft:sea_lantern", count: 8 }
 			]
 		}
 		{
