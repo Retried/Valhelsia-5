@@ -5,7 +5,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: nasz mod Dryguy Essentials.
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 362 mody (w tym dziewięć tylko na serwer), z czego osiemnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 362 mody (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -21,6 +21,7 @@ Na liście, pobierane z wydań na GitHubie:
 | BlueMap 5.31-25 | MIT | serwer | [bluemap-5.31-25](https://github.com/Retried/BlueMap/releases/tag/bluemap-5.31-25) |
 | Carry On 2.1.6 | LGPL-3.0 | klient i serwer | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
+| Create Ore Excavation 1.5.3 | MIT | klient i serwer | [1.19.2-1.5.3](https://github.com/Retried/Create-Ore-Excavation/releases/tag/1.19.2-1.5.3) |
 | Embeddium 0.3.44 | LGPL-3.0 | klient | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
 | EMI 1.1.26 | MIT | klient i serwer | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
@@ -36,7 +37,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+9660ebb0f6](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B9660ebb0f6) |
 | VMod 1.9.1 | MIT | klient i serwer | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
 
-AE2, Carry On, FastSuite, ModernFix, Valkyrien Skies 2 i dodatki do niego (Eureka, Valkyrien Sails, VMod) muszą być w tej samej wersji u graczy i na serwerze. AE2, FastSuite i Valkyrien Skies 2 wymagają też Forge 43.5.2 lub nowszego.
+AE2, Carry On, Create Ore Excavation, FastSuite, ModernFix, Valkyrien Skies 2 i dodatki do niego (Eureka, Valkyrien Sails, VMod) muszą być w tej samej wersji u graczy i na serwerze. AE2, FastSuite i Valkyrien Skies 2 wymagają też Forge 43.5.2 lub nowszego.
 
 Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną, więc instalacja przestałaby działać. Nowy build to nowe wydanie i zmiana wpisu w `mods/`.
 
@@ -47,6 +48,12 @@ To backport wersji 2.4 z 1.20.1. Dodatki do Valkyrien Skies wydane na 1.19.2 pow
 Eureka, Valkyrien Sails i VMod na liście to osobne backporty z 1.20.1, zbudowane dla Valkyrien Skies 2.4.12. Eureka i VMod nie przyjmą wersji 2.4.13 ani nowszej, więc przy takiej aktualizacji trzeba zbudować je od nowa. VMod nie ma receptur, jego narzędzia są dostępne tylko w trybie kreatywnym lub przez polecenia.
 
 Wyjątkiem jest Jade VS 1.0.0 z Modrinth, sprawdzony z tym backportem na kliencie i serwerze. Bez niego Jade pokazuje przy blokach na statku zawartość poprzednio oglądanego bloku.
+
+## Create Ore Excavation
+
+To backport wersji 1.5.3 z 1.20.1. Żyły zapisane już w świecie przez wersję 1.2.3 zostają. Chunki, których nikt jeszcze nie sprawdził, używają nowego generatora, a ten rozmieszcza żyły znacznie rzadziej.
+
+W tej wersji żyły są oddzielone od receptur wiercenia, więc skrypty KubeJS i paczki danych napisane dla 1.2.x nie zadziałają. Nowy format opisuje [README moda](https://github.com/Retried/Create-Ore-Excavation/tree/1.19.2-1.5.3#kubejs).
 
 ## EntityCulling
 
