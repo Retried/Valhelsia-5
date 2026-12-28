@@ -419,7 +419,7 @@
 			y: 2.0d
 			title: "Wiertnica"
 			description: [
-				"Create Ore Excavation pozwala wydobywać rudę bez kopania tuneli. Kliknij Ore Vein Finder, żeby sprawdzić, czy pod Twoim chunkiem albo w pobliżu jest żyła. Do jego receptury potrzebujesz bloku rudy redstone, więc weź kilof z Silk Touch."
+				"Create Ore Excavation pozwala wydobywać rudę bez kopania tuneli. Kliknij Ore Vein Finder, żeby sprawdzić, czy pod Twoim chunkiem jest żyła i jak daleko masz do najbliższej. Do jego receptury potrzebujesz bloku rudy redstone, więc weź kilof z Silk Touch."
 				""
 				"W chunku z żyłą postaw Drilling Machine, włóż do niej wiertło i doprowadź mocny napęd. Urobek odbierzesz lejkiem. Silnik parowy bardzo się tu przyda."
 			]

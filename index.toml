@@ -282,7 +282,7 @@ hash = "724bd4702780cc2edafd38c75f61863fa42517fc06732e06d324496f44b8d196"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "26666ea7be840729910912dce7f6abeb70e07235df633d9f77317c3862a8b2ff"
+hash = "2e9bf6d7595e468ab8378a5bb07ad6b6862737723a554e06f595b8a0f8051177"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
@@ -4159,7 +4159,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-ore-excavation.pw.toml"
-hash = "8b14538177e132056111b1d6cf1692e440b3a3774c66f8dc4d9615658c94689e"
+hash = "4fc368eb004ff5aec7bf10d1d5287a1cf596da8682c937343fcdf2b829ea9fc9"
 metafile = true
 
 [[files]]
