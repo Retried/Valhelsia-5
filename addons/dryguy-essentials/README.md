@@ -8,7 +8,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 |---|---|---|---|
 | [Stare światy](docs/oldworld.md) | świat z Valhelsii 5 (5.3.0) zachowuje układ biomów, bloki, przedmioty i zawartość bloków | Blueprint 6.2.0, TerraBlender 2.0.1.166, Atmospheric, Environmental | świat |
 | [Dawne rośliny Environmental](docs/oldplants.md) | dzikie pałki i suche krzaki ze starego terenu stają się obecnymi roślinami | Environmental | świat |
-| [Brakujące bloki Every Compat](docs/everycompat.md) | wracają słupki i bloki z liści, które Every Compat przestał dodawać | Every Compat od 2.5.32 | obie strony |
+| [Brakujące bloki Every Compat](docs/everycompat.md) | wracają słupki i bloki z liści, które Every Compat przestał dodawać, a 43 przedmioty dostają brakujące receptury | Every Compat od 2.5.32 | obie strony |
 | [Kolejność danych mobów](docs/entitydata.md) | klient i serwer tak samo numerują dane mobów | — | obie strony |
 | [Twilight Forest](docs/twilightforest.md) | poprawki i dwie zmiany walk z bossami z nowszych wersji | Twilight Forest 4.2.1518 | obie strony |
 | [Wycieki pamięci](docs/memoryleak.md) | zamknięte światy i stare modele zwalniają pamięć, AE2 nie zawiesza ponownego wejścia | części dla Create, AE2, Tetra i Eureka | obie strony |

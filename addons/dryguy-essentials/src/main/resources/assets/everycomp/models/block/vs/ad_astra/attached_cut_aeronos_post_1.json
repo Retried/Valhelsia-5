@@ -1,0 +1,7 @@
+{
+  "parent": "valhelsia_structures:block/attached_cut_post_1",
+  "textures": {
+    "post_side": "ad_astra:block/aeronos_stem",
+    "post_end": "ad_astra:block/aeronos_stem"
+  }
+}

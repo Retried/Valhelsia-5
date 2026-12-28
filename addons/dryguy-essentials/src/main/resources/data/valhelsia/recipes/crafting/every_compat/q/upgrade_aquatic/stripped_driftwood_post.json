@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:q/upgrade_aquatic/stripped_driftwood_post"
+    }
+  ],
+  "pattern": [
+    "P"
+  ],
+  "key": {
+    "P": {
+      "item": "upgrade_aquatic:stripped_driftwood_post"
+    }
+  },
+  "result": {
+    "item": "everycomp:q/upgrade_aquatic/stripped_driftwood_post",
+    "count": 1
+  }
+}

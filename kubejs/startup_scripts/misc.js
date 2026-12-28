@@ -16,5 +16,15 @@ const PACK_NAME = "Youngwilcy ModPack";
 
 Platform.getInfo('valhelsia').name = PACK_NAME;
 Platform.mods.kubejs.name = PACK_NAME;
-Platform.mods.abnormals_delight.name = 'Abnormals\' Delight';
-Platform.mods.galosphere_delight.name = 'Galosphere Delight';
+
+// Better names for some mods. An error in a startup script stops the game, so skip the mods that are not installed.
+const MOD_NAMES = {
+  abnormals_delight: 'Abnormals\' Delight',
+  galosphere_delight: 'Galosphere Delight',
+};
+
+Object.keys(MOD_NAMES).forEach(id => {
+  if (Platform.isLoaded(id)) {
+    Platform.mods[id].name = MOD_NAMES[id];
+  }
+});

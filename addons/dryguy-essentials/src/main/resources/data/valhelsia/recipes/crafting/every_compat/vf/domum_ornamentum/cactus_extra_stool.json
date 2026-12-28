@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:vf/domum_ornamentum/cactus_extra_stool"
+    }
+  ],
+  "pattern": [
+    "PSP",
+    "R R"
+  ],
+  "key": {
+    "P": {
+      "item": "domum_ornamentum:cactus_extra"
+    },
+    "S": {
+      "item": "minecraft:oak_slab"
+    },
+    "R": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "everycomp:vf/domum_ornamentum/cactus_extra_stool",
+    "count": 2
+  }
+}

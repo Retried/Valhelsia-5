@@ -7,11 +7,6 @@
   "valhelsia.chat.credits": "This modpack is based on Valhelsia 5 by ValhelsiaTeam.",
   "valhelsia.chat.too_much_memory": "You have allocated %sGB of RAM. Use 8GB, or 10GB at most: with more memory, the game can freeze for longer when Java cleans it up.",
   
-  "valhelsia.comment.commands": "-----Commands-----",
-  "commands.valhelsia.config.current": "Current config entry: %s",
-  "commands.valhelsia.config.updated": "Updated config entry: %s",
-  "commands.valhelsia.developer.tips_generated": "Generated %d tips successfully.",
-
   "valhelsia.comment.ui": "-----User Interface Changes-----",
   "valhelsia.tip_heading": "Tip",
   "tipsmod.title.default": "Minecraft Tip",

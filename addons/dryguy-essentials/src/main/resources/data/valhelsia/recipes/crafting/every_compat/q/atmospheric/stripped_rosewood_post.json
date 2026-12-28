@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:q/atmospheric/stripped_rosewood_post"
+    }
+  ],
+  "pattern": [
+    "P"
+  ],
+  "key": {
+    "P": {
+      "item": "atmospheric:stripped_rosewood_post"
+    }
+  },
+  "result": {
+    "item": "everycomp:q/atmospheric/stripped_rosewood_post",
+    "count": 1
+  }
+}

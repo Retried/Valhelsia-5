@@ -5,7 +5,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 ## Worlds
 
 - **Worlds from older mod versions.** Worlds made with older versions of Atmospheric, Environmental, Every Compat, Create, Iron's Spells and a few other mods keep their biome layout, blocks, items and block contents. Install this mod *before* you open the old world for the first time, and keep it installed. Needs Blueprint 6.2.0 and TerraBlender 2.0.1.166.
-- **Every Compat 2.5.32 and newer.** Brings back Valhelsia Structures posts and Twilight Forest mangrove leaf blocks.
+- **Every Compat 2.5.32 and newer.** Brings back Valhelsia Structures posts and Twilight Forest mangrove leaf blocks, and adds recipes and models that some of its items miss.
 - **Simple Backups 2.1.15.** Writes all changed chunks to disk before a backup, also with Smooth Chunk Save.
 
 ## Stability and memory

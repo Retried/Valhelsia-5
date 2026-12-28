@@ -79,7 +79,6 @@ ServerEvents.recipes(event => {
 
   // ----- Fixes -----
   replaceOutputID('enlightened_end:regleam_iridescent_bismuth_sheets', 'enlightened_end:dazzling_bismuth_sheets', 'enlightened_end:iridescent_bismuth_sheets');
-  replaceInputID('minecraft:beacon', 'enlightened_end:xenon_jar', '#forge:obsidian');
   replaceInputID('minecraft:ender_chest', 'enlightened_end:malachite', '#forge:obsidian');
 
   // Vertical slabs made from slabs instead of full blocks return twice the material.
@@ -258,7 +257,7 @@ ServerEvents.recipes(event => {
     'littlelogistics:fluid_hopper',
     'minecolonies:blockhutglassblower',
     'moreminecarts:chunk_loader',
-    'moreminecarts:ender_pearl_stasis_chamber',
+    'moreminecarts:pearl_stasis_chamber',
     'moreminecarts:filter_unloader',
     'moreminecarts:piston_lifter_rail',
     'quark:building/crafting/stone_brick_lamp',
@@ -276,7 +275,7 @@ ServerEvents.recipes(event => {
     'minecraft:beacon',
     'minecraft:enchanting_table',
     'minecraft:ender_chest',
-    'ad_astra:reinforced_door',
+    'ad_astra:recipes/reinforced_door',
     'alexsmobs:transmutation_table',
     'blue_skies:enchanting_table_compat',
     'botania:corporea_index',
@@ -310,7 +309,6 @@ ServerEvents.recipes(event => {
     'botania:runic_altar/summer',
     'forbidden_arcanus:wax',
     'moreminecarts:coupler',
-    'supplementaries:item_lore_display',
     'supplementaries:slingshot',
   ], 'minecraft:slime_ball', '#forge:slimeballs');
 
@@ -415,19 +413,14 @@ ServerEvents.recipes(event => {
     'quark:world/crafting/waxed_white_corundum',
     'quark:world/crafting/waxed_yellow_corundum',
 
-    'sullysmod:waxed_copper_button_from_honeycomb',
-    'sullysmod:waxed_exposed_copper_button_from_honeycomb',
-    'sullysmod:waxed_weathered_copper_button_from_honeycomb',
-    'sullysmod:waxed_oxidized_copper_button_from_honeycomb',
+    'sullysmod:crafting/waxed_copper_button_from_honeycomb',
+    'sullysmod:crafting/waxed_exposed_copper_button_from_honeycomb',
+    'sullysmod:crafting/waxed_weathered_copper_button_from_honeycomb',
+    'sullysmod:crafting/waxed_oxidized_copper_button_from_honeycomb',
   ], 'minecraft:honeycomb', '#modpack:wax');
 
   replaceInputID('forbidden_arcanus:purifying_soap', 'forbidden_arcanus:wax', '#modpack:wax');
 
-  ALL_VANILLA_WOOD_TYPES.forEach((wood_type) => {
-    // Allow balanced crates to use any wooden chest, not just vanilla chests.
-    replaceInputID(`balanced_crates:${wood_type}_crate_recipe`, 'minecraft:chest', '#forge:chests/wooden');
-  });
-  
   // ----- Output Unification -----
 
   // Note: Priority for metals is Create > Mekanism > Immersive Engineering > Darker Depths
@@ -474,7 +467,7 @@ ServerEvents.recipes(event => {
   // No idea why this is replacing a bunch of things that *aren't* in the '#forge:chests' tag.
   //replaceInput('#forge:chests', '#forge:chests/wooden'); // Prevent using Personal Chests and similar in chest recipes.
   replaceInputID('create:crafting/kinetics/rope_pulley', '#minecraft:wool', '#modpack:ropes'); // Use rope instead of wool.
-  replaceInputID('tetra:modular_toolbelt', 'minecraft:string', '#modpack:ropes'); // Tetra Rope Toolbelt - now with rope!
+  replaceInputID('tetra:toolbelt_modular', 'minecraft:string', '#modpack:ropes'); // Tetra Rope Toolbelt - now with rope!
   replaceInputID('waystones:warp_dust', 'minecraft:ender_pearl', '#forge:dusts/ender_pearl'); // Makes more sense to use the dust form.
   replaceInputID('forbidden_arcanus:silver_dragon_scale', 'minecraft:iron_ingot', '#forge:ingots/silver'); // Silver Dragon Scales are now actually silver.
   replaceInputID('ars_nouveau:warp_scroll', 'minecraft:lapis_lazuli', '#forge:dusts/warp'); // Now even warpier!

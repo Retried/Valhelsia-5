@@ -2,7 +2,7 @@
 
 Pliki, które naprawiają błędy modów bez zmieniania samych modów. Po aktualizacji moda warto sprawdzić, czy dana poprawka jest jeszcze potrzebna.
 
-- `kubejs/client_scripts/cut_post_models.js`: tekstury słupków z drewna Ad Astra, których Every Compat nie potrafi zrobić. Pozostałe słupki naprawia [Dryguy Essentials](../addons/dryguy-essentials/docs/everycompat.md).
+- Słupki Every Compat, także te z drewna Ad Astra bez tekstury, naprawia [Dryguy Essentials](../addons/dryguy-essentials/docs/everycompat.md).
 - `config/openloader/resources/Log Fixes`: brakujące lub błędne modele, tekstury i dźwięki.
   - Modele Interiors i Vintage Improvements są bez ścianek, które nie miały tekstury.
   - Cztery krótkie, ciche pliki zastępują brakujące dźwięki Iron's Spells i Supplementaries.

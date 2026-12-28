@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/domum_ornamentum/cactus_extra_beam"
+    }
+  ],
+  "pattern": [
+    "P",
+    "L"
+  ],
+  "key": {
+    "P": {
+      "item": "domum_ornamentum:cactus_extra"
+    },
+    "L": {
+      "item": "minecraft:cactus"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/domum_ornamentum/cactus_extra_beam",
+    "count": 2
+  }
+}

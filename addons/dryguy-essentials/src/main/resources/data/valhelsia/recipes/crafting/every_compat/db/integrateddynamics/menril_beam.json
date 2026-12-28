@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/integrateddynamics/menril_beam"
+    }
+  ],
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "integrateddynamics:menril_log_stripped"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/integrateddynamics/menril_beam",
+    "count": 2
+  }
+}

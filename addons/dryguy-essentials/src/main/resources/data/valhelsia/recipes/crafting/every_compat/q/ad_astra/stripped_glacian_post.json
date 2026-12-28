@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:q/ad_astra/stripped_glacian_post"
+    }
+  ],
+  "pattern": [
+    "W",
+    "W",
+    "W"
+  ],
+  "key": {
+    "W": {
+      "item": "ad_astra:stripped_glacian_log"
+    }
+  },
+  "result": {
+    "item": "everycomp:q/ad_astra/stripped_glacian_post",
+    "count": 8
+  }
+}

@@ -23,24 +23,18 @@ ServerEvents.tags('block', event => {
   
   // Bee Growables
   event.add('minecraft:bee_growables', [
-    'blue_skies:fiery_bean_seeds',
-    'blue_skies:pine_fruit_seeds',
-    'blue_skies:scalefruit_seeds',
-    'blue_skies:winter_leaf_seeds',
-    'enlightened_end:elevibloom_seeds',
-    'farmersrespite:tea_seeds',
-    'immersiveengineering:seed',
+    'blue_skies:fiery_beans',
+    'blue_skies:pine_fruits',
+    'blue_skies:scalefruits',
+    'blue_skies:winter_leaves',
   ]);
 
   // Crops
   event.add('minecraft:crops', [
-    'blue_skies:fiery_bean_seeds',
-    'blue_skies:pine_fruit_seeds',
-    'blue_skies:scalefruit_seeds',
-    'blue_skies:winter_leaf_seeds',
-    'enlightened_end:elevibloom_seeds',
-    'farmersrespite:tea_seeds',
-    'immersiveengineering:seed',
+    'blue_skies:fiery_beans',
+    'blue_skies:pine_fruits',
+    'blue_skies:scalefruits',
+    'blue_skies:winter_leaves',
   ]);
   
   // Missing Slab Tags
@@ -186,11 +180,11 @@ ServerEvents.tags('block', event => {
     'enlightened_end:waxed_bismuth_sheet_slab',
     'enlightened_end:bismuth_sheet_slab',
     'enlightened_end:dazzling_bismuth_slab',
-    'enlightened_end:verdant_bismuth_slab',
-    'enlightened_end:poise_bismuth_slab',
-    'enlightened_end:ethereal_bismuth_slab',
-    'enlightened_end:serene_bismuth_slab',
-    'enlightened_end:iridescent_bismuth_slab',
+    'enlightened_end:verdant_bismuth_sheet_slab',
+    'enlightened_end:poise_bismuth_sheet_slab',
+    'enlightened_end:ethereal_bismuth_sheet_slab',
+    'enlightened_end:serene_bismuth_sheet_slab',
+    'enlightened_end:iridescent_bismuth_sheet_slab',
     'integrateddynamics:crystalized_menril_block_slab',
     'integrateddynamics:crystalized_menril_brick_slab',
     'integrateddynamics:crystalized_chorus_block_slab',
@@ -341,12 +335,12 @@ ServerEvents.tags('block', event => {
     'enlightened_end:bismuth_sheet_stairs',
     'enlightened_end:waxed_bismuth_sheet_stairs',
     'enlightened_end:bismuth_sheet_stairs',
-    'enlightened_end:dazzling_bismuth_stairs',
-    'enlightened_end:verdant_bismuth_stairs',
-    'enlightened_end:poise_bismuth_stairs',
-    'enlightened_end:ethereal_bismuth_stairs',
-    'enlightened_end:serene_bismuth_stairs',
-    'enlightened_end:iridescent_bismuth_stairs',
+    'enlightened_end:dazzling_bismuth_sheet_stairs',
+    'enlightened_end:verdant_bismuth_sheet_stairs',
+    'enlightened_end:poise_bismuth_sheet_stairs',
+    'enlightened_end:ethereal_bismuth_sheet_stairs',
+    'enlightened_end:serene_bismuth_sheet_stairs',
+    'enlightened_end:iridescent_bismuth_sheet_stairs',
     'suppsquared:daub_stairs',
     'suppsquared:daub_frame_stairs',
     'upgrade_aquatic:luminous_prismarine_stairs',
@@ -440,7 +434,6 @@ ServerEvents.tags('block', event => {
     'enlightened_end:raw_bismuth_block',
     'enlightened_end:raw_irradium_block',
     'enlightened_end:stardust_block',
-    'enlightened_end:starsteel_block',
     'moreminecarts:silica_steel_block',
     'spirit:soul_steel_block',
   ]);
@@ -488,10 +481,6 @@ ServerEvents.tags('block', event => {
 
   event.add('forge:storage_blocks/stardust', [
     'enlightened_end:stardust_block',
-  ]);
-
-  event.add('forge:storage_blocks/starsteel', [
-    'enlightened_end:starsteel_block',
   ]);
 
   event.add('forge:storage_blocks/silica_steel', [

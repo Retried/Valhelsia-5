@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:fd/domum_ornamentum/cactus_extra_cabinet"
+    }
+  ],
+  "pattern": [
+    "PPP",
+    "D D",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "domum_ornamentum:cactus_extra"
+    },
+    "D": {
+      "item": "minecraft:oak_trapdoor"
+    }
+  },
+  "result": {
+    "item": "everycomp:fd/domum_ornamentum/cactus_extra_cabinet",
+    "count": 1
+  }
+}

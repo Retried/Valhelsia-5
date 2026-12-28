@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:q/ars_nouveau/archwood_post"
+    }
+  ],
+  "pattern": [
+    "W",
+    "W",
+    "W"
+  ],
+  "key": {
+    "W": [
+      {
+        "item": "ars_nouveau:blue_archwood_wood"
+      },
+      {
+        "item": "ars_nouveau:green_archwood_wood"
+      },
+      {
+        "item": "ars_nouveau:purple_archwood_wood"
+      },
+      {
+        "item": "ars_nouveau:red_archwood_wood"
+      }
+    ]
+  },
+  "result": {
+    "item": "everycomp:q/ars_nouveau/archwood_post",
+    "count": 8
+  }
+}

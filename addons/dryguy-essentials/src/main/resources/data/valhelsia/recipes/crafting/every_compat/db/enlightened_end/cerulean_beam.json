@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/enlightened_end/cerulean_beam"
+    }
+  ],
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "enlightened_end:cerulean_log"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/enlightened_end/cerulean_beam",
+    "count": 2
+  }
+}

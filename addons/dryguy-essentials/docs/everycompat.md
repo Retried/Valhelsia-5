@@ -11,4 +11,11 @@ Nie przywraca 11 pustych kłód i okorowanego słupka kwitnącej azalii z Ecolog
 
 Every Compat ma zastrzeżone wszystkie prawa, więc poprawka działa z zewnątrz i nie zawiera jego kodu. Wersja 2.5.37 jest według autora ostatnią dla 1.19.2. Gdyby nowsza to naprawiła, tę część trzeba usunąć.
 
-Receptury dla przedmiotów Every Compat, które ich nie mają, są osobno w `kubejs/server_scripts/recipes/everycompat.js`.
+## Receptury i modele
+
+Dwie rzeczy, których Every Compat nie potrafi zrobić, są tu jako zwykłe pliki JSON:
+
+- `data/valhelsia/recipes/crafting/every_compat`: 43 receptury dla przedmiotów, które ich nie mają. Every Compat kopiuje recepturę wersji dębowej i zamienia drewno, a gdy drewno nie ma okorowanej kłody, bloku kory lub półbloku pod znaną nazwą, receptura nie powstaje. Każda działa tylko wtedy, gdy jej przedmiot jest w grze.
+- `assets/everycomp/models/block/vs/ad_astra`: 16 modeli słupków z trzonów Ad Astra (aeronos i strophar), które bez nich nie mają tekstury.
+
+Wcześniej robiły to skrypty KubeJS. Nazwy receptur (`valhelsia:crafting/every_compat/...`) są te same.
