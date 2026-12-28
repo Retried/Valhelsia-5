@@ -47,7 +47,7 @@ ServerEvents.recipes(event => {
 
   // General Polishing
   polish('sullysmod:polished_jade', 'sullysmod:rough_jade');
-  polish('create:polished_rose_quartz', '#valhelsia:rose_quartz');
+  polish('create:polished_rose_quartz', '#modpack:rose_quartz');
   polish('createdeco:polished_iron_bars', 'minecraft:iron_bars');
   polish('createdeco:polished_iron_bars_overlay', 'createdeco:iron_bars_overlay');
 

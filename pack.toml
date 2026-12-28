@@ -1,12 +1,12 @@
 name = "Suchy Pack"
 version = "0.1.0-beta"
-description = "Nazwa robocza. Fork paczki Valhelsia 5 autorstwa ValhelsiaTeam."
+description = "Na podstawie paczki Valhelsia 5 autorstwa ValhelsiaTeam."
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "184b7d50f54696b7ba955c11ac7422f59b127da402c6c45b9f3bab1805c55b37"
+hash = "d9488e31fd766647c37ad081bf85514a796eec38c1409cc08b2a23c7ff7b19bf"
 
 [versions]
 forge = "43.5.2"

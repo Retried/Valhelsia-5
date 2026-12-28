@@ -1,0 +1,95 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.+'
+}
+
+version = '1.0.0'
+group = 'io.github.retried'
+base.archivesName = 'dryguy_essentials'
+
+minecraft {
+    mappings channel: 'official', version: '1.19.2'
+}
+
+repositories {
+    maven { url = 'https://maven.minecraftforge.net/' }
+    maven {
+        url = 'https://cursemaven.com'
+        content { includeGroup 'curse.maven' }
+    }
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+    ivy {
+        name = 'Releases of the forks used in the pack'
+        url = 'https://github.com/Retried/'
+        patternLayout {
+            artifact '[organisation]/releases/download/[revision]/[module].[ext]'
+            artifact '[organisation]/releases/download/forge/[revision]/[module].[ext]'
+        }
+        metadataSources { artifact() }
+        content {
+            includeGroup 'Applied-Energistics-2'
+            includeGroup 'embeddium'
+            includeGroup 'Eureka'
+        }
+    }
+}
+
+// The fixed mods are only compiled against. None of their files are packaged.
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.19.2-43.5.2'
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+    compileOnly fg.deobf('curse.maven:ad-astra-635042:4643668')
+    compileOnly fg.deobf('curse.maven:blueprint-382216:4749000')
+    compileOnly fg.deobf('curse.maven:create-328085:5797604')
+    compileOnly fg.deobf('curse.maven:every-compat-628539:9391442')
+    compileOnly fg.deobf('curse.maven:immersive-engineering-231951:5222176')
+    compileOnly fg.deobf('curse.maven:just-enough-resources-240630:4862430')
+    compileOnly fg.deobf('curse.maven:open-parties-and-claims-636608:9927797')
+    compileOnly fg.deobf('curse.maven:selene-499980:5567102')
+    compileOnly fg.deobf('curse.maven:terrablender-563928:4618490')
+    compileOnly fg.deobf('curse.maven:tetra-289712:4941337')
+    compileOnly fg.deobf('curse.maven:the-twilight-forest-227639:4389567')
+    compileOnly fg.deobf('maven.modrinth:fzSKSXVK:ItOMGLwj')
+    compileOnly fg.deobf('Applied-Energistics-2:appliedenergistics2-forge-12.10.0:v12.10.0')
+    compileOnly fg.deobf('embeddium:embeddium-0.3.44+mc1.19.2:0.3.44-mc1.19.2')
+    compileOnly fg.deobf('Eureka:eureka-1192-1.7.0+8709cf13a7:1.19.2-1.7.0+8709cf13a7')
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/mods.toml') { expand version: project.version }
+}
+
+// The game runs with SRG names. The Mixin annotation processor writes the refmap that translates the names used in annotations.
+compileJava {
+    dependsOn 'createMcpToSrg'
+    def srg = tasks.named('createMcpToSrg').flatMap { it.output }
+    inputs.file(srg)
+    def refmap = layout.buildDirectory.file('refmap/dryguy_essentials.refmap.json')
+    outputs.file(refmap)
+    options.encoding = 'UTF-8'
+    options.release = 17
+    doFirst {
+        options.compilerArgs += [
+            "-AreobfTsrgFile=${srg.get().asFile}",
+            "-AoutRefMapFile=${refmap.get().asFile}",
+            '-AdefaultObfuscationEnv=searge',
+            '-AmappingTypes=tsrg'
+        ]
+    }
+}
+
+jar {
+    from layout.buildDirectory.dir('refmap')
+    from('LICENSE') { rename { 'LICENSE_dryguy_essentials' } }
+    from('LICENSE-MIT') { rename { 'LICENSE_dryguy_essentials_MIT' } }
+    manifest.attributes(
+        'MixinConfigs': fileTree('src/main/resources').matching { include '*.mixins.json' }*.name.sort().join(','),
+        'Implementation-Version': project.version)
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    finalizedBy 'reobfJar'
+}
