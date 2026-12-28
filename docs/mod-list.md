@@ -5,7 +5,7 @@
 The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains only one jar file: our own mod, Dryguy Essentials.
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 366 mods (nine of them server-only). Nineteen are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `mods/`: 367 mods (nine of them server-only). Twenty are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
@@ -22,6 +22,7 @@ On the list, downloaded from GitHub releases:
 | Carry On 2.1.6 | LGPL-3.0 | client and server | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
 | Chunky 1.5.122 | GPL-3.0 | client and server | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Create Ore Excavation 1.5.3 | MIT | client and server | [1.19.2-1.5.3](https://github.com/Retried/Create-Ore-Excavation/releases/tag/1.19.2-1.5.3) |
+| Create Hypertube 0.6.0 | Apache-2.0 | client and server | [1.19.2-0.6.0](https://github.com/Retried/CreateHypertubes/releases/tag/1.19.2-0.6.0) |
 | Embeddium 0.3.44 | LGPL-3.0 | client | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
 | EMI 1.1.26 | MIT | client and server | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | client and server | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
@@ -37,7 +38,7 @@ On the list, downloaded from GitHub releases:
 | Valkyrien Skies 2 2.4.12 | LGPL-3.0 | client and server | [1.19.2-2.4.12+9660ebb0f6](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B9660ebb0f6) |
 | VMod 1.9.1 | MIT | client and server | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
 
-AE2, Carry On, Create Ore Excavation, FastSuite, ModernFix, Valkyrien Skies 2 and its add-ons (Eureka, Valkyrien Sails, VMod) must be the same version for players and on the server. AE2, FastSuite and Valkyrien Skies 2 also require Forge 43.5.2 or newer.
+AE2, Carry On, Create Hypertube, Create Ore Excavation, FastSuite, ModernFix, Valkyrien Skies 2 and its add-ons (Eureka, Valkyrien Sails, VMod) must be the same version for players and on the server. AE2, FastSuite and Valkyrien Skies 2 also require Forge 43.5.2 or newer.
 
 Do not replace a file in an existing release. The list contains its checksum, so installation would stop working. A new build means a new release and an updated entry in `mods/`.
 
@@ -96,6 +97,12 @@ Beta 1.2c, the last one for 1.19.2. It needs the [fixes in Dryguy Essentials](..
 The mod adds nothing to world generation. Every deposit has `frequency = 0.0` in `config/create_dd-common.toml`, because the `disableWorldGen` option alone does not work in this version. Do not delete that file.
 
 The file `Create-DnDesire-1.19.2-1.2c.Beta Mid-Dev.jar` cannot be downloaded automatically either. Get it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-dreams-desires/files/5790716). We do not use the Modrinth entry for the same reason as with Design n' Decor.
+
+## Create Hypertube
+
+Glass tubes that move players and mobs quickly. This is our port of version 0.6.0 to 1.19.2. The mod adds nothing to world generation.
+
+The tubes also work on Valkyrien Skies 2 ships, but on a rotated ship they need the [fix in Dryguy Essentials](../addons/dryguy-essentials/docs/hypertubeships.md) (in Polish).
 
 ## Create Railways Navigator
 

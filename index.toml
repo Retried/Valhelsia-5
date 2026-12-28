@@ -4180,6 +4180,11 @@ hash = "face96cf16375252de19585fa414685f9ada8b00cb1525ceb9fd735a326fe8da"
 metafile = true
 
 [[files]]
+file = "mods/create-hypertube.pw.toml"
+hash = "0b9ddcde6da3dc8bb2a55a616ccf0305434ce99811e02e765524a8ad53765b58"
+metafile = true
+
+[[files]]
 file = "mods/create-ore-excavation.pw.toml"
 hash = "4fc368eb004ff5aec7bf10d1d5287a1cf596da8682c937343fcdf2b829ea9fc9"
 metafile = true
@@ -4300,8 +4305,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.5.0.jar"
-hash = "dd679a4a294d529524a420404c807914e63a01724708443d2d8b03fce25ecc48"
+file = "mods/dryguy_essentials-1.6.0.jar"
+hash = "322fd69c588bfafda78a56312ac856402f236389a9cc4ea8b807256a939172f0"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"

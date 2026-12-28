@@ -25,6 +25,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Drobne poprawki ośmiu modów](docs/smallfixes.md) | mniej duplikacji przedmiotów, dwie awarie mniej i mniejsze obciążenie serwera | AE2WTLib, Atmospheric, ME Requester, Farmer's Delight, Immersive Aircraft, FramedBlocks, Ensorcellation, Create: Connected | świat |
 | [Magazyny na kontrapcjach](docs/contraptionstorage.md) | rzeczy na konstrukcjach Create nie znikają i się nie powielają | Create Utilities 0.3.0, Smarter Contraption Storage 1.3.2 | świat |
 | [Dreams & Desires](docs/dreamsdesires.md) | gracze mogą niszczyć bloki na serwerze, świat się nie zawiesza, wiertła i narzędzia działają | Create: Dreams & Desires 1.2c | obie strony |
+| [Rury na statkach](docs/hypertubeships.md) | jazda rurą, kamera i wylot obracają się razem ze statkiem | Create Hypertube 0.6.0, Valkyrien Skies 2.4.x | obie strony |
 | [Żywe kolory](docs/vividcolors.md) | mocniejsze kolory świata z suwakiem w ustawieniach grafiki | suwak wymaga Embeddium od 0.3.43 | gracz |
 
 "Świat" oznacza serwer albo grę jednoosobową.
