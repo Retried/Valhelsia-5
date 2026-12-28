@@ -1,0 +1,17 @@
+# Drobne poprawki siedmiu modów
+
+Błędy naprawione przez autorów w nowszych wersjach, których nie ma na Minecraft 1.19.2. Kod jest własny, nie skopiowany z tych modów.
+
+| Pakiet | Mod | Co było źle | Co jest teraz |
+|---|---|---|---|
+| `wirelessterminal` | AE2WTLib 12.9.7 | przy uzupełnianiu z sieci mikstura lub zupa wracała do ME po użyciu, a miska lub butelka znikała | przedmioty, które się nie stackują, nie są uzupełniane ani odkładane, a miska zostaje w ręce |
+| `dragonfruit` | Atmospheric 5.1.2 | zapis świata podczas toczenia się kwitnącego smoczego owocu mógł wyłączyć grę | owoc zapisuje i wczytuje kierunek oraz czas toczenia |
+| `requester` | ME Requester 1.1.4 | przy braku składników zamówienie ciągle liczyło plan od nowa, a zamówienia mogły pomylić swoje plany | kolejne próby co 1, 2, 4 i dalej do 30 sekund, każde zamówienie ma własny plan |
+| `cookingpot` | Farmer's Delight 1.2.4 | posiłek wyjęty miską mógł wrócić po ponownym wczytaniu świata | garnek zapisuje się po wyjęciu |
+| `crossbow` | Immersive Aircraft 0.7.11 | jedna strzała dawała dwa strzały i obie strzały dało się podnieść | wystrzelonych strzał nie można podnieść, tak jak w nowszych wersjach |
+| `blueprint` | FramedBlocks 6.8.6 | projekt bloku z dwoma takimi samymi kamuflażami wymagał i zabierał 64 sztuki | zabiera 2 sztuki |
+| `soulbound` | Ensorcellation 4.3.1 | przedmioty z Soulbound czekały na odrodzenie w ekwipunku martwego gracza, co mogło je zdublować | czekają w osobnych danych gracza |
+
+Po dołożeniu brakujących składników ME Requester może ruszyć z opóźnieniem do 30 sekund. Zmiana zamówienia uruchamia je od razu.
+
+Jeśli gracz zginął przed dodaniem tej łatki i jeszcze się nie odrodził, jego przedmioty z Soulbound wrócą po staremu. Nie usuwaj moda, gdy ktoś jest na ekranie śmierci, bo czekające przedmioty przepadną.

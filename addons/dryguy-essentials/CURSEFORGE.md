@@ -18,11 +18,18 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **Effortless Building 3.5.** Build modes no longer crash with blocks that need a player to be placed, such as Twilight Forest's spiral bricks.
 - **Mekanism 10.3.9.** Cables, pipes and tubes that have no network yet no longer crash the game while they are drawn, for example on Valkyrien Skies ships. Multiblocks save a changed ID right away.
 - **FerriteCore 5.0.3.** Changes from newer versions: less memory for models and block states, faster model loading, and a proper error when a mod sets a block property to a wrong value.
+- **Atmospheric 5.1.2.** Saving the world while a flowering dragon fruit rolls no longer crashes the game.
+- **ME Requester 1.1.4.** Requests with missing ingredients wait up to 30 seconds between tries instead of planning all the time, and no longer mix up their plans.
 
 ## Gameplay
 
 - **Twilight Forest 4.2.1518.** Uncrafting table fixes (duplication, lost ingredients), plus the newer Naga fight and one shared boss bar for the Knight Phantoms.
 - **PneumaticCraft 1.19.2-4.3.15.** Fixes duplication of drones, the Solar Compressor and fluids.
+- **AE2WTLib 12.9.7.** Restocking no longer gives drinks and stews back after use.
+- **Farmer's Delight 1.2.4.** A meal taken out of the Cooking Pot with a bowl stays taken after the world is loaded again.
+- **Immersive Aircraft 0.7.11.** Arrows shot by the Heavy Crossbow cannot be picked up, because one arrow gives two shots.
+- **FramedBlocks 6.8.6.** A blueprint with two equal camos takes 2 items instead of 64.
+- **Ensorcellation 4.3.1.** Soulbound items wait for the respawn outside the inventory of the dead player.
 - **Open Parties and Claims 0.34.x.** Spawner farms in forceloaded chunks work while nobody is near, and forceloads work right after a server restart. Spawners stop at 100 of their mobs in any 3x3 chunks.
 - **Ad Astra 1.12.7 and newer 1.12.x.** Space stations always have air and a safe temperature. Planets are unchanged.
 

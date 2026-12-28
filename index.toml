@@ -4313,8 +4313,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.1.0.jar"
-hash = "12709f37eae60f4400d1ec206a8a879e425513ae11794f20226060fdfa7e2d27"
+file = "mods/dryguy_essentials-1.2.0.jar"
+hash = "d84ead7e8f4c6c18a1ba3c53467d73c42d6af088afc90b4ce524fbab203b5cd4"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"

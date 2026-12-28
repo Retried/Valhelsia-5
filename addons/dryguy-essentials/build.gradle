@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.1.0'
+version = '1.2.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -42,12 +42,19 @@ dependencies {
     minecraft 'net.minecraftforge:forge:1.19.2-43.5.2'
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
     compileOnly fg.deobf('curse.maven:ad-astra-635042:4643668')
+    compileOnly fg.deobf('curse.maven:applied-energistics-2-wireless-terminals-459929:4655495')
+    compileOnly fg.deobf('curse.maven:atmospheric-362393:5239546')
     compileOnly fg.deobf('curse.maven:blueprint-382216:4749000')
     compileOnly fg.deobf('curse.maven:create-328085:5797604')
     compileOnly fg.deobf('curse.maven:effortless-building-302113:4810762')
+    compileOnly fg.deobf('curse.maven:ensorcellation-349447:4782921')
     compileOnly fg.deobf('curse.maven:every-compat-628539:9391442')
+    compileOnly fg.deobf('curse.maven:farmers-delight-398521:5051241')
+    compileOnly fg.deobf('curse.maven:framedblocks-441647:4762544')
+    compileOnly fg.deobf('curse.maven:immersive-aircraft-666014:6235341')
     compileOnly fg.deobf('curse.maven:immersive-engineering-231951:5222176')
     compileOnly fg.deobf('curse.maven:just-enough-resources-240630:4862430')
+    compileOnly fg.deobf('curse.maven:me-requester-688367:4720764')
     compileOnly fg.deobf('curse.maven:mekanism-268560:4644795')
     compileOnly fg.deobf('curse.maven:open-parties-and-claims-636608:9927797')
     compileOnly fg.deobf('curse.maven:pneumaticcraft-repressurized-281849:5280236')
