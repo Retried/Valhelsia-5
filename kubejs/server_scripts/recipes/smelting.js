@@ -278,7 +278,7 @@ ServerEvents.recipes(event => {
   ].forEach((recipeID) => event.remove({id: recipeID}));
 
   // Allow Ash Bricks to be made by smelting any ash.
-  replaceSmeltingInput('supplementaries:ash', '#valhelsia:ash');
+  replaceSmeltingInput('supplementaries:ash', '#modpack:ash');
 
   // New smelting recipes.
   smelt('biomesoplenty:dried_salt', 'mekanism:block_salt');
