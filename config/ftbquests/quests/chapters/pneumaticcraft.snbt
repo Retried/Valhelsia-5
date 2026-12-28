@@ -25,7 +25,12 @@
 				"&cZrób to z dala od bazy i odejdź na bezpieczną odległość.&r Podręcznik moda znajdziesz w Akashic Tome."
 			]
 			tasks: [{ id: "5107000000000110", type: "item", item: "pneumaticcraft:ingot_iron_compressed", count: 16L }]
-			rewards: [{ id: "5107000000000120", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5107000000000121", type: "item", item: "pneumaticcraft:reinforced_bricks", count: 6 }
+				{ id: "5107000000000122", type: "item", item: "pneumaticcraft:pressure_gauge" }
+				{ id: "5107000000000123", type: "item", item: "pneumaticcraft:manometer" }
+				{ id: "5107000000000124", type: "item", item: "pneumaticcraft:ingot_iron_compressed", count: 8 }
+			]
 		}
 		{
 			id: "5107000000000200"
@@ -43,7 +48,11 @@
 				{ id: "5107000000000211", type: "item", item: "pneumaticcraft:air_compressor" }
 				{ id: "5107000000000212", type: "item", item: "pneumaticcraft:safety_tube_module" }
 			]
-			rewards: [{ id: "5107000000000220", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5107000000000221", type: "item", item: "pneumaticcraft:pressure_chamber_wall", count: 12 }
+				{ id: "5107000000000222", type: "item", item: "pneumaticcraft:pressure_chamber_interface", count: 2 }
+				{ id: "5107000000000223", type: "item", item: "pneumaticcraft:volume_upgrade", count: 2 }
+			]
 		}
 		{
 			id: "5107000000000300"
@@ -60,7 +69,10 @@
 			]
 			dependencies: ["5107000000000200"]
 			tasks: [{ id: "5107000000000310", type: "advancement", advancement: "pneumaticcraft:pressure_chamber", criterion: "" }]
-			rewards: [{ id: "5107000000000320", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5107000000000321", type: "item", item: "pneumaticcraft:turbine_rotor", count: 4 }
+				{ id: "5107000000000322", type: "item", item: "pneumaticcraft:pressure_tube", count: 8 }
+			]
 		}
 		{
 			id: "5107000000000400"
@@ -76,7 +88,10 @@
 			]
 			dependencies: ["5107000000000200"]
 			tasks: [{ id: "5107000000000410", type: "item", item: "compressedcreativity:rotational_compressor" }]
-			rewards: [{ id: "5107000000000420", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5107000000000421", type: "item", item: "compressedcreativity:compressed_air_engine" }
+				{ id: "5107000000000422", type: "item", item: "pneumaticcraft:pressure_tube", count: 8 }
+			]
 		}
 		{
 			id: "5107000000000500"
@@ -95,7 +110,10 @@
 				{ id: "5107000000000510", type: "item", item: "pneumaticcraft:charging_station" }
 				{ id: "5107000000000511", type: "item", item: "pneumaticcraft:harvesting_drone" }
 			]
-			rewards: [{ id: "5107000000000520", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5107000000000521", type: "item", item: "pneumaticcraft:collector_drone" }
+				{ id: "5107000000000522", type: "item", item: "pneumaticcraft:volume_upgrade", count: 4 }
+			]
 		}
 		{
 			id: "5107000000000600"
@@ -115,7 +133,10 @@
 				{ id: "5107000000000611", type: "item", item: "pneumaticcraft:gas_lift" }
 				{ id: "5107000000000612", type: "item", item: "pneumaticcraft:drill_pipe", count: 16L }
 			]
-			rewards: [{ id: "5107000000000620", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5107000000000621", type: "item", item: "pneumaticcraft:small_tank", count: 3 }
+				{ id: "5107000000000622", type: "item", item: "pneumaticcraft:heat_pipe", count: 4 }
+			]
 		}
 		{
 			id: "5107000000000700"
@@ -137,7 +158,11 @@
 				{ id: "5107000000000712", type: "item", item: "pneumaticcraft:thermopneumatic_processing_plant" }
 				{ id: "5107000000000713", type: "item", item: "pneumaticcraft:plastic", count: 8L }
 			]
-			rewards: [{ id: "5107000000000720", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5107000000000721", type: "item", item: "pneumaticcraft:air_canister" }
+				{ id: "5107000000000722", type: "item", item: "pneumaticcraft:plastic", count: 7 }
+				{ id: "5107000000000723", type: "item", item: "minecraft:emerald", count: 8 }
+			]
 		}
 		{
 			id: "5107000000000800"
@@ -156,7 +181,11 @@
 				{ id: "5107000000000810", type: "item", item: "pneumaticcraft:amadron_tablet" }
 				{ id: "5107000000000811", type: "item", item: "pneumaticcraft:pcb_blueprint" }
 			]
-			rewards: [{ id: "5107000000000820", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5107000000000821", type: "item", item: "pneumaticcraft:empty_pcb", count: 4 }
+				{ id: "5107000000000822", type: "item", item: "pneumaticcraft:transistor", count: 4 }
+				{ id: "5107000000000823", type: "item", item: "pneumaticcraft:capacitor", count: 4 }
+			]
 		}
 		{
 			id: "5107000000000900"
@@ -177,7 +206,10 @@
 				{ id: "5107000000000911", type: "item", item: "pneumaticcraft:etching_tank" }
 				{ id: "5107000000000912", type: "item", item: "pneumaticcraft:printed_circuit_board" }
 			]
-			rewards: [{ id: "5107000000000920", type: "xp", xp: 60 }]
+			rewards: [
+				{ id: "5107000000000921", type: "item", item: "pneumaticcraft:turbine_rotor", count: 6 }
+				{ id: "5107000000000922", type: "item", item: "pneumaticcraft:plastic", count: 10 }
+			]
 		}
 		{
 			id: "5107000000000A00"
@@ -199,7 +231,11 @@
 				{ id: "5107000000000A12", type: "item", item: "pneumaticcraft:drone" }
 				{ id: "5107000000000A13", type: "advancement", advancement: "pneumaticcraft:program_drone", criterion: "" }
 			]
-			rewards: [{ id: "5107000000000A20", type: "xp", xp: 100 }]
+			rewards: [
+				{ id: "5107000000000A21", type: "item", item: "pneumaticcraft:pneumatic_boots" }
+				{ id: "5107000000000A22", type: "item", item: "pneumaticcraft:jet_boots_upgrade_1" }
+				{ id: "5107000000000A23", type: "item", item: "pneumaticcraft:programming_puzzle", count: 16 }
+			]
 		}
 	]
 	quest_links: [ ]

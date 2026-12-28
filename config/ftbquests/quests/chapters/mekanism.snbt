@@ -27,7 +27,11 @@
 			tasks: [
 				{ id: "5106000000000110", type: "item", item: "mekanism:raw_osmium", count: 8L }
 			]
-			rewards: [{ id: "5106000000000120", type: "xp", xp: 10 }]
+			rewards: [
+				{ id: "5106000000000121", type: "item", item: "minecraft:iron_ingot", count: 7 }
+				{ id: "5106000000000122", type: "item", item: "mekanism:ingot_osmium", count: 4 }
+				{ id: "5106000000000123", type: "item", item: "mekanism:energy_tablet" }
+			]
 		}
 		{
 			id: "5106000000000200"
@@ -44,7 +48,10 @@
 			tasks: [
 				{ id: "5106000000000210", type: "item", item: "mekanismgenerators:heat_generator" }
 			]
-			rewards: [{ id: "5106000000000220", type: "xp", xp: 10 }]
+			rewards: [
+				{ id: "5106000000000221", type: "item", item: "mekanism:enriched_carbon", count: 4 }
+				{ id: "5106000000000222", type: "item", item: "mekanismgenerators:heat_generator" }
+			]
 		}
 		{
 			id: "5106000000000300"
@@ -61,7 +68,11 @@
 			tasks: [
 				{ id: "5106000000000310", type: "item", item: "mekanism:metallurgic_infuser" }
 			]
-			rewards: [{ id: "5106000000000320", type: "xp", xp: 10 }]
+			rewards: [
+				{ id: "5106000000000321", type: "item", item: "mekanism:enriched_redstone", count: 2 }
+				{ id: "5106000000000322", type: "item", item: "mekanism:ingot_osmium", count: 2 }
+				{ id: "5106000000000323", type: "item", item: "mekanism:upgrade_energy", count: 2 }
+			]
 		}
 		{
 			id: "5106000000000400"
@@ -82,7 +93,10 @@
 				{ id: "5106000000000411", type: "item", item: "mekanism:alloy_infused", count: 4L }
 				{ id: "5106000000000412", type: "item", item: "mekanism:basic_control_circuit", count: 2L }
 			]
-			rewards: [{ id: "5106000000000420", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5106000000000421", type: "item", item: "mekanism:steel_casing", count: 3 }
+				{ id: "5106000000000422", type: "item", item: "mekanism:alloy_infused", count: 8 }
+			]
 		}
 		{
 			id: "5106000000000500"
@@ -103,7 +117,10 @@
 				{ id: "5106000000000511", type: "item", item: "mekanism:crusher" }
 				{ id: "5106000000000512", type: "item", item: "mekanism:energized_smelter" }
 			]
-			rewards: [{ id: "5106000000000520", type: "xp", xp: 25 }]
+			rewards: [
+				{ id: "5106000000000521", type: "item", item: "mekanism:alloy_infused", count: 8 }
+				{ id: "5106000000000522", type: "item", item: "mekanism:upgrade_energy", count: 4 }
+			]
 		}
 		{
 			id: "5106000000000600"
@@ -124,7 +141,10 @@
 				{ id: "5106000000000611", type: "item", item: "mekanism:basic_energy_cube" }
 				{ id: "5106000000000612", type: "item", item: "mekanismgenerators:wind_generator" }
 			]
-			rewards: [{ id: "5106000000000620", type: "xp", xp: 25 }]
+			rewards: [
+				{ id: "5106000000000621", type: "item", item: "mekanism:electrolytic_core" }
+				{ id: "5106000000000622", type: "item", item: "mekanism:basic_universal_cable", count: 16 }
+			]
 		}
 		{
 			id: "5106000000000700"
@@ -144,7 +164,10 @@
 				{ id: "5106000000000710", type: "item", item: "mekanism:configurator" }
 				{ id: "5106000000000711", type: "item", item: "mekanism:basic_enriching_factory" }
 			]
-			rewards: [{ id: "5106000000000720", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5106000000000721", type: "item", item: "mekanism:advanced_tier_installer" }
+				{ id: "5106000000000722", type: "item", item: "mekanism:elite_tier_installer" }
+			]
 		}
 		{
 			id: "5106000000000800"
@@ -164,7 +187,11 @@
 				{ id: "5106000000000810", type: "item", item: "mekanism:electrolytic_separator" }
 				{ id: "5106000000000811", type: "item", item: "mekanism:purification_chamber" }
 			]
-			rewards: [{ id: "5106000000000820", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5106000000000821", type: "item", item: "mekanism:thermal_evaporation_block", count: 9 }
+				{ id: "5106000000000822", type: "item", item: "mekanism:basic_mechanical_pipe", count: 8 }
+				{ id: "5106000000000823", type: "item", item: "mekanism:upgrade_energy", count: 4 }
+			]
 		}
 		{
 			id: "5106000000000900"
@@ -185,7 +212,11 @@
 				{ id: "5106000000000911", type: "item", item: "mekanism:chemical_infuser" }
 				{ id: "5106000000000912", type: "item", item: "mekanism:chemical_injection_chamber" }
 			]
-			rewards: [{ id: "5106000000000920", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5106000000000921", type: "item", item: "mekanism:fluorite_gem", count: 2 }
+				{ id: "5106000000000922", type: "item", item: "mekanism:basic_pressurized_tube", count: 8 }
+				{ id: "5106000000000923", type: "item", item: "mekanism:upgrade_energy", count: 4 }
+			]
 		}
 		{
 			id: "5106000000000A00"
@@ -206,7 +237,10 @@
 				{ id: "5106000000000A11", type: "item", item: "mekanism:ingot_refined_obsidian", count: 4L }
 				{ id: "5106000000000A12", type: "item", item: "mekanism:alloy_atomic", count: 2L }
 			]
-			rewards: [{ id: "5106000000000A20", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5106000000000A21", type: "item", item: "mekanism:teleportation_core", count: 2 }
+				{ id: "5106000000000A22", type: "item", item: "mekanism:ingot_refined_obsidian", count: 4 }
+			]
 		}
 		{
 			id: "5106000000000B00"
@@ -226,7 +260,10 @@
 				{ id: "5106000000000B10", type: "item", item: "mekanism:atomic_disassembler" }
 				{ id: "5106000000000B11", type: "item", item: "mekanism:digital_miner" }
 			]
-			rewards: [{ id: "5106000000000B20", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5106000000000B21", type: "item", item: "mekanism:upgrade_anchor" }
+				{ id: "5106000000000B22", type: "item", item: "mekanism:upgrade_energy", count: 8 }
+			]
 		}
 		{
 			id: "5106000000000C00"
@@ -247,7 +284,10 @@
 				{ id: "5106000000000C11", type: "item", item: "mekanismgenerators:gas_burning_generator" }
 				{ id: "5106000000000C12", type: "item", item: "mekanism:hdpe_sheet" }
 			]
-			rewards: [{ id: "5106000000000C20", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5106000000000C21", type: "item", item: "mekanism:hdpe_sheet", count: 6 }
+				{ id: "5106000000000C22", type: "item", item: "mekanism:upgrade_energy", count: 4 }
+			]
 		}
 		{
 			id: "5106000000000D00"
@@ -268,7 +308,11 @@
 				{ id: "5106000000000D11", type: "item", item: "mekanism:chemical_washer" }
 				{ id: "5106000000000D12", type: "item", item: "mekanism:chemical_crystallizer" }
 			]
-			rewards: [{ id: "5106000000000D20", type: "xp", xp: 60 }]
+			rewards: [
+				{ id: "5106000000000D21", type: "item", item: "mekanism:ingot_lead", count: 16 }
+				{ id: "5106000000000D22", type: "item", item: "mekanism:upgrade_energy", count: 4 }
+				{ id: "5106000000000D23", type: "item", item: "mekanism:dosimeter" }
+			]
 		}
 		{
 			id: "5106000000000E00"
@@ -291,7 +335,11 @@
 				{ id: "5106000000000E13", type: "item", item: "mekanism:hazmat_pants" }
 				{ id: "5106000000000E14", type: "item", item: "mekanism:hazmat_boots" }
 			]
-			rewards: [{ id: "5106000000000E20", type: "xp", xp: 25 }]
+			rewards: [
+				{ id: "5106000000000E21", type: "item", item: "mekanismgenerators:reactor_glass", count: 4 }
+				{ id: "5106000000000E22", type: "item", item: "mekanismgenerators:fission_reactor_port", count: 4 }
+				{ id: "5106000000000E23", type: "item", item: "mekanismgenerators:fission_reactor_logic_adapter" }
+			]
 		}
 		{
 			id: "5106000000000F00"
@@ -314,7 +362,11 @@
 				{ id: "5106000000000F13", type: "item", item: "mekanismgenerators:control_rod_assembly" }
 				{ id: "5106000000000F14", type: "item", item: "mekanismgenerators:turbine_rotor" }
 			]
-			rewards: [{ id: "5106000000000F20", type: "xp", xp: 80 }]
+			rewards: [
+				{ id: "5106000000000F21", type: "item", item: "mekanism:ultimate_control_circuit", count: 3 }
+				{ id: "5106000000000F22", type: "item", item: "mekanism:basic_induction_cell" }
+				{ id: "5106000000000F23", type: "item", item: "mekanism:radioactive_waste_barrel", count: 2 }
+			]
 		}
 		{
 			id: "5106000000001000"
@@ -335,7 +387,11 @@
 				{ id: "5106000000001011", type: "item", item: "mekanism:modification_station" }
 				{ id: "5106000000001012", type: "item", item: "mekanism:mekasuit_bodyarmor" }
 			]
-			rewards: [{ id: "5106000000001020", type: "xp", xp: 100 }]
+			rewards: [
+				{ id: "5106000000001021", type: "item", item: "mekanismgenerators:laser_focus_matrix" }
+				{ id: "5106000000001022", type: "item", item: "mekanism:module_energy_unit", count: 2 }
+				{ id: "5106000000001023", type: "item", item: "mekanism:module_jetpack_unit" }
+			]
 		}
 	]
 	quest_links: [ ]

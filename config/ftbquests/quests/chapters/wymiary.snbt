@@ -25,7 +25,11 @@
 				"Zabierz jedzenie, bloki, łuk i zapasową zbroję. Zanim wejdziesz do portalu, zapisz jego współrzędne, bo łatwo się zgubić."
 			]
 			tasks: [{ id: "5114000000000110", type: "item", item: "minecraft:diamond" }]
-			rewards: [{ id: "5114000000000120", type: "xp", xp: 10 }]
+			rewards: [
+				{ id: "5114000000000121", type: "item", item: "neapolitan:chocolate_strawberries", count: 8 }
+				{ id: "5114000000000122", type: "item", item: "minecraft:arrow", count: 32 }
+				{ id: "5114000000000123", type: "item", item: "minecraft:golden_apple" }
+			]
 		}
 		{
 			id: "5114000000000200"
@@ -42,7 +46,11 @@
 			]
 			dependencies: ["5114000000000100"]
 			tasks: [{ id: "5114000000000210", type: "dimension", dimension: "twilightforest:twilight_forest" }]
-			rewards: [{ id: "5114000000000220", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5114000000000221", type: "item", item: "twilightforest:raven_feather" }
+				{ id: "5114000000000222", type: "item", item: "twilightforest:torchberries" }
+				{ id: "5114000000000223", type: "item", item: "twilightforest:maze_wafer", count: 6 }
+			]
 		}
 		{
 			id: "5114000000000300"
@@ -60,7 +68,10 @@
 				{ id: "5114000000000310", type: "item", item: "twilightforest:magic_map_focus" }
 				{ id: "5114000000000311", type: "advancement", advancement: "twilightforest:magic_map", criterion: "", title: "Użyj Blank Magic Map" }
 			]
-			rewards: [{ id: "5114000000000320", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5114000000000321", type: "item", item: "twilightforest:charm_of_keeping_1" }
+				{ id: "5114000000000322", type: "item", item: "twilightforest:moonworm_queen" }
+			]
 		}
 		{
 			id: "5114000000000400"
@@ -77,7 +88,11 @@
 			]
 			dependencies: ["5114000000000200"]
 			tasks: [{ id: "5114000000000410", type: "advancement", advancement: "twilightforest:progress_naga", criterion: "", title: "Pokonaj Nagę" }]
-			rewards: [{ id: "5114000000000420", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5114000000000421", type: "item", item: "minecraft:golden_apple", count: 2 }
+				{ id: "5114000000000422", type: "item", item: "minecraft:ender_pearl", count: 4 }
+				{ id: "5114000000000423", type: "item", item: "twilightforest:charm_of_life_1" }
+			]
 		}
 		{
 			id: "5114000000000500"
@@ -94,7 +109,11 @@
 			]
 			dependencies: ["5114000000000400"]
 			tasks: [{ id: "5114000000000510", type: "advancement", advancement: "twilightforest:progress_lich", criterion: "", title: "Pokonaj Licha" }]
-			rewards: [{ id: "5114000000000520", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5114000000000521", type: "item", item: "twilightforest:maze_map_focus" }
+				{ id: "5114000000000522", type: "item", item: "twilightforest:charm_of_life_1" }
+				{ id: "5114000000000523", type: "item", item: "minecraft:golden_apple", count: 2 }
+			]
 		}
 		{
 			id: "5114000000000600"
@@ -117,7 +136,10 @@
 				{ id: "5114000000000611", type: "advancement", advancement: "twilightforest:progress_ur_ghast", criterion: "", title: "Pokonaj Ur-Ghasta" }
 				{ id: "5114000000000612", type: "advancement", advancement: "twilightforest:progress_glacier", criterion: "", title: "Pokonaj Snow Queen" }
 			]
-			rewards: [{ id: "5114000000000620", type: "xp", xp: 100 }]
+			rewards: [
+				{ id: "5114000000000621", type: "item", item: "twilightforest:magic_beans" }
+				{ id: "5114000000000622", type: "item", item: "minecraft:golden_apple", count: 3 }
+			]
 		}
 		{
 			id: "5114000000000700"
@@ -137,7 +159,10 @@
 				{ id: "5114000000000710", type: "item", item: "twilightforest:lamp_of_cinders" }
 				{ id: "5114000000000711", type: "advancement", advancement: "twilightforest:progress_castle", criterion: "", title: "Dotrzyj do Final Castle" }
 			]
-			rewards: [{ id: "5114000000000720", type: "xp", xp: 100 }]
+			rewards: [
+				{ id: "5114000000000721", type: "item", item: "twilightforest:uncrafting_table" }
+				{ id: "5114000000000722", type: "item", item: "twilightforest:charm_of_life_2" }
+			]
 		}
 		{
 			id: "5114000000000800"
@@ -159,7 +184,10 @@
 				{ id: "5114000000000810", type: "dimension", dimension: "aether:the_aether" }
 				{ id: "5114000000000811", type: "item", item: "aether:cold_parachute" }
 			]
-			rewards: [{ id: "5114000000000820", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5114000000000821", type: "item", item: "aether:zanite_gemstone", count: 4 }
+				{ id: "5114000000000822", type: "item", item: "aether:ambrosium_shard", count: 8 }
+			]
 		}
 		{
 			id: "5114000000000900"
@@ -177,7 +205,10 @@
 				{ id: "5114000000000910", type: "item", item: "aether:altar" }
 				{ id: "5114000000000911", type: "item", item: "aether:enchanted_gravitite" }
 			]
-			rewards: [{ id: "5114000000000920", type: "xp", xp: 40 }]
+			rewards: [
+				{ id: "5114000000000921", type: "item", item: "aether:zanite_pickaxe" }
+				{ id: "5114000000000922", type: "item", item: "aether:healing_stone", count: 6 }
+			]
 		}
 		{
 			id: "5114000000000A00"
@@ -194,7 +225,10 @@
 			]
 			dependencies: ["5114000000000900"]
 			tasks: [{ id: "5114000000000A10", type: "advancement", advancement: "aether:bronze_dungeon", criterion: "", title: "Pokonaj Slidera" }]
-			rewards: [{ id: "5114000000000A20", type: "xp", xp: 50 }]
+			rewards: [
+				{ id: "5114000000000A21", type: "item", item: "aether:victory_medal", count: 5 }
+				{ id: "5114000000000A22", type: "item", item: "aether:healing_stone", count: 4 }
+			]
 		}
 		{
 			id: "5114000000000B00"
@@ -214,7 +248,12 @@
 				{ id: "5114000000000B10", type: "advancement", advancement: "aether:silver_dungeon", criterion: "", title: "Pokonaj Valkyrie Queen" }
 				{ id: "5114000000000B11", type: "advancement", advancement: "aether:gold_dungeon", criterion: "", title: "Pokonaj Sun Spirita" }
 			]
-			rewards: [{ id: "5114000000000B20", type: "xp", xp: 100 }]
+			rewards: [
+				{ id: "5114000000000B21", type: "item", item: "aether:incubator" }
+				{ id: "5114000000000B22", type: "item", item: "aether:blue_moa_egg" }
+				{ id: "5114000000000B23", type: "item", item: "aether:ambrosium_shard", count: 8 }
+				{ id: "5114000000000B24", type: "item", item: "aether:aechor_petal", count: 4 }
+			]
 		}
 		{
 			id: "5114000000000C00"
@@ -231,7 +270,10 @@
 			]
 			dependencies: ["5114000000000100"]
 			tasks: [{ id: "5114000000000C10", type: "item", item: "blue_skies:zeal_lighter" }]
-			rewards: [{ id: "5114000000000C20", type: "xp", xp: 20 }]
+			rewards: [
+				{ id: "5114000000000C21", type: "item", item: "blue_skies:pine_fruit", count: 8 }
+				{ id: "5114000000000C22", type: "item", item: "minecraft:golden_apple" }
+			]
 		}
 		{
 			id: "5114000000000D00"
@@ -248,7 +290,7 @@
 			]
 			dependencies: ["5114000000000C00"]
 			tasks: [{ id: "5114000000000D10", type: "dimension", dimension: "blue_skies:everbright" }]
-			rewards: [{ id: "5114000000000D20", type: "xp", xp: 20 }]
+			rewards: [{ id: "5114000000000D21", type: "item", item: "blue_skies:pyrope_gem", count: 5 }]
 		}
 		{
 			id: "5114000000000E00"
@@ -265,7 +307,7 @@
 			]
 			dependencies: ["5114000000000C00"]
 			tasks: [{ id: "5114000000000E10", type: "dimension", dimension: "blue_skies:everdawn" }]
-			rewards: [{ id: "5114000000000E20", type: "xp", xp: 20 }]
+			rewards: [{ id: "5114000000000E21", type: "item", item: "blue_skies:pyrope_gem", count: 5 }]
 		}
 		{
 			id: "5114000000000F00"
@@ -283,7 +325,10 @@
 			]
 			dependencies: ["5114000000000D00", "5114000000000E00"]
 			tasks: [{ id: "5114000000000F10", type: "item", item: "blue_skies:aquite" }]
-			rewards: [{ id: "5114000000000F20", type: "xp", xp: 30 }]
+			rewards: [
+				{ id: "5114000000000F21", type: "item", item: "blue_skies:cooked_monitor_tail", count: 8 }
+				{ id: "5114000000000F22", type: "item", item: "blue_skies:aquite_pickaxe" }
+			]
 		}
 		{
 			id: "5114000000001000"
@@ -302,7 +347,10 @@
 			]
 			dependencies: ["5114000000000F00"]
 			tasks: [{ id: "5114000000001010", type: "item", item: "blue_skies:blinding_key", count: 4L }]
-			rewards: [{ id: "5114000000001020", type: "xp", xp: 60 }]
+			rewards: [
+				{ id: "5114000000001021", type: "item", item: "blue_skies:warding_pearl", count: 2 }
+				{ id: "5114000000001022", type: "item", item: "blue_skies:diopside_gem", count: 3 }
+			]
 		}
 		{
 			id: "5114000000001100"
@@ -319,7 +367,11 @@
 			]
 			dependencies: ["5114000000000100"]
 			tasks: [{ id: "5114000000001110", type: "item", item: "deeperdarker:heart_of_the_deep" }]
-			rewards: [{ id: "5114000000001120", type: "xp", xp: 80 }]
+			rewards: [
+				{ id: "5114000000001121", type: "item", item: "minecraft:phantom_membrane", count: 4 }
+				{ id: "5114000000001122", type: "item", item: "minecraft:echo_shard" }
+				{ id: "5114000000001123", type: "item", item: "minecraft:golden_apple", count: 2 }
+			]
 		}
 		{
 			id: "5114000000001200"
@@ -339,7 +391,10 @@
 				{ id: "5114000000001210", type: "dimension", dimension: "deeperdarker:otherside" }
 				{ id: "5114000000001211", type: "item", item: "deeperdarker:reinforced_echo_shard" }
 			]
-			rewards: [{ id: "5114000000001220", type: "xp", xp: 100 }]
+			rewards: [
+				{ id: "5114000000001221", type: "item", item: "deeperdarker:soul_crystal" }
+				{ id: "5114000000001222", type: "item", item: "deeperdarker:warden_carapace", count: 4 }
+			]
 		}
 	]
 	quest_links: [ ]
