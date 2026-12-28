@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:q/botania/stripped_dreamwood_post"
+    }
+  ],
+  "pattern": [
+    "W",
+    "W",
+    "W"
+  ],
+  "key": {
+    "W": {
+      "item": "botania:stripped_dreamwood"
+    }
+  },
+  "result": {
+    "item": "everycomp:q/botania/stripped_dreamwood_post",
+    "count": 8
+  }
+}

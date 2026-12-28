@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/ad_astra/strophar_beam"
+    }
+  ],
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "ad_astra:strophar_stem"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/ad_astra/strophar_beam",
+    "count": 2
+  }
+}

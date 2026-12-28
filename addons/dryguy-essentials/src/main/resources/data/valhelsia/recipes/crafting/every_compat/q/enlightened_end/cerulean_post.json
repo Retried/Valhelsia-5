@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:q/enlightened_end/cerulean_post"
+    }
+  ],
+  "pattern": [
+    "W",
+    "W",
+    "W"
+  ],
+  "key": {
+    "W": {
+      "item": "enlightened_end:cerulean_log"
+    }
+  },
+  "result": {
+    "item": "everycomp:q/enlightened_end/cerulean_post",
+    "count": 8
+  }
+}

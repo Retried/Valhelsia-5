@@ -88,7 +88,7 @@ ServerEvents.recipes(event => {
     'mekanism:crushing/biofuel/jungle_sapling',
     'mekanism:crushing/biofuel/acacia_sapling',
     'mekanism:crushing/biofuel/dark_oak_sapling',
-    'mekanism:crushing/biofuel/mangrove_sapling',
+    'mekanism:crushing/biofuel/mangrove_propagule',
 
     // Leaves
     //'mekanism:crushing/biofuel/oak_leaves',

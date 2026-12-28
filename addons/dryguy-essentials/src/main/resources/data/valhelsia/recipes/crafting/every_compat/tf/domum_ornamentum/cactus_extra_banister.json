@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:tf/domum_ornamentum/cactus_extra_banister"
+    }
+  ],
+  "pattern": [
+    "SPS",
+    "R R"
+  ],
+  "key": {
+    "P": {
+      "item": "domum_ornamentum:cactus_extra"
+    },
+    "S": {
+      "item": "minecraft:oak_slab"
+    },
+    "R": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "everycomp:tf/domum_ornamentum/cactus_extra_banister",
+    "count": 3
+  }
+}

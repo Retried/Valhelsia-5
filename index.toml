@@ -3270,7 +3270,7 @@ hash = "bcfccc2818ed462ceebd776a6cbe9233beb81677c2cf9170a7a57628e57680dc"
 
 [[files]]
 file = "kubejs/assets/valhelsia/lang/en_us.json"
-hash = "420b681f84446ebecba6400ebf52055aa3a8babd35f4d263d07bbc41a260e692"
+hash = "167e2331de92a13944fc446eb3cacebbc0bcf3bdcd2c7999a4238115117bce6b"
 
 [[files]]
 file = "kubejs/assets/valhelsia/tips/abacus.json"
@@ -3481,10 +3481,6 @@ file = "kubejs/assets/valhelsia_tweaks/lang/en_us.json"
 hash = "1ecae4d08b0bdeacf62ad3fb73cc885645b725b504b8599f00f6c5c2bd49f079"
 
 [[files]]
-file = "kubejs/client_scripts/cut_post_models.js"
-hash = "2b668fd107c8f4abffa906ad05ce53675962aa250e2d1499f011fd52bf71ca6d"
-
-[[files]]
 file = "kubejs/client_scripts/item_tooltip.js"
 hash = "0a8fe3d4dedea91eadb11380e57f1103d50784049cef9bf7c2b46df326673bb8"
 
@@ -3573,28 +3569,12 @@ file = "kubejs/server_scripts/advancements/remove.js"
 hash = "a06174a8e9b3eb5dd97e0b28afa1f94723e9e68b613c61af7b05ed20b8fc21c1"
 
 [[files]]
-file = "kubejs/server_scripts/config.js"
-hash = "4e0d140e8893258db379129afc589729fa9e0ec3b5b98d3e27e160d528bce4f6"
-
-[[files]]
 file = "kubejs/server_scripts/constants.js"
-hash = "d7bb17fc59bd591b9c27e33dea4b5e57885e9b2e889d0506f7176ab5f64937bb"
-
-[[files]]
-file = "kubejs/server_scripts/dev/commands.js"
-hash = "eb9f1cf804c0f80286a4d79c97af31d55780a64bbfef0e7edb0a7ad3d7d614d6"
-
-[[files]]
-file = "kubejs/server_scripts/dev/tips.js"
-hash = "31435c753bea84ad6311f2151b22ebe7c884ac6543f51696d4985f7e598f3a4c"
+hash = "596d1ed102e364f680e455e44d703ee2852a12b39bab9c4dd0de1c954f29275e"
 
 [[files]]
 file = "kubejs/server_scripts/first_start.js"
 hash = "a37ba5268efd18903ec377d95b9c67efcac4365564d068ad9c8edb9de36e23ea"
-
-[[files]]
-file = "kubejs/server_scripts/functions.js"
-hash = "56698991865e1f49d4f72b32ca89f717ef005b80a410b6fdf16363de9ee34613"
 
 [[files]]
 file = "kubejs/server_scripts/loot_tables/blocks.js"
@@ -3613,10 +3593,6 @@ file = "kubejs/server_scripts/recipes/alloying.js"
 hash = "74838cb6e9ad2fe5feb9162add0cecdfecf2aa1374a71b77af5f32bac3491efd"
 
 [[files]]
-file = "kubejs/server_scripts/recipes/arsnouveau.js"
-hash = "64e0cdc5178a91d2cfd188252954dd9fc35e3604d6912f46f2b203749a1887af"
-
-[[files]]
 file = "kubejs/server_scripts/recipes/botania.js"
 hash = "9930d57b79e212cf958f0a8834881b938c99b0dfcff506983a989b0a9836e661"
 
@@ -3630,11 +3606,7 @@ hash = "4a54f27da11e2f7a41d349062d68fdd59bb0e11f01dce6672e18ff7ae6f4f980"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/crushing.js"
-hash = "538f7fbfad081a456a2f849b821d4249c434121c98d93be4dbc2d10c35336945"
-
-[[files]]
-file = "kubejs/server_scripts/recipes/everycompat.js"
-hash = "440f80f7d4eb36d524118af267508189826665343f8a2f817b9df584541e0ac4"
+hash = "ed3fb70bac6c59026d18933f1d662c410004de7fdcbb5fb340c377a64f833f9a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/farmersdelight.js"
@@ -3642,7 +3614,7 @@ hash = "db88727d9348f5d5516b06b6434ffe63f3687a064eaecf852aeec001f4bee65a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/immersiveengineering.js"
-hash = "573a93c95d040a3096eb19a6d4b2be6efc09ce9a4ec3bd4836e0543229e26c88"
+hash = "c4801094fb301252b08315bf7fad5babe1c96cbe0df822ae1ddcaedec98ba93b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/integrateddynamics.js"
@@ -3654,7 +3626,7 @@ hash = "415fed6b61b9aeb9036045cedbc0e39c7d4ab1d39a3c45beebe45038eacb3a88"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism.js"
-hash = "62aad23096908c85dd42c7cdee21978471a3c2f9a64bc511d8b7878d32e76344"
+hash = "300307bfbb718416e6a81afe8d9c1219f5e1921bc18f5bcba26a6f16f6ed0da3"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/polishing.js"
@@ -3666,15 +3638,11 @@ hash = "9f8d2680727f237170cdf82807d38c94a01098be997533c11efd1b55c612fe1a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "05ee3116ea2bd224ad2a6b0c75e408006fef9daec6bc04aade4e251524caf27d"
+hash = "05c03972d1e335a24cb6b5514d5626151e6489bfa413fa81e68d8db077674151"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
-hash = "264227c82f4672bd1604f12b5d9e8fe8b7ea7ef6dd2b0f9772843937664cccf1"
-
-[[files]]
-file = "kubejs/server_scripts/recipes/sawing.js"
-hash = "f522bf5b7aa79a39d39723e5214a4718a2b35c1b2cff26eb2ad37f4f501c2a04"
+hash = "3b4582fb91a548101161464af61b80ac4ea48ef73e18dc88916d25e8c6be1d18"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shaped.js"
@@ -3686,7 +3654,7 @@ hash = "77955d047a373be7991643c8f4c695c466eafb9feb3d80904d03e4ba77d48b37"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/smelting.js"
-hash = "1192fe1f06edd6714a3ed676723dd14e6d1308064f3d8ef347e5e61aa4bc707f"
+hash = "7e5ad805802ca4467f15ec1fbf6b30884b397f7d1488092d25a678efd098eea8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/smithing.js"
@@ -3698,7 +3666,7 @@ hash = "fa1addfa985682eb1b3e30049bf72d99e180b6d6237485cec9a50735c4ce8b5c"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
-hash = "00d234eaa6358e47db389f9360b4273c989921f611a59c5dc7c871dc9327b5a9"
+hash = "c4676c2a0b401cf7a54cc0df6f8fafc2907a2ab1a4dc623d7c8cfac7dbb62fb6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags_remove.js"
@@ -3706,7 +3674,7 @@ hash = "2809b4d4b724bc67e8a1f89d051642eddf9d84c7efc6a86bede1184a5686e1cb"
 
 [[files]]
 file = "kubejs/server_scripts/tags/entity_type_tags.js"
-hash = "44a15f1124a2b66304b6461fdcf4c31b061e885c26c7a1d84dc65ae54048d946"
+hash = "8780768c4136c62639d8cee7a02b04dba413a4ca33b6f5d00756ecc4e6e75dfa"
 
 [[files]]
 file = "kubejs/server_scripts/tags/fluid_tags.js"
@@ -3714,15 +3682,7 @@ hash = "8b6b94fecef97823e7d73df12001b017c49144d802ac61691b7534032521c634"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item_tags.js"
-hash = "e849caaeb5d1bf0c45036103a25320722b9e7ba445683514d744e4b4b93c5cb6"
-
-[[files]]
-file = "kubejs/server_scripts/tags/item_tags_remove.js"
-hash = "601985daf1ecacd9988587172292396a8c6e45afa2f64f78ccc3295f336e324d"
-
-[[files]]
-file = "kubejs/server_scripts/tags/misc_tags.js"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "4b9f4c6a8af58f35b0ea6b8ebf500250e509f6cff6a081ba4f18ceaeee50fa75"
 
 [[files]]
 file = "kubejs/startup_scripts/brewing.js"
@@ -3730,7 +3690,7 @@ hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
 
 [[files]]
 file = "kubejs/startup_scripts/misc.js"
-hash = "45c00119aaaeeee892d0571c5d78101abf1f4074fdd3c1042e7a1653d2205226"
+hash = "9d9896d72cb27ea281a1e724ea82c1d84f30428e1a082325448d615c83d73e3b"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"
@@ -4313,8 +4273,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.2.0.jar"
-hash = "d84ead7e8f4c6c18a1ba3c53467d73c42d6af088afc90b4ce524fbab203b5cd4"
+file = "mods/dryguy_essentials-1.3.0.jar"
+hash = "8883d0df51fd0ecfc4dd192d2f60fd7ff92d7c7994fe633a2f9136a811acb435"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"

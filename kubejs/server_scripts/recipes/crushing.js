@@ -78,8 +78,6 @@
   // Note: Only remove recipes here if they're being replaced immediately afterwards in this script.
   // For removal of crushing/milling recipes with no replacement, use remove.js instead.
   [
-    'create:compat/ae2/milling/ender_pearl',
-    'create:compat/neapolitan/crushing/ice',
     'create:crushing/netherrack',
     'create:crushing/nether_wart_block',
     'create:milling/granite',
@@ -213,8 +211,10 @@
   mill('ae2:ender_dust', '#forge:ender_pearls');
   mill('forbidden_arcanus:arcane_crystal_dust', '#forge:gems/arcane_crystal');
   mill('9x forbidden_arcanus:arcane_crystal_dust_speck', '#forge:dusts/arcane_crystal');
-  mill('galosphere_delight:allurite_shiny_powder', 'galosphere:allurite_shard');
-  mill('galosphere_delight:lumiere_shiny_powder', 'galosphere:lumiere_shard');
+  if (Platform.isLoaded('galosphere_delight')) {
+    mill('galosphere_delight:allurite_shiny_powder', 'galosphere:allurite_shard');
+    mill('galosphere_delight:lumiere_shiny_powder', 'galosphere:lumiere_shard');
+  }
   mill('1x mekanism:sawdust', 'biomesoplenty:dead_branch');
   mill('3x neapolitan:ice_cubes', 'minecraft:ice', Item.of('3x neapolitan:ice_cubes').withChance(0.25));
 });

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:q/atmospheric/grimwood_post"
+    }
+  ],
+  "pattern": [
+    "P"
+  ],
+  "key": {
+    "P": {
+      "item": "atmospheric:grimwood_post"
+    }
+  },
+  "result": {
+    "item": "everycomp:q/atmospheric/grimwood_post",
+    "count": 1
+  }
+}

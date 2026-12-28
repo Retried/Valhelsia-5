@@ -1,0 +1,7 @@
+{
+  "parent": "valhelsia_structures:block/cut_post_3",
+  "textures": {
+    "post_side": "ad_astra:block/strophar_stem",
+    "post_end": "ad_astra:block/strophar_stem"
+  }
+}

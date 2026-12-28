@@ -10,7 +10,6 @@
  * 
  * These are mostly for recipe input unification, but sometimes have other uses.
  * 
- * @see item_tags_remove.js
  * @copyright Valhelsia Inc 2022-2024
  */
 
@@ -47,7 +46,6 @@ ServerEvents.tags('item', event => {
 
   event.add('modpack:furnaces', [
     'minecraft:furnace',
-    'nethersdelight:furnace',
     'quark:deepslate_furnace',
     'quark:blackstone_furnace',
   ]);
@@ -220,7 +218,7 @@ ServerEvents.tags('item', event => {
   ]);
   
   event.add('modpack:spools/rope', [
-    'immersiveengineering:wirecoil_rope',
+    'immersiveengineering:wirecoil_structure_rope',
   ]);
 
   event.add('modpack:spools/steel', [
@@ -319,7 +317,6 @@ ServerEvents.tags('item', event => {
   event.add('forge:ingots', [
     'createdeco:cast_iron_ingot',
     'enlightened_end:bismuth_ingot',
-    'enlightened_end:starsteel_ingot',
     'irons_spellbooks:arcane_ingot',
     'malum:soul_stained_steel_ingot',
     'moreminecarts:silica_steel',
@@ -342,9 +339,6 @@ ServerEvents.tags('item', event => {
     'spirit:soul_steel_ingot',
   ]);
 
-  event.add('forge:ingots/starsteel', [
-    'enlightened_end:starsteel_ingot',
-  ]);
   // ----- Storage Blocks -----
   event.add('forge:storage_blocks', [
     'enlightened_end:adamantite_block',
@@ -355,7 +349,6 @@ ServerEvents.tags('item', event => {
     'enlightened_end:raw_bismuth_block',
     'enlightened_end:raw_irradium_block',
     'enlightened_end:stardust_block',
-    'enlightened_end:starsteel_block',
     'malum:block_of_hex_ash',
     'malum:block_of_raw_soulstone',
     'malum:block_of_soulstone',
@@ -412,10 +405,6 @@ ServerEvents.tags('item', event => {
     'enlightened_end:stardust_block',
   ]);
 
-  event.add('forge:storage_blocks/starsteel', [
-    'enlightened_end:starsteel_block',
-  ]);
-
   event.add('forge:storage_blocks/silica_steel', [
     'moreminecarts:silica_steel_block',
   ]);
@@ -423,7 +412,6 @@ ServerEvents.tags('item', event => {
   // ----- Nuggets -----
   event.add('forge:nuggets', [
     'enlightened_end:bismuth_nugget',
-    'enlightened_end:starsteel_nugget',
   ]);
 
   event.add('forge:nuggets/bismuth', [
@@ -432,10 +420,6 @@ ServerEvents.tags('item', event => {
 
   event.add('forge:nuggets/soul_steel', [
     'malum:soul_stained_steel_nugget',
-  ]);
-
-  event.add('forge:nuggets/starsteel', [
-    'enlightened_end:starsteel_nugget',
   ]);
 
   // ----- Dusts -----
@@ -787,8 +771,8 @@ ServerEvents.tags('item', event => {
     'blue_skies:pine_fruit_seeds',
   ]);
 
-  event.add('forge:seeds/scalebloom', [
-    'blue_skies:scalebloom_seeds',
+  event.add('forge:seeds/scalefruit', [
+    'blue_skies:scalefruit_seeds',
   ]);
 
   event.add('forge:seeds/tea', [
@@ -810,8 +794,8 @@ ServerEvents.tags('item', event => {
   // ----- Mod-specific Tags -----
 
   // Applied Energistics 2
-  event.add('ae2:all_quartz_dusts', [
-    'mekanism:quartz_dust',
+  event.add('ae2:all_quartz_dust', [
+    'mekanism:dust_quartz',
   ]);
 
   event.add('ae2:can_remove_color', [

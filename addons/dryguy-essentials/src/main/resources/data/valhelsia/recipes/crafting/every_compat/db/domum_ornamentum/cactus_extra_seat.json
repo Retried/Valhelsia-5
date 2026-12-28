@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/domum_ornamentum/cactus_extra_seat"
+    }
+  ],
+  "pattern": [
+    "P",
+    "F"
+  ],
+  "key": {
+    "P": {
+      "item": "domum_ornamentum:cactus_extra"
+    },
+    "F": {
+      "item": "minecraft:oak_fence"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/domum_ornamentum/cactus_extra_seat",
+    "count": 2
+  }
+}

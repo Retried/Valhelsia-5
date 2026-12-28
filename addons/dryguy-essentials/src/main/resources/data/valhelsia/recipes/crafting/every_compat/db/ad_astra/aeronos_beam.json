@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/ad_astra/aeronos_beam"
+    }
+  ],
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "ad_astra:aeronos_stem"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/ad_astra/aeronos_beam",
+    "count": 2
+  }
+}

@@ -160,8 +160,6 @@ ServerEvents.recipes(event => {
     event.remove({id: `darkerdepths:${metal}_ingot_from_blasting_limestone_${metal}_ore`});
     event.remove({id: `darkerdepths:${metal}_ingot_from_smelting_aridrock_${metal}_ore`});
     event.remove({id: `darkerdepths:${metal}_ingot_from_smelting_limestone_${metal}_ore`});
-    event.remove({id: `minecraft:${metal}_ingot_from_blasting_sculk_stone_${metal}_ore`}); // Deeper and Darker uses the wrong namespace.
-    event.remove({id: `minecraft:${metal}_ingot_from_smelting_sculk_stone_${metal}_ore`}); // Deeper and Darker uses the wrong namespace.
   });
   
   ['coal', 'diamond', 'redstone'].forEach((mineral) => {
@@ -171,8 +169,22 @@ ServerEvents.recipes(event => {
     event.remove({id: `darkerdepths:${mineral}_from_blasting_limestone_${mineral}_ore`});
     event.remove({id: `darkerdepths:${mineral}_from_smelting_aridrock_${mineral}_ore`});
     event.remove({id: `darkerdepths:${mineral}_from_smelting_limestone_${mineral}_ore`});
-    event.remove({id: `minecraft:${mineral}_from_blasting_sculk_stone_${mineral}_ore`}); // Deeper and Darker uses the wrong namespace.
-    event.remove({id: `minecraft:${mineral}_from_smelting_sculk_stone_${mineral}_ore`}); // Deeper and Darker uses the wrong namespace.
+  });
+
+  // Deeper and Darker smelts its metal ores into raw metal, while the merged recipes above already give an ingot.
+  ['sculk_stone', 'gloomslate'].forEach((stone) => {
+    ['copper', 'gold', 'iron'].forEach((metal) => {
+      event.remove({id: `deeperdarker:raw_${metal}_from_blasting_${stone}_${metal}_ore`});
+      event.remove({id: `deeperdarker:raw_${metal}_from_smelting_${stone}_${metal}_ore`});
+    });
+
+    ['coal', 'diamond', 'redstone'].forEach((mineral) => {
+      event.remove({id: `deeperdarker:${mineral}_from_blasting_${stone}_${mineral}_ore`});
+      event.remove({id: `deeperdarker:${mineral}_from_smelting_${stone}_${mineral}_ore`});
+    });
+
+    event.remove({id: `deeperdarker:lapis_lazuli_from_blasting_${stone}_lapis_ore`});
+    event.remove({id: `deeperdarker:lapis_lazuli_from_smelting_${stone}_lapis_ore`});
   });
 
   // Remove IE smelting / blasting of dusts (duplicates - Mekanism has recipes that use tags).
@@ -207,7 +219,7 @@ ServerEvents.recipes(event => {
     'ad_astra:recipes/coal_from_blasting_glacio_coal_ore',
     'ad_astra:recipes/coal_from_smelting_glacio_coal_ore',
     'ad_astra:recipes/coal_from_blasting_venus_coal_ore',
-    'ad_astra:recipes/coal_from_smelting_vnus_coal_ore',
+    'ad_astra:recipes/coal_from_smelting_venus_coal_ore',
 
     'ad_astra:recipes/copper_ingot_from_blasting_glacio_copper_ore',
     'ad_astra:recipes/copper_ingot_from_smelting_glacio_copper_ore',
@@ -251,12 +263,6 @@ ServerEvents.recipes(event => {
     'darkerdepths:silver_ingot_from_blasting_aridrock_silver_ore',
     'darkerdepths:silver_ingot_from_blasting_limestone_silver_ore',
 
-    // Deeper and Darker (uses the wrong namespace)
-    'minecraft:copper_ingot_from_blasting_sculk_stone_copper_ore',
-    'minecraft:copper_ingot_from_smelting_sculk_stone_copper_ore',
-    'minecraft:lapis_lazuli_from_blasting_sculk_stone_lapis_ore',
-    'minecraft:lapis_lazuli_from_smelting_sculk_stone_lapis_ore',
-
     // Farmer's Delight
     'farmersdelight:bread_from_smelting',
     'farmersdelight:bread_from_smoking',
@@ -269,7 +275,7 @@ ServerEvents.recipes(event => {
 
     // Immersive Engineering
     'immersiveengineering:smelting/ingot_silver2',
-    'immersiveengineering:smelting/ingot_silver_from_blasting_2',
+    'immersiveengineering:smelting/ingot_silver_from_blasting2',
 
     // MineColonies
     'minecolonies:baked_bread',

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/forbidden_arcanus/fungyss_beam"
+    }
+  ],
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "forbidden_arcanus:fungyss_stem"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/forbidden_arcanus/fungyss_beam",
+    "count": 2
+  }
+}

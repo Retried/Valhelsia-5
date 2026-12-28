@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/valhelsia_structures/lapidified_jungle_beam"
+    }
+  ],
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "valhelsia_structures:lapidified_jungle_log"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/valhelsia_structures/lapidified_jungle_beam",
+    "count": 2
+  }
+}

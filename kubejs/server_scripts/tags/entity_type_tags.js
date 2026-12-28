@@ -63,7 +63,6 @@ ServerEvents.tags('entity_type', event => {
     'alexsmobs:underminer',
     'aquamirae:captain_cornelia',
     'aquamirae:tortured_soul',
-    'environmental:zombie_deer',
     'goblintraders:goblin_trader',
     'goblintraders:vein_goblin_trader',
     'minecolonies:mummy',

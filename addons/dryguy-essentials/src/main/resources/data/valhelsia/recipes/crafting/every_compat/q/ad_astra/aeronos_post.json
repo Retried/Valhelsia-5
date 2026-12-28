@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:q/ad_astra/aeronos_post"
+    }
+  ],
+  "pattern": [
+    "W",
+    "W",
+    "W"
+  ],
+  "key": {
+    "W": {
+      "item": "ad_astra:aeronos_stem"
+    }
+  },
+  "result": {
+    "item": "everycomp:q/ad_astra/aeronos_post",
+    "count": 8
+  }
+}

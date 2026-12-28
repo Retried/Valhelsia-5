@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:sd/domum_ornamentum/cactus_extra_half_drawers_4"
+    }
+  ],
+  "pattern": [
+    "CSC",
+    "SPS",
+    "CSC"
+  ],
+  "key": {
+    "P": {
+      "item": "domum_ornamentum:cactus_extra"
+    },
+    "S": {
+      "item": "minecraft:oak_slab"
+    },
+    "C": {
+      "tag": "forge:chests/wooden"
+    }
+  },
+  "result": {
+    "item": "everycomp:sd/domum_ornamentum/cactus_extra_half_drawers_4",
+    "count": 4
+  }
+}

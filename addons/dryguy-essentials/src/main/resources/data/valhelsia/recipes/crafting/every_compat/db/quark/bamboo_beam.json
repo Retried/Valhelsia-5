@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/quark/bamboo_beam"
+    }
+  ],
+  "pattern": [
+    "LL",
+    "LL"
+  ],
+  "key": {
+    "L": {
+      "item": "quark:stripped_bamboo_block"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/quark/bamboo_beam",
+    "count": 4
+  }
+}

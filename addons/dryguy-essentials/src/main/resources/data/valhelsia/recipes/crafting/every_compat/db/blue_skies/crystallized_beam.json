@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/blue_skies/crystallized_beam"
+    }
+  ],
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": {
+      "item": "blue_skies:crystallized_log"
+    }
+  },
+  "result": {
+    "item": "everycomp:db/blue_skies/crystallized_beam",
+    "count": 2
+  }
+}

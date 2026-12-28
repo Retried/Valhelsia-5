@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "everycomp:db/ars_nouveau/archwood_beam"
+    }
+  ],
+  "pattern": [
+    "L",
+    "L"
+  ],
+  "key": {
+    "L": [
+      {
+        "item": "ars_nouveau:blue_archwood_log"
+      },
+      {
+        "item": "ars_nouveau:green_archwood_log"
+      },
+      {
+        "item": "ars_nouveau:purple_archwood_log"
+      },
+      {
+        "item": "ars_nouveau:red_archwood_log"
+      }
+    ]
+  },
+  "result": {
+    "item": "everycomp:db/ars_nouveau/archwood_beam",
+    "count": 2
+  }
+}

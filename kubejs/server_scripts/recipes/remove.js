@@ -12,12 +12,11 @@
  * it is preferable to use replace instead of remove, if practical.
  * @see replace.js
  * 
- * The Alloying, Crushing, Sawing, and Smelting scripts also remove relevant recipes in the same script
+ * The Alloying, Crushing, and Smelting scripts also remove relevant recipes in the same script
  * if immediately creating a new recipe that is intended to replace that recipe
  * (typically to add multi-mod support for a recipe).
  * @see alloying.js
  * @see crushing.js
- * @see sawing.js
  * @see smelting.js
  * 
  * @copyright Valhelsia Inc 2022-2024
@@ -35,7 +34,6 @@ ServerEvents.recipes(event => {
     'minecraft:daylight_detector', // AE2 provides a better alternative.
     'minecraft:furnace_minecart', // Replaced with new recipe.
     'minecraft:ladder',
-    'minecraft:furnace', // Quark provides an alternative.
 
     // Ad Astra
     'ad_astra:compressing/iron_plate_from_compressing_iron_ingot',
@@ -249,11 +247,6 @@ ServerEvents.recipes(event => {
 
     'quark:tweaks/crafting/utility/misc/easy_sticks', // Conflicts with beam recipes.
     'quark:tweaks/crafting/utility/misc/furnace_minecart', // Merged into one recipe.
-    'quark:tweaks/crafting/furnaces/blackstone_minecart', 
-    'quark:tweaks/crafting/furnaces/blackstone_minecart_tweaked',
-    'quark:tweaks/crafting/furnaces/deepslate_minecart',
-    'quark:tweaks/crafting/furnaces/deepslate_minecart_tweaked', 
-
 
     // Quark Oddities
     'quark:oddities/crafting/backpack', // Removed entirely.
