@@ -11,6 +11,8 @@
 /mods/*.jar
 # Our own mod, built in addons/dryguy-essentials
 !/mods/dryguy_essentials-*.jar
+# Trackwork backport without the files that may not be shared, see docs/mod-list.md
+!/mods/trackwork-*-code.jar
 /mods/*.jar.disabled
 
 # Build output of our own mod

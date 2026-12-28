@@ -1,0 +1,8 @@
+name = "Trackwork 1.2.3 (textures, models and sounds)"
+filename = "trackwork-assets.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FXDpZRJG/versions/i5GpwEF8/trackwork-1.20.1-1.2.3.jar"
+hash-format = "sha256"
+hash = "4025cf76f1dd0152edb3954676ac9997ace75b744cd325baee9eba77bc1a944d"

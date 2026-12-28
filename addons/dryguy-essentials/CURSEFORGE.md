@@ -35,6 +35,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **Smarter Contraption Storage 1.3.2.** Items collected into empty Storage Drawers stay after the contraption is taken apart, compacting drawers keep their full capacity, and the Sophisticated Backpacks magnet no longer duplicates items. Keep `AutoDumping = false` in the config of that mod: it can delete fluids and empty buckets, and this fix does not cover it.
 - **Create: Dreams n' Desires 1.2c.** Players can break blocks on a dedicated server again, a Giant Gear on a chunk border no longer freezes world loading, and a Brass Gearbox no longer crashes the client. Also fixes the Modular Drill heads and its missing model, the Excavation Drill, Deforester Saw, Block Zapper, Jetpack and Item Stockpile.
 - **Create Hypertube 0.6.0 with Valkyrien Skies 2.4.x.** Tubes work on rotated and moving ships: the ride, the camera and the exit follow the ship, and so do accelerators and detectors.
+- **Valkyrien Skies 2.4.12.** Removing a ship with two or more disabled collision pairs, such as a vehicle with Trackwork sprockets, no longer kills the physics thread and freezes the world.
 - **Open Parties and Claims 0.34.x.** Spawner farms in forceloaded chunks work while nobody is near, and forceloads work right after a server restart. Spawners stop at 100 of their mobs in any 3x3 chunks.
 - **Ad Astra 1.12.7 and newer 1.12.x.** Space stations always have air and a safe temperature. Planets are unchanged.
 
@@ -42,6 +43,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 
 - Just Enough Resources shows villager trades that it used to skip.
 - Immersive Engineering machines appear in EMI and JEI on servers.
+- Trackwork 1.2.4 (backport): tracks are drawn as soon as the vehicle is assembled. A build without assets can take them from the original jar in `trackwork/trackwork-assets.jar`.
 - Vivid Colors: more vivid world colors without shaders. With Embeddium 0.3.43 or newer there is a slider in Video Settings, Quality. Without it, change `vividColorsStrength` in `config/dryguy_essentials-client.toml`. 0 turns it off.
 
 ## Good to know

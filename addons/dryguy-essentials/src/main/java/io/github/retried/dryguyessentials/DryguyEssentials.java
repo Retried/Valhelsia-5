@@ -4,6 +4,7 @@ import io.github.retried.dryguyessentials.dreamsdesires.InvertedTools;
 import io.github.retried.dryguyessentials.oldplants.OldPlantNames;
 import io.github.retried.dryguyessentials.oldworld.OldWorldFix;
 import io.github.retried.dryguyessentials.spawner.SpawnerFix;
+import io.github.retried.dryguyessentials.trackwork.TrackworkAssets;
 import io.github.retried.dryguyessentials.vividcolors.VividColors;
 import java.util.Arrays;
 import net.minecraftforge.api.distmarker.Dist;
@@ -32,6 +33,9 @@ public final class DryguyEssentials {
         }
         if (Fix.SPAWNER.isActive()) {
             new SpawnerFix();
+        }
+        if (Fix.TRACKWORK.isActive() && FMLEnvironment.dist == Dist.CLIENT) {
+            TrackworkAssets.register();
         }
         if (Fix.VIVID_COLORS.isActive() && FMLEnvironment.dist == Dist.CLIENT) {
             VividColors.register();

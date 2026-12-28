@@ -2,10 +2,10 @@
 
 [English](mod-list.md) | **Polski**
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: nasz mod Dryguy Essentials.
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są dwa pliki jar: nasz mod Dryguy Essentials i kod [Trackwork](#trackwork).
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 367 modów (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 367 modów z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -103,6 +103,21 @@ Pliku `Create-DnDesire-1.19.2-1.2c.Beta Mid-Dev.jar` też nie da się pobrać au
 Szklane rury, którymi gracze i moby szybko podróżują. To nasz port wersji 0.6.0 na 1.19.2. Mod nie dodaje niczego do generowania świata.
 
 Rury działają też na statkach Valkyrien Skies 2, ale na obróconym statku potrzebują [łatki z Dryguy Essentials](../addons/dryguy-essentials/docs/hypertubeships.md).
+
+## Trackwork
+
+Koła i gąsienice do pojazdów Valkyrien Skies 2, napędzane przez Create. Autorem jest Endalion, a [port wersji 1.2.4 na 1.19.2](https://github.com/Retried/trackwork/tree/1.19.2) jest nasz. Mod nie dodaje niczego do generowania świata.
+
+Kod jest na licencji MIT, ale tekstury, modele i dźwięki mają zastrzeżone wszystkie prawa. Dlatego paczka ma dwa pliki:
+
+- `mods/trackwork-1.19.2-1.2.4-code.jar`: sam kod, bez folderu `assets`,
+- `trackwork/trackwork-assets.jar`: oryginalny Trackwork 1.2.3 na 1.20.1, pobierany ze strony autora na Modrinth. Gra bierze z niego tylko wygląd i dźwięki, a dołącza go [Dryguy Essentials](../addons/dryguy-essentials/docs/trackwork.md). **Nie przenoś go do `mods/`.**
+
+Eksport `tools/export-client.py` wkłada ten drugi plik do zipa. Zanim zip trafi do kogoś poza nami, potrzebna jest zgoda autora.
+
+Nowy plik z kodem: `./gradlew build` w repozytorium portu, potem `zip -d <plik>.jar 'assets/*'`, dołączenie `LICENSE.txt` jako `LICENSE_trackwork` i `packwiz refresh`.
+
+Trackwork i Dryguy Essentials muszą być w tej samej wersji u graczy i na serwerze.
 
 ## Create Railways Navigator
 

@@ -2,7 +2,7 @@
 
 **English** | [Polski](mod-list.pl.md)
 
-The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains only one jar file: our own mod, Dryguy Essentials.
+The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains two jar files: our own mod, Dryguy Essentials, and the code of [Trackwork](#trackwork).
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 367 mods (nine of them server-only). Twenty are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
@@ -103,6 +103,21 @@ The file `Create-DnDesire-1.19.2-1.2c.Beta Mid-Dev.jar` cannot be downloaded aut
 Glass tubes that move players and mobs quickly. This is our port of version 0.6.0 to 1.19.2. The mod adds nothing to world generation.
 
 The tubes also work on Valkyrien Skies 2 ships, but on a rotated ship they need the [fix in Dryguy Essentials](../addons/dryguy-essentials/docs/hypertubeships.md) (in Polish).
+
+## Trackwork
+
+Wheels and tracks for Valkyrien Skies 2 vehicles, powered by Create. The author is Endalion; the [port of version 1.2.4 to 1.19.2](https://github.com/Retried/trackwork/tree/1.19.2) is ours. The mod adds nothing to world generation.
+
+The code is under the MIT license, but all rights to the textures, models and sounds are reserved. So the pack has two files:
+
+- `mods/trackwork-1.19.2-1.2.4-code.jar`: only the code, without the `assets` folder,
+- `trackwork/trackwork-assets.jar`: the original Trackwork 1.2.3 for 1.20.1, downloaded from the author's page on Modrinth. The game takes only the look and the sounds from it, through [Dryguy Essentials](../addons/dryguy-essentials/docs/trackwork.md) (in Polish). **Do not move it to `mods/`.**
+
+`tools/export-client.py` puts the second file into the zip. Before the zip goes to anyone else, the author has to agree.
+
+To make a new code file: `./gradlew build` in the repository of the port, then `zip -d <file>.jar 'assets/*'`, add `LICENSE.txt` as `LICENSE_trackwork`, and run `packwiz refresh`.
+
+Trackwork and Dryguy Essentials must be the same version for players and on the server.
 
 ## Create Railways Navigator
 
