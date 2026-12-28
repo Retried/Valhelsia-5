@@ -1,0 +1,162 @@
+# Mod list
+
+**English** | [Polski](mod-list.pl.md)
+
+The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains only one jar file: our own mod, Dryguy Essentials.
+
+- `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
+- `mods/`: 362 mods (nine of them server-only). Twenty are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
+- `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
+
+## Our own builds
+
+These are mods that were ported to Forge 1.19.2 or fixed, under the GPL, LGPL, MIT and Apache licenses. They may be shared together with the license and author credits, and for GPL and LGPL also with the source code of that exact version.
+
+On the list, downloaded from GitHub releases:
+
+| Mod | License | Side | Release |
+|---|---|---|---|
+| Applied Energistics 2 12.10.0 | LGPL-3.0, textures and models CC BY-NC-SA 3.0 | client and server | [forge/v12.10.0](https://github.com/Retried/Applied-Energistics-2/releases/tag/forge/v12.10.0) |
+| BlueMap 5.31-25 | MIT | server | [bluemap-5.31-25](https://github.com/Retried/BlueMap/releases/tag/bluemap-5.31-25) |
+| Carry On 2.1.6 | LGPL-3.0 | client and server | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
+| Chunky 1.5.122 | GPL-3.0 | client and server | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
+| Effortless Building 3.5.1 | LGPL (`LICENSE.txt` file: 2.1, Modrinth page: 3.0) | client and server | [1.19.2-3.5.1](https://github.com/Retried/effortless-building-multi/releases/tag/1.19.2-3.5.1) |
+| Embeddium 0.3.44 | LGPL-3.0 | client | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
+| EMI 1.1.26 | MIT | client and server | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
+| Eureka 1.7.0 | Apache-2.0 | client and server | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
+| FastSuite 7.0.0 | MIT | client and server | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
+| FerriteCore 5.0.4 | MIT | client and server | [build-5.0.4](https://github.com/Retried/FerriteCore/releases/tag/build-5.0.4) |
+| FramedBlocks BlueMap Compat 2.0.2 | MIT | server | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
+| ImmediatelyFast 1.4.1 | LGPL-3.0 | client | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
+| ModernFix 5.28.3 | LGPL-3.0 | client and server | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
+| Nvidium 0.3.1-forge.3 | LGPL-3.0 | client | [0.3.1-forge.3-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.3-mc1.19.2) |
+| Sodium Dynamic Lights 2.0.3 | MIT | client | [2.0.3-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.3-mc1.19.2) |
+| Sodium Extras 2.1.2 | LGPL-3.0 | client | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
+| spark 1.10.208 | GPL-3.0 | client and server | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
+| Valkyrien Sails 0.3.2 | LGPL-3.0 (`LICENSE` file; the mod metadata says MIT) | client and server | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
+| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | client and server | [1.19.2-2.4.12+9660ebb0f6](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B9660ebb0f6) |
+| VMod 1.9.1 | MIT | client and server | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
+
+AE2, Carry On, FastSuite, ModernFix, Valkyrien Skies 2 and its add-ons (Eureka, Valkyrien Sails, VMod) must be the same version for players and on the server. AE2, FastSuite and Valkyrien Skies 2 also require Forge 43.5.2 or newer.
+
+Do not replace a file in an existing release. The list contains its checksum, so installation would stop working. A new build means a new release and an updated entry in `mods/`.
+
+## Valkyrien Skies 2
+
+This is a backport of version 2.4 from 1.20.1. Valkyrien Skies add-ons released for 1.19.2 were made for the old 2.1.2, and most of them refer to code that no longer exists in 2.4. This includes the official 1.19.2 release of Eureka, Clockwork, CC: VS, KubeVS and Create: Interactive. Do not add them, even though the launcher will not report a missing dependency.
+
+Eureka, Valkyrien Sails and VMod on the list are separate backports from 1.20.1, built for Valkyrien Skies 2.4.12. Eureka and VMod do not accept version 2.4.13 or newer, so they have to be rebuilt for such an update. VMod has no recipes; its tools are only available in creative mode or through commands.
+
+The exception is Jade VS 1.0.0 from Modrinth, which has been tested with this backport on both client and server. Without it, when you look at blocks on a ship, Jade shows the contents of the block you looked at before.
+
+## EntityCulling
+
+The list uses the official 1.6.1 release from CurseForge, the newest one for Forge 1.19.2. Our own 1.12.3 build must not be shared: the author allows the mod to be used in packs on CurseForge and Modrinth, but forbids putting the jar files anywhere else. The entry must point to CurseForge.
+
+## FancyMenu
+
+The list uses the official FancyMenu 3.10.0 from CurseForge. A modified jar must not be given to anyone, so the crash fix is in our own mod, [Dryguy Essentials](../addons/dryguy-essentials/docs/fancymenu.md) (page in Polish). Without it the game may crash, for example when opening an AE2 Wireless Terminals terminal.
+
+Do not update FancyMenu to 3.11.0–3.11.2, because those versions do not start on 1.19.2. The entry must point to CurseForge, not Modrinth. Otherwise exporting to the CurseForge format will bundle the jar file in the pack, which the license forbids.
+
+Saturn (disabled in the instance) and Oculus (not present in the instance, so shaders cannot be turned on for now) are also not on the list.
+
+## Effortless Building
+
+The official version 3.5, the last one for 1.19.2, crashes the game in building mode with some blocks, for example Spiral Bricks from Twilight Forest. Build 3.5.1 from the fork's `1.19` branch is 3.5 with that bug fixed. Every push to that branch with a new `mod_version` creates a release, and the entry in `mods/` then has to be updated.
+
+## EMI, JEI and Polymorph
+
+EMI shows recipes in the game, and JEI provides it with data from mods that do not support EMI directly. EMI 1.1.26 is our own build, compatible with the new JEI API: when JEI is installed, it requires version 11.81.0 or newer. Polymorph 0.46.7 requires JEI 11.63 or newer.
+
+Change these three mods together. The official EMI 1.1.24, the last one for 1.19.2, only works with an older JEI (tested with 11.16.0.1048 and Polymorph 0.46.6).
+
+## Create Railways Navigator
+
+The list uses beta 0.8.4, the newest one for 1.19.2. The required library, DragonLib 2.2.24, is built into the mod file, so it does not need to be added separately. It is a different library from Create: Dragon Lib (`create_dragon_lib`), which is bundled with Create Enchantment Industry.
+
+## Exposure
+
+A film camera. The list uses 1.6.0, the newest release for 1.19.2. Photographs are saved in the world folder (`data/exposures`), one file per frame, so a world backup includes them. When a player looks at their own photograph, the game also saves it as a PNG in the `exposures` folder of their instance; `SavePhotographs` in `config/exposure-client.toml` turns this off.
+
+## Food and ME Requester
+
+Create: Central Kitchen 1.3.11.c has recipes that use the item `seasonals:roasted_pumpkin`, which newer versions of Seasonals no longer have. Six corrected recipes using `seasonals:pumpkin_puree` are in `kubejs/data/create_central_kitchen` and `kubejs/data/seasonals`.
+
+Twilight's Flavors & Delight was made for a different version of Neapolitan, so its four milkshake cauldrons had no models. The corrected files are in `config/openloader/resources/Log Fixes/assets/twilightdelight`.
+
+ME Requester works with our own AE2 12.10.0 build. When adding AE2 add-ons, `packwiz curseforge add` may replace that build with the official AE2 12.9.12, so restore `mods/applied-energistics-2.pw.toml` after adding such a mod.
+
+## Quest book
+
+FTB Quests requires FTB Library, FTB Teams and Item Filters. FTB XMod Compat connects the book to JEI and EMI, so that clicking an item in a task shows its recipe. All five must be installed for players and on the server. They are All Rights Reserved, so the entries must point to CurseForge.
+
+FTB Teams works alongside the parties from Open Parties and Claims. Do not disable those parties (`enabled` in `[serverConfig.parties]`), because members of old parties would lose access to their claims. Anyone in the same FTB team as a player also has access to that player's claims. Do not add FTB Chunks, because it is a second claim system.
+
+About the book's content: [questbook.md](questbook.md).
+
+## Client and server
+
+The `side` field says where a mod is needed:
+
+- `client`: client only. The server skips it.
+- `both`: client and server, also used when there was any doubt.
+- `server`: server only. Players do not get it, not even in single-player.
+
+Some mod pages mark mods such as NetherPortalFix or Let Me Despawn as server-side. Here they stay as `both`, because they are needed in single-player. Only server extras are marked `server`, such as BlueMap or the `/home` and `/tpa` commands.
+
+Check the `side` field after adding a mod. packwiz copies it from the mod's page, where it is sometimes wrong. A mod with blocks, items, mobs or recipes must have `both`, otherwise players will not be able to join the server.
+
+Our own mod, [Dryguy Essentials](../addons/dryguy-essentials/README.md) (page in Polish; `mods/dryguy_essentials-*.jar`), must be on both sides in the same version. It holds all of the pack's patches: it restores Every Compat blocks, protects old worlds, removes memory leaks and so on. Without it a player cannot join the server, and an old world opened even once without it will lose some of its blocks and items.
+
+The patches match specific mod versions, including Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15 and Open Parties and Claims 0.34.x. After one of these versions changes, the game may stop during startup and say which version it expects. The patch then has to be checked. The full table is in the mod's description.
+
+Installing and updating the server: [server/README.md](../server/README.md).
+
+## Performance mods
+
+DoesPotatoTick freezes mobs that are more than 4 chunks away from a player (2 vertically). `config/doespotatotick-common.toml` adds exceptions for MineColonies, Little Logistics, More Minecarts, Steam 'n' Rails, Create Big Cannons, Immersive Aircraft, Man of Many Planes and regular minecarts, because otherwise colonists and transport stop when the player walks away. Any new mod with vehicles or working mobs has to be added there. `config/defaultoptions/extra/config/doespotatotick-client.toml` turns off hiding of frozen mobs.
+
+Alternate Current calculates redstone dust in its own way. Contraptions that depend on update order may behave differently than in regular Minecraft.
+
+Do not add back LazyDFU (ModernFix does the same thing) or FPS Reducer (Dynamic FPS already limits FPS in the background). Noisium and Put a Plug in It override the same methods as ModernFix and FerriteCore.
+
+## Default graphics settings
+
+Default Options copies the starting settings into a new instance. `config/defaultoptions/options.txt` becomes `options.txt`, and files from `config/defaultoptions/extra/` go to the same path in the game folder, for example `extra/config/embeddium-options.json` to `config/embeddium-options.json`. A file that the player already has is not changed.
+
+[Dryguy Essentials](../addons/dryguy-essentials/docs/vividcolors.md) (page in Polish) makes the world's colors more vivid in every graphics mode, by 25% by default. The slider is in the video settings, on the Quality page. It replaces packs such as Vibrant Vanilla, which require Fabulous graphics. It only works on the player's side.
+
+`extra/config/sodiumdynamiclights-client.toml` sets the `FAST` mode (lights refreshed every 250 ms) and turns on light from entities, items, TNT and creepers. The default `REALTIME` mode (every 50 ms) rebuilds terrain about twice as often and causes stutter with thrown torches and lit TNT.
+
+Do not add `config/embeddium-options.json`, `config/sodiumdynamiclights-client.toml` or `options.txt` directly to the pack, because an update would overwrite players' settings.
+
+## RAM
+
+| | Value | Where it is set |
+|---|---|---|
+| Minimum | 6 GB | `required_ram` in `config/valhelsia_tweaks-client.toml`. Below this value the game shows a warning at startup, which can be skipped. |
+| Recommended | 8 GB | `recommended_ram` in the same file (the warning text) and `RECOMMENDED_RAM_MB` in `tools/export-client.py`. |
+| Maximum | 10 GB | `MAX_MEMORY_GB` in `kubejs/client_scripts/memory_notice.js`. Above this value the player gets a chat message after entering a world. The number also appears in the texts in `kubejs/assets/valhelsia/lang` and `kubejs/assets/valhelsia_tweaks/lang`. |
+
+The pack only warns. Memory is allocated by the launcher. When importing a new instance, Prism sets the recommended value from the zip file (at most 90% of the computer's memory). When updating an existing instance, it leaves the value unchanged.
+
+Create the file for players with `python3 tools/export-client.py FILE.zip`. `packwiz curseforge export` on its own does not save the recommended memory.
+
+## Working with the list
+
+Run these commands in the repository's root folder.
+
+| What you want to do | Command |
+|---|---|
+| Add a mod from CurseForge | `packwiz curseforge add <name or link>` |
+| Add a mod from Modrinth | `packwiz modrinth add <name or link>` |
+| Update one mod | `packwiz update <name>` |
+| Remove a mod | `packwiz remove <name>` |
+| Show the list | `packwiz list` |
+| Refresh the file index | `packwiz refresh` |
+
+After every change in `config`, `kubejs` or other pack files, run `packwiz refresh` and include `index.toml` and `pack.toml` in the same commit. Without this the checksums will not match and installation will fail.
+
+Changing mods in Prism does not change this list. The update has to be entered here as well.

@@ -34,6 +34,6 @@ Nagłówek i duży obrazek statusu na Discordzie zależą od aplikacji wskazanej
 
 ## Dokumentacja
 
-- [Lista modów](docs/lista-modow.md)
-- [Serwer](server/README.md)
-- [Książka z questami](docs/questbook.md)
+- [Lista modów](docs/mod-list.pl.md)
+- [Serwer](server/README.pl.md)
+- [Książka z questami](docs/questbook.pl.md)

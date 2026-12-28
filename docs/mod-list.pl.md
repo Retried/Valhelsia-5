@@ -1,5 +1,7 @@
 # Lista modów
 
+[English](mod-list.md) | **Polski**
+
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: nasz mod Dryguy Essentials.
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
@@ -92,7 +94,7 @@ FTB Quests wymaga FTB Library, FTB Teams i Item Filters. FTB XMod Compat łączy
 
 FTB Teams działa obok drużyn z Open Parties and Claims. Nie wyłączaj ich (`enabled` w `[serverConfig.parties]`), bo członkowie starych drużyn straciliby dostęp do swoich działek. Kto jest w drużynie FTB z danym graczem, ma dostęp także do jego działek. Nie dodawaj FTB Chunks, bo to drugi system działek.
 
-Treść książki: [questbook.md](questbook.md).
+Treść książki: [questbook.pl.md](questbook.pl.md).
 
 ## Klient i serwer
 
@@ -110,7 +112,7 @@ Własny mod [Dryguy Essentials](../addons/dryguy-essentials/README.md) (`mods/dr
 
 Łatki pasują do konkretnych wersji modów, między innymi Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15 i Open Parties and Claims 0.34.x. Po zmianie takiej wersji gra może zatrzymać się przy starcie i podać, której oczekuje. Trzeba wtedy sprawdzić łatkę. Pełna tabela jest w opisie moda.
 
-Instalacja i aktualizacja serwera: [server/README.md](../server/README.md).
+Instalacja i aktualizacja serwera: [server/README.pl.md](../server/README.pl.md).
 
 ## Mody wydajnościowe
 

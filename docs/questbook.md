@@ -1,35 +1,39 @@
-# Książka z questami
+# Quest book
 
-Poradnik, który prowadzi gracza przez większość modów w paczce. Działa na FTB Quests. Pliki są w `config/ftbquests/quests/`:
+**English** | [Polski](questbook.pl.md)
 
-- `data.snbt` i `chapter_groups.snbt`: ustawienia książki i trzy grupy rozdziałów. Autorzy rozdziałów ich nie zmieniają.
-- `chapters/<nazwa>.snbt`: jeden rozdział, razem z tekstami.
+A guide that leads the player through most of the mods in the pack. It runs on FTB Quests. The files are in `config/ftbquests/quests/`:
 
-Po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `config`.
+- `data.snbt` and `chapter_groups.snbt`: the book's settings and its three chapter groups. Chapter authors do not change them.
+- `chapters/<name>.snbt`: one chapter, including its texts.
 
-## Rozdziały
+Run `packwiz refresh` after every change, as with other files in `config`.
 
-| NN | Plik | Mody | Questów |
+## Chapters
+
+The quests are written in Polish, and so are the chapter file names.
+
+| NN | File | Mods | Quests |
 |---|---|---|---|
-| 01 | `start` | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims | 13 |
-| 02 | `jedzenie` | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan | 10 |
-| 03 | `budowanie` | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure | 8 |
+| 01 | `start` (getting started) | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims | 13 |
+| 02 | `jedzenie` (food) | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan | 10 |
+| 03 | `budowanie` (building) | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure | 8 |
 | 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons | 25 |
 | 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 13 |
 | 06 | `mekanism` | Mekanism, Generators, Tools | 16 |
 | 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 10 |
 | 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester | 15 |
-| 09 | `automatyzacja` | Integrated Dynamics i Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked | 11 |
-| 10 | `magia` | Ars Nouveau z Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 25 |
-| 11 | `swiat_i_walka` | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation | 12 |
-| 12 | `kolonie` | MineColonies | 7 |
-| 13 | `statki` | Valkyrien Skies z Eureką, Valkyrien Sails, Immersive Aircraft, Man of Many Planes | 11 |
-| 14 | `wymiary` | Twilight Forest, Aether, Blue Skies, Deeper and Darker | 18 |
-| 15 | `kosmos` | Ad Astra | 9 |
+| 09 | `automatyzacja` (automation) | Integrated Dynamics and Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked | 11 |
+| 10 | `magia` (magic) | Ars Nouveau with Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 25 |
+| 11 | `swiat_i_walka` (world and combat) | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation | 12 |
+| 12 | `kolonie` (colonies) | MineColonies | 7 |
+| 13 | `statki` (ships) | Valkyrien Skies with Eureka, Valkyrien Sails, Immersive Aircraft, Man of Many Planes | 11 |
+| 14 | `wymiary` (dimensions) | Twilight Forest, Aether, Blue Skies, Deeper and Darker | 18 |
+| 15 | `kosmos` (space) | Ad Astra | 9 |
 
 ## Format
 
-Nagłówek pliku (`id`, `group`, `order_index`, `filename`) zostaje bez zmian. Możesz poprawić `title`, `subtitle` i `icon` rozdziału. Quest wygląda tak:
+The file header (`id`, `group`, `order_index`, `filename`) stays unchanged. You may improve the chapter's `title`, `subtitle` and `icon`. A quest looks like this (with the texts in Polish, as in the book):
 
 ```
 {
@@ -48,60 +52,60 @@ Nagłówek pliku (`id`, `group`, `order_index`, `filename`) zostaje bez zmian. M
 }
 ```
 
-**Identyfikatory** mają 16 znaków: `51` + `NN` + `00000000` + `QQ` + `KK`.
+**Identifiers** have 16 characters: `51` + `NN` + `00000000` + `QQ` + `KK`.
 
-- `NN` to numer rozdziału z tabeli, a `QQ` numer questa w rozdziale, szesnastkowo od `01`.
-- `KK` to `00` dla questa, `10`–`1F` dla jego zadań i `21`–`2F` dla nagród.
-- Nie zmieniaj identyfikatora questa, który jest już w `main`, bo gracze straciliby w nim postęp.
+- `NN` is the chapter number from the table, and `QQ` is the quest number within the chapter, in hexadecimal starting from `01`.
+- `KK` is `00` for the quest, `10`–`1F` for its tasks and `21`–`2F` for its rewards.
+- Do not change the identifier of a quest that is already in `main`, because players would lose their progress in it.
 
-**Zadania:**
+**Tasks:**
 
-| `type` | Pola | Kiedy |
+| `type` | Fields | When |
 |---|---|---|
-| `item` | `item`, opcjonalnie `count: 4L` | domyślny wybór, przedmiot wykrywa się sam i zostaje u gracza |
-| `kill` | `entity`, `value: 1L` | bossowie i moby |
-| `dimension` | `dimension` | wejście do wymiaru |
-| `advancement` | `advancement`, `criterion: ""` | gdy mod ma pasujące osiągnięcie |
-| `checkmark` | `title` | tylko gdy czynności nie da się wykryć; gracz sam odhacza |
+| `item` | `item`, optionally `count: 4L` | the default choice; the item is detected automatically and the player keeps it |
+| `kill` | `entity`, `value: 1L` | bosses and mobs |
+| `dimension` | `dimension` | entering a dimension |
+| `advancement` | `advancement`, `criterion: ""` | when the mod has a matching advancement |
+| `checkmark` | `title` | only when the action cannot be detected; the player ticks it off |
 
-Dowolny przedmiot z tagu: `item: { id: "itemfilters:tag", Count: 1b, tag: { value: "minecraft:planks" } }`. Takie zadanie musi mieć własny `title` i `icon`.
+Any item from a tag: `item: { id: "itemfilters:tag", Count: 1b, tag: { value: "minecraft:planks" } }`. Such a task must have its own `title` and `icon`.
 
-**Nagrody** to zawsze przedmioty (`type: "item"`), bez doświadczenia. `count` pisz bez litery `L`, najwyżej 32 sztuki. Każdy członek drużyny odbiera swoją nagrodę.
+**Rewards** are always items (`type: "item"`), with no experience. Write `count` without the letter `L`, 32 items at most. Every team member claims their own reward.
 
-- W środku ścieżki daj porządną porcję materiałów do następnego questa. Nagroda ma być odczuwalna, ale gotowy przedmiot gracz robi sam.
-- Licz sztuki z receptury lub budowli: daj najwyżej tyle, ile następny quest naprawdę zużyje, żeby resztki nie zaśmiecały ekwipunku.
-- Dołóż coś, co pomaga używać rzeczy z tego questa: ulepszenie, narzędzie albo drugą maszynę, na przykład drugi Inscriber. Zamiast ulepszeń prędkości dawaj te, które oszczędzają lub magazynują energię, bo na początku gracz ma mało prądu.
-- Nie dawaj rzeczy bez wartości, takich jak bruk czy zwykłe piece, ani dużych ilości bloków maszyn, z których dałoby się budować ściany.
-- Prosty quest, zwłaszcza na początku, może dać porcję ciekawego jedzenia. Bez zup, napojów, lodów i patyczków: po zjedzeniu nie może zostać miska, butelka ani patyk.
-- Ostatni quest odnogi lub rozdziału daje ważny element z moda, najlepiej taki, którego książka jeszcze nie pokazała. Gracz ma pomyśleć „co fajnego można z tym zrobić?”.
-- Nagroda nie może sama zaliczyć zadania z innego questa. Pilnuje tego `check`; bez `--data` nie sprawdza zadań na tag.
-- Nowe nagrody numeruj od `21`. Numer `20` miały dawne nagrody z doświadczeniem, a kto je odebrał, nie dostałby przedmiotu.
+- In the middle of a path, give a decent portion of materials for the next quest. The reward should be noticeable, but the player makes the finished item on their own.
+- Work out the amounts from the recipe or structure: give at most what the next quest will really use, so that leftovers do not clutter the inventory.
+- Add something that helps in using what this quest is about: an upgrade, a tool or a second machine, for example a second Inscriber. Instead of speed upgrades, give ones that save or store energy, because the player has little power early on.
+- Do not give worthless things such as cobblestone or plain furnaces, or large amounts of machine blocks that could be used to build walls.
+- A simple quest, especially early on, can give a portion of interesting food. No soups, drinks, ice cream or anything on a stick: eating it must not leave a bowl, bottle or stick behind.
+- The last quest of a branch or chapter gives an important item from the mod, preferably one the book has not shown yet. The player should think "what cool things can I do with this?".
+- A reward must not complete a task in another quest by itself. `check` watches for this; without `--data` it does not check tag tasks.
+- Number new rewards from `21`. The number `20` belonged to the former experience rewards, and anyone who claimed one would not receive the item.
 
-**Układ:** pierwszy quest (`QQ` = `01`) leży w punkcie 0, 0 i jest jedynym bez zależności. Kolejne układaj w prawo co 2 jednostki, a odnogi w górę i w dół co 1,5–2. Questy nie mogą na siebie nachodzić. Zależności prowadzą tylko do questów z tego samego rozdziału.
+**Layout:** the first quest (`QQ` = `01`) is at 0, 0 and is the only one without dependencies. Place the following ones to the right, 2 units apart, and branches up and down by 1.5–2. Quests must not overlap. Dependencies only lead to quests in the same chapter.
 
-## Styl
+## Style
 
-- Pisz po polsku, na „ty”, prostymi zdaniami. Zakładaj, że gracz zna Minecrafta, ale nie zna tego moda.
-- Quest odpowiada na trzy pytania: co to jest, po co to robić i jaki jest następny krok. Wystarczy 2–5 zdań.
-- Nazwy przedmiotów, bloków i modów podawaj po angielsku, dokładnie jak w grze. Większość modów nie ma polskiego tłumaczenia, a tak samo nazywają się na wiki i w podręcznikach.
-- Zwykły znak `&` zapisuj jako `\\&` (na przykład `"Crafts \\& Additions"`), a `{` jako `\\{`. Inaczej gra pokaże zamiast wiersza czerwony komunikat o błędzie.
-- Nie przepisuj receptur ani liczb z nich. Gracz klika przedmiot w zadaniu, żeby zobaczyć recepturę, a paczka zmienia część receptur.
-- Odsyłaj do podręcznika moda, jeśli go ma. Gracz dostaje go w Akashic Tome. Przedmioty z Create mają samouczki w grze (przytrzymaj W na przedmiocie).
-- W pierwszym queście napisz, o czym jest rozdział i czego potrzeba, żeby zacząć.
-- Ostrzegaj przed tym, co może zniszczyć bazę lub zabić gracza.
+- Write in Polish, addressing the player directly ("ty"), in simple sentences. Assume that the player knows Minecraft but does not know the mod.
+- A quest answers three questions: what is it, why do it, and what is the next step. 2–5 sentences are enough.
+- Give the names of items, blocks and mods in English, exactly as in the game. Most mods have no Polish translation, and wikis and guidebooks use the same names.
+- Write a plain `&` as `\\&` (for example `"Crafts \\& Additions"`) and `{` as `\\{`. Otherwise the game shows a red error message instead of the line.
+- Do not copy recipes or numbers from them. The player clicks the item in a task to see the recipe, and the pack changes some recipes.
+- Refer to the mod's guidebook if it has one. The player gets it in the Akashic Tome. Create items have in-game tutorials (hold W over the item).
+- In the first quest, say what the chapter is about and what is needed to start.
+- Warn about anything that can destroy a base or kill the player.
 
-## Wzory z innych paczek
+## Examples from other packs
 
-Wzorujemy się na **kolejności i układzie**: co jest pierwsze, od czego zależy, gdzie są odnogi. Teksty piszemy własne, bo questbooki innych paczek są zwykle chronione prawem autorskim. Nie kopiuj ich ani nie tłumacz.
+We follow their **order and layout**: what comes first, what depends on what, and where the branches are. We write our own texts, because the quest books of other packs are usually protected by copyright. Do not copy or translate them.
 
-Warto przejrzeć paczki na 1.19.2 (questy są w zipie, w `overrides/config/ftbquests/quests/chapters`):
+These 1.19.2 packs are worth a look (the quests are in the zip, in `overrides/config/ftbquests/quests/chapters`):
 
-- **E9**: [Enigmatica 9 1.27.0](https://mediafilez.forgecdn.net/files/8161/103/Enigmatica9-1.27.0.zip), najlepszy wzór dla modów technicznych. Pomijaj pliki `*_expert`.
-- **ATM8**: [All the Mods 8 1.0.23](https://mediafilez.forgecdn.net/files/4704/615/All%20the%20Mods%208-1.0.23.zip), dobry wzór dla magii i wymiarów.
-- **CK**: [Crafted Knowledge 1.0.10](https://mediafilez.forgecdn.net/files/4688/410/Crafted%20Knowledge-1.0.10.zip), paczka poradnikowa z krótkimi rozdziałami dla początkujących.
+- **E9**: [Enigmatica 9 1.27.0](https://mediafilez.forgecdn.net/files/8161/103/Enigmatica9-1.27.0.zip), the best example for tech mods. Skip the `*_expert` files.
+- **ATM8**: [All the Mods 8 1.0.23](https://mediafilez.forgecdn.net/files/4704/615/All%20the%20Mods%208-1.0.23.zip), a good example for magic and dimensions.
+- **CK**: [Crafted Knowledge 1.0.10](https://mediafilez.forgecdn.net/files/4688/410/Crafted%20Knowledge-1.0.10.zip), a guide-style pack with short chapters for beginners.
 - **CA**: [Create Airships 1.2.0](https://mediafilez.forgecdn.net/files/4719/34/create-airships-1.2.0.zip).
 
-| Rozdział | Co przejrzeć |
+| Chapter | What to look at |
 |---|---|
 | `start` | CK `start`, `storage_beginner`; ATM8 `welcome`, `storage`; E9 `storage` |
 | `jedzenie` | CK `cooking`, `farming_beginner`; ATM8 `food_and_farming` |
@@ -112,25 +116,25 @@ Warto przejrzeć paczki na 1.19.2 (questy są w zipie, w `overrides/config/ftbqu
 | `pneumaticcraft` | E9 `pneumaticcraft_repressurized`; CK `pc_casual` |
 | `ae2` | E9 `applied_energistics_2`; CK `ae2_casual` |
 | `automatyzacja` | E9 `automation`; CK `id_beginner`, `computercraft_casual`, `ender_storage` |
-| `magia` | E9 i ATM8 `ars_nouveau`; ATM8 `botania`; CK `botania_beginner` |
+| `magia` | E9 and ATM8 `ars_nouveau`; ATM8 `botania`; CK `botania_beginner` |
 | `swiat_i_walka` | CK `mobs`; E9 `adventure`, `tools` |
 | `statki` | CA `getting_started` |
 | `wymiary` | ATM8 `twilight_forest`, `blue_skies` |
 | `kosmos` | CK `ad_astra_casual` |
 
-Dla `kolonie` te paczki nie mają wzoru, więc idź za kolejnością z podręcznika MineColonies. Samą kolejność, bez tekstów, wypisze `python3 tools/questbook.py outline PLIK.snbt`.
+These packs have no example for `kolonie`, so follow the order in the MineColonies guidebook. To print only the order, without texts, use `python3 tools/questbook.py outline FILE.snbt`.
 
-## Sprawdzanie
+## Checking
 
-Każdy quest musi dać się ukończyć w trybie przetrwania.
+It must be possible to complete every quest in survival mode.
 
-1. Uruchom `python3 tools/questbook.py check <rozdział> --data <folder>`. Skrypt sprawdza format, identyfikatory, zależności, układ oraz to, czy przedmioty, moby, wymiary i osiągnięcia istnieją w paczce. Nie może być żadnego błędu.
-2. Ostrzeżenie „nie ma receptury” sprawdź ręcznie: czy przedmiot wypada z moba, leży w skrzyni albo rośnie w świecie. Jeśli nie wiesz, skąd go wziąć, zmień zadanie. Przedmiotów tylko z trybu kreatywnego nie używaj.
-3. Sama receptura nie wystarczy. Przejrzyj w `recipes.tsv`, z czego powstaje przedmiot, i sprawdź zmiany paczki w `kubejs/server_scripts/recipes` i `kubejs/data`.
-4. Sprawdź w podręczniku lub na wiki, czy opis pasuje do wersji moda z `mods/`. W nowszych wersjach wiele modów działa inaczej.
+1. Run `python3 tools/questbook.py check <chapter> --data <folder>`. The script checks the format, identifiers, dependencies, layout, and whether the items, mobs, dimensions and advancements exist in the pack. There must be no errors.
+2. Check the warning "nie ma receptury" ("no recipe"; the script's messages are in Polish) by hand: does the item drop from a mob, come from a chest or grow in the world? If you do not know where to get it, change the task. Do not use creative-only items.
+3. A recipe alone is not enough. Look in `recipes.tsv` at what the item is made from, and check the pack's changes in `kubejs/server_scripts/recipes` and `kubejs/data`.
+4. Check in the guidebook or on the wiki that the description matches the mod version in `mods/`. Many mods work differently in newer versions.
 
-Folder `--data` to spis z działającego serwera paczki: `items.tsv` (przedmioty i nazwy), `recipes.tsv`, `loot.tsv`, `tags.tsv`, `entities.txt`, `dimensions.txt` i `advancements.txt`. Nie ma go w repozytorium, bo zmienia się z każdym modem. Przedmiot znajdziesz poleceniem `python3 tools/questbook.py find "water wheel" --data <folder>`.
+The `--data` folder is a dump from a running server of the pack: `items.tsv` (items and names), `recipes.tsv`, `loot.tsv`, `tags.tsv`, `entities.txt`, `dimensions.txt` and `advancements.txt`. It is not in the repository because it changes with every mod. To find an item, use `python3 tools/questbook.py find "water wheel" --data <folder>`.
 
-## Edytor w grze
+## In-game editor
 
-Nie zapisuj książki edytorem w grze prosto do repozytorium. Edytor zmienia kolejność pól we wszystkich plikach.
+Do not save the book from the in-game editor straight to the repository. The editor changes the order of fields in all the files.
