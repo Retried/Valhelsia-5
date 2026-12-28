@@ -36,4 +36,15 @@ ServerEvents.tags('block', event => {
     'createdeco:zinc_bars_overlay',
   ]);
 
+  // Create: Dreams & Desires lists blocks that it doesn't have. The game then ignores the whole tag, so no axe would work.
+  event.remove('minecraft:mineable/axe', [
+    'create_dd:creative_encased_shaft',
+    'create_dd:creative_encased_cogwheel',
+    'create_dd:creative_encased_large_cogwheel',
+    'create_dd:creative_encased_fluid_pipe',
+    'create_dd:creative_depot',
+    'create_dd:creative_mixer',
+    'create_dd:creative_press',
+  ]);
+
 });

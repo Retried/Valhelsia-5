@@ -137,6 +137,14 @@ file = "config/create_central_kitchen-common.toml"
 hash = "60f0c3c66da3d670188b2d9506ccce05c8208254c88003ba11434636b40c2abf"
 
 [[files]]
+file = "config/create_dd-client.toml"
+hash = "daf1c4c3602f006c44379fa3b7c9fa96edc1356d89ae385047b6a6c22eaa5ac5"
+
+[[files]]
+file = "config/create_dd-common.toml"
+hash = "7ffdae254aa9c984abcfb8ecc4632dccaf1f7f42cf6f18fa5630c8a9c83c08df"
+
+[[files]]
 file = "config/createaddition-common.toml"
 hash = "3e7a5c325cf4bc9e54427d644077d2e236c47d63f808bb9f680077194f5bf455"
 
@@ -3654,7 +3662,7 @@ hash = "c3f9b7ce62f58b011379d508b392a3e14e97fbf77b7179fc165a7ca0a96e3f1a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
-hash = "77955d047a373be7991643c8f4c695c466eafb9feb3d80904d03e4ba77d48b37"
+hash = "4f741c94311b75e860c0ad376509607fcc7d310747115ee5b4b81392dfe6d1ae"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/smelting.js"
@@ -3674,7 +3682,7 @@ hash = "c4676c2a0b401cf7a54cc0df6f8fafc2907a2ab1a4dc623d7c8cfac7dbb62fb6"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags_remove.js"
-hash = "2809b4d4b724bc67e8a1f89d051642eddf9d84c7efc6a86bede1184a5686e1cb"
+hash = "7bc0844507d2b7f47dafd82c9efc487aff0c34f9161fdfad649243d21fb1a2d2"
 
 [[files]]
 file = "kubejs/server_scripts/tags/entity_type_tags.js"
@@ -4162,6 +4170,11 @@ hash = "1d3277b6c9d52969c9a71f51f0fa63cb46040f56cdec7065edd361706887dbc0"
 metafile = true
 
 [[files]]
+file = "mods/create-dreams-desires.pw.toml"
+hash = "32b1c0a42866c4dc3e8b622a23f00f4ef8240d24ba0fed1f2de2969ab1d64eb5"
+metafile = true
+
+[[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "face96cf16375252de19585fa414685f9ada8b00cb1525ceb9fd735a326fe8da"
 metafile = true
@@ -4287,8 +4300,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.4.0.jar"
-hash = "36f2596552445c410ace8ade4a419ebe0b91e984665be0f2bbb7c86ce4642232"
+file = "mods/dryguy_essentials-1.5.0.jar"
+hash = "dd679a4a294d529524a420404c807914e63a01724708443d2d8b03fce25ecc48"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"
