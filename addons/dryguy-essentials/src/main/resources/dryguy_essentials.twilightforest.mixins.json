@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.dryguyessentials.twilightforest.mixin",
+  "plugin": "io.github.retried.dryguyessentials.FixMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dryguy_essentials.refmap.json",
+  "mixins": [
+    "ChainBlockMixin",
+    "KnightPhantomMixin",
+    "NagaMixin",
+    "NagaMovementPatternMixin",
+    "SortLogCoreBlockMixin",
+    "UncraftingMenuMixin",
+    "UncraftingResultSlotMixin"
+  ],
+  "client": [
+    "client.ISTERMixin",
+    "client.ItemRendererProviderMixin",
+    "client.NagaModelMixin",
+    "client.TrophyTileEntityRendererMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

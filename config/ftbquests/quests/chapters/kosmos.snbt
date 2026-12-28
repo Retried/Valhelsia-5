@@ -75,11 +75,13 @@
 			y: -1.5d
 			title: "Czym oddychać"
 			description: [
-				"W kosmosie bez tlenu szybko zginiesz. Chroni cię tylko &6cały skafander&r: hełm, tors, spodnie i buty, z tlenem w środku."
+				"Na planetach bez tlenu szybko zginiesz. Chroni cię tylko &6cały skafander&r: hełm, tors, spodnie i buty, z tlenem w środku."
 				""
 				"&6Oxygen Loader&r zamienia wodę w tlen. Zużywa jej bardzo dużo, więc najlepiej doprowadź ją rurami. Włóż do niego &6Space Suit&r, żeby go napełnić."
 				""
 				"Zapas w skafandrze jest mały. Weź kilka pełnych &6Oxygen Tank&r. Prawy przycisk przelewa z nich tlen do założonego skafandra."
+				""
+				"Na stacji kosmicznej zawsze jest powietrze, więc tam skafander nie jest potrzebny."
 			]
 			dependencies: ["5115000000000100"]
 			tasks: [
