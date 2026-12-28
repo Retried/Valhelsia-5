@@ -1,4 +1,4 @@
-name = "Suchy Pack"
+name = "Youngwilcy ModPack"
 version = "0.1.0-beta"
 description = "Na podstawie paczki Valhelsia 5 autorstwa ValhelsiaTeam."
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d9488e31fd766647c37ad081bf85514a796eec38c1409cc08b2a23c7ff7b19bf"
+hash = "4f6d135590b411300ac84c8b558485c1646c0f7857c8dfe47408c0fed3bebe2f"
 
 [versions]
 forge = "43.5.2"

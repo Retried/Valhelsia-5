@@ -3,7 +3,7 @@
   "valhelsia.comment.language.copyright": "Copyright Valhelsia Inc 2022-2024",
 
   "valhelsia.comment.chat": "-----Chat Messages-----",
-  "valhelsia.chat.first_start_message": "Welcome! Thanks for playing, and have fun exploring!",
+  "valhelsia.chat.first_start_message": "Welcome to Youngwilcy ModPack! Thanks for playing, and have fun exploring!",
   "valhelsia.chat.credits": "This modpack is based on Valhelsia 5 by ValhelsiaTeam.",
   "valhelsia.chat.too_much_memory": "You have allocated %sGB of RAM. Use 8GB, or 10GB at most: with more memory, the game can freeze for longer when Java cleans it up.",
   

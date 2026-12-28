@@ -25,7 +25,7 @@
 	#The Asset ID of the image to display as the large image
 	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Minecraft %mcver%, but modded"
+	largeImageText = "Youngwilcy ModPack"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = ["mclogo"]
 	#The text that gets displayed when the small image is hovered
@@ -44,7 +44,7 @@
 	#The Asset ID of the image to display as the large image
 	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Minecraft %mcver%, but modded"
+	largeImageText = "Youngwilcy ModPack"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -63,7 +63,7 @@
 	#The Asset ID of the image to display as the large image
 	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Minecraft %mcver%, but modded"
+	largeImageText = "Youngwilcy ModPack"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -101,7 +101,7 @@
 	#The Asset ID of the image to display as the large image
 	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Minecraft %mcver%, but modded"
+	largeImageText = "Youngwilcy ModPack"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = ["mclogo"]
 	#The text that gets displayed when the small image is hovered
@@ -120,7 +120,7 @@
 	#The Asset ID of the image to display as the large image
 	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Minecraft %mcver%, but modded"
+	largeImageText = "Youngwilcy ModPack"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -139,7 +139,7 @@
 	#The Asset ID of the image to display as the large image
 	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Minecraft %mcver%, but modded"
+	largeImageText = "Youngwilcy ModPack"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -175,7 +175,7 @@
 	#The Asset ID of the image to display as the large image
 	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Minecraft %mcver%, but modded"
+	largeImageText = "Youngwilcy ModPack"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -201,7 +201,7 @@
 		description = ""
 		state = ""
 		largeImageKey = [""]
-		largeImageText = "Minecraft %mcver%, but modded"
+		largeImageText = "Youngwilcy ModPack"
 		smallImageKey = ["mclogo"]
 		smallImageText = "%mods% mods installed"
 		buttons = []
@@ -211,7 +211,7 @@
 		description = ""
 		state = ""
 		largeImageKey = [""]
-		largeImageText = "Minecraft %mcver%, but modded"
+		largeImageText = "Youngwilcy ModPack"
 		smallImageKey = ["the_nether"]
 		smallImageText = "%mods% mods installed"
 		buttons = []
@@ -221,7 +221,7 @@
 		description = ""
 		state = ""
 		largeImageKey = [""]
-		largeImageText = "Minecraft %mcver%, but modded"
+		largeImageText = "Youngwilcy ModPack"
 		smallImageKey = ["the_end"]
 		smallImageText = "%mods% mods installed"
 		buttons = []

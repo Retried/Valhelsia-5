@@ -1,6 +1,6 @@
-# Paczka modów na Minecraft 1.19.2 (Forge)
+# Youngwilcy ModPack
 
-Nazwa „Suchy Pack” w plikach jest robocza.
+Paczka modów na Minecraft 1.19.2 (Forge).
 
 ## Autorzy
 
@@ -21,7 +21,7 @@ python3 tools/set-name.py "Nowa nazwa"
 packwiz refresh
 ```
 
-Skrypt wpisuje nazwę do `pack.toml`, tytułu okna gry, statusu na Discordzie, dymków przedmiotów i Better Compatibility Checker. Dopóki nazwa nie jest wybrana, okno i status pokazują tylko „Minecraft”.
+Skrypt wpisuje nazwę do `pack.toml`, tytułu okna gry, statusu na Discordzie, dymków przedmiotów, wiadomości powitalnej i Better Compatibility Checker.
 
 Własne grafiki można dodać później:
 
