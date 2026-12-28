@@ -5,7 +5,7 @@
 The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains only one jar file: our own mod, Dryguy Essentials.
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 365 mods (nine of them server-only). Nineteen are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `mods/`: 366 mods (nine of them server-only). Nineteen are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
@@ -88,6 +88,14 @@ These are the newest versions for 1.19.2. None of them adds anything to world ge
 Keep `AutoDumping` turned off in `config/Smarter_Contraption_Storage.toml`. When it is on, it can delete fluids and empty buckets.
 
 The author of Design n' Decor does not allow automatic downloads outside the CurseForge app. In Prism and on the server the file has to be downloaded by hand, like Galosphere Delight. We do not use the Modrinth entry, because the file would then end up inside the pack, and the art of this mod is all rights reserved.
+
+## Dreams & Desires
+
+Beta 1.2c, the last one for 1.19.2. It needs the [fixes in Dryguy Essentials](../addons/dryguy-essentials/docs/dreamsdesires.md) (in Polish): without them nobody can break any block on a server, and the world may not load at all.
+
+The mod adds nothing to world generation. Every deposit has `frequency = 0.0` in `config/create_dd-common.toml`, because the `disableWorldGen` option alone does not work in this version. Do not delete that file.
+
+The file `Create-DnDesire-1.19.2-1.2c.Beta Mid-Dev.jar` cannot be downloaded automatically either. Get it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-dreams-desires/files/5790716). We do not use the Modrinth entry for the same reason as with Design n' Decor.
 
 ## Create Railways Navigator
 

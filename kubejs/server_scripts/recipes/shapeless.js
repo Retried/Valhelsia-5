@@ -27,6 +27,11 @@ ServerEvents.recipes(event => {
   // Create Crafts & Additions
   event.shapeless('createaddition:iron_wire', ['#forge:plates/iron', 'immersiveengineering:wirecutter']).id(`${ID_PREFIX}iron_wire_from_cutting`);
 
+  // Create: Dreams & Desires
+  // Breccia comes only from world generation, which is turned off in config/create_dd-common.toml.
+  // The other stones of the mod have recipes of their own.
+  event.shapeless('2x create_dd:breccia', ['create_dd:gabbro', 'minecraft:gravel']).id(`${ID_PREFIX}breccia`);
+
   // Darker Depths
   event.shapeless('darkerdepths:mossy_grimestone', ['darkerdepths:grimestone', 'darkerdepths:glowspire']).id(`${ID_PREFIX}mossy_grimestone`);
 

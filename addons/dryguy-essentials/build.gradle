@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.4.0'
+version = '1.5.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -47,6 +47,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:blueprint-382216:4749000')
     compileOnly fg.deobf('curse.maven:create-328085:5797604')
     compileOnly fg.deobf('curse.maven:create-connected-947914:6160382')
+    compileOnly fg.deobf('curse.maven:create-dreams-n-desires-864781:5790716')
     compileOnly fg.deobf('curse.maven:effortless-building-302113:4810762')
     compileOnly fg.deobf('curse.maven:ensorcellation-349447:4782921')
     compileOnly fg.deobf('curse.maven:every-compat-628539:9391442')
@@ -65,6 +66,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:terrablender-563928:4618490')
     compileOnly fg.deobf('curse.maven:tetra-289712:4941337')
     compileOnly fg.deobf('curse.maven:the-twilight-forest-227639:4389567')
+    compileOnly fg.deobf('maven.modrinth:5lpsZoRi:wvGHsmul')
     compileOnly fg.deobf('maven.modrinth:PRHeWeBs:TeeRwKXl')
     compileOnly fg.deobf('maven.modrinth:fzSKSXVK:ItOMGLwj')
     compileOnly fg.deobf('maven.modrinth:uXXizFIs:CtXsUUz6')

@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.dryguyessentials.dreamsdesires.mixin",
+  "plugin": "io.github.retried.dryguyessentials.FixMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dryguy_essentials.refmap.json",
+  "mixins": [
+    "BlockZapperItemMixin",
+    "BoreMiningMixin",
+    "ClockworkCrossbowMixin",
+    "DeforesterSawItemMixin",
+    "ExcavationDrillItemMixin",
+    "GiantGearMixin",
+    "GiantGearLightMixin",
+    "HydraulicPressBlockEntityMixin",
+    "InvertFunctionPacketMixin",
+    "ItemStockpileItemMixin",
+    "JetpackActivatePacketMixin",
+    "JetpackItemMixin",
+    "ModularDrillBlockEntityMixin"
+  ],
+  "client": ["BrassGearboxInstanceMixin", "JetpackHandlerMixin"],
+  "injectors": {"defaultRequire": 1}
+}

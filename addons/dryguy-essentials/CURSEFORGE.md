@@ -33,6 +33,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **Ensorcellation 4.3.1.** Soulbound items wait for the respawn outside the inventory of the dead player.
 - **Create Utilities 0.3.0.** Taking apart a contraption on a chest minecart no longer deletes the items in the minecart. Items moved into a Void Chest with shift-click are saved.
 - **Smarter Contraption Storage 1.3.2.** Items collected into empty Storage Drawers stay after the contraption is taken apart, compacting drawers keep their full capacity, and the Sophisticated Backpacks magnet no longer duplicates items. Keep `AutoDumping = false` in the config of that mod: it can delete fluids and empty buckets, and this fix does not cover it.
+- **Create: Dreams n' Desires 1.2c.** Players can break blocks on a dedicated server again, a Giant Gear on a chunk border no longer freezes world loading, and a Brass Gearbox no longer crashes the client. Also fixes the Modular Drill heads and its missing model, the Excavation Drill, Deforester Saw, Block Zapper, Jetpack and Item Stockpile.
 - **Open Parties and Claims 0.34.x.** Spawner farms in forceloaded chunks work while nobody is near, and forceloads work right after a server restart. Spawners stop at 100 of their mobs in any 3x3 chunks.
 - **Ad Astra 1.12.7 and newer 1.12.x.** Space stations always have air and a safe temperature. Planets are unchanged.
 

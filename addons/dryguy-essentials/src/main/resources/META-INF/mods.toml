@@ -229,3 +229,10 @@ mandatory = false
 versionRange = "[0.3.0+1.19.2]"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.dryguy_essentials]]
+modId = "create_dd"
+mandatory = false
+versionRange = "[1.2c.Beta Mid-Dev]"
+ordering = "AFTER"
+side = "BOTH"

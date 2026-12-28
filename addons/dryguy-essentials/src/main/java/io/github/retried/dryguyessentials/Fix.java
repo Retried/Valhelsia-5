@@ -12,6 +12,7 @@ public enum Fix {
     COPYCAT_GATE(null, "create_connected", "copycats"),
     CROSSBOW(null, "immersive_aircraft"),
     DRAGON_FRUIT(null, "atmospheric"),
+    DREAMS_DESIRES(null, "create_dd"),
     EFFORTLESS_BUILDING("effortlessbuildingfix", "effortlessbuilding"),
     ENTITY_DATA("entitydataorder"),
     EVERY_COMPAT("everycompfix", "everycomp"),

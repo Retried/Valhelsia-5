@@ -5,7 +5,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: nasz mod Dryguy Essentials.
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 365 modów (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 366 modów (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -88,6 +88,14 @@ To najnowsze wersje dla 1.19.2. Żaden z tych modów nie dodaje niczego do gener
 W `config/Smarter_Contraption_Storage.toml` ustawienie `AutoDumping` ma zostać wyłączone. Włączone potrafi skasować płyn i puste wiadra.
 
 Autor Design n' Decor nie pozwala pobierać moda automatycznie poza aplikacją CurseForge. W Prism i na serwerze trzeba pobrać plik ręcznie, tak jak Galosphere Delight. Wpisu z Modrinth nie używamy, bo wtedy plik trafiłby do środka paczki, a prawa do grafiki moda są zastrzeżone.
+
+## Dreams & Desires
+
+Beta 1.2c, ostatnia dla 1.19.2. Potrzebuje [łatek z Dryguy Essentials](../addons/dryguy-essentials/docs/dreamsdesires.md): bez nich na serwerze nikt nie rozbije żadnego bloku, a świat może się w ogóle nie wczytać.
+
+Mod nie dodaje niczego do generowania świata. W `config/create_dd-common.toml` każde złoże ma `frequency = 0.0`, bo sama opcja `disableWorldGen` w tej wersji nie działa. Nie kasuj tego pliku.
+
+Pliku `Create-DnDesire-1.19.2-1.2c.Beta Mid-Dev.jar` też nie da się pobrać automatycznie. Weź go z [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-dreams-desires/files/5790716). Wpisu z Modrinth nie używamy z tego samego powodu co przy Design n' Decor.
 
 ## Create Railways Navigator
 

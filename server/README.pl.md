@@ -12,7 +12,7 @@ Potrzebujesz Javy 17 i około 8 GB wolnej pamięci RAM dla samego serwera.
 
 1. Skopiuj zawartość tego folderu do nowego, pustego folderu. Nie instaluj na wierzch starego serwera Valhelsia 5.
 2. Pobierz [Galosphere Delight 1.1.0](https://www.curseforge.com/minecraft/mc-mods/galosphere-delight-a-farmers-delight-add-on/files/4458374) i włóż plik `galosphere_delight_1.1.0_forge_1.19.2.jar` do folderu `mods` (utwórz go). Ten sam plik jest w folderze `mods` starego serwera.
-   Do tego samego folderu włóż `design_decor-0.4-1.19.2.jar` z [Design n' Decor 0.4.0](https://www.curseforge.com/minecraft/mc-mods/create-design-n-decor/files/5291629). Autorzy tych dwóch modów nie pozwalają pobierać ich automatycznie.
+   Do tego samego folderu włóż `design_decor-0.4-1.19.2.jar` z [Design n' Decor 0.4.0](https://www.curseforge.com/minecraft/mc-mods/create-design-n-decor/files/5291629) i `Create-DnDesire-1.19.2-1.2c.Beta Mid-Dev.jar` z [Dreams & Desires 1.2c](https://www.curseforge.com/minecraft/mc-mods/create-dreams-desires/files/5790716). Autorzy tych trzech modów nie pozwalają pobierać ich automatycznie.
 3. Uruchom `update.bat` (Windows) albo `./update.sh` (Linux). Skrypt pobierze Forge, mody i konfigurację.
 4. Uruchom `start.bat` albo `./start.sh`. Za pierwszym razem serwer się zatrzyma: przeczytaj [EULA Minecrafta](https://aka.ms/MinecraftEULA) i jeśli się zgadzasz, wpisz `eula=true` w pliku `eula.txt`.
 5. Uruchom serwer ponownie.
