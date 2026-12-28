@@ -112,7 +112,7 @@ Po dodaniu moda sprawdź pole `side`. packwiz przepisuje je ze strony moda, a ta
 
 Własny mod [Dryguy Essentials](../addons/dryguy-essentials/README.md) (`mods/dryguy_essentials-*.jar`) musi być po obu stronach, w tej samej wersji. Zbiera wszystkie łatki paczki: przywraca bloki Every Compat, pilnuje starych światów, usuwa wycieki pamięci i tak dalej. Bez niego gracz nie wejdzie na serwer, a stary świat otwarty choć raz bez niego straci część bloków i przedmiotów.
 
-Łatki pasują do konkretnych wersji modów, między innymi Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15, PneumaticCraft 4.3.15, Mekanism 10.3.9, Effortless Building 3.5, FerriteCore 5.0.3 i Open Parties and Claims 0.34.x. Po zmianie takiej wersji gra może zatrzymać się przy starcie i podać, której oczekuje. Trzeba wtedy sprawdzić łatkę. Pełna tabela jest w opisie moda.
+Łatki pasują do konkretnych wersji modów, między innymi Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15, PneumaticCraft 4.3.15, Mekanism 10.3.9, Effortless Building 3.5, FerriteCore 5.0.3, AE2WTLib 12.9.7, ME Requester 1.1.4, Farmer's Delight 1.2.4, Immersive Aircraft 0.7.11, FramedBlocks 6.8.6, Ensorcellation 4.3.1 i Open Parties and Claims 0.34.x. Po zmianie takiej wersji gra może zatrzymać się przy starcie i podać, której oczekuje. Trzeba wtedy sprawdzić łatkę. Pełna tabela jest w opisie moda.
 
 Instalacja i aktualizacja serwera: [server/README.pl.md](../server/README.pl.md).
 

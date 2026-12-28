@@ -22,6 +22,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Mekanism](docs/mekanism.md) | kable i rury bez sieci nie wyłączają gry, pewniejszy zapis dużych konstrukcji | Mekanism 10.3.9 | obie strony |
 | [Effortless Building](docs/effortlessbuilding.md) | tryb budowania nie wyłącza gry przy części bloków | Effortless Building 3.5 | gracz |
 | [FerriteCore](docs/ferritecore.md) | zmiany z nowszych wersji: mniej pamięci, szybsze modele, poprawne błędy | FerriteCore 5.0.3 | obie strony |
+| [Drobne poprawki siedmiu modów](docs/smallfixes.md) | mniej duplikacji przedmiotów, jedna awaria i mniejsze obciążenie serwera | AE2WTLib, Atmospheric, ME Requester, Farmer's Delight, Immersive Aircraft, FramedBlocks, Ensorcellation | świat |
 | [Żywe kolory](docs/vividcolors.md) | mocniejsze kolory świata z suwakiem w ustawieniach grafiki | suwak wymaga Embeddium od 0.3.43 | gracz |
 
 "Świat" oznacza serwer albo grę jednoosobową.

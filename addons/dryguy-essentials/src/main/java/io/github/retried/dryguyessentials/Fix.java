@@ -6,6 +6,10 @@ import net.minecraftforge.fml.loading.LoadingModList;
 /** The parts of this mod. Each one works only with the mods it needs and does nothing without them. */
 public enum Fix {
     BACKUP("backupfix", "simplebackups"),
+    BLUEPRINT(null, "framedblocks"),
+    COOKING_POT(null, "farmersdelight"),
+    CROSSBOW(null, "immersive_aircraft"),
+    DRAGON_FRUIT(null, "atmospheric"),
     EFFORTLESS_BUILDING("effortlessbuildingfix", "effortlessbuilding"),
     ENTITY_DATA("entitydataorder"),
     EVERY_COMPAT("everycompfix", "everycomp"),
@@ -18,10 +22,13 @@ public enum Fix {
     OLD_WORLD("oldworldfix", "terrablender", "blueprint", "atmospheric", "environmental"),
     ORBIT_AIR("orbitair", "ad_astra"),
     PNEUMATICCRAFT(null, "pneumaticcraft"),
+    REQUESTER(null, "merequester"),
+    SOULBOUND(null, "ensorcellation"),
     SPAWNER("spawnerfix", "openpartiesandclaims"),
     TRADE_LIST("tradelistfix", "jeresources"),
     TWILIGHT_FOREST("twilightforestfix", "twilightforest"),
-    VIVID_COLORS("vividcolors");
+    VIVID_COLORS("vividcolors"),
+    WIRELESS_TERMINAL(null, "ae2wtlib");
 
     private final String separateMod;
     private final List<String> requiredMods;
