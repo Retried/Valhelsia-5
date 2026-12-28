@@ -66,11 +66,11 @@ hash = "c3e79ce2466b7a0e2fb0ccb67d74515b3817132755a9bbe091e3d86113fadf05"
 
 [[files]]
 file = "config/badoptimizations.txt"
-hash = "055c62bb70740b9886199f268f7aa95247f6ad4a489cb21e97841f5c16422d21"
+hash = "70bd073e863e4304807baa0dd88e460a0b9cb044498b5c998ffbbb5a72ece9ca"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "4ecbd190d89b2bbfcbbc1301f4654ea4ebcb3cc322884da963944034bd5461cb"
+hash = "0240bda1f399526a6e2f4c3e98b2995bd5f7be14c272af8bc215bfc526bac75b"
 
 [[files]]
 file = "config/bettermineshafts-forge-1_19.toml"
@@ -2990,7 +2990,7 @@ hash = "655fadf445076699d8855d9741b7c6524f880a2867e3f5df9a14a5c9e0dab6d4"
 
 [[files]]
 file = "config/simple-rpc/simple-rpc.toml"
-hash = "e957096a675b0223bc63a895a3646b8b1f077bb98dc273dd32245cd908993d30"
+hash = "81f90934f07ec7e3de8176cec79fc78da5cc518b4bf0a150501f0b3ce973db74"
 
 [[files]]
 file = "config/simplebackups-common.toml"
@@ -3270,7 +3270,7 @@ hash = "bcfccc2818ed462ceebd776a6cbe9233beb81677c2cf9170a7a57628e57680dc"
 
 [[files]]
 file = "kubejs/assets/valhelsia/lang/en_us.json"
-hash = "250cf4ae23e8d40336db62ba8a47db720f11b00ba56d78780971e50149de1d8d"
+hash = "420b681f84446ebecba6400ebf52055aa3a8babd35f4d263d07bbc41a260e692"
 
 [[files]]
 file = "kubejs/assets/valhelsia/tips/abacus.json"
@@ -3514,7 +3514,7 @@ hash = "f84db3894022af2192e9e47839501026d1e6154aec99a873b612fcc95ed997d6"
 
 [[files]]
 file = "kubejs/config/client.properties"
-hash = "904dbb3d72d9a00fe2adb3b88cc34d261aff608cb3ac4b1edc90ac4865671103"
+hash = "4b2816cb5a05b9a22a2c2b03444fbd3612a6b94ef24083f4136f2018063e0912"
 
 [[files]]
 file = "kubejs/config/common.properties"
@@ -3730,7 +3730,7 @@ hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
 
 [[files]]
 file = "kubejs/startup_scripts/misc.js"
-hash = "611b5fe4c730a0b8aac050ccac0ffbed23871143b099216bc3a0656c14b4ccff"
+hash = "45c00119aaaeeee892d0571c5d78101abf1f4074fdd3c1042e7a1653d2205226"
 
 [[files]]
 file = "mods/abnormals-delight.pw.toml"

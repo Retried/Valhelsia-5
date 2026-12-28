@@ -31,4 +31,4 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 
 If one of these mods is installed in a version that its fix does not know, the game stops at startup and names the version it expects.
 
-This mod is not affiliated with the authors of the mods above. It contains no files from them, except for changes ported from newer versions of Twilight Forest by TeamTwilight, under LGPL-2.1. Source code and license: https://github.com/Retried/Valhelsia-5/tree/main/addons/dryguy-essentials
+This mod is not affiliated with the authors of the mods above. It contains no files from them, except for changes ported from newer versions of Twilight Forest by TeamTwilight, under LGPL-2.1. Source code and license: https://github.com/Retried/Youngwilcy-ModPack/tree/main/addons/dryguy-essentials

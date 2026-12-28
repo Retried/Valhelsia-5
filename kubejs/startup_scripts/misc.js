@@ -12,7 +12,7 @@
  */
 
 // Shown in tooltips as the source of the pack's own content. tools/set-name.py changes it.
-const PACK_NAME = "Modpack";
+const PACK_NAME = "Youngwilcy ModPack";
 
 Platform.getInfo('valhelsia').name = PACK_NAME;
 Platform.mods.kubejs.name = PACK_NAME;

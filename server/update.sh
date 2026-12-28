@@ -8,7 +8,7 @@ cd "$(dirname "$0")"
 JAVA="${JAVA:-java}"
 # Wersja paczki: gałąź, tag albo commit. Musi odpowiadać wersji, którą mają gracze.
 PACK_REF="${PACK_REF:-main}"
-PACK_URL="${PACK_URL:-https://raw.githubusercontent.com/Retried/Valhelsia-5/$PACK_REF/pack.toml}"
+PACK_URL="${PACK_URL:-https://raw.githubusercontent.com/Retried/Youngwilcy-ModPack/$PACK_REF/pack.toml}"
 
 BOOTSTRAP_URL="https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
 BOOTSTRAP_SHA256="a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c"

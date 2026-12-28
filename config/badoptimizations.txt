@@ -38,7 +38,7 @@ enable_sky_angle_caching_in_worldrenderer: true
 # Whether entity renderers should be stored directly in EntityType
 # instead of a HashMap.
 # Disable to fix compatibility with Twilight Forest
-# SuchyPack: keep this off. The mod only turns it off by itself when this file
+# Keep this off. The mod only turns it off by itself when this file
 # already exists, so the first launch crashed near the Naga (ClassCastException).
 enable_entity_renderer_caching: false
 # Whether block entity renderers should be stored in BlockEntityType
