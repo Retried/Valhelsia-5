@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.dryguyessentials.hypertubeships.mixin",
+  "plugin": "io.github.retried.dryguyessentials.FixMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dryguy_essentials.refmap.json",
+  "mixins": ["ModsMixin", "SableCompatMixin"],
+  "client": ["PathDataMixin", "SableCompatClientMixin"],
+  "injectors": {"defaultRequire": 1}
+}

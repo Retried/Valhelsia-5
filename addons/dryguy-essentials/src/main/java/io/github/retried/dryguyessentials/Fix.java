@@ -18,6 +18,7 @@ public enum Fix {
     EVERY_COMPAT("everycompfix", "everycomp"),
     FANCY_MENU("fancymenufix", "fancymenu"),
     FERRITE_CORE(null, "ferritecore"),
+    HYPERTUBE_SHIPS(null, "create_hypertube", "valkyrienskies"),
     MEKANISM(null, "mekanism"),
     MEMORY_LEAK("leakfix"),
     MULTIBLOCK_LIST("multiblocklistfix", "immersiveengineering"),

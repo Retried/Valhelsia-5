@@ -236,3 +236,17 @@ mandatory = false
 versionRange = "[1.2c.Beta Mid-Dev]"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.dryguy_essentials]]
+modId = "create_hypertube"
+mandatory = false
+versionRange = "[0.6.0]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.dryguy_essentials]]
+modId = "valkyrienskies"
+mandatory = false
+versionRange = "[2.4,2.5)"
+ordering = "AFTER"
+side = "BOTH"

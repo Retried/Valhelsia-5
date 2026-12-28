@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.5.0'
+version = '1.6.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -31,11 +31,15 @@ repositories {
         metadataSources { artifact() }
         content {
             includeGroup 'Applied-Energistics-2'
+            includeGroup 'CreateHypertubes'
             includeGroup 'embeddium'
             includeGroup 'Eureka'
+            includeGroup 'Valkyrien-Skies-2'
         }
     }
 }
+
+configurations { valkyrienSkies }
 
 // The fixed mods are only compiled against. None of their files are packaged.
 dependencies {
@@ -72,7 +76,14 @@ dependencies {
     compileOnly fg.deobf('maven.modrinth:uXXizFIs:CtXsUUz6')
     compileOnly fg.deobf('Applied-Energistics-2:appliedenergistics2-forge-12.10.0:v12.10.0')
     compileOnly fg.deobf('embeddium:embeddium-0.3.44+mc1.19.2:0.3.44-mc1.19.2')
+    compileOnly fg.deobf('CreateHypertubes:create_hypertube-0.6.0-1.19.2-CREATE-0.5.1:1.19.2-0.6.0')
     compileOnly fg.deobf('Eureka:eureka-1192-1.7.0+8709cf13a7:1.19.2-1.7.0+8709cf13a7')
+    compileOnly fg.deobf('Valkyrien-Skies-2:valkyrienskies-119-2.4.12+9660ebb0f6:1.19.2-2.4.12+9660ebb0f6')
+    // Valkyrien Skies keeps its API and its maths library in jars inside its own jar.
+    valkyrienSkies 'Valkyrien-Skies-2:valkyrienskies-119-2.4.12+9660ebb0f6:1.19.2-2.4.12+9660ebb0f6'
+    compileOnly files({ zipTree(configurations.valkyrienSkies.singleFile).matching {
+        include 'META-INF/jars/api-*.jar', 'META-INF/jars/joml-*.jar'
+    } })
 }
 
 processResources {

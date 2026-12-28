@@ -1,0 +1,8 @@
+name = "Create Hypertube"
+filename = "create_hypertube-0.6.0-1.19.2-CREATE-0.5.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Retried/CreateHypertubes/releases/download/1.19.2-0.6.0/create_hypertube-0.6.0-1.19.2-CREATE-0.5.1.jar"
+hash-format = "sha256"
+hash = "bda24ed19570db422f3df9ac543312946360345cfc8d2773053f9e6cdedd216b"
