@@ -108,6 +108,10 @@ JEIEvents.hideItems(event => {
     'createbigcannons:cast_iron_ingot', // Using Create Deco version.
     'createbigcannons:cast_iron_nugget', // Using Create Deco version.
 
+    // Create: Central Kitchen
+    'create_central_kitchen:pumpkin_cake_slice', // Using Seasonals version.
+    'create_central_kitchen:sweet_berry_cake_slice', // Using Seasonals version.
+
     // Create Crafts & Additions
     'createaddition:diamond_grit', // Using Mekanism version.
     'createaddition:electrum_ingot', // Using Immersive Engineering version.
@@ -117,6 +121,13 @@ JEIEvents.hideItems(event => {
     // Create Deco
     'createdeco:zinc_sheet', // Using Create Crafts & Additions version.
     
+    // Create: Dreams & Desires
+    'create_dd:coal_piece', // Using Malum version.
+    'create_dd:cog_crank', // Using Create: Connected version.
+    'create_dd:fluid_reservoir', // Using Create: Connected version.
+    'create_dd:item_stockpile', // Using Create: Connected version.
+    'create_dd:large_cog_crank', // Using Create: Connected version.
+
     // Create: Steam 'n' Rails
     'railways:jukeboxcart', // Using Etched version.
 
@@ -203,6 +214,7 @@ JEIEvents.hideItems(event => {
     'immersiveposts:stick_gold', // Using Create Crafts & Additions one.
 
     // Malum
+    'malum:copper_nugget', // Using Create version.
     'malum:runewood_sign', // Temporarily disabled due to crash.
     'malum:soulwood_sign', // Temporarily disabled due to crash.
 
@@ -256,6 +268,28 @@ JEIEvents.hideItems(event => {
 
     // Twilight Forest
     'twilightforest:uncrafting_table',
+
+    // Vintage Improvements
+    // Other mods make the same sheets, rods and wires.
+    'vintageimprovements:aluminum_rod',
+    'vintageimprovements:aluminum_sheet',
+    'vintageimprovements:aluminum_wire',
+    'vintageimprovements:cast_iron_sheet',
+    'vintageimprovements:constantan_rod',
+    'vintageimprovements:constantan_sheet',
+    'vintageimprovements:lead_rod',
+    'vintageimprovements:lead_sheet',
+    'vintageimprovements:lead_wire',
+    'vintageimprovements:netherite_sheet',
+    'vintageimprovements:nickel_rod',
+    'vintageimprovements:nickel_sheet',
+    'vintageimprovements:silver_rod',
+    'vintageimprovements:silver_sheet',
+    'vintageimprovements:steel_rod',
+    'vintageimprovements:steel_wire',
+    'vintageimprovements:uranium_rod',
+    'vintageimprovements:uranium_sheet',
+    'vintageimprovements:zinc_sheet',
 
     // Woodworks
     'woodworks:spruce_bookshelf',

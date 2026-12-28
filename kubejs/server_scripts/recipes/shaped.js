@@ -400,6 +400,17 @@ ServerEvents.recipes(event => {
   wrapped('8x twilightforest:nagastone', 'twilightforest:naga_scale', 'minecraft:stone', 'nagastone');
   multiWrapped('4x twilightforest:aurora_block', 'quark:myalite', 'minecraft:blue_ice', 'minecraft:prismarine_shard', 'aurora_block');
 
+  // Create Diesel Generators
+  event.shaped('createdieselgenerators:oil_barrel', [
+    'I',
+    'B',
+    'C'
+  ], {
+    I: '#forge:plates/iron',
+    B: '#forge:barrels/wooden',
+    C: '#forge:plates/copper'
+  }).id(`${ID_PREFIX}oil_barrel`);
+
   // Waystones
   event.shaped('waystones:warp_scroll', [
     'NWN',

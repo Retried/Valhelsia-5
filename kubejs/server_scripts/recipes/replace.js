@@ -95,6 +95,32 @@ ServerEvents.recipes(event => {
     ['smooth_mud', 'smooth_mud'],
   ].forEach(([name, block]) => replaceInputID(`environmental:${name}_vertical_slab`, `environmental:${name}_slab`, `environmental:${block}`));
 
+  // These milling recipes used the wrong flower.
+  replaceInputID('create:milling/compat/atmospheric/warm_monkey_brush', 'atmospheric:scalding_monkey_brush', 'atmospheric:warm_monkey_brush');
+  replaceInputID('create:milling/compat/buzzier_bees/pink_clover', 'buzzier_bees:buttercup', 'buzzier_bees:pink_clover');
+  replaceInputID('create:milling/compat/buzzier_bees/white_clover', 'buzzier_bees:buttercup', 'buzzier_bees:white_clover');
+
+  // The copper tag of this mod also has gold plates.
+  replaceInputID('createbigcannons:cutting/autocannon_cartridge_sheet_copper', '#createbigcannons:sheet_copper', '#forge:plates/copper');
+
+  // Create's Copper Sheet can't be made in this pack.
+  replaceInputID('create_connected:crafting/kinetics/fluid_vessel', 'create:copper_sheet', '#forge:plates/copper');
+
+  // An unfiltered Mechanical Saw goes through all recipes of its input, so logs also became cast moulds.
+  [
+    'autocannon_barrel',
+    'autocannon_breech',
+    'autocannon_recoil_spring',
+    'cannon_end',
+    'large',
+    'medium',
+    'screw_breech',
+    'sliding_breech',
+    'small',
+    'very_large',
+    'very_small',
+  ].forEach((name) => replaceInputID(`createbigcannons:cutting/${name}_cast_mould`, '#minecraft:logs', '#minecraft:planks'));
+
   // ----- Compatibility -----
   // Use tags instead of items for all dye colours.
   COLORS.forEach((color) => replaceInput(`minecraft:${color}_dye`, `#forge:dyes/${color}`));
@@ -433,6 +459,7 @@ ServerEvents.recipes(event => {
   replaceOutput('immersiveengineering:nugget_lead', 'mekanism:nugget_lead');
   replaceOutput('immersiveengineering:nugget_steel', 'mekanism:nugget_steel');
   replaceOutput('immersiveengineering:nugget_uranium', 'mekanism:nugget_uranium');
+  replaceOutput('malum:copper_nugget', 'create:copper_nugget');
 
   // Ingots
   replaceOutput('createbigcannons:cast_iron_ingot', 'createdeco:cast_iron_ingot');

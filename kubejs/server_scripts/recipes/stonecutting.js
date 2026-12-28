@@ -118,4 +118,16 @@ ServerEvents.recipes(event => {
   cut('twilightforest:nagastone_pillar', 'twilightforest:nagastone');
   cut('twilightforest:etched_nagastone', 'twilightforest:nagastone');
   cut('twilightforest:nagastone_head', 'twilightforest:nagastone');
+
+  // Create: Design n' Decor
+  // The original recipes ask for aluminium, the tag is aluminum.
+  [
+    'design_decor:stonecutting/chain/aluminium_large_chain',
+    'design_decor:stonecutting/cyllinder/aluminium_boiler_large',
+    'design_decor:stonecutting/cyllinder/aluminum_cyllinder',
+  ].forEach((recipeID) => event.remove({id: recipeID}));
+  event.stonecutting('4x design_decor:aluminium_large_chain', '#forge:ingots/aluminum').id(`${ID_PREFIX}aluminium_large_chain`);
+  event.stonecutting('design_decor:aluminium_boiler_large', '#forge:storage_blocks/aluminum').id(`${ID_PREFIX}aluminium_boiler_large`);
+  event.stonecutting('4x design_decor:aluminium_boiler', '#forge:storage_blocks/aluminum').id(`${ID_PREFIX}aluminium_boiler`);
+
 });
