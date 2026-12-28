@@ -2,7 +2,7 @@
 #General Config Section. See https://readme.firstdarkdev.xyz/simple-rpc/introduction/
 [general]
 	#The Application ID of the Discord App to use
-	applicationID = 925013258883178567
+	applicationID = 762726289341677668
 	#Enable/Disable the mod
 	enabled = true
 	#Enable/Disable debugging mode. WARNING: MAY CAUSE LOG SPAM!
@@ -23,11 +23,11 @@
 	#The second line of text under the app name
 	state = "Game Starting..."
 	#The Asset ID of the image to display as the large image
-	largeImageKey = ["logo"]
+	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Valhelsia 5"
+	largeImageText = "Minecraft %mcver%, but modded"
 	#The Asset ID of the image to display as the small image
-	smallImageKey = ["loading"]
+	smallImageKey = ["mclogo"]
 	#The text that gets displayed when the small image is hovered
 	smallImageText = ""
 	#The buttons to display on Discord
@@ -42,9 +42,9 @@
 	#The seconds line of text under the app name
 	state = "Main Menu"
 	#The Asset ID of the image to display as the large image
-	largeImageKey = ["logo"]
+	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Valhelsia 5"
+	largeImageText = "Minecraft %mcver%, but modded"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -61,9 +61,9 @@
 	#The second line of text under the app name
 	state = "Multiplayer Menu"
 	#The Asset ID of the image to display as the large image
-	largeImageKey = ["logo"]
+	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Valhelsia 5"
+	largeImageText = "Minecraft %mcver%, but modded"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -99,11 +99,11 @@
 	#The second line of text under the app name
 	state = "Joining Game"
 	#The Asset ID of the image to display as the large image
-	largeImageKey = ["logo"]
+	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Valhelsia 5"
+	largeImageText = "Minecraft %mcver%, but modded"
 	#The Asset ID of the image to display as the small image
-	smallImageKey = ["loading"]
+	smallImageKey = ["mclogo"]
 	#The text that gets displayed when the small image is hovered
 	smallImageText = ""
 	#The buttons to display on Discord
@@ -118,9 +118,9 @@
 	#The second line of text under the app name
 	state = "Playing Singleplayer"
 	#The Asset ID of the image to display as the large image
-	largeImageKey = ["logo"]
+	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Valhelsia 5"
+	largeImageText = "Minecraft %mcver%, but modded"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -137,9 +137,9 @@
 	#The second line of text under the app name
 	state = "Playing Multiplayer"
 	#The Asset ID of the image to display as the large image
-	largeImageKey = ["logo"]
+	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Valhelsia 5"
+	largeImageText = "Minecraft %mcver%, but modded"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -173,9 +173,9 @@
 	#The second line of text under the app name
 	state = ""
 	#The Asset ID of the image to display as the large image
-	largeImageKey = ["logo"]
+	largeImageKey = ["mclogonew"]
 	#The text that gets displayed when the large image is hovered
-	largeImageText = "Valhelsia 5"
+	largeImageText = "Minecraft %mcver%, but modded"
 	#The Asset ID of the image to display as the small image
 	smallImageKey = [""]
 	#The text that gets displayed when the small image is hovered
@@ -201,7 +201,7 @@
 		description = ""
 		state = ""
 		largeImageKey = [""]
-		largeImageText = "Valhelsia 5"
+		largeImageText = "Minecraft %mcver%, but modded"
 		smallImageKey = ["mclogo"]
 		smallImageText = "%mods% mods installed"
 		buttons = []
@@ -211,7 +211,7 @@
 		description = ""
 		state = ""
 		largeImageKey = [""]
-		largeImageText = "Valhelsia 5"
+		largeImageText = "Minecraft %mcver%, but modded"
 		smallImageKey = ["the_nether"]
 		smallImageText = "%mods% mods installed"
 		buttons = []
@@ -221,7 +221,7 @@
 		description = ""
 		state = ""
 		largeImageKey = [""]
-		largeImageText = "Valhelsia 5"
+		largeImageText = "Minecraft %mcver%, but modded"
 		smallImageKey = ["the_end"]
 		smallImageText = "%mods% mods installed"
 		buttons = []

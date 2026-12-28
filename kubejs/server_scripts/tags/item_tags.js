@@ -20,45 +20,45 @@
 ServerEvents.tags('item', event => {
 
   // ----- Valhelsia Tags -----
-  event.add('valhelsia:ash', [
+  event.add('modpack:ash', [
     'supplementaries:ash',
     'darkerdepths:ash',
   ]);
 
-  event.add('valhelsia:bowls', [
+  event.add('modpack:bowls', [
     'minecraft:bowl',
     'ecologics:coconut_husk',
   ]);
   
-  event.add('valhelsia:capacitors', [
+  event.add('modpack:capacitors', [
     'createaddition:capacitor',
     'pneumaticcraft:capacitor',
   ]);
 
-  event.add('valhelsia:cheese', [
+  event.add('modpack:cheese', [
     'ad_astra:cheese',
     'brewinandchewin:flaxen_cheese_wedge',
   ]);
 
-  event.add('valhelsia:electron_tubes', [
+  event.add('modpack:electron_tubes', [
     'create:electron_tube',
     'immersiveengineering:electron_tube',
   ]);
 
-  event.add('valhelsia:furnaces', [
+  event.add('modpack:furnaces', [
     'minecraft:furnace',
     'nethersdelight:furnace',
     'quark:deepslate_furnace',
     'quark:blackstone_furnace',
   ]);
 
-  event.add('valhelsia:nuts', [
+  event.add('modpack:nuts', [
     'blue_skies:solnut',
     'ecologics:walnut',
     'windswept:chestnuts',
   ]);
   
-  event.add('valhelsia:raw_proteins', [
+  event.add('modpack:raw_proteins', [
     '#forge:eggs',
     '#forge:raw_fishes',
     'minecraft:beef',
@@ -108,7 +108,7 @@ ServerEvents.tags('item', event => {
     'windswept:goat_shanks',
   ]);
 
-  event.add('valhelsia:cooked_proteins', [
+  event.add('modpack:cooked_proteins', [
     '#forge:cooked_fishes',
     'minecraft:cooked_beef',
     'minecraft:cooked_chicken',
@@ -156,26 +156,26 @@ ServerEvents.tags('item', event => {
     'windswept:cooked_goat_shanks',
   ]);
 
-  event.add('valhelsia:proteins', [
-    '#valhelsia:raw_proteins',
-    '#valhelsia:cooked_proteins',
+  event.add('modpack:proteins', [
+    '#modpack:raw_proteins',
+    '#modpack:cooked_proteins',
     '#minecraft:fishes', // Because some fish aren't tagged with the Forge tags for fish.
   ]);
 
-  event.add('valhelsia:ropes', [
+  event.add('modpack:ropes', [
     'farmersdelight:rope',
     'immersiveengineering:wirecoil_structure_rope',
     'supplementaries:rope',
   ]);
 
-  event.add('valhelsia:rose_quartz', [
+  event.add('modpack:rose_quartz', [
     'biomesoplenty:rose_quartz_shard',
     'cave_enhancements:rose_quartz',
     'create:rose_quartz',
   ]);
   
   // Syrups might not be the best word - represents sweet liquids that can be interchangeable in some recipes.
-  event.add('valhelsia:syrups', [
+  event.add('modpack:syrups', [
     'minecraft:honey_bottle',
     'autumnity:syrup_bottle',
     'malum:holy_syrup',
@@ -183,7 +183,7 @@ ServerEvents.tags('item', event => {
     'upgrade_aquatic:mulberry_jam_bottle',
   ]);
 
-  event.add('valhelsia:spools', [
+  event.add('modpack:spools', [
     'createaddition:copper_spool',
     'createaddition:gold_spool',
     'createaddition:electrum_spool',
@@ -199,36 +199,36 @@ ServerEvents.tags('item', event => {
     'malum:esoteric_spool',
   ]);
 
-  event.add('valhelsia:spools/copper', [
+  event.add('modpack:spools/copper', [
     'createaddition:copper_spool',
     'immersiveengineering:wirecoil_copper',
     'immersiveengineering:wirecoil_copper_ins',
   ]);
   
-  event.add('valhelsia:spools/electrum', [
+  event.add('modpack:spools/electrum', [
     'createaddition:electrum_spool',
     'immersiveengineering:wirecoil_electrum',
     'immersiveengineering:wirecoil_electrum_ins',
   ]);
 
-  event.add('valhelsia:spools/gold', [
+  event.add('modpack:spools/gold', [
     'createaddition:gold_spool',
   ]);
 
-  event.add('valhelsia:spools/redstone', [
+  event.add('modpack:spools/redstone', [
     'immersiveengineering:wirecoil_redstone',
   ]);
   
-  event.add('valhelsia:spools/rope', [
+  event.add('modpack:spools/rope', [
     'immersiveengineering:wirecoil_rope',
   ]);
 
-  event.add('valhelsia:spools/steel', [
+  event.add('modpack:spools/steel', [
     'immersiveengineering:wirecoil_steel',
     'immersiveengineering:wirecoil_structure_steel',
   ]);
 
-  event.add('valhelsia:wax', [
+  event.add('modpack:wax', [
     'minecraft:honeycomb',
     'forbidden_arcanus:wax',
     'immersivepetroleum:paraffin_wax',

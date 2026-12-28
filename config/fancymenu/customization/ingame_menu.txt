@@ -24,31 +24,6 @@ scroll_list_customization {
   show_scroll_list_header_footer_preview_in_editor = false
 }
 
-element {
-  button_element_executable_block_identifier = 1c53ab2f-d34e-419e-94fe-204637d76532-1707574719565
-  [executable_action_instance:73b6c4a2-c97c-4287-b657-75c92b35c9bb-1707574719565][action_type:openlink] = https://discord.com/invite/rdfQuaM
-  [executable_block:1c53ab2f-d34e-419e-94fe-204637d76532-1707574719565][type:generic] = [executables:73b6c4a2-c97c-4287-b657-75c92b35c9bb-1707574719565;]
-  restartbackgroundanimations = true
-  loopbackgroundanimations = true
-  label = Discord
-  element_type = custom_button
-  instance_identifier = b49fa2e3-8dc3-441d-ac10-bfd56e10f63b1695042328216
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in = false
-  fade_in_speed = 1.0
-  anchor_point = mid-centered
-  x = 4
-  y = -28
-  width = 98
-  height = 20
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = false
-  element_loading_requirement_container_identifier = 65895275-1234-4f97-949d-0852d58a5735-1707574719565
-  [loading_requirement_container_meta:65895275-1234-4f97-949d-0852d58a5735-1707574719565] = [groups:][instances:]
-}
-
 vanilla_button {
   button_element_executable_block_identifier = e840323c-5634-43de-9998-51428fbb8c43-1707574719564
   [executable_block:e840323c-5634-43de-9998-51428fbb8c43-1707574719564][type:generic] = [executables:]
@@ -87,7 +62,7 @@ vanilla_button {
   fade_in_speed = 1.0
   anchor_point = mid-centered
   x = -102
-  y = 20
+  y = -4
   width = 204
   height = 20
   stretch_x = false
@@ -137,7 +112,7 @@ vanilla_button {
   fade_in_speed = 1.0
   anchor_point = mid-centered
   x = 4
-  y = -4
+  y = -28
   width = 98
   height = 20
   stretch_x = false
@@ -170,7 +145,7 @@ vanilla_button {
   stay_on_screen = false
   element_loading_requirement_container_identifier = c0b4c855-a476-4c7a-83e0-591040d7ce3d-1707574719564
   [loading_requirement_container_meta:c0b4c855-a476-4c7a-83e0-591040d7ce3d-1707574719564] = [groups:][instances:]
-  is_hidden = false
+  is_hidden = true
   automated_button_clicks = 0
 }
 
@@ -212,7 +187,7 @@ vanilla_button {
   fade_in_speed = 1.0
   anchor_point = mid-centered
   x = -102
-  y = -4
+  y = -28
   width = 98
   height = 20
   stretch_x = false

@@ -236,7 +236,7 @@ ServerEvents.recipes(event => {
     'F',
     'C',
   ], {
-    F: '#valhelsia:furnaces',
+    F: '#modpack:furnaces',
     C: 'minecraft:minecart'
   }).id(`${ID_PREFIX}furnace_minecart`);
   
@@ -245,7 +245,7 @@ ServerEvents.recipes(event => {
     'III',
   ], {
     I: '#forge:ingots/iron',
-    F: '#valhelsia:furnaces'
+    F: '#modpack:furnaces'
   }).id(`${ID_PREFIX}furnace_minecart_shortcut`);
 
   event.shaped('4x minecraft:ladder', [
@@ -283,7 +283,7 @@ ServerEvents.recipes(event => {
     'MSO',
     ' D '
   ], {
-    C: '#valhelsia:cheese',
+    C: '#modpack:cheese',
     M: 'minecraft:brown_mushroom',
     S: 'farmersdelight:tomato_sauce',
     O: '#forge:vegetables/onion',
@@ -291,7 +291,7 @@ ServerEvents.recipes(event => {
   }).id(`${ID_PREFIX}mushroom_pizza`);
 
   // Darker Depths
-  shaped2x2('darkerdepths:ash_block', '#valhelsia:ash', 'ash_block');
+  shaped2x2('darkerdepths:ash_block', '#modpack:ash', 'ash_block');
 
   vslab('darkerdepths:petrified_vertical_slab', 'darkerdepths:petrified_slab', 'darkerdepths/petrified_vertical_slab');
 
