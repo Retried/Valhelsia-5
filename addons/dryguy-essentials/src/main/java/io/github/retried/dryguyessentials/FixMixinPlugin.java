@@ -15,7 +15,11 @@ public class FixMixinPlugin implements IMixinConfigPlugin {
             "CraftingCalculationMixin", "ae2",
             "TickHandlerMixin", "ae2",
             "ScheduleRuntimeMixin", "create",
-            "ModularModelLoaderInvoker", "tetra");
+            "ModularModelLoaderInvoker", "tetra",
+            "BackpackBehaviourMixin", "sophisticatedbackpacks",
+            "CompactingHandlerMixin", "storagedrawers",
+            "DrawersHandlerHelperMixin", "storagedrawers",
+            "NormalDrawerHandlerMixin", "storagedrawers");
 
     private boolean active;
 

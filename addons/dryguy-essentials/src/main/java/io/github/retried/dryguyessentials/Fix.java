@@ -7,6 +7,7 @@ import net.minecraftforge.fml.loading.LoadingModList;
 public enum Fix {
     BACKUP("backupfix", "simplebackups"),
     BLUEPRINT(null, "framedblocks"),
+    CONTRAPTION_STORAGE(null, "smartercontraptionstorage"),
     COOKING_POT(null, "farmersdelight"),
     COPYCAT_GATE(null, "create_connected", "copycats"),
     CROSSBOW(null, "immersive_aircraft"),
@@ -29,6 +30,7 @@ public enum Fix {
     TRADE_LIST("tradelistfix", "jeresources"),
     TWILIGHT_FOREST("twilightforestfix", "twilightforest"),
     VIVID_COLORS("vividcolors"),
+    VOID_STORAGE(null, "createutilities"),
     WIRELESS_TERMINAL(null, "ae2wtlib");
 
     private final String separateMod;

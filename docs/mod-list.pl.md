@@ -5,7 +5,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: nasz mod Dryguy Essentials.
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 362 mody (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 365 modów (w tym dziewięć tylko na serwer), z czego dziewiętnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -80,6 +80,14 @@ Na liście jest oficjalna wersja 5.0.3, ostatnia dla 1.19.2. Zmiany z nowszych w
 Przepisy w grze pokazuje EMI, a JEI dostarcza mu dane z modów, które nie wspierają EMI bezpośrednio. EMI 1.1.26 to własny build zgodny z nowym API JEI: gdy JEI jest zainstalowane, wymaga wersji 11.81.0 lub nowszej. Polymorph 0.46.7 wymaga JEI 11.63 lub nowszego.
 
 Te trzy mody zmieniaj razem. Oficjalne EMI 1.1.24, ostatnie dla 1.19.2, działa tylko ze starszym JEI (sprawdzone z 11.16.0.1048 i Polymorph 0.46.6).
+
+## Design n' Decor, Create Utilities i Smarter Contraption Storage
+
+To najnowsze wersje dla 1.19.2. Żaden z tych modów nie dodaje niczego do generowania świata. Create Utilities i Smarter Contraption Storage potrzebują [łatek z Dryguy Essentials](../addons/dryguy-essentials/docs/contraptionstorage.md), bo bez nich można stracić albo powielić przedmioty.
+
+W `config/Smarter_Contraption_Storage.toml` ustawienie `AutoDumping` ma zostać wyłączone. Włączone potrafi skasować płyn i puste wiadra.
+
+Autor Design n' Decor nie pozwala pobierać moda automatycznie poza aplikacją CurseForge. W Prism i na serwerze trzeba pobrać plik ręcznie, tak jak Galosphere Delight. Wpisu z Modrinth nie używamy, bo wtedy plik trafiłby do środka paczki, a prawa do grafiki moda są zastrzeżone.
 
 ## Create Railways Navigator
 
