@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.dryguyessentials.ferritecore.mixin",
+  "plugin": "io.github.retried.dryguyessentials.FixMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dryguy_essentials.refmap.json",
+  "mixins": ["BlockStateCacheMixin", "FastMapMixin", "StateHolderImplMixin"],
+  "client": [
+    "client.DeduplicatorMixin",
+    "client.KeyValueConditionImplMixin",
+    "client.SimpleBakedModelMixin"
+  ],
+  "injectors": {"defaultRequire": 1}
+}

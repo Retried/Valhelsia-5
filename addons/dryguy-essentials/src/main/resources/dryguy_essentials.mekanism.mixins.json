@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.dryguyessentials.mekanism.mixin",
+  "plugin": "io.github.retried.dryguyessentials.FixMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dryguy_essentials.refmap.json",
+  "mixins": ["TileEntityMultiblockMixin"],
+  "client": ["client.RenderMechanicalPipeMixin", "client.RenderPressurizedTubeMixin", "client.RenderUniversalCableMixin"],
+  "injectors": {"defaultRequire": 1}
+}

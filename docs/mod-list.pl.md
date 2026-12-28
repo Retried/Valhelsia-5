@@ -5,7 +5,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest tylko jeden plik jar: nasz mod Dryguy Essentials.
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 362 mody (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 362 mody (w tym dziewięć tylko na serwer), z czego osiemnaście to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -21,12 +21,10 @@ Na liście, pobierane z wydań na GitHubie:
 | BlueMap 5.31-25 | MIT | serwer | [bluemap-5.31-25](https://github.com/Retried/BlueMap/releases/tag/bluemap-5.31-25) |
 | Carry On 2.1.6 | LGPL-3.0 | klient i serwer | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
-| Effortless Building 3.5.1 | LGPL (plik `LICENSE.txt`: 2.1, strona moda na Modrinth: 3.0) | klient i serwer | [1.19.2-3.5.1](https://github.com/Retried/effortless-building-multi/releases/tag/1.19.2-3.5.1) |
 | Embeddium 0.3.44 | LGPL-3.0 | klient | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
 | EMI 1.1.26 | MIT | klient i serwer | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
 | FastSuite 7.0.0 | MIT | klient i serwer | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
-| FerriteCore 5.0.4 | MIT | klient i serwer | [build-5.0.4](https://github.com/Retried/FerriteCore/releases/tag/build-5.0.4) |
 | FramedBlocks BlueMap Compat 2.0.2 | MIT | serwer | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | klient | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | ModernFix 5.28.3 | LGPL-3.0 | klient i serwer | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
@@ -64,7 +62,11 @@ Poza listą są też Saturn (w instancji jest wyłączony) i Oculus (w instancji
 
 ## Effortless Building
 
-Oficjalna wersja 3.5, ostatnia dla 1.19.2, w trybie budowania wyłącza grę przy części bloków, na przykład Spiral Bricks z Twilight Forest. Build 3.5.1 z gałęzi `1.19` forka to 3.5 z poprawką tego błędu. Każdy push do tej gałęzi z nowym `mod_version` tworzy wydanie, a wpis w `mods/` trzeba wtedy zmienić.
+Na liście jest oficjalna wersja 3.5, ostatnia dla 1.19.2. Sama w trybie budowania wyłącza grę przy części bloków, na przykład Spiral Bricks z Twilight Forest. Naprawia to [Dryguy Essentials](../addons/dryguy-essentials/docs/effortlessbuilding.md), więc osobny build 3.5.1 nie jest już potrzebny.
+
+## FerriteCore
+
+Na liście jest oficjalna wersja 5.0.3, ostatnia dla 1.19.2. Zmiany z nowszych wersji, które wcześniej były w osobnym buildzie 5.0.4, dodaje [Dryguy Essentials](../addons/dryguy-essentials/docs/ferritecore.md).
 
 ## EMI, JEI i Polymorph
 
@@ -110,7 +112,7 @@ Po dodaniu moda sprawdź pole `side`. packwiz przepisuje je ze strony moda, a ta
 
 Własny mod [Dryguy Essentials](../addons/dryguy-essentials/README.md) (`mods/dryguy_essentials-*.jar`) musi być po obu stronach, w tej samej wersji. Zbiera wszystkie łatki paczki: przywraca bloki Every Compat, pilnuje starych światów, usuwa wycieki pamięci i tak dalej. Bez niego gracz nie wejdzie na serwer, a stary świat otwarty choć raz bez niego straci część bloków i przedmiotów.
 
-Łatki pasują do konkretnych wersji modów, między innymi Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15 i Open Parties and Claims 0.34.x. Po zmianie takiej wersji gra może zatrzymać się przy starcie i podać, której oczekuje. Trzeba wtedy sprawdzić łatkę. Pełna tabela jest w opisie moda.
+Łatki pasują do konkretnych wersji modów, między innymi Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15, PneumaticCraft 4.3.15, Mekanism 10.3.9, Effortless Building 3.5, FerriteCore 5.0.3 i Open Parties and Claims 0.34.x. Po zmianie takiej wersji gra może zatrzymać się przy starcie i podać, której oczekuje. Trzeba wtedy sprawdzić łatkę. Pełna tabela jest w opisie moda.
 
 Instalacja i aktualizacja serwera: [server/README.pl.md](../server/README.pl.md).
 

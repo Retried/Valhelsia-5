@@ -8,7 +8,7 @@ modId = "dryguy_essentials"
 version = "${version}"
 displayName = "Dryguy Essentials"
 authors = "Retried"
-credits = "TeamTwilight, authors of Twilight Forest and of the changes ported from its newer versions"
+credits = "Authors of the changes ported from newer versions of their mods: TeamTwilight (Twilight Forest), malte0811 and KJP12 (FerriteCore), the Mekanism team"
 description = '''Unofficial fixes for a modded 1.19.2 pack, in one mod: crashes, memory leaks, worlds made with older versions of mods, recipe viewers, spawner farms, space stations and more vivid colors. Every fix works only when its mod is installed. Needed on both sides.'''
 
 # A fix for a missing mod turns itself off. A mod in a version that its fix does not know stops the game at startup.
@@ -138,3 +138,31 @@ mandatory = false
 versionRange = "[0.3.43,)"
 ordering = "AFTER"
 side = "CLIENT"
+
+[[dependencies.dryguy_essentials]]
+modId = "pneumaticcraft"
+mandatory = false
+versionRange = "[1.19.2-4.3.15,1.19.2-4.3.16)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.dryguy_essentials]]
+modId = "mekanism"
+mandatory = false
+versionRange = "[10.3.9]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.dryguy_essentials]]
+modId = "effortlessbuilding"
+mandatory = false
+versionRange = "[3.5]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.dryguy_essentials]]
+modId = "ferritecore"
+mandatory = false
+versionRange = "[5.0.3]"
+ordering = "NONE"
+side = "BOTH"
