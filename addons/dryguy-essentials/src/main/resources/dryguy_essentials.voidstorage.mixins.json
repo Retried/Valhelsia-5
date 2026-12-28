@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.retried.dryguyessentials.voidstorage.mixin",
+  "plugin": "io.github.retried.dryguyessentials.FixMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "dryguy_essentials.refmap.json",
+  "mixins": ["SlotExternalMixin", "VoidChestContainerMixin"],
+  "injectors": {"defaultRequire": 1}
+}

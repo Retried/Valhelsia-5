@@ -29,6 +29,10 @@ file = "config/Obscuria/obscure-api-client.toml"
 hash = "70e51a68b1480554b6796304e476204a8ba13115b9647cb6ec9a2d16d6d06519"
 
 [[files]]
+file = "config/Smarter_Contraption_Storage.toml"
+hash = "76858ce8ced570a1d4d05fdd6630f434ef3e0543df5531d484d9bf0660724a35"
+
+[[files]]
 file = "config/advancementplaques-common.toml"
 hash = "6423bfc2779a45c078da478c2b62ff025739ff3cc252113819d34b4485f57327"
 
@@ -4148,6 +4152,11 @@ hash = "b0bb61105e0ac0c763edfa41ea5b0406f157bc17e421af1bf8b2cbb49325ced6"
 metafile = true
 
 [[files]]
+file = "mods/create-design-n-decor.pw.toml"
+hash = "13b045dff41b6aae680de15a09b37baeb851310d33c79858e24da97136a13b3e"
+metafile = true
+
+[[files]]
 file = "mods/create-diesel-generators.pw.toml"
 hash = "1d3277b6c9d52969c9a71f51f0fa63cb46040f56cdec7065edd361706887dbc0"
 metafile = true
@@ -4190,6 +4199,11 @@ metafile = true
 [[files]]
 file = "mods/createaddition.pw.toml"
 hash = "713f8cf3c96b31477e4f6836ca785f94b311d4f515cecdf39d7e3a21995165a8"
+metafile = true
+
+[[files]]
+file = "mods/createutilities.pw.toml"
+hash = "21af31ad10aa421d7dfa1cb3734de0f59b6a01789395c700e7304afef3fcb111"
 metafile = true
 
 [[files]]
@@ -4273,8 +4287,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.3.1.jar"
-hash = "ca756ee9e0e4c7a1d926d1857e7db599061f9672136aec14326ffc1981e11d2b"
+file = "mods/dryguy_essentials-1.4.0.jar"
+hash = "36f2596552445c410ace8ade4a419ebe0b91e984665be0f2bbb7c86ce4642232"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"
@@ -5204,6 +5218,11 @@ metafile = true
 [[files]]
 file = "mods/smarter-farmers-farmers-replant.pw.toml"
 hash = "794575492ef1688e59d36e4ebd1c82007816641337467943beb10255e7d21c51"
+metafile = true
+
+[[files]]
+file = "mods/smartercontraptionstorage.pw.toml"
+hash = "3948c1cc4d62cce763fa42b85163a7fb086b720080698cfcdf6fb072ad007d58"
 metafile = true
 
 [[files]]

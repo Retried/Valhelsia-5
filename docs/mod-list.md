@@ -5,7 +5,7 @@
 The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains only one jar file: our own mod, Dryguy Essentials.
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 362 mods (nine of them server-only). Nineteen are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `mods/`: 365 mods (nine of them server-only). Nineteen are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
@@ -80,6 +80,14 @@ The list uses the official version 5.0.3, the last one for 1.19.2. [Dryguy Essen
 EMI shows recipes in the game, and JEI provides it with data from mods that do not support EMI directly. EMI 1.1.26 is our own build, compatible with the new JEI API: when JEI is installed, it requires version 11.81.0 or newer. Polymorph 0.46.7 requires JEI 11.63 or newer.
 
 Change these three mods together. The official EMI 1.1.24, the last one for 1.19.2, only works with an older JEI (tested with 11.16.0.1048 and Polymorph 0.46.6).
+
+## Design n' Decor, Create Utilities and Smarter Contraption Storage
+
+These are the newest versions for 1.19.2. None of them adds anything to world generation. Create Utilities and Smarter Contraption Storage need the [fixes in Dryguy Essentials](../addons/dryguy-essentials/docs/contraptionstorage.md) (in Polish), because items can be lost or duplicated without them.
+
+Keep `AutoDumping` turned off in `config/Smarter_Contraption_Storage.toml`. When it is on, it can delete fluids and empty buckets.
+
+The author of Design n' Decor does not allow automatic downloads outside the CurseForge app. In Prism and on the server the file has to be downloaded by hand, like Galosphere Delight. We do not use the Modrinth entry, because the file would then end up inside the pack, and the art of this mod is all rights reserved.
 
 ## Create Railways Navigator
 

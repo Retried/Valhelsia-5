@@ -11,7 +11,8 @@ You need Java 17 and about 8 GB of free RAM for the server alone.
 ## First installation
 
 1. Copy the contents of this folder to a new, empty folder. Do not install over an old Valhelsia 5 server.
-2. Download [Galosphere Delight 1.1.0](https://www.curseforge.com/minecraft/mc-mods/galosphere-delight-a-farmers-delight-add-on/files/4458374) and put the file `galosphere_delight_1.1.0_forge_1.19.2.jar` in the `mods` folder (create it). The author does not allow this mod to be downloaded automatically. The same file is in the `mods` folder of the old server.
+2. Download [Galosphere Delight 1.1.0](https://www.curseforge.com/minecraft/mc-mods/galosphere-delight-a-farmers-delight-add-on/files/4458374) and put the file `galosphere_delight_1.1.0_forge_1.19.2.jar` in the `mods` folder (create it). The same file is in the `mods` folder of the old server.
+   Put `design_decor-0.4-1.19.2.jar` from [Design n' Decor 0.4.0](https://www.curseforge.com/minecraft/mc-mods/create-design-n-decor/files/5291629) in the same folder. The authors of these two mods do not allow them to be downloaded automatically.
 3. Run `update.bat` (Windows) or `./update.sh` (Linux). The script downloads Forge, the mods and the configuration.
 4. Run `start.bat` or `./start.sh`. The server stops the first time: read the [Minecraft EULA](https://aka.ms/MinecraftEULA) and, if you agree, set `eula=true` in `eula.txt`.
 5. Start the server again.
@@ -41,7 +42,7 @@ Do not copy the rest of the `config` folder or `kubejs`. They would overwrite th
 The server and the players must have the same version of the pack, so the server does not update itself.
 
 1. Stop the server and back up the `world` folder.
-2. Run `update.bat` or `./update.sh`. The script removes mods that were taken off the list and replaces only what has changed.
+2. Run `update.bat` or `./update.sh`. The script removes mods that were taken off the list and replaces only what has changed. If it names a mod it cannot download, put that file in `mods` and run the script again.
 3. Start the server and give players the pack file from the same version.
 
 By default the script uses the newest version from the `main` branch. To choose a specific version, set the `PACK_REF` variable to a tag or commit: `PACK_REF=<commit> ./update.sh`.
