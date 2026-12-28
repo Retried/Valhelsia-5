@@ -11,7 +11,7 @@ Set-Location $PSScriptRoot
 $Java = if ($env:JAVA) { $env:JAVA } else { 'java' }
 # Wersja paczki: galaz, tag albo commit. Musi odpowiadac wersji, ktora maja gracze.
 $PackRef = if ($env:PACK_REF) { $env:PACK_REF } else { 'main' }
-$PackUrl = if ($env:PACK_URL) { $env:PACK_URL } else { "https://raw.githubusercontent.com/Retried/Valhelsia-5/$PackRef/pack.toml" }
+$PackUrl = if ($env:PACK_URL) { $env:PACK_URL } else { "https://raw.githubusercontent.com/Retried/Youngwilcy-ModPack/$PackRef/pack.toml" }
 
 $BootstrapUrl = 'https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar'
 $BootstrapSha256 = 'a8fbb24dc604278e97f4688e82d3d91a318b98efc08d5dbfcbcbcab6443d116c'
