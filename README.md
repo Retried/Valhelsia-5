@@ -34,8 +34,6 @@ The heading and large image of the Discord status depend on the application set 
 
 ## Documentation
 
-These pages are in Polish only.
-
-- [Mod list](docs/lista-modow.md)
+- [Mod list](docs/mod-list.md)
 - [Server](server/README.md)
 - [Quest book](docs/questbook.md)

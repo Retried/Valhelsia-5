@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Narzędzie do książki z questami. Zasady: docs/questbook.md
+"""Narzędzie do książki z questami. Zasady: docs/questbook.pl.md
 
   python3 tools/questbook.py check [rozdział ...] [--data FOLDER]
   python3 tools/questbook.py outline PLIK.snbt
