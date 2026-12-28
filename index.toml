@@ -4313,8 +4313,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.6.0.jar"
-hash = "322fd69c588bfafda78a56312ac856402f236389a9cc4ea8b807256a939172f0"
+file = "mods/dryguy_essentials-1.7.0.jar"
+hash = "be877e0c7a0067434c45333c49c1005d95698ffa96fcba4b598fc57341b5f88f"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"
@@ -5412,6 +5412,10 @@ hash = "fe61687a5ef675c3191aa4b3654759c138ba10dbcc3233baadfb4c46f83ba21a"
 metafile = true
 
 [[files]]
+file = "mods/trackwork-1.19.2-1.2.4-code.jar"
+hash = "83479714df941388bbd7aa809c3f69f27a48aa27a1195e46d02e588e93d8b556"
+
+[[files]]
 file = "mods/transparent.pw.toml"
 hash = "0a8ee5773a4ab4ef5bf0a5188e95fddfcab806c1dfa7d6185acb76d6a4324198"
 metafile = true
@@ -5594,4 +5598,9 @@ metafile = true
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
 hash = "d6e12c488d1c682f8756822d3ca4a28d54b1bef047c50f829375e7997f7163ad"
+metafile = true
+
+[[files]]
+file = "trackwork/trackwork-assets.pw.toml"
+hash = "8c5b321c93a25139e5a2355195d4be99cd8dc74838cfef59ef7f9000690149a7"
 metafile = true
