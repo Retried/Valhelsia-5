@@ -1,37 +1,41 @@
 # Youngwilcy ModPack
 
-Paczka modów na Minecraft 1.19.2 (Forge).
+**English** | [Polski](README.pl.md)
 
-## Autorzy
+A modpack for Minecraft 1.19.2 (Forge).
 
-Ta paczka powstała na podstawie [Valhelsia 5](https://www.curseforge.com/minecraft/modpacks/valhelsia-5), którą zrobił zespół **ValhelsiaTeam**. Zespół zgodził się na jej udostępnianie pod dwoma warunkami: podajemy autorów i nie używamy ich nazwy ani logo. ValhelsiaTeam nie tworzy tej wersji ani za nią nie odpowiada, więc pytań i zgłoszeń błędów nie kieruj do niego.
+## Credits
 
-Pełna informacja dla graczy jest w [`CREDITS.txt`](CREDITS.txt), który trafia do każdej kopii paczki.
+This modpack is based on [Valhelsia 5](https://www.curseforge.com/minecraft/modpacks/valhelsia-5) by **ValhelsiaTeam**. The team agreed to it being shared on two conditions: we give them credit, and we do not use their name or logo. ValhelsiaTeam does not make or support this version, so please do not send them questions or bug reports about it.
 
-## Zasady dotyczące nazwy
+The full notice for players is in [`CREDITS.txt`](CREDITS.txt), which is included in every copy of the pack.
 
-- Nazwa i logo Valhelsii mogą pojawiać się tylko w informacji o autorach.
-- Wyjątkiem są mody ValhelsiaTeam (Valhelsia Core, Structures, Furniture, Tweaks) i identyfikatory techniczne, takie jak `valhelsia:crafting/...` w nazwach receptur. Ich zmiana mogłaby zepsuć światy, na przykład zapisane wzory AE2.
-- Nagłówków z autorami w skryptach `kubejs` nie usuwaj.
+## Rules for using the Valhelsia name
 
-## Zmiana nazwy paczki
+- The Valhelsia name and logo may only appear in the credits.
+- The exceptions are ValhelsiaTeam's own mods (Valhelsia Core, Structures, Furniture, Tweaks) and technical identifiers such as `valhelsia:crafting/...` in recipe names. Changing those could break existing worlds, for example saved AE2 patterns.
+- Do not remove the author headers in the `kubejs` scripts.
+
+## Renaming the pack
 
 ```
-python3 tools/set-name.py "Nowa nazwa"
+python3 tools/set-name.py "New name"
 packwiz refresh
 ```
 
-Skrypt wpisuje nazwę do `pack.toml`, tytułu okna gry, statusu na Discordzie, dymków przedmiotów, wiadomości powitalnej i Better Compatibility Checker.
+The script writes the name to `pack.toml`, the game window title, the Discord status, item tooltips, the welcome message and Better Compatibility Checker.
 
-Własne grafiki można dodać później:
+You can add your own graphics later:
 
-- ikona okna: `kubejs/config/packicon.png` (kwadratowy PNG),
-- logo w menu: element `title_screen_logo` w `config/fancymenu/customization/main_menu.txt` to teraz zwykłe logo Minecrafta.
+- window icon: `kubejs/config/packicon.png` (a square PNG),
+- menu logo: the `title_screen_logo` element in `config/fancymenu/customization/main_menu.txt` is currently the regular Minecraft logo.
 
-Nagłówek i duży obrazek statusu na Discordzie zależą od aplikacji wskazanej w `applicationID` w `config/simple-rpc/simple-rpc.toml`. Teraz jest to domyślna aplikacja moda Simple Discord RPC. Żeby pokazać tam własną nazwę i logo, trzeba założyć własną aplikację w [Discord Developer Portal](https://discord.com/developers/applications).
+The heading and large image of the Discord status depend on the application set as `applicationID` in `config/simple-rpc/simple-rpc.toml`. It is currently the default application of the Simple Discord RPC mod. To show your own name and logo there, create your own application in the [Discord Developer Portal](https://discord.com/developers/applications).
 
-## Dokumentacja
+## Documentation
 
-- [Lista modów](docs/lista-modow.md)
-- [Serwer](server/README.md)
-- [Książka z questami](docs/questbook.md)
+These pages are in Polish only.
+
+- [Mod list](docs/lista-modow.md)
+- [Server](server/README.md)
+- [Quest book](docs/questbook.md)
