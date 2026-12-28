@@ -119,7 +119,7 @@ Check the `side` field after adding a mod. packwiz copies it from the mod's page
 
 Our own mod, [Dryguy Essentials](../addons/dryguy-essentials/README.md) (page in Polish; `mods/dryguy_essentials-*.jar`), must be on both sides in the same version. It holds all of the pack's patches: it restores Every Compat blocks, protects old worlds, removes memory leaks and so on. Without it a player cannot join the server, and an old world opened even once without it will lose some of its blocks and items.
 
-The patches match specific mod versions, including Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15, PneumaticCraft 4.3.15, Mekanism 10.3.9, Effortless Building 3.5, FerriteCore 5.0.3 and Open Parties and Claims 0.34.x. After one of these versions changes, the game may stop during startup and say which version it expects. The patch then has to be checked. The full table is in the mod's description.
+The patches match specific mod versions, including Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15, PneumaticCraft 4.3.15, Mekanism 10.3.9, Effortless Building 3.5, FerriteCore 5.0.3, AE2WTLib 12.9.7, ME Requester 1.1.4, Farmer's Delight 1.2.4, Immersive Aircraft 0.7.11, FramedBlocks 6.8.6, Ensorcellation 4.3.1 and Open Parties and Claims 0.34.x. After one of these versions changes, the game may stop during startup and say which version it expects. The patch then has to be checked. The full table is in the mod's description.
 
 Installing and updating the server: [server/README.md](../server/README.md).
 
