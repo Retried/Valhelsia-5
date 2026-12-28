@@ -5,7 +5,7 @@
 The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains only one jar file: our own mod, Dryguy Essentials.
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 362 mods (nine of them server-only). Twenty are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `mods/`: 362 mods (nine of them server-only). Eighteen are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
@@ -21,12 +21,10 @@ On the list, downloaded from GitHub releases:
 | BlueMap 5.31-25 | MIT | server | [bluemap-5.31-25](https://github.com/Retried/BlueMap/releases/tag/bluemap-5.31-25) |
 | Carry On 2.1.6 | LGPL-3.0 | client and server | [v2.1.6-1.19.2](https://github.com/Retried/CarryOn/releases/tag/v2.1.6-1.19.2) |
 | Chunky 1.5.122 | GPL-3.0 | client and server | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
-| Effortless Building 3.5.1 | LGPL (`LICENSE.txt` file: 2.1, Modrinth page: 3.0) | client and server | [1.19.2-3.5.1](https://github.com/Retried/effortless-building-multi/releases/tag/1.19.2-3.5.1) |
 | Embeddium 0.3.44 | LGPL-3.0 | client | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
 | EMI 1.1.26 | MIT | client and server | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | client and server | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
 | FastSuite 7.0.0 | MIT | client and server | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
-| FerriteCore 5.0.4 | MIT | client and server | [build-5.0.4](https://github.com/Retried/FerriteCore/releases/tag/build-5.0.4) |
 | FramedBlocks BlueMap Compat 2.0.2 | MIT | server | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | client | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | ModernFix 5.28.3 | LGPL-3.0 | client and server | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
@@ -64,7 +62,11 @@ Saturn (disabled in the instance) and Oculus (not present in the instance, so sh
 
 ## Effortless Building
 
-The official version 3.5, the last one for 1.19.2, crashes the game in building mode with some blocks, for example Spiral Bricks from Twilight Forest. Build 3.5.1 from the fork's `1.19` branch is 3.5 with that bug fixed. Every push to that branch with a new `mod_version` creates a release, and the entry in `mods/` then has to be updated.
+The list uses the official version 3.5, the last one for 1.19.2. On its own it crashes the game in building mode with some blocks, for example Spiral Bricks from Twilight Forest. [Dryguy Essentials](../addons/dryguy-essentials/docs/effortlessbuilding.md) (page in Polish) fixes that, so our separate 3.5.1 build is no longer needed.
+
+## FerriteCore
+
+The list uses the official version 5.0.3, the last one for 1.19.2. [Dryguy Essentials](../addons/dryguy-essentials/docs/ferritecore.md) (page in Polish) adds the changes from newer versions that used to be in our separate 5.0.4 build.
 
 ## EMI, JEI and Polymorph
 
@@ -110,7 +112,7 @@ Check the `side` field after adding a mod. packwiz copies it from the mod's page
 
 Our own mod, [Dryguy Essentials](../addons/dryguy-essentials/README.md) (page in Polish; `mods/dryguy_essentials-*.jar`), must be on both sides in the same version. It holds all of the pack's patches: it restores Every Compat blocks, protects old worlds, removes memory leaks and so on. Without it a player cannot join the server, and an old world opened even once without it will lose some of its blocks and items.
 
-The patches match specific mod versions, including Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15 and Open Parties and Claims 0.34.x. After one of these versions changes, the game may stop during startup and say which version it expects. The patch then has to be checked. The full table is in the mod's description.
+The patches match specific mod versions, including Twilight Forest 4.2.1518, Blueprint 6.2.0, TerraBlender 2.0.1.166, Simple Backups 2.1.15, PneumaticCraft 4.3.15, Mekanism 10.3.9, Effortless Building 3.5, FerriteCore 5.0.3 and Open Parties and Claims 0.34.x. After one of these versions changes, the game may stop during startup and say which version it expects. The patch then has to be checked. The full table is in the mod's description.
 
 Installing and updating the server: [server/README.md](../server/README.md).
 

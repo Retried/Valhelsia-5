@@ -4313,8 +4313,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.0.0.jar"
-hash = "02265a2856edcd1ba634966886a8d7126d93a73e63e89e96c8bb25131d82965f"
+file = "mods/dryguy_essentials-1.1.0.jar"
+hash = "12709f37eae60f4400d1ec206a8a879e425513ae11794f20226060fdfa7e2d27"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"
@@ -4348,7 +4348,7 @@ metafile = true
 
 [[files]]
 file = "mods/effortless-building.pw.toml"
-hash = "81a78632ae79f6efd4498d5b30cab411e9da5bdb3e1153c214693fa88fd6028e"
+hash = "d1b1d595027472d03ce8faf913a26225da6c7c6b3bf56cae37ca01a906d8f4a2"
 metafile = true
 
 [[files]]
@@ -4513,7 +4513,7 @@ metafile = true
 
 [[files]]
 file = "mods/ferritecore.pw.toml"
-hash = "c2d5ac4bd79a2c058327258a583c1f6a3226c48d9f2cbfac8de615698d3cdbb6"
+hash = "0c820f51223c9f36609b2ab9c2cfe84c9f8920baee03d27535470e41330b9a76"
 metafile = true
 
 [[files]]

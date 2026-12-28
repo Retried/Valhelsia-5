@@ -15,9 +15,14 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - FancyMenu no longer crashes on buttons that are 0 or 1 pixel wide.
 - Client and server number the entity data added by mods in the same order, which stops "Invalid entity data item type" errors.
 
+- **Effortless Building 3.5.** Build modes no longer crash with blocks that need a player to be placed, such as Twilight Forest's spiral bricks.
+- **Mekanism 10.3.9.** Cables, pipes and tubes that have no network yet no longer crash the game while they are drawn, for example on Valkyrien Skies ships. Multiblocks save a changed ID right away.
+- **FerriteCore 5.0.3.** Changes from newer versions: less memory for models and block states, faster model loading, and a proper error when a mod sets a block property to a wrong value.
+
 ## Gameplay
 
 - **Twilight Forest 4.2.1518.** Uncrafting table fixes (duplication, lost ingredients), plus the newer Naga fight and one shared boss bar for the Knight Phantoms.
+- **PneumaticCraft 1.19.2-4.3.15.** Fixes duplication of drones, the Solar Compressor and fluids.
 - **Open Parties and Claims 0.34.x.** Spawner farms in forceloaded chunks work while nobody is near, and forceloads work right after a server restart. Spawners stop at 100 of their mobs in any 3x3 chunks.
 - **Ad Astra 1.12.7 and newer 1.12.x.** Space stations always have air and a safe temperature. Planets are unchanged.
 
@@ -31,4 +36,4 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 
 If one of these mods is installed in a version that its fix does not know, the game stops at startup and names the version it expects.
 
-This mod is not affiliated with the authors of the mods above. It contains no files from them, except for changes ported from newer versions of Twilight Forest by TeamTwilight, under LGPL-2.1. Source code and license: https://github.com/Retried/Youngwilcy-ModPack/tree/main/addons/dryguy-essentials
+This mod is not affiliated with the authors of the mods above. It contains no files from them, except for changes ported from newer versions of Twilight Forest by TeamTwilight (LGPL-2.1), FerriteCore by malte0811 with an idea by KJP12 (MIT) and Mekanism (MIT). Source code and license: https://github.com/Retried/Youngwilcy-ModPack/tree/main/addons/dryguy-essentials

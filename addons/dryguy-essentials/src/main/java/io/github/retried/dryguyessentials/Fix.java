@@ -6,14 +6,18 @@ import net.minecraftforge.fml.loading.LoadingModList;
 /** The parts of this mod. Each one works only with the mods it needs and does nothing without them. */
 public enum Fix {
     BACKUP("backupfix", "simplebackups"),
+    EFFORTLESS_BUILDING("effortlessbuildingfix", "effortlessbuilding"),
     ENTITY_DATA("entitydataorder"),
     EVERY_COMPAT("everycompfix", "everycomp"),
     FANCY_MENU("fancymenufix", "fancymenu"),
+    FERRITE_CORE(null, "ferritecore"),
+    MEKANISM(null, "mekanism"),
     MEMORY_LEAK("leakfix"),
     MULTIBLOCK_LIST("multiblocklistfix", "immersiveengineering"),
     OLD_PLANTS("environmentalfix", "environmental"),
     OLD_WORLD("oldworldfix", "terrablender", "blueprint", "atmospheric", "environmental"),
     ORBIT_AIR("orbitair", "ad_astra"),
+    PNEUMATICCRAFT(null, "pneumaticcraft"),
     SPAWNER("spawnerfix", "openpartiesandclaims"),
     TRADE_LIST("tradelistfix", "jeresources"),
     TWILIGHT_FOREST("twilightforestfix", "twilightforest"),
@@ -22,7 +26,8 @@ public enum Fix {
     private final String separateMod;
     private final List<String> requiredMods;
 
-    /** @param separateMod the mod that this part used to be. If it is still installed, it does the work alone. */
+    /** @param separateMod the mod that this part used to be. If it is still installed, it does the work alone.
+     *                    Null if it never was a separate mod. */
     Fix(String separateMod, String... requiredMods) {
         this.separateMod = separateMod;
         this.requiredMods = List.of(requiredMods);
@@ -30,7 +35,7 @@ public enum Fix {
 
     /** Works before mods are constructed too, when mixins are chosen. */
     public boolean isActive() {
-        return !isLoaded(separateMod) && requiredMods.stream().allMatch(Fix::isLoaded);
+        return (separateMod == null || !isLoaded(separateMod)) && requiredMods.stream().allMatch(Fix::isLoaded);
     }
 
     static boolean isLoaded(String mod) {

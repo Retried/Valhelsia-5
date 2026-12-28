@@ -18,6 +18,10 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Pusty przycisk FancyMenu](docs/fancymenu.md) | gra nie wyłącza się przy bardzo wąskich przyciskach | FancyMenu od 3.10.0 | gracz |
 | [Lista wymian wieśniaków](docs/tradelist.md) | w EMI i JEI widać pominięte zawody | Just Enough Resources | gracz |
 | [Maszyny Immersive Engineering](docs/multiblocklist.md) | w EMI i JEI widać budowę maszyn także na serwerze | Immersive Engineering od 9.2.4-170 | gracz |
+| [PneumaticCraft](docs/pneumaticcraft.md) | koniec z powielaniem dronów, Solar Compressora i płynów | PneumaticCraft 1.19.2-4.3.15 | obie strony |
+| [Mekanism](docs/mekanism.md) | kable i rury bez sieci nie wyłączają gry, pewniejszy zapis dużych konstrukcji | Mekanism 10.3.9 | obie strony |
+| [Effortless Building](docs/effortlessbuilding.md) | tryb budowania nie wyłącza gry przy części bloków | Effortless Building 3.5 | gracz |
+| [FerriteCore](docs/ferritecore.md) | zmiany z nowszych wersji: mniej pamięci, szybsze modele, poprawne błędy | FerriteCore 5.0.3 | obie strony |
 | [Żywe kolory](docs/vividcolors.md) | mocniejsze kolory świata z suwakiem w ustawieniach grafiki | suwak wymaga Embeddium od 0.3.43 | gracz |
 
 "Świat" oznacza serwer albo grę jednoosobową.
@@ -38,6 +42,6 @@ Każda część ma własny pakiet i własny plik `dryguy_essentials.<część>.m
 
 ## Licencja
 
-Całość jest na LGPL-2.1 (`LICENSE`), bo część `twilightforest` przenosi kod Twilight Forest. Pozostałe części są też dostępne na licencji MIT (`LICENSE-MIT`). Mod jest nieoficjalny i nie zawiera kodu ani plików innych poprawianych modów.
+Całość jest na LGPL-2.1 (`LICENSE`), bo część `twilightforest` przenosi kod Twilight Forest. Pozostałe części są też dostępne na licencji MIT (`LICENSE-MIT`). Część `ferritecore` korzysta ze zmian z nowszych wersji FerriteCore, których autorem jest malte0811, a pomysł na jedną z nich dał KJP12 (MIT, `LICENSE-FERRITECORE`). Część `mekanism` powtarza dwie małe poprawki z Mekanism 10.4 (MIT). Mod jest nieoficjalny i nie zawiera kodu ani plików innych poprawianych modów.
 
 Gotowy opis na stronę CurseForge: [CURSEFORGE.md](CURSEFORGE.md).
