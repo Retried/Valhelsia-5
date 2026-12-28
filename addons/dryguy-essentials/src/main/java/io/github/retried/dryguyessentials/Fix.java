@@ -8,6 +8,7 @@ public enum Fix {
     BACKUP("backupfix", "simplebackups"),
     BLUEPRINT(null, "framedblocks"),
     COOKING_POT(null, "farmersdelight"),
+    COPYCAT_GATE(null, "create_connected", "copycats"),
     CROSSBOW(null, "immersive_aircraft"),
     DRAGON_FRUIT(null, "atmospheric"),
     EFFORTLESS_BUILDING("effortlessbuildingfix", "effortlessbuilding"),

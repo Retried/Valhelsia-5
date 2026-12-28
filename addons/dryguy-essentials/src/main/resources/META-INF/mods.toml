@@ -208,3 +208,10 @@ mandatory = false
 versionRange = "[4.3.1]"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.dryguy_essentials]]
+modId = "create_connected"
+mandatory = false
+versionRange = "[0.9.4-mc1.19.2]"
+ordering = "AFTER"
+side = "BOTH"

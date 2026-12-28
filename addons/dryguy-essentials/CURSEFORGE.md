@@ -19,6 +19,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **Mekanism 10.3.9.** Cables, pipes and tubes that have no network yet no longer crash the game while they are drawn, for example on Valkyrien Skies ships. Multiblocks save a changed ID right away.
 - **FerriteCore 5.0.3.** Changes from newer versions: less memory for models and block states, faster model loading, and a proper error when a mod sets a block property to a wrong value.
 - **Atmospheric 5.1.2.** Saving the world while a flowering dragon fruit rolls no longer crashes the game.
+- **Create: Connected 0.9.4 with Copycats+.** Placing the Create: Connected Copycat Fence Gate no longer crashes the game.
 - **ME Requester 1.1.4.** Requests with missing ingredients wait up to 30 seconds between tries instead of planning all the time, and no longer mix up their plans.
 
 ## Gameplay
