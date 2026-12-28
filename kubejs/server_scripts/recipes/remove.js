@@ -101,12 +101,50 @@ ServerEvents.recipes(event => {
     'minecraft:cast_iron_ingot_from_nuggets',
     'minecraft:cast_iron_nugget',
 
+    // Create: Central Kitchen
+    'create_central_kitchen:cutting/pumpkin_cake_slice', // Using Seasonals version.
+    'create_central_kitchen:cutting/sweet_berry_cake_slice', // Using Seasonals version.
+
     // Create Crafts & Additions
     'createaddition:crafting/electrum_ingot', // Using Immersive Engineering version.
     'createaddition:crafting/electrum_nugget', // Using Immersive Engineering version.
 
     // Create Deco
+    'createdeco:gold_bars', // Same grid as Quark's Gold Bars. These are still made in a Stonecutter.
     'minecraft:pressing/zinc_sheet', // Why is this in the Minecraft namespace?! Anyway, redundant item.
+
+    // Create Diesel Generators
+    'createdieselgenerators:crafting/oil_barrel', // Same grid as the Item Silo, replaced with a new recipe.
+
+    // The sawmill turned a beam (1 block and 2 chips) into 4 blocks.
+    'everycomp:abnww/createdieselgenerators/chip_wood_boards_from_chip_wood_logs_sawing',
+    'everycomp:abnww/createdieselgenerators/chip_wood_planks_from_chip_wood_logs_sawing',
+    'everycomp:abnww/createdieselgenerators/chip_wood_slab_from_chip_wood_logs_sawing',
+    'everycomp:abnww/createdieselgenerators/chip_wood_stairs_from_chip_wood_logs_sawing',
+
+    // Create: Connected
+    'create_connected:item_application/seething_catalyst_from_empty', // Replaced with a more expensive recipe.
+
+    // Create: Design n' Decor
+    // These have an empty ingredient and fail to load.
+    'design_decor:item_application/crushing_wheels/special_aluminum_cylinder',
+    'design_decor:item_application/millstones/special_aluminum_cylinder',
+
+    // Create: Dreams & Desires
+    // Same function as the Create: Connected blocks. Placed blocks can still be turned back into Create ones.
+    'create_dd:crafting/kinetics/cog_crank',
+    'create_dd:crafting/kinetics/cog_crank_to_large',
+    'create_dd:crafting/kinetics/large_cog_crank',
+    'create_dd:crafting/kinetics/fluid_reservoir',
+    'create_dd:crafting/kinetics/item_stockpile',
+    'create_dd:fluid_reservoir_from_fluid_tank_stonecutting',
+    'create_dd:item_stockpile_from_item_vault_stonecutting',
+    'create_dd:crafting/coal_piece_from_coal', // Using Malum version.
+    'create_dd:crafting/lapis_lazuli_shard_from_lapis_lazuli', // Same grid as Blue Dye.
+    'create_dd:crafting/kinetics/kinetic_motor', // Replaced with a more expensive recipe.
+    'create_dd:seething/galosphere/crushed_raw_silver', // Using Immersive Engineering version.
+    'create_dd:seething/immersiveengineering/crushed_raw_lead', // Using Mekanism version.
+    'create_dd:seething/immersiveengineering/crushed_raw_uranium', // Using Mekanism version.
 
     // Create: Steam 'n' Rails
     'railways:jukeboxcart', // Etched provides a jukebox cart too.
@@ -199,6 +237,7 @@ ServerEvents.recipes(event => {
     'irons_spellbooks:arcane_anvil', // Replaced with the original recipe, which needs Netherite.
 
     // Malum
+    'malum:copper_nugget_from_ingot', // Using Create version.
     'malum:lead_from_sapballs', // Redundant - vanilla Lead recipe has changed.
     'malum:sticky_piston_from_sapballs', // Redundant - vanilla Sticky Piston recipe has changed.
     'malum:runewood_sign', // Temporarily disabled due to crash.
@@ -253,6 +292,22 @@ ServerEvents.recipes(event => {
 
     // Twilight Forest
     'twilightforest:uncrafting_table', // Removed entirely.
+
+    // Vintage Improvements
+    // Sheets, rods and wires that other mods already make in the same machine.
+    'vintageimprovements:hammering/netherite_ingot',
+    'vintageimprovements:pressing/aluminum_ingot',
+    'vintageimprovements:pressing/cast_iron_ingot',
+    'vintageimprovements:pressing/constantan_ingot',
+    'vintageimprovements:pressing/lead_ingot',
+    'vintageimprovements:pressing/nickel_ingot',
+    'vintageimprovements:pressing/silver_ingot',
+    'vintageimprovements:pressing/uranium_ingot',
+    'vintageimprovements:rolling/aluminum_ingot',
+    'vintageimprovements:rolling/aluminum_plate',
+    'vintageimprovements:rolling/lead_plate',
+    'vintageimprovements:rolling/steel_ingot',
+    'vintageimprovements:rolling/steel_plate',
 
     // Waystones
     'waystones:warp_scroll', // Replaced with a different recipe.

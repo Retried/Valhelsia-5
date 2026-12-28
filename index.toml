@@ -369,6 +369,10 @@ file = "config/immersiveengineering-client.toml"
 hash = "d43f72f04db9e4e10f20b9351e9e40baebd342097feff54ee85a5ba59ffa9f95"
 
 [[files]]
+file = "config/immersiveengineering-common.toml"
+hash = "fe86faa91ce8e0812c14130c83f65c99b45383ef2e1f09c689f8e3ea98870356"
+
+[[files]]
 file = "config/integrateddynamics-common.toml"
 hash = "0f8420091ccd125ab0d055db73720c06e9a335834b3ad628955bc3e15707c801"
 
@@ -3077,6 +3081,10 @@ file = "defaultconfigs/create-server.toml"
 hash = "c9816058f4f9e9a87a107fa72f56d950292f264592a2ae6a6ef3309bf9d1a2b7"
 
 [[files]]
+file = "defaultconfigs/create_dd-server.toml"
+hash = "c58b921fff82b907604f868796da8c5629ab10f86453f0f4d829cdd22f2e44f0"
+
+[[files]]
 file = "defaultconfigs/immersiveengineering-server.toml"
 hash = "593edb897d8bb5c631783f7c861a9576fa32ef05b6685b682007ddb5160cc379"
 
@@ -3498,7 +3506,7 @@ hash = "0a8fe3d4dedea91eadb11380e57f1103d50784049cef9bf7c2b46df326673bb8"
 
 [[files]]
 file = "kubejs/client_scripts/jei_blacklist.js"
-hash = "7efbeb93570942ac1fbc7d870a4fd2a18b6de6e96297844b72f9650e8cf7b914"
+hash = "89a30cb26fa6cf01432cc84a3e088864e4347eb25ade0d2fe5cec64824771d5a"
 
 [[files]]
 file = "kubejs/client_scripts/jei_information.js"
@@ -3614,7 +3622,7 @@ hash = "28c93fca5f88b6892f1ab5c88e54e182d8f1f9b5ff6c8166073d9303c95871bc"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create.js"
-hash = "4a54f27da11e2f7a41d349062d68fdd59bb0e11f01dce6672e18ff7ae6f4f980"
+hash = "7c77d430c7ba3da4733dd674d639f0e0f9376ecef08a656b9c562a57be56d46d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/crushing.js"
@@ -3650,15 +3658,15 @@ hash = "9f8d2680727f237170cdf82807d38c94a01098be997533c11efd1b55c612fe1a"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "05c03972d1e335a24cb6b5514d5626151e6489bfa413fa81e68d8db077674151"
+hash = "e1b8bce5fefba6b207acd0e25f4dbaf8056dba74c78d764c5f7bf8079630e55f"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
-hash = "3b4582fb91a548101161464af61b80ac4ea48ef73e18dc88916d25e8c6be1d18"
+hash = "4563f72d84dad9628f07d165b2bb754c093656bf12953381aab87d61517e2b40"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shaped.js"
-hash = "c3f9b7ce62f58b011379d508b392a3e14e97fbf77b7179fc165a7ca0a96e3f1a"
+hash = "729775aef561f75c2b518a90a82c7b2525cb9026759fcaf3023e6dd37dfec8df"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
@@ -3674,7 +3682,7 @@ hash = "70a8a20753239b0aa64ee59da4cfebe8f919c76c7b780a073bb7c78d88ab0413"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/stonecutting.js"
-hash = "fa1addfa985682eb1b3e30049bf72d99e180b6d6237485cec9a50735c4ce8b5c"
+hash = "920c0bd3092ad795f553b49f17e305dd31c9eddc8127e0e630c936cdcbdc2193"
 
 [[files]]
 file = "kubejs/server_scripts/tags/block_tags.js"
