@@ -5520,7 +5520,7 @@ metafile = true
 
 [[files]]
 file = "mods/vs-hose-connectors.pw.toml"
-hash = "287a66d6be21646486833ca8415c23e743d96601fb74309f4d13328d529cd123"
+hash = "961d3e40ab994d25113e393be8ffe9f2a423b843fab3ec36031c6204f216b5c5"
 metafile = true
 
 [[files]]
