@@ -17,8 +17,8 @@ The quests are written in Polish, and so are the chapter file names.
 |---|---|---|---|
 | 01 | `start` (getting started) | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims | 13 |
 | 02 | `jedzenie` (food) | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan | 10 |
-| 03 | `budowanie` (building) | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure | 8 |
-| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons | 25 |
+| 03 | `budowanie` (building) | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure, Design n' Decor | 9 |
+| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons, Create Utilities, Dreams & Desires, Hypertube, Smarter Contraption Storage | 33 |
 | 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 13 |
 | 06 | `mekanism` | Mekanism, Generators, Tools | 16 |
 | 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 10 |
@@ -27,7 +27,7 @@ The quests are written in Polish, and so are the chapter file names.
 | 10 | `magia` (magic) | Ars Nouveau with Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 25 |
 | 11 | `swiat_i_walka` (world and combat) | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation | 12 |
 | 12 | `kolonie` (colonies) | MineColonies | 7 |
-| 13 | `statki` (ships) | Valkyrien Skies with Eureka, Valkyrien Sails, Immersive Aircraft, Man of Many Planes | 11 |
+| 13 | `statki` (ships) | Valkyrien Skies with Eureka, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork | 13 |
 | 14 | `wymiary` (dimensions) | Twilight Forest, Aether, Blue Skies, Deeper and Darker | 18 |
 | 15 | `kosmos` (space) | Ad Astra | 9 |
 

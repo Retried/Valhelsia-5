@@ -104,7 +104,12 @@ ServerEvents.recipes(event => {
   replaceInputID('createbigcannons:cutting/autocannon_cartridge_sheet_copper', '#createbigcannons:sheet_copper', '#forge:plates/copper');
 
   // Create's Copper Sheet can't be made in this pack.
-  replaceInputID('create_connected:crafting/kinetics/fluid_vessel', 'create:copper_sheet', '#forge:plates/copper');
+  [
+    'bellsandwhistles:pilots/copper_pilot',
+    'create_connected:crafting/kinetics/fluid_vessel',
+    'create_dd:item_application/hydraulic_casing',
+    'trackwork:track_tool_kit',
+  ].forEach((id) => replaceInputID(id, 'create:copper_sheet', '#forge:plates/copper'));
 
   // An unfiltered Mechanical Saw goes through all recipes of its input, so logs also became cast moulds.
   [
