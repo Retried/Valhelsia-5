@@ -2,7 +2,7 @@
 
 **English** | [Polski](mod-list.pl.md)
 
-The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains two jar files: our own mod, Dryguy Essentials, and the code of [Trackwork](#trackwork).
+The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains three jar files: our own mod, Dryguy Essentials, the code of [Trackwork](#trackwork) and [patched Nvidium](../patched/nvidium/README.md).
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 372 mods (nine of them server-only). Twenty-two are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
@@ -31,7 +31,7 @@ On the list, downloaded from GitHub releases:
 | FramedBlocks BlueMap Compat 2.0.2 | MIT | server | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | client | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | ModernFix 5.28.3 | LGPL-3.0 | client and server | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
-| Nvidium 0.3.1-forge.3 | LGPL-3.0 | client | [0.3.1-forge.3-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.3-mc1.19.2) |
+| Nvidium 0.3.1-forge.3.1 | LGPL-3.0 | client | [patched here](../patched/nvidium/README.md) |
 | Sodium Dynamic Lights 2.0.3 | MIT | client | [2.0.3-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.3-mc1.19.2) |
 | Sodium Extras 2.1.2 | LGPL-3.0 | client | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | client and server | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
