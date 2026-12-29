@@ -27,17 +27,6 @@
 | 🌌 **Dimensions and space** | Twilight Forest, Aether, Blue Skies, Deeper and Darker, planets and space stations from Ad Astra |
 | 🏡 **Building and everyday life** | MineColonies, Farmer's Delight, Supplementaries, FramedBlocks, Exposure, Effortless Building |
 
-<table>
-<tr>
-<td width="50%"><img src="docs/images/airship.jpg" alt="An airship with a Eureka engine"><br><sub>An airship with a Eureka engine</sub></td>
-<td width="50%"><img src="docs/images/tracks.jpg" alt="A tracked vehicle built with Trackwork"><br><sub>A tracked vehicle built with Trackwork</sub></td>
-</tr>
-<tr>
-<td width="50%"><img src="docs/images/hoses.jpg" alt="Ship connectors from VS Hose Connectors"><br><sub>Ship connectors from VS Hose Connectors</sub></td>
-<td width="50%"><img src="docs/images/organ.jpg" alt="A steam organ from Create: Sound of Steam on a flying ship"><br><sub>A steam organ from Create: Sound of Steam on a flying ship</sub></td>
-</tr>
-</table>
-
 The pack also has its own mod, [Dryguy Essentials](addons/dryguy-essentials/README.md) (page in Polish). It fixes crashes, memory leaks, lost items and conflicts between the mods.
 
 ## Quest book
