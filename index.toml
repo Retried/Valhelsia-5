@@ -3974,6 +3974,11 @@ hash = "376791134a79abc4dde5302cae21e99cdcb9f0a5a4647650b5a2fbde82745fea"
 metafile = true
 
 [[files]]
+file = "mods/biomancy.pw.toml"
+hash = "1f3641cac3eaa0b75a8bbb9050fe1e971d43121ed1abf6ed5f94bc0f8f3c7eaf"
+metafile = true
+
+[[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "c8e7c5ac6a6ff113e87d004e59406a05d5571a85e17f0972b324f54f7b3f3ef2"
 metafile = true
@@ -4199,6 +4204,11 @@ hash = "393280e2b18f284d6e7f9fac5606a2893ffe50440033a7cf0551d1eca20605dd"
 metafile = true
 
 [[files]]
+file = "mods/create-broken-bad.pw.toml"
+hash = "22a4c86a593a9f28a355250c0d3565041c0ad0fa422957bc6b1530b94e975beb"
+metafile = true
+
+[[files]]
 file = "mods/create-central-kitchen.pw.toml"
 hash = "289657e3473dfc22ba077229f980aee79c99f68957de99281ad3e85209208565"
 metafile = true
@@ -4364,8 +4374,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.13.0.jar"
-hash = "a59c03955e5b448383053705eb7befe36b6ff9a791bbc900a173c7c65834666f"
+file = "mods/dryguy_essentials-1.14.0.jar"
+hash = "b9ad7b188641a43c3ca040a64d508daa817c96e310b0e374257e67d929cbb8d8"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"
@@ -4485,6 +4495,11 @@ metafile = true
 [[files]]
 file = "mods/equipment-compare.pw.toml"
 hash = "5141f2f911be20252ba5ce72a68c5a8aaf26b23bca9b35a7c2fb04b7878e1483"
+metafile = true
+
+[[files]]
+file = "mods/estrogen.pw.toml"
+hash = "cdb7fef1547f605b7a29203b9ab830259c8ea2b89b50bf3f7307f92e183b94c9"
 metafile = true
 
 [[files]]

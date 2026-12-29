@@ -5,7 +5,7 @@
 The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains two jar files: our own mod, Dryguy Essentials, and the code of [Trackwork](#trackwork).
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 369 mods (nine of them server-only). Twenty-two are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `mods/`: 372 mods (nine of them server-only). Twenty-two are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
@@ -149,6 +149,14 @@ Organ pipes for Create: seven stops in five sizes, powered by steam from a boile
 - Every pipe needs its own redstone signal. A pipe on a windchest only plays when the Windchest Controller is also powered and a fan blows towards it.
 - Organs work on Valkyrien Skies 2 ships. Windchests that version 0.5.1 left facing the wrong way after a rotated ship was turned back into blocks have to be broken and placed again.
 - The Piccolo is crafted with a mangrove log, because 1.19.2 has no cherry.
+
+## Estrogen, Biomancy and Create: Broken Bad
+
+The last versions for 1.19.2 (Estrogen 4.1.1, Biomancy 2.3.2.0, Broken Bad 2.4.1). None of these mods adds anything to world generation, so everything can be obtained in an old world too. Players and the server both need them.
+
+- **Estrogen** for 1.19.2 has its Create part built in. The separate Create: Estrogen mod starts at 1.20.1, do not add it. Giving the effect to a mob would cause an error without the [fix from Dryguy Essentials](../addons/dryguy-essentials/docs/smallfixes.md).
+- **Biomancy**: malignant flesh spreads around a placed Primordial Cradle. Limit it with `primalEnergySupplyOfCradle` in `serverconfig/biomancy-server.toml` in the world folder.
+- **Broken Bad**: Ephedra is bought from a farmer. A farmer whose trades are already set will not add it, so a new one is needed.
 
 ## Create Railways Navigator
 

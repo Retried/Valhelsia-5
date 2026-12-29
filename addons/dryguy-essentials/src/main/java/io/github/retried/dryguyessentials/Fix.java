@@ -19,6 +19,7 @@ public enum Fix {
     DREAMS_DESIRES(null, "create_dd"),
     EFFORTLESS_BUILDING("effortlessbuildingfix", "effortlessbuilding"),
     ENTITY_DATA("entitydataorder"),
+    ESTROGEN(null, "estrogen"),
     EVERY_COMPAT("everycompfix", "everycomp"),
     FANCY_MENU("fancymenufix", "fancymenu"),
     FERRITE_CORE(null, "ferritecore"),
