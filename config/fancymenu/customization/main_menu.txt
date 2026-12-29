@@ -30,6 +30,82 @@ scroll_list_customization {
 }
 
 element {
+  source = [source:local]kubejs/assets/custom-menu/textures/gui/youngwilcy.png
+  element_type = image
+  instance_identifier = 1e1cf538-b44c-43cc-addb-502a1e413cc61798581600000
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = top-centered
+  x = -98
+  y = 7
+  width = 196
+  height = 66
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 21e5959c-fd4f-423a-9dae-a6e88b30b88b-1798581600000
+  [loading_requirement_container_meta:21e5959c-fd4f-423a-9dae-a6e88b30b88b-1798581600000] = [groups:][instances:]
+}
+
+element {
+  button_element_executable_block_identifier = d5711e8d-8d86-4f15-a678-46dd16217561-1707574719559
+  [executable_action_instance:c8efd7c7-5673-4459-ba31-d7cfbde40d71-1707574719559][action_type:openlink] = https://github.com/Retried/Youngwilcy-ModPack
+  [executable_block:d5711e8d-8d86-4f15-a678-46dd16217561-1707574719559][type:generic] = [executables:c8efd7c7-5673-4459-ba31-d7cfbde40d71-1707574719559;]
+  backgroundnormal = [source:local]kubejs\assets\custom-menu\textures\gui\pack-button.png
+  backgroundhovered = [source:local]kubejs\assets\custom-menu\textures\gui\pack-hover-button.png
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  description = Youngwilcy ModPack on GitHub
+  label = 
+  element_type = custom_button
+  instance_identifier = 0ca65bf5-db3d-4d9b-9cd4-ea9a9152ad401798581600000
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = -199
+  y = -1
+  width = 35
+  height = 35
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 9aa0f787-e19d-40f9-86ac-0bcd15dc4827-1707574719559
+  [loading_requirement_container_meta:9aa0f787-e19d-40f9-86ac-0bcd15dc4827-1707574719559] = [groups:][instances:]
+}
+
+element {
+  button_element_executable_block_identifier = 756a5bce-96d0-4fc1-8e70-c5c8cd34f20e-1707574719559
+  [executable_action_instance:84420dfc-1a93-4ff0-ac39-42e22d9d9f81-1707574719559][action_type:openlink] = https://github.com/Retried/Youngwilcy-ModPack/blob/main/docs/mod-list.md
+  [executable_block:756a5bce-96d0-4fc1-8e70-c5c8cd34f20e-1707574719559][type:generic] = [executables:84420dfc-1a93-4ff0-ac39-42e22d9d9f81-1707574719559;]
+  backgroundnormal = [source:local]kubejs\assets\custom-menu\textures\gui\modlist-button.png
+  backgroundhovered = [source:local]kubejs\assets\custom-menu\textures\gui\modlist-hover-button.png
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  description = Full mod list
+  label = 
+  element_type = custom_button
+  instance_identifier = a8bb276c-b3fd-4810-bfe4-e277f9ed406c1798581600000
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = mid-centered
+  x = 165
+  y = -1
+  width = 35
+  height = 35
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 650d5918-9e13-4d38-a4da-b7fed6fda485-1707574719559
+  [loading_requirement_container_meta:650d5918-9e13-4d38-a4da-b7fed6fda485-1707574719559] = [groups:][instances:]
+}
+
+element {
   button_element_executable_block_identifier = 308c0df7-f2be-4419-9305-37b833560600-1707574719559
   [executable_action_instance:00a19a45-cfc3-4d89-b63b-231b4a0cb263-1707574719559][action_type:openlink] = https://www.curseforge.com/minecraft/modpacks/valhelsia-5
   [executable_block:308c0df7-f2be-4419-9305-37b833560600-1707574719559][type:generic] = [executables:00a19a45-cfc3-4d89-b63b-231b4a0cb263-1707574719559;]
@@ -474,7 +550,7 @@ deep_element {
   stay_on_screen = false
   element_loading_requirement_container_identifier = fe96f8bb-cc97-4e5b-8a48-f31898440028-1707574855987
   [loading_requirement_container_meta:fe96f8bb-cc97-4e5b-8a48-f31898440028-1707574855987] = [groups:][instances:]
-  is_hidden = false
+  is_hidden = true
 }
 
 deep_element {

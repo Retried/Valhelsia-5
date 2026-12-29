@@ -211,7 +211,7 @@ hash = "3f85b340e1b318fc56387fc047fb0b4e8cf99db0d6982db7fa78666d5e28336e"
 
 [[files]]
 file = "config/fancymenu/customization/main_menu.txt"
-hash = "6a955d7299c97a58c6e1d2b996be0ebade7ad64c58f9c0d96f98bed37cd8d2b9"
+hash = "85841e440ea3fd26004c8db8697136da99444a6159f68e185a1cb398689ebcef"
 
 [[files]]
 file = "config/fancymenu/extensions/fmaudio/config.cfg"
@@ -3239,6 +3239,14 @@ file = "kubejs/assets/custom-menu/textures/gui/language-hover-button.png"
 hash = "73ae415d80a5d421844902104e038e81ff7af1b7f8bfd94c51e54beb0eec41d9"
 
 [[files]]
+file = "kubejs/assets/custom-menu/textures/gui/modlist-button.png"
+hash = "f4ff5efa39bfc6f34959beb1f0dee3e2e1a2b42fb657748f3e3669f678fc1e0b"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/modlist-hover-button.png"
+hash = "603d06b0050fec7f765a1d7a5ffd61b5b8264922c989bd9e9bce819605c0135c"
+
+[[files]]
 file = "kubejs/assets/custom-menu/textures/gui/mods-button.png"
 hash = "a9d5e4c89d5c2b8b2a6837f66ee839c9b489cbd70e16260fafdcf433d7ffcc06"
 
@@ -3271,6 +3279,14 @@ file = "kubejs/assets/custom-menu/textures/gui/options-hover-button.png"
 hash = "c5008c75bc2da65b83ccd7059ace8b9d88bc63ed793279a0e607cfb23d0bc498"
 
 [[files]]
+file = "kubejs/assets/custom-menu/textures/gui/pack-button.png"
+hash = "c89ff385a69f16633db565a72134d3fb260c525905588aa4be2264d33dec4def"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/pack-hover-button.png"
+hash = "caabde3713f2f3841770dadbc0966b978f356f14d9784f7e795bc95b28695203"
+
+[[files]]
 file = "kubejs/assets/custom-menu/textures/gui/singleplayer-button.png"
 hash = "65858a5f18fa187b847966f744b185dd9a414a2f9c90e1b22f857eea5663914b"
 
@@ -3281,6 +3297,10 @@ hash = "98a76585a446635a3c36fbde81725657ec7e4c4142dab7d31882e72dfa8ac282"
 [[files]]
 file = "kubejs/assets/custom-menu/textures/gui/transparent-button.png"
 hash = "ee5c4eb36d66ce0b50b1f0f4546086b242e3c675b098a15684528ca354d9643e"
+
+[[files]]
+file = "kubejs/assets/custom-menu/textures/gui/youngwilcy.png"
+hash = "779dad78dde6b2534d13da65a387d9429f81c1921eadd7ee7967ce2e6563458c"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
