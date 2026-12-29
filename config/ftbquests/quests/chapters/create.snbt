@@ -5,7 +5,7 @@
 	filename: "create"
 	title: "Create"
 	icon: "create:cogwheel"
-	subtitle: ["Obroty, taśmociągi, pociągi i działa"]
+	subtitle: ["Obroty, taśmociągi, pociągi, rury i działa"]
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
 	quests: [
@@ -553,6 +553,179 @@
 				{ id: "5104000000001921", type: "item", item: "createbigcannons:cannon_carriage" }
 				{ id: "5104000000001922", type: "item", item: "createbigcannons:he_shell", count: 2 }
 				{ id: "5104000000001923", type: "item", item: "createbigcannons:impact_fuze", count: 2 }
+			]
+		}
+		{
+			id: "5104000000001A00"
+			x: 4.0d
+			y: -4.0d
+			title: "Skrzynki do ciasnych miejsc"
+			description: [
+				"Zwykły Gearbox oddaje obroty w czterech kierunkach, choć często potrzebujesz tylko skrętu w bok. Create Utilities ma na to &6L-Shaped Gearbox&r: jedno wejście, jedno wyjście i żadnych wystających wałów. Kliknij go kluczem Wrench, żeby zmienić kierunek drugiego wału."
+				""
+				"&66-Axis Gearbox&r robi odwrotnie, bo rozdziela obroty na wszystkie sześć stron z jednego bloku."
+				""
+				"Obie skrzynki są tanie, więc używaj ich od pierwszych maszyn."
+			]
+			dependencies: ["5104000000000400"]
+			tasks: [
+				{ id: "5104000000001A10", type: "item", item: "createutilities:lshaped_gearbox" }
+				{ id: "5104000000001A11", type: "item", item: "createutilities:gearcube" }
+			]
+			rewards: [
+				{ id: "5104000000001A21", type: "item", item: "create:clutch" }
+				{ id: "5104000000001A22", type: "item", item: "create:gearshift" }
+				{ id: "5104000000001A23", type: "item", item: "create:encased_chain_drive", count: 4 }
+			]
+		}
+		{
+			id: "5104000000001B00"
+			x: 12.0d
+			y: -4.0d
+			title: "Magazyn na maszynie"
+			description: [
+				"Skrzynia przyklejona do ruchomej maszyny zbiera urobek. Dzięki Smarter Contraption Storage tak samo działają &6szuflady&r ze Storage Drawers i &6plecaki&r z Sophisticated Backpacks."
+				""
+				"Contraption Controls to przełącznik na pokładzie. Ustaw w nim blok, na przykład wiertło, a wyłączysz go w trakcie jazdy. Możesz też wybrać skrzynię stojącą obok i zamknąć ją przed urobkiem."
+				""
+				"Dołóż Toolbox i ustaw w nim przedmioty, które nosisz na pasku. W pobliżu maszyny będzie Ci je uzupełniał z jej magazynu, na przykład bruk lub pochodnie."
+			]
+			dependencies: ["5104000000000800", "5104000000000D00"]
+			tasks: [{ id: "5104000000001B10", type: "item", item: "create:contraption_controls" }]
+			rewards: [
+				{ id: "5104000000001B21", type: "item", item: "create:elevator_pulley" }
+				{ id: "5104000000001B22", type: "item", item: "create:portable_fluid_interface", count: 2 }
+			]
+		}
+		{
+			id: "5104000000001C00"
+			x: 12.0d
+			y: 2.0d
+			title: "Drzewo jednym cięciem"
+			description: [
+				"Create: Dreams \\& Desires dodaje narzędzia z małym mechanizmem w środku. Kinetic Mechanism składa się etapami: Deployery dokładają części na żelazną blachę, tak samo jak później w mechanizmie precyzyjnym. To dobry trening przed nim."
+				""
+				"Zrób z niego &6Deforester Saw&r. Ta piła ścina całe drzewo jednym uderzeniem. Przytrzymaj Shift, jeśli chcesz ściąć tylko jeden blok."
+				""
+				"Naprawisz ją stopem Andesite Alloy trzymanym w drugiej ręce."
+			]
+			dependencies: ["5104000000000D00"]
+			tasks: [
+				{ id: "5104000000001C10", type: "item", item: "create_dd:kinetic_mechanism" }
+				{ id: "5104000000001C11", type: "item", item: "create_dd:deforester_saw" }
+			]
+			rewards: [
+				{ id: "5104000000001C21", type: "item", item: "create:tree_fertilizer", count: 8 }
+				{ id: "5104000000001C22", type: "item", item: "create:andesite_alloy", count: 8 }
+			]
+		}
+		{
+			id: "5104000000001D00"
+			x: 16.0d
+			y: -4.0d
+			title: "Plecak odrzutowy"
+			description: [
+				"&6Jetpack&r z Dreams \\& Desires lata na sprężone powietrze. Zrobisz go z dwóch dysz Handheld Nozzle, bloku diamentu i miedzi."
+				""
+				"Nowy plecak jest pusty. Postaw go na ziemi, doprowadź obroty od góry i poczekaj, aż się napełni. Potem załóż go i trzymaj spację, żeby lecieć."
+				""
+				"&cUwaga:&r lot grzeje silnik. Po około minucie bez przerwy plecak się wyłącza i na minutę odmawia posłuszeństwa, a w Netherze lub gdy płoniesz dzieje się to dużo szybciej. Patrz na wskaźnik i ląduj, zanim dojdzie do końca."
+			]
+			dependencies: ["5104000000000E00", "5104000000000F00"]
+			tasks: [{ id: "5104000000001D10", type: "item", item: "create_dd:jetpack" }]
+			rewards: [
+				{ id: "5104000000001D21", type: "item", item: "create_dd:excavation_drill" }
+				{ id: "5104000000001D22", type: "item", item: "create_dd:bury_blend", count: 4 }
+			]
+		}
+		{
+			id: "5104000000001E00"
+			x: 10.0d
+			y: 2.0d
+			title: "Skrzynia przez pustkę"
+			description: [
+				"Create Utilities przesyła rzeczy na dowolną odległość. Podgrzana misa łączy netheryt z Ender Pearl w Void Steel. Kliknij nim obsydian, a powstanie Void Casing, podstawa wszystkich bloków z tej rodziny."
+				""
+				"&6Void Chest&r działa parami. Włóż w dwa górne okienka na bloku te same przedmioty w obu skrzyniach, a będą miały wspólną zawartość, także między wymiarami. Lejki i Funnele też z niej korzystają."
+				""
+				"Trzecie okienko ustawia właściciela. Skrzynia z właścicielem łączy się tylko z jego skrzyniami. Tak samo przesyłasz płyny (Void Tank), prąd (Void Battery) i obroty (Void Motor)."
+			]
+			dependencies: ["5104000000000A00"]
+			tasks: [
+				{ id: "5104000000001E10", type: "item", item: "createutilities:void_casing" }
+				{ id: "5104000000001E11", type: "item", item: "createutilities:void_chest", count: 2L }
+			]
+			rewards: [
+				{ id: "5104000000001E21", type: "item", item: "createutilities:void_motor", count: 2 }
+			]
+		}
+		{
+			id: "5104000000001F00"
+			x: 14.0d
+			y: -4.0d
+			title: "Rurą przez bazę"
+			description: [
+				"Create Hypertube to rury, które wożą graczy i moby. Postaw Hypertube, kliknij ją drugą rurą w ręce i postaw koniec do 40 bloków dalej. Gra sama wygnie odcinek i zabierze z ekwipunku tyle rur, ile ma bloków. Dłuższą trasę złóż z kilku odcinków."
+				""
+				"Na końcach daj &6Hypertube Entrance&r i doprowadź obroty, co najmniej 16 na minutę. Im szybciej się kręci, tym szybciej jedziesz. Podejdź do wejścia i kucnij, a wciągnie Cię do środka."
+				""
+				"Przy wylocie zrób podłogę. Żeby wysiąść w połowie drogi, przytrzymaj lewy Shift. Rury działają też na statkach."
+			]
+			dependencies: ["5104000000000D00"]
+			tasks: [
+				{ id: "5104000000001F10", type: "item", item: "create_hypertube:hypertube", count: 16L }
+				{ id: "5104000000001F11", type: "item", item: "create_hypertube:hypertube_entrance", count: 2L }
+			]
+			rewards: [
+				{ id: "5104000000001F21", type: "item", item: "create_hypertube:hypertube_accelerator", count: 2 }
+				{ id: "5104000000001F22", type: "item", item: "create_hypertube:hypertube_junction" }
+				{ id: "5104000000001F23", type: "item", item: "create_hypertube:hypertube", count: 16 }
+			]
+		}
+		{
+			id: "5104000000002000"
+			x: 18.0d
+			y: 4.0d
+			title: "Silnik z pieca"
+			description: [
+				"&6Furnace Engine&r z Dreams \\& Desires robi obroty ze zwykłego pieca. Przyczep go do ściany pieca, a potem kliknij go kołem Flywheel, które samo stanie we właściwym miejscu. Dopóki piec się pali, koło się kręci."
+				""
+				"Działa każdy piec: zwykły, Blast Furnace i Smoker. Nie potrzebujesz wody ani Blaze Burnerów jak przy silniku parowym, więc postawisz go wszędzie."
+				""
+				"Piec pali paliwo tylko wtedy, gdy coś przetapia. Podłącz lejki, żeby stale miał węgiel i wsad."
+			]
+			dependencies: ["5104000000001000"]
+			tasks: [
+				{ id: "5104000000002010", type: "item", item: "create_dd:industrial_casing" }
+				{ id: "5104000000002011", type: "item", item: "create_dd:furnace_engine" }
+				{ id: "5104000000002012", type: "item", item: "create:flywheel" }
+			]
+			rewards: [
+				{ id: "5104000000002021", type: "item", item: "create_dd:industrial_fan", count: 2 }
+				{ id: "5104000000002022", type: "item", item: "minecraft:coal_block", count: 8 }
+			]
+		}
+		{
+			id: "5104000000002100"
+			x: 22.0d
+			y: 2.0d
+			title: "Atlas żył"
+			description: [
+				"Żyły rudy leżą daleko od siebie, często ponad tysiąc bloków. &6Ore Vein Atlas&r pomaga ich nie szukać na ślepo: gdy masz go przy sobie, Ore Vein Finder pokazuje tylko rudy, których nie wykluczysz w atlasie. Możesz też wybrać jedną jako cel."
+				""
+				"Znalezioną żyłę zapisuje &6Sample Drill&r. Postaw go w jej chunku na twardym podłożu, na górze ustaw napełniony Copper Backtank i kliknij wiertło. Gdy skończy, kliknij je jeszcze raz z atlasem w głównej ręce."
+				""
+				"Najcenniejsze żyły wymagają Netherite Drill i lawy doprowadzonej do wiertnicy."
+			]
+			dependencies: ["5104000000001400"]
+			tasks: [
+				{ id: "5104000000002110", type: "item", item: "createoreexcavation:vein_atlas" }
+				{ id: "5104000000002111", type: "item", item: "createoreexcavation:sample_drill" }
+				{ id: "5104000000002112", type: "item", item: "create:copper_backtank" }
+			]
+			rewards: [
+				{ id: "5104000000002121", type: "item", item: "createoreexcavation:netherite_drill" }
+				{ id: "5104000000002122", type: "item", item: "minecraft:golden_carrot", count: 16 }
 			]
 		}
 	]
