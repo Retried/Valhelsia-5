@@ -396,6 +396,49 @@
 				{ id: "5114000000001222", type: "item", item: "deeperdarker:warden_carapace", count: 4 }
 			]
 		}
+		{
+			id: "5114000000001300"
+			x: 0.0d
+			y: 3.0d
+			title: "Smok i to, co za nim"
+			description: [
+				"Do Endu prowadzi twierdza pod ziemią. Zrób &6Eye of Ender&r z Ender Pearl i Blaze Powder, rzucaj nim i idź tam, gdzie leci. Do portalu potrzebujesz najwyżej dwunastu."
+				""
+				"Na miejscu zestrzel kryształy na wieżach, bo leczą smoka. Potem atakuj go, gdy siada na środku. Zabierz łuk, wiadro wody i miksturę Slow Falling."
+				""
+				"Po walce wrzuć Ender Pearl w mały portal na skraju wyspy. Przeniesie cię na dalsze wyspy, gdzie szukaj miast z &6Elytrą&r."
+			]
+			dependencies: ["5114000000000100"]
+			tasks: [
+				{ id: "5114000000001310", type: "item", item: "minecraft:ender_eye", count: 4L }
+				{ id: "5114000000001311", type: "advancement", advancement: "minecraft:end/kill_dragon", criterion: "", title: "Pokonaj Ender Dragona", icon: "minecraft:dragon_head" }
+			]
+			rewards: [
+				{ id: "5114000000001321", type: "item", item: "minecraft:ender_pearl", count: 8 }
+				{ id: "5114000000001322", type: "item", item: "minecraft:shulker_shell", count: 2 }
+			]
+		}
+		{
+			id: "5114000000001400"
+			x: 0.0d
+			y: 5.0d
+			title: "Metal spod wysp"
+			description: [
+				"Dalekie wyspy zmienia mod Enlightend: nowe biomy, stwory, gazy i laser z Xenonu. Trafisz tam przez mały portal, który otwiera się po walce ze smokiem."
+				""
+				"Najcenniejszy jest &6Adamantite&r. Jego bryły rosną na spodzie wysp, więc weź bloki do budowania i miksturę Slow Falling. &cUpadek w pustkę zabiera cały ekwipunek.&r"
+				""
+				"Z bryły wypadają samorodki, a z dziewięciu złożysz sztabkę. Zrobisz z niej narzędzia, zbroję i wiadro. Uważaj na &6Irradium&r, bo promieniuje."
+			]
+			dependencies: ["5114000000001300"]
+			tasks: [
+				{ id: "5114000000001410", type: "item", item: "enlightened_end:adamantite_ingot", count: 2L }
+			]
+			rewards: [
+				{ id: "5114000000001421", type: "item", item: "enlightened_end:adamantite_ingot", count: 3 }
+				{ id: "5114000000001422", type: "item", item: "minecraft:phantom_membrane", count: 4 }
+			]
+		}
 	]
 	quest_links: [ ]
 }

@@ -357,6 +357,71 @@
 				{ id: "5108000000000F22", type: "item", item: "appmek:chemical_storage_cell_4k" }
 			]
 		}
+		{
+			id: "5108000000001000"
+			x: 12.0d
+			y: 2.0d
+			title: "Jedna sieć, dwa wymiary"
+			description: [
+				"&6Quantum Network Bridge&r łączy dwie części sieci bez kabli, nawet między wymiarami. Każdy koniec to pierścień 3×3: osiem &6ME Quantum Ring&r, a w środku &6ME Quantum Link Chamber&r."
+				""
+				"Oba końce muszą mieć w komorze taką samą &6Quantum Entangled Singularity&r. Powstają parami: wrzuć Singularity i Ender Dust na ziemię, a obok wysadź TNT. Samą Singularity robi Matter Condenser."
+				""
+				"Most dużo zużywa i wymaga wczytanego terenu po obu stronach. Przenosi do 32 kanałów."
+			]
+			dependencies: ["5108000000000900"]
+			tasks: [
+				{ id: "5108000000001010", type: "item", item: "ae2:quantum_ring", count: 8L }
+				{ id: "5108000000001011", type: "item", item: "ae2:quantum_entangled_singularity" }
+			]
+			rewards: [
+				{ id: "5108000000001021", type: "item", item: "ae2:quantum_ring", count: 8 }
+				{ id: "5108000000001022", type: "item", item: "ae2:quantum_link" }
+			]
+		}
+		{
+			id: "5108000000001100"
+			x: 10.0d
+			y: -2.0d
+			title: "Source i mana w sieci"
+			description: [
+				"Jeśli idziesz też ścieżką magii, nie musisz stawiać rzędów słojów. Ars Énergistique przechowuje w sieci Source, a Applied Botanics manę z Botanii."
+				""
+				"Zrób &6ME Source Cell Housing&r w Enchanting Apparatus, połącz ją z komponentem 1k i włóż gotową komórkę do ME Drive. &6ME Source Converter&r działa inaczej: zamienia Source w prąd dla sieci."
+				""
+				"Komórki na manę robi się podobnie, ale obudowa wymaga &6Gaia Spirits&r z bossa Botanii. Zostaw ją na później."
+			]
+			dependencies: ["5108000000000800"]
+			tasks: [
+				{ id: "5108000000001110", type: "item", item: "arseng:source_storage_cell_1k" }
+			]
+			rewards: [
+				{ id: "5108000000001121", type: "item", item: "ae2:cell_component_4k" }
+				{ id: "5108000000001122", type: "item", item: "ars_nouveau:source_gem_block" }
+			]
+		}
+		{
+			id: "5108000000001200"
+			x: 10.0d
+			y: 2.0d
+			title: "Wąskie przejścia"
+			description: [
+				"Brakuje ci kanałów w odległej części bazy? &6P2P Tunnel&r przenosi w jednym kanale całe 32, więc zamiast grubego kabla wystarczy cienki."
+				""
+				"Postaw jeden tunel przy kontrolerze, a drugi na końcu trasy. Weź &6Memory Card&r: kucnij i kliknij wejście, a potem kliknij wyjście. Kable z urządzeniami podłącz za wyjściem."
+				""
+				"Kliknięcie tunelu wiadrem, lejkiem albo redstone zmienia go w tunel do płynów, przedmiotów lub sygnału. &cKabel, którym biegną tunele, nie może być tą samą siecią, którą przenoszą.&r"
+			]
+			dependencies: ["5108000000000900"]
+			tasks: [
+				{ id: "5108000000001210", type: "item", item: "ae2:me_p2p_tunnel", count: 2L }
+				{ id: "5108000000001211", type: "item", item: "ae2:memory_card" }
+			]
+			rewards: [
+				{ id: "5108000000001221", type: "item", item: "ae2:me_p2p_tunnel", count: 2 }
+				{ id: "5108000000001222", type: "item", item: "ae2:fluix_covered_dense_cable", count: 8 }
+			]
+		}
 	]
 	quest_links: [ ]
 }

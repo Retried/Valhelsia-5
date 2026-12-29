@@ -15,21 +15,21 @@ The quests are written in Polish, and so are the chapter file names.
 
 | NN | File | Mods | Quests |
 |---|---|---|---|
-| 01 | `start` (getting started) | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims | 13 |
-| 02 | `jedzenie` (food) | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan | 10 |
-| 03 | `budowanie` (building) | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure, Design n' Decor | 9 |
-| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons, Create Utilities, Dreams & Desires, Hypertube, Smarter Contraption Storage | 33 |
+| 01 | `start` (getting started) | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims, Shoppy | 14 |
+| 02 | `jedzenie` (food) | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan, Slice & Dice, Nether's Delight | 12 |
+| 03 | `budowanie` (building) | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure, Design n' Decor, Copycats+, Effortless Building, Elevator Mod, Joy of Painting, Etched | 14 |
+| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons, Create Utilities, Dreams & Desires, Hypertube, Smarter Contraption Storage, Sound of Steam, Railways Navigator, Create Connected | 36 |
 | 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 13 |
-| 06 | `mekanism` | Mekanism, Generators, Tools | 16 |
-| 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 10 |
-| 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester | 15 |
-| 09 | `automatyzacja` (automation) | Integrated Dynamics and Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked | 11 |
-| 10 | `magia` (magic) | Ars Nouveau with Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 25 |
-| 11 | `swiat_i_walka` (world and combat) | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation | 12 |
-| 12 | `kolonie` (colonies) | MineColonies | 7 |
-| 13 | `statki` (ships) | Valkyrien Skies with Eureka, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork | 13 |
-| 14 | `wymiary` (dimensions) | Twilight Forest, Aether, Blue Skies, Deeper and Darker | 18 |
-| 15 | `kosmos` (space) | Ad Astra | 9 |
+| 06 | `mekanism` | Mekanism, Generators, Tools, Additions | 30 |
+| 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 12 |
+| 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester, Ars Énergistique, Applied Botanics | 18 |
+| 09 | `automatyzacja` (automation) | Integrated Dynamics and Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked, Integrated Terminals, Dark Utilities, Advanced Peripherals | 14 |
+| 10 | `magia` (magic) | Ars Nouveau with Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 28 |
+| 11 | `swiat_i_walka` (world and combat) | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation, Spirit | 14 |
+| 12 | `kolonie` (colonies) | MineColonies, Domum Ornamentum | 9 |
+| 13 | `statki` (ships) | Valkyrien Skies with Eureka, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork, VS Hose Connectors, Little Logistics | 15 |
+| 14 | `wymiary` (dimensions) | Twilight Forest, Aether, Blue Skies, Deeper and Darker, Enlightend | 20 |
+| 15 | `kosmos` (space) | Ad Astra, Ad Astra Giselle Addon | 11 |
 
 ## Format
 
@@ -81,7 +81,7 @@ Any item from a tag: `item: { id: "itemfilters:tag", Count: 1b, tag: { value: "m
 - A reward must not complete a task in another quest by itself. `check` watches for this; without `--data` it does not check tag tasks.
 - Number new rewards from `21`. The number `20` belonged to the former experience rewards, and anyone who claimed one would not receive the item.
 
-**Layout:** the first quest (`QQ` = `01`) is at 0, 0 and is the only one without dependencies. Place the following ones to the right, 2 units apart, and branches up and down by 1.5–2. Quests must not overlap. Dependencies only lead to quests in the same chapter.
+**Layout:** the first quest (`QQ` = `01`) is at 0, 0 and is the only one without dependencies. Place the following ones to the right, 2 units apart, and branches up and down by 1.5–2. Quests must not overlap, and dependency lines must not cross or pass through the icons of other quests; `check` watches for this. Dependencies only lead to quests in the same chapter.
 
 ## Style
 

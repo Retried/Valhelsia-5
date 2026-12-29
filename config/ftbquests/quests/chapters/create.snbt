@@ -141,7 +141,7 @@
 		{
 			id: "5104000000000700"
 			x: 6.0d
-			y: -2.0d
+			y: -4.0d
 			title: "Wiatrak"
 			description: [
 				"Wiatrak daje więcej mocy niż koło wodne i nie potrzebuje wody. Do Windmill Bearing przyczep konstrukcję z żaglami i kliknij łożysko, żeby ruszyła. Najmniejszy wiatrak ma &68 żagli&r, a im ich więcej, tym szybciej się kręci."
@@ -163,7 +163,7 @@
 		{
 			id: "5104000000000800"
 			x: 8.0d
-			y: -2.0d
+			y: -4.0d
 			title: "Maszyny, które się ruszają"
 			description: [
 				"Sklejone bloki mogą pracować w ruchu. Mechanical Bearing kręci całą konstrukcją, a zamontowane na niej narzędzia robią swoje po drodze."
@@ -225,8 +225,8 @@
 		}
 		{
 			id: "5104000000000B00"
-			x: 10.0d
-			y: -4.0d
+			x: 8.0d
+			y: -2.0d
 			title: "Silnik parowy"
 			description: [
 				"Pierwsze naprawdę mocne źródło obrotów. Zbiornik z Fluid Tank zamienia się w kocioł, gdy przyczepisz do niego Steam Engine, dolejesz wodę i podgrzejesz go od dołu. Potem kliknij silnik wałem."
@@ -286,8 +286,8 @@
 		}
 		{
 			id: "5104000000000E00"
-			x: 14.0d
-			y: 0.0d
+			x: 18.0d
+			y: -2.0d
 			title: "Mechanizm precyzyjny"
 			description: [
 				"Precision Mechanism składa się etapami: na złotą blachę Deployery dokładają kolejno części, i tak przez kilka okrążeń. Najwygodniej zrobić pętlę z taśmy i trzy Deployery. Czasem zamiast mechanizmu wypadnie złom, to normalne."
@@ -366,7 +366,7 @@
 		}
 		{
 			id: "5104000000001200"
-			x: 20.0d
+			x: 22.0d
 			y: 0.0d
 			title: "Pierwszy pociąg"
 			description: [
@@ -391,7 +391,7 @@
 		}
 		{
 			id: "5104000000001300"
-			x: 22.0d
+			x: 24.0d
 			y: 0.0d
 			title: "Konduktor i rozkład"
 			description: [
@@ -415,8 +415,8 @@
 		}
 		{
 			id: "5104000000001400"
-			x: 20.0d
-			y: 2.0d
+			x: 18.0d
+			y: 0.0d
 			title: "Wiertnica"
 			description: [
 				"Create Ore Excavation pozwala wydobywać rudę bez kopania tuneli. Kliknij Ore Vein Finder, żeby sprawdzić, czy pod Twoim chunkiem jest żyła i jak daleko masz do najbliższej. Do jego receptury potrzebujesz bloku rudy redstone, więc weź kilof z Silk Touch."
@@ -436,7 +436,7 @@
 		}
 		{
 			id: "5104000000001500"
-			x: 20.0d
+			x: 18.0d
 			y: 4.0d
 			title: "Zaklinanie w fabryce"
 			description: [
@@ -457,7 +457,7 @@
 		}
 		{
 			id: "5104000000001600"
-			x: 6.0d
+			x: 4.0d
 			y: 4.0d
 			title: "Walcarka i sprężyny"
 			description: [
@@ -481,7 +481,7 @@
 		}
 		{
 			id: "5104000000001700"
-			x: 16.0d
+			x: 12.0d
 			y: 4.0d
 			title: "Obroty na prąd i z powrotem"
 			description: [
@@ -503,8 +503,8 @@
 		}
 		{
 			id: "5104000000001800"
-			x: 16.0d
-			y: -2.0d
+			x: 14.0d
+			y: 4.0d
 			title: "Ropa i silnik Diesla"
 			description: [
 				"Kliknij Oil Detector, żeby sprawdzić, czy w chunku jest ropa. Jeśli tak, poprowadź pionową rurę aż do bedrocka, na niej postaw Pumpjack Hole i zbuduj kiwon. Samouczek pod &6W&r pokazuje cały układ. Złoże kiedyś się skończy."
@@ -531,7 +531,7 @@
 		}
 		{
 			id: "5104000000001900"
-			x: 10.0d
+			x: 6.0d
 			y: -2.0d
 			title: "Pierwsze działo"
 			description: [
@@ -622,7 +622,7 @@
 		{
 			id: "5104000000001D00"
 			x: 16.0d
-			y: -4.0d
+			y: 0.0d
 			title: "Plecak odrzutowy"
 			description: [
 				"&6Jetpack&r z Dreams \\& Desires lata na sprężone powietrze. Zrobisz go z dwóch dysz Handheld Nozzle, bloku diamentu i miedzi."
@@ -640,7 +640,7 @@
 		}
 		{
 			id: "5104000000001E00"
-			x: 10.0d
+			x: 8.0d
 			y: 2.0d
 			title: "Skrzynia przez pustkę"
 			description: [
@@ -662,7 +662,7 @@
 		{
 			id: "5104000000001F00"
 			x: 14.0d
-			y: -4.0d
+			y: -2.0d
 			title: "Rurą przez bazę"
 			description: [
 				"Create Hypertube to rury, które wożą graczy i moby. Postaw Hypertube, kliknij ją drugą rurą w ręce i postaw koniec do 40 bloków dalej. Gra sama wygnie odcinek i zabierze z ekwipunku tyle rur, ile ma bloków. Dłuższą trasę złóż z kilku odcinków."
@@ -684,7 +684,7 @@
 		}
 		{
 			id: "5104000000002000"
-			x: 18.0d
+			x: 16.0d
 			y: 4.0d
 			title: "Silnik z pieca"
 			description: [
@@ -707,8 +707,8 @@
 		}
 		{
 			id: "5104000000002100"
-			x: 22.0d
-			y: 2.0d
+			x: 20.0d
+			y: 0.0d
 			title: "Atlas żył"
 			description: [
 				"Żyły rudy leżą daleko od siebie, często ponad tysiąc bloków. &6Ore Vein Atlas&r pomaga ich nie szukać na ślepo: gdy masz go przy sobie, Ore Vein Finder pokazuje tylko rudy, których nie wykluczysz w atlasie. Możesz też wybrać jedną jako cel."
@@ -726,6 +726,69 @@
 			rewards: [
 				{ id: "5104000000002121", type: "item", item: "createoreexcavation:netherite_drill" }
 				{ id: "5104000000002122", type: "item", item: "minecraft:golden_carrot", count: 16 }
+			]
+		}
+		{
+			id: "5104000000002200"
+			x: 10.0d
+			y: -2.0d
+			title: "Organy parowe"
+			description: [
+				"Sound of Steam dodaje piszczałki organowe, czyli Steam Whistle w siedmiu brzmieniach. Postaw &6Diapason&r na działającym kotle albo na jego boku i podaj mu sygnał redstone, a zagra."
+				""
+				"Klikaj piszczałkę takim samym przedmiotem, żeby ją wydłużyć. Każde kliknięcie obniża dźwięk o pół tonu. Klucz Wrench zmienia rozmiar, a z nim oktawę. Nazwę nuty zobaczysz przez okulary."
+				""
+				"Bez kotła też się da. Postaw &6Windchest Controller&r, od jego przodu ułóż rząd Windchest, a na nich piszczałki. W kontroler skieruj Encased Fan tak, żeby w niego dmuchał, i podaj mu sygnał redstone. Każda piszczałka nadal potrzebuje własnego sygnału."
+			]
+			dependencies: ["5104000000000B00"]
+			tasks: [{ id: "5104000000002210", type: "item", item: "pipeorgans:diapason", count: 4L }]
+			rewards: [
+				{ id: "5104000000002221", type: "item", item: "pipeorgans:windchest_master" }
+				{ id: "5104000000002222", type: "item", item: "pipeorgans:windchest", count: 6 }
+				{ id: "5104000000002223", type: "item", item: "pipeorgans:trompette", count: 2 }
+			]
+		}
+		{
+			id: "5104000000002300"
+			x: 26.0d
+			y: 0.0d
+			title: "Rozkład w kieszeni"
+			description: [
+				"Przy kilku stacjach łatwo się pogubić. &6Navigator&r z moda Create Railways Navigator wyszukuje połączenia między stacjami, pokazuje przesiadki i opóźnienia pociągów."
+				""
+				"Kliknij prawym, wybierz stację początkową i końcową, a dostaniesz listę kursów. Działa, gdy pociągi jeżdżą według rozkładów z poprzedniego questa."
+				""
+				"Na peronie i w wagonach powieś &6Advanced Display&r. Pokazuje odjazdy i kolejne przystanki, a kluczem Wrench ustawisz jego wygląd."
+			]
+			dependencies: ["5104000000001300"]
+			tasks: [
+				{ id: "5104000000002310", type: "item", item: "createrailwaysnavigator:navigator" }
+				{ id: "5104000000002311", type: "item", item: "createrailwaysnavigator:advanced_display", count: 2L }
+			]
+			rewards: [
+				{ id: "5104000000002321", type: "item", item: "createrailwaysnavigator:train_station_clock" }
+				{ id: "5104000000002322", type: "item", item: "createrailwaysnavigator:advanced_display_panel", count: 4 }
+			]
+		}
+		{
+			id: "5104000000002400"
+			x: 10.0d
+			y: 2.0d
+			title: "Wentylator bez lawy"
+			description: [
+				"Lawa i ogień przed Encased Fan potrafią spalić pół warsztatu. Mod Create Connected ma na to &6Fan Catalyst&r: blok, który daje ten sam efekt i niczego nie podpala."
+				""
+				"Zrób &6Empty Fan Catalyst&r i kliknij go wiadrem lawy, żeby przepalać rudy, albo wiadrem wody, żeby płukać. Postaw go przed wentylatorem tam, gdzie wcześniej stała lawa."
+				""
+				"Są też wersje do wędzenia i nawiedzania. Pusty katalizator odzyskasz w stole rzemieślniczym."
+			]
+			dependencies: ["5104000000000C00"]
+			tasks: [
+				{ id: "5104000000002410", type: "item", item: "create_connected:fan_blasting_catalyst" }
+			]
+			rewards: [
+				{ id: "5104000000002421", type: "item", item: "create_connected:empty_fan_catalyst", count: 2 }
+				{ id: "5104000000002422", type: "item", item: "create:cogwheel", count: 4 }
 			]
 		}
 	]

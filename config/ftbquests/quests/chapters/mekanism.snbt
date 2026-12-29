@@ -101,7 +101,7 @@
 		{
 			id: "5106000000000500"
 			x: 6.0d
-			y: 0.0d
+			y: -4.0d
 			icon: "mekanism:enrichment_chamber"
 			title: "Dwa razy więcej z rudy"
 			description: [
@@ -125,7 +125,7 @@
 		{
 			id: "5106000000000600"
 			x: 6.0d
-			y: -2.0d
+			y: 6.0d
 			icon: "mekanism:basic_universal_cable"
 			title: "Sieć energetyczna"
 			description: [
@@ -148,8 +148,8 @@
 		}
 		{
 			id: "5106000000000700"
-			x: 6.0d
-			y: 2.0d
+			x: 8.0d
+			y: -6.0d
 			icon: "mekanism:configurator"
 			title: "Konfigurator i Factory"
 			description: [
@@ -220,7 +220,7 @@
 		}
 		{
 			id: "5106000000000A00"
-			x: 8.0d
+			x: 16.0d
 			y: -4.0d
 			icon: "mekanism:alloy_atomic"
 			title: "Refined Obsidian i Atomic Alloy"
@@ -244,8 +244,8 @@
 		}
 		{
 			id: "5106000000000B00"
-			x: 10.0d
-			y: -4.0d
+			x: 18.0d
+			y: 6.0d
 			icon: "mekanism:digital_miner"
 			title: "Kopanie na prąd"
 			description: [
@@ -343,8 +343,8 @@
 		}
 		{
 			id: "5106000000000F00"
-			x: 16.0d
-			y: 0.0d
+			x: 14.0d
+			y: 2.0d
 			icon: "mekanismgenerators:fission_reactor_casing"
 			title: "Reaktor rozszczepieniowy"
 			description: [
@@ -370,8 +370,8 @@
 		}
 		{
 			id: "5106000000001000"
-			x: 18.0d
-			y: 1.5d
+			x: 12.0d
+			y: 2.0d
 			icon: "mekanism:mekasuit_bodyarmor"
 			title: "Polon i MekaSuit"
 			description: [
@@ -391,6 +391,317 @@
 				{ id: "5106000000001021", type: "item", item: "mekanismgenerators:laser_focus_matrix" }
 				{ id: "5106000000001022", type: "item", item: "mekanism:module_energy_unit", count: 2 }
 				{ id: "5106000000001023", type: "item", item: "mekanism:module_jetpack_unit" }
+			]
+		}
+		{
+			id: "5106000000001100"
+			x: 6.0d
+			y: -6.0d
+			title: "Rzeczy w rurach"
+			description: [
+				"&6Logistical Transporter&r to rura na przedmioty. Kliknij jej koniec Configuratorem, kucając, aż przełączy się na wyciąganie, a zacznie opróżniać skrzynię."
+				""
+				"Gdy rzeczy mają się rozdzielać, użyj &6Logistical Sorter&r. Postaw go między skrzynią a rurą i ustaw filtry: konkretny przedmiot, tag albo cały mod. Każdemu filtrowi możesz nadać kolor."
+				""
+				"Pomaluj wybrane odnogi rur tym samym kolorem, a przedmioty same tam trafią. Tak zrobisz linię, która wysyła rudy do maszyn, a resztę do magazynu."
+			]
+			dependencies: ["5106000000000500"]
+			tasks: [
+				{ id: "5106000000001110", type: "item", item: "mekanism:logistical_sorter" }
+				{ id: "5106000000001111", type: "item", item: "mekanism:basic_logistical_transporter", count: 8L }
+			]
+			rewards: [
+				{ id: "5106000000001121", type: "item", item: "mekanism:advanced_logistical_transporter", count: 8 }
+				{ id: "5106000000001122", type: "item", item: "mekanism:diversion_transporter", count: 2 }
+			]
+		}
+		{
+			id: "5106000000001200"
+			x: 8.0d
+			y: -2.0d
+			title: "Zbiornik jak dom"
+			description: [
+				"Tlen, wodór i chlor szybko przepełnią małe zbiorniki. &6Dynamic Tank&r to pusta w środku skrzynia, którą sam budujesz: od 3×3×3 do 18×18×18 bloków. Im większa, tym więcej mieści."
+				""
+				"Krawędzie zrób z bloków Dynamic Tank. W ściany możesz wstawić &6Structural Glass&r, żeby widzieć zawartość. Czerwone iskry oznaczają, że budowla jest gotowa."
+				""
+				"Rury podłącz do &6Dynamic Valve&r. Zbiornik trzyma jeden rodzaj płynu albo gazu naraz."
+			]
+			dependencies: ["5106000000000800"]
+			tasks: [
+				{ id: "5106000000001210", type: "item", item: "mekanism:dynamic_tank", count: 16L }
+				{ id: "5106000000001211", type: "item", item: "mekanism:dynamic_valve", count: 2L }
+			]
+			rewards: [
+				{ id: "5106000000001221", type: "item", item: "mekanism:structural_glass", count: 16 }
+				{ id: "5106000000001222", type: "item", item: "mekanism:dynamic_valve", count: 2 }
+			]
+		}
+		{
+			id: "5106000000001300"
+			x: 10.0d
+			y: -2.0d
+			title: "Lot na wodorze"
+			description: [
+				"Electrolytic Separator robi z wody wodór i tlen. Oba przydadzą się też tobie: &6Jetpack&r lata na wodorze, a &6Scuba Tank&r z maską pozwala oddychać pod wodą dzięki tlenowi."
+				""
+				"Napełnisz je w zbiorniku na gaz, wkładając je do jego pola. Tryb lotu i oddychanie przełączasz klawiszem zmiany trybu, który znajdziesz w ustawieniach sterowania pod Mekanism."
+				""
+				"&cPilnuj zapasu wodoru.&r Gdy się skończy w powietrzu, spadniesz. Jetpack i Scuba Tank zajmują to samo miejsce na plecach, więc nie założysz obu naraz."
+			]
+			dependencies: ["5106000000000800"]
+			tasks: [
+				{ id: "5106000000001310", type: "item", item: "mekanism:jetpack" }
+				{ id: "5106000000001311", type: "item", item: "mekanism:scuba_tank" }
+				{ id: "5106000000001312", type: "item", item: "mekanism:scuba_mask" }
+			]
+			rewards: [
+				{ id: "5106000000001321", type: "item", item: "mekanism:advanced_chemical_tank" }
+				{ id: "5106000000001322", type: "item", item: "mekanism:upgrade_energy", count: 2 }
+			]
+		}
+		{
+			id: "5106000000001400"
+			x: 4.0d
+			y: 6.0d
+			title: "Słońce bez cienia"
+			description: [
+				"Wind Generator traci moc nisko nad ziemią. Jeśli mieszkasz w dolinie, lepszy będzie &6Advanced Solar Generator&r. Składasz go z czterech zwykłych paneli i nie potrzebuje paliwa ani opieki."
+				""
+				"Musi widzieć niebo. Działa tylko w dzień, słabiej w deszczu, a najlepiej na pustyni i w innych gorących biomach. Zostaw mu miejsce, bo po postawieniu rozkłada szerokie panele."
+				""
+				"Na noc trzymaj energię w Energy Cube."
+			]
+			dependencies: ["5106000000000600"]
+			tasks: [
+				{ id: "5106000000001410", type: "item", item: "mekanismgenerators:advanced_solar_generator" }
+			]
+			rewards: [
+				{ id: "5106000000001421", type: "item", item: "mekanismgenerators:solar_generator", count: 2 }
+				{ id: "5106000000001422", type: "item", item: "mekanism:advanced_universal_cable", count: 8 }
+			]
+		}
+		{
+			id: "5106000000001500"
+			x: 16.0d
+			y: -6.0d
+			title: "Teleporter"
+			description: [
+				"Teleportation Core z poprzedniej nagrody wystarczy na dwa teleportery. &6Teleporter&r stawiasz na dole, pośrodku, a wokół ramę z dziewięciu &6Teleporter Frame&r: trzy bloki szerokości i cztery wysokości, z wolnym przejściem 1×2."
+				""
+				"Drugą taką bramę zbuduj tam, dokąd chcesz chodzić, i podłącz do obu prąd. Potem w każdej ustaw tę samą &6częstotliwość&r. Działa też między wymiarami, ale im dalej, tym więcej energii."
+				""
+				"Przepis na ramę wymaga &6Refined Glowstone&r. Zrobisz go w Osmium Compressorze z pyłu Glowstone."
+			]
+			dependencies: ["5106000000000A00"]
+			tasks: [
+				{ id: "5106000000001510", type: "item", item: "mekanism:teleporter", count: 2L }
+				{ id: "5106000000001511", type: "item", item: "mekanism:teleporter_frame", count: 18L }
+			]
+			rewards: [
+				{ id: "5106000000001521", type: "item", item: "mekanism:portable_teleporter" }
+				{ id: "5106000000001522", type: "item", item: "mekanism:ingot_refined_glowstone", count: 4 }
+			]
+		}
+		{
+			id: "5106000000001600"
+			x: 18.0d
+			y: -6.0d
+			title: "Wszystko przez jeden blok"
+			description: [
+				"&6Quantum Entangloporter&r przenosi energię, płyny, gazy, przedmioty i ciepło do drugiego takiego samego bloku. Odległość i wymiar nie mają znaczenia, więc zasilisz nim na przykład kopalnię w Netherze z domu."
+				""
+				"Ustaw w obu tę samą częstotliwość. W oknie konfiguracji wybierz dla każdego rodzaju, którą ścianą ma wchodzić, a którą wychodzić."
+				""
+				"Blok po drugiej stronie musi stać na wczytanym terenie. Pomoże &6Anchor Upgrade&r, który utrzymuje wczytany jego chunk."
+			]
+			dependencies: ["5106000000001500"]
+			tasks: [
+				{ id: "5106000000001610", type: "item", item: "mekanism:quantum_entangloporter", count: 2L }
+			]
+			rewards: [
+				{ id: "5106000000001621", type: "item", item: "mekanism:upgrade_anchor", count: 2 }
+			]
+		}
+		{
+			id: "5106000000001700"
+			x: 12.0d
+			y: -2.0d
+			title: "Bateria na całą bazę"
+			description: [
+				"Gdy zwykłe Energy Cube nie wystarczają, zbuduj &6Induction Matrix&r. To pusta skrzynia z &6Induction Casing&r, do której wkładasz &6Induction Cell&r (pojemność) i &6Induction Provider&r (szybkość przesyłu)."
+				""
+				"Najmniejsza użyteczna ma wymiary 3×3×4: w środku mieści jedną komórkę i jeden Provider. Prąd wchodzi i wychodzi przez &6Induction Port&r. Potrzebujesz dwóch, a jeden przełącz na wyjście, klikając go Configuratorem podczas kucania."
+				""
+				"Przepisy wymagają litu. Zagęść solankę w wieży Thermal Evaporation, zamień ją w gaz w &6Rotary Condensentratorze&r i skrystalizuj."
+			]
+			dependencies: ["5106000000000900"]
+			tasks: [
+				{ id: "5106000000001710", type: "item", item: "mekanism:induction_casing", count: 32L }
+				{ id: "5106000000001711", type: "item", item: "mekanism:induction_port", count: 2L }
+				{ id: "5106000000001712", type: "item", item: "mekanism:basic_induction_provider" }
+			]
+			rewards: [
+				{ id: "5106000000001721", type: "item", item: "mekanism:basic_induction_cell", count: 2 }
+			]
+		}
+		{
+			id: "5106000000001800"
+			x: 10.0d
+			y: 4.0d
+			title: "Magazyn ponad wymiarami"
+			description: [
+				"&6QIO&r to magazyn Mekanism. Dyski wkładasz do &6QIO Drive Array&r, a zawartość oglądasz i składasz z niej przedmioty w &6QIO Dashboard&r. Oba bloki łączy ta sama częstotliwość, bez kabli i nawet między wymiarami."
+				""
+				"Podstawowy dysk mieści 16 tysięcy przedmiotów w 128 rodzajach, a w jednej szafie jest miejsce na dwanaście dysków."
+				""
+				"&6QIO Importer&r i &6QIO Exporter&r wkładają i wyjmują rzeczy same. Przyłóż je do skrzyni albo maszyny."
+			]
+			dependencies: ["5106000000001000"]
+			tasks: [
+				{ id: "5106000000001810", type: "item", item: "mekanism:qio_drive_array" }
+				{ id: "5106000000001811", type: "item", item: "mekanism:qio_drive_base" }
+				{ id: "5106000000001812", type: "item", item: "mekanism:qio_dashboard" }
+			]
+			rewards: [
+				{ id: "5106000000001821", type: "item", item: "mekanism:portable_qio_dashboard" }
+				{ id: "5106000000001822", type: "item", item: "mekanism:pellet_polonium", count: 2 }
+			]
+		}
+		{
+			id: "5106000000001900"
+			x: 14.0d
+			y: 4.0d
+			title: "Własne słońce"
+			description: [
+				"Reaktor fuzyjny spala deuter i tryt, a przy tym &6nie wybucha i nie promieniuje&r. Bryła mieści się w 5×5×5 i ma ścięte rogi: 36 ramek, a w ścianach Reactor Glass i porty. &6Fusion Reactor Controller&r stoi pośrodku dachu."
+				""
+				"Do ściany wstaw &6Laser Focus Matrix&r. &6Hohlraum&r napełnij mieszanką D-T Fuel i włóż do kontrolera. Potem ładuj Laser Amplifier i strzel w matrycę, aż plazma osiągnie 100 milionów stopni."
+				""
+				"Deuter zrobisz z ciężkiej wody, którą Electric Pump zbiera z Filter Upgrade. Tryt powstaje z litu w Solar Neutron Activatorze."
+			]
+			dependencies: ["5106000000001000"]
+			tasks: [
+				{ id: "5106000000001910", type: "item", item: "mekanismgenerators:fusion_reactor_controller" }
+				{ id: "5106000000001911", type: "item", item: "mekanismgenerators:fusion_reactor_frame", count: 36L }
+				{ id: "5106000000001912", type: "item", item: "mekanismgenerators:fusion_reactor_port", count: 2L }
+				{ id: "5106000000001913", type: "item", item: "mekanismgenerators:hohlraum" }
+			]
+			rewards: [
+				{ id: "5106000000001921", type: "item", item: "mekanismgenerators:reactor_glass", count: 24 }
+				{ id: "5106000000001922", type: "item", item: "mekanismgenerators:fusion_reactor_logic_adapter" }
+				{ id: "5106000000001923", type: "item", item: "mekanism:pellet_polonium", count: 4 }
+			]
+		}
+		{
+			id: "5106000000001A00"
+			x: 16.0d
+			y: 4.0d
+			title: "Antymateria"
+			description: [
+				"&6Supercritical Phase Shifter&r to ostatnia budowla tego moda. Zamienia polon w antymaterię i zjada przy tym ogromne ilości prądu, dlatego najpierw uruchom reaktor fuzyjny."
+				""
+				"Bryła mieści się w 7×7×7 i też ma ścięte rogi: 60 obudów &6SPS Casing&r, a w ścianach szkło i porty. Do portu od środka przyczep &6Supercharged Coil&r i doprowadź tam prąd. Polon wprowadź drugim portem, a trzeci ustaw na wyjście."
+				""
+				"Zebraną antymaterię skrystalizuj w &6Antimatter Pellet&r. Z dwóch powstaje &6Antiprotonic Nucleosynthesizer&r, który przerabia przedmioty na rzadsze, nawet na smocze jajo."
+			]
+			dependencies: ["5106000000001900"]
+			tasks: [
+				{ id: "5106000000001A10", type: "item", item: "mekanism:sps_casing", count: 60L }
+				{ id: "5106000000001A11", type: "item", item: "mekanism:sps_port", count: 3L }
+				{ id: "5106000000001A12", type: "item", item: "mekanism:supercharged_coil" }
+				{ id: "5106000000001A13", type: "item", item: "mekanism:pellet_antimatter" }
+			]
+			rewards: [
+				{ id: "5106000000001A21", type: "item", item: "mekanism:pellet_antimatter" }
+				{ id: "5106000000001A22", type: "item", item: "mekanism:alloy_atomic", count: 8 }
+				{ id: "5106000000001A23", type: "item", item: "mekanism:ultimate_control_circuit", count: 4 }
+			]
+		}
+		{
+			id: "5106000000001B00"
+			x: 12.0d
+			y: 4.0d
+			title: "Meka-Tool"
+			description: [
+				"&6Meka-Tool&r zastępuje kilof, łopatę, siekierę i miecz. Sam w sobie jest dość słaby, dopiero moduły robią z niego najlepsze narzędzie w paczce."
+				""
+				"Moduły wkładasz w &6Modification Station&r, tak samo jak do MekaSuit. Zacznij od Energy Unit i Excavation Escalation Unit. Silk Touch, Fortune i Teleportation Unit też są osobnymi modułami."
+				""
+				"Tryby i siłę modułów zmieniasz w ekranie ustawień modułów. Klawisz do niego znajdziesz w sterowaniu pod Mekanism."
+			]
+			dependencies: ["5106000000001000"]
+			tasks: [
+				{ id: "5106000000001B10", type: "item", item: "mekanism:meka_tool" }
+			]
+			rewards: [
+				{ id: "5106000000001B21", type: "item", item: "mekanism:module_vein_mining_unit" }
+				{ id: "5106000000001B22", type: "item", item: "mekanism:module_energy_unit", count: 2 }
+			]
+		}
+		{
+			id: "5106000000001C00"
+			x: 8.0d
+			y: 4.0d
+			title: "Kolorowy plastik"
+			description: [
+				"HDPE Sheet to nie tylko części maszyn. Dodatek &6Mekanism Additions&r robi z nich plastikowe bloki, schody, płyty i świecące panele w szesnastu kolorach."
+				""
+				"&6Glow Panel&r przyczepisz do ściany, sufitu albo podłogi. Świeci mocno i zajmuje mało miejsca, więc dobrze zastępuje pochodnie w hali z maszynami."
+				""
+				"Kolor zmienisz barwnikiem w stole. Taniej zrobi to &6Painting Machine&r. Z plastiku powstaje też Reinforced Plastic, odporniejszy na wybuchy."
+			]
+			dependencies: ["5106000000000C00"]
+			tasks: [
+				{ id: "5106000000001C10", type: "item", title: "Dowolne Plastic Block", icon: "mekanismadditions:red_plastic", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "mekanismadditions:plastic_blocks/plastic" } }, count: 8L }
+				{ id: "5106000000001C11", type: "item", title: "Dowolny Glow Panel", icon: "mekanismadditions:red_glow_panel", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "mekanismadditions:glow_panels" } }, count: 4L }
+			]
+			rewards: [
+				{ id: "5106000000001C21", type: "item", item: "mekanism:painting_machine" }
+				{ id: "5106000000001C22", type: "item", item: "mekanism:hdpe_sheet", count: 8 }
+			]
+		}
+		{
+			id: "5106000000001D00"
+			x: 10.0d
+			y: -6.0d
+			title: "Składanie na prąd"
+			description: [
+				"&6Formulaic Assemblicator&r sam składa przedmioty z podanego wzoru. Ułóż recepturę w jego siatce, włóż &6Crafting Formula&r i zapisz w niej wzór przyciskiem."
+				""
+				"Potem włącz tryb automatyczny i dostarczaj składniki rurą. W oknie konfiguracji wybierz ściany, którymi wchodzą składniki i wychodzi gotowy przedmiot."
+				""
+				"Najwięcej czasu oszczędza przy częściach robionych setkami, na przykład układach i Steel Casing."
+			]
+			dependencies: ["5106000000000700"]
+			tasks: [
+				{ id: "5106000000001D10", type: "item", item: "mekanism:formulaic_assemblicator" }
+				{ id: "5106000000001D11", type: "item", item: "mekanism:crafting_formula" }
+			]
+			rewards: [
+				{ id: "5106000000001D21", type: "item", item: "mekanism:crafting_formula", count: 3 }
+				{ id: "5106000000001D22", type: "item", item: "mekanism:upgrade_energy", count: 2 }
+			]
+		}
+		{
+			id: "5106000000001E00"
+			x: 14.0d
+			y: -6.0d
+			title: "Pięć narzędzi w jednym"
+			description: [
+				"Dodatek &6Mekanism Tools&r robi narzędzia i zbroje z metali moda. &6Paxel&r łączy kilof, siekierę i łopatę tego samego materiału, więc zwalnia dwa miejsca na pasku."
+				""
+				"Zbroja z &6Refined Obsidian&r chroni lepiej niż Netherite, a zbroja z Refined Glowstone świetnie się zaklina. Metal już umiesz zrobić, więc nie potrzebujesz nowych maszyn."
+				""
+				"Zacznij od paxela z Refined Obsidian. Zrób z tego metalu kilof, siekierę i łopatę, a potem połącz je dwoma patykami."
+			]
+			dependencies: ["5106000000000A00"]
+			tasks: [
+				{ id: "5106000000001E10", type: "item", item: "mekanismtools:refined_obsidian_paxel" }
+			]
+			rewards: [
+				{ id: "5106000000001E21", type: "item", item: "mekanismtools:refined_obsidian_shield" }
+				{ id: "5106000000001E22", type: "item", item: "mekanism:ingot_refined_obsidian", count: 5 }
 			]
 		}
 	]
