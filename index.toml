@@ -4241,6 +4241,11 @@ hash = "abca128012961bd48e5b8988d3012348259bed28dc643dfdbfa15ac57846e203"
 metafile = true
 
 [[files]]
+file = "mods/create-sound-of-steam.pw.toml"
+hash = "d60efdabaf10efb6089db164dd9155800ee9df568fba4e319c941c79ef256359"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails.pw.toml"
 hash = "6c60f28ddec48a53161763304b35130ffc9cba2cc8f12cabb97dd9d483983bc4"
 metafile = true
