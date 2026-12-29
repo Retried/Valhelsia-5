@@ -210,6 +210,48 @@
 				{ id: "5115000000000922", type: "item", item: "ad_astra:fuel_bucket" }
 			]
 		}
+		{
+			id: "5115000000000A00"
+			x: 6.0d
+			y: 1.5d
+			title: "Dom na orbicie"
+			description: [
+				"Stację kosmiczną budujesz z ekranu wyboru planet. Wsiądź do rakiety z potrzebnymi materiałami w ekwipunku, wystartuj i przy planecie wybierz stację zamiast lądowania. Listę materiałów pokazuje przycisk."
+				""
+				"Stacja powstaje dokładnie nad miejscem startu. &6Zapisz współrzędne&r, bo następnym razem musisz wystartować z tego samego miejsca, żeby na nią trafić."
+				""
+				"W tej paczce na stacjach jest powietrze, więc możesz tam mieszkać bez skafandra. Weź Launch Pad i paliwo na powrót."
+			]
+			dependencies: ["5115000000000500"]
+			tasks: [
+				{ id: "5115000000000A10", type: "dimension", dimension: "ad_astra:earth_orbit", icon: "ad_astra:launch_pad", title: "Wejdź na orbitę Ziemi" }
+			]
+			rewards: [
+				{ id: "5115000000000A21", type: "item", item: "ad_astra:steel_plate", count: 16 }
+				{ id: "5115000000000A22", type: "item", item: "ad_astra:launch_pad" }
+			]
+		}
+		{
+			id: "5115000000000B00"
+			x: 2.0d
+			y: 3.0d
+			title: "Tankowanie bez wiader"
+			description: [
+				"Noszenie paliwa wiadrami szybko się nudzi. &6Fuel Loader&r z dodatku Giselle sam tankuje rakiety i łaziki, które stoją w pobliżu."
+				""
+				"Postaw go obok Launch Pad i doprowadź rurą paliwo prosto z Fuel Refinery. Rakieta będzie pełna, zanim się spakujesz."
+				""
+				"Ten sam dodatek ma &6Oxygen Can&r, czyli przenośny zapas tlenu do skafandra. Napełnisz go w Oxygen Loader."
+			]
+			dependencies: ["5115000000000300"]
+			tasks: [
+				{ id: "5115000000000B10", type: "item", item: "ad_astra_giselle_addon:fuel_loader" }
+			]
+			rewards: [
+				{ id: "5115000000000B21", type: "item", item: "ad_astra_giselle_addon:oxygen_can", count: 2 }
+				{ id: "5115000000000B22", type: "item", item: "ad_astra:fuel_bucket" }
+			]
+		}
 	]
 	quest_links: [ ]
 }

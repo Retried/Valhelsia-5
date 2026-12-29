@@ -188,8 +188,8 @@
 		}
 		{
 			id: "5103000000000900"
-			x: 2.0d
-			y: 4.5d
+			x: 0.0d
+			y: 3.0d
 			title: "Fabryczny wystrój"
 			description: [
 				"Create: Design n' Decor to ozdoby do hal, warsztatów i statków. Na początek zrób kratownicę &6Ornate Grate&r, reflektor &6Andesite Floodlight&r i wentylator sufitowy &6Ceiling Fan&r, który kręci się po podłączeniu obrotów."
@@ -208,6 +208,115 @@
 				{ id: "5103000000000921", type: "item", item: "design_decor:breaker_switch", count: 2 }
 				{ id: "5103000000000922", type: "item", item: "design_decor:brass_light", count: 4 }
 				{ id: "5103000000000923", type: "item", item: "create:item_vault", count: 4 }
+			]
+		}
+		{
+			id: "5103000000000A00"
+			x: -2.0d
+			y: -3.0d
+			title: "Kształty z cynku"
+			description: [
+				"Copycats+ dodaje dziesiątki kształtów, które przybierają wygląd dowolnego bloku: belki, stopnie, skosy i cienkie płyty. Wytniesz je w &6Stonecutterze&r ze sztabki cynku."
+				""
+				"Postaw kształt i kliknij go wybranym blokiem, a przejmie jego wygląd. Kolejne kliknięcie obraca wzór. Klucz Wrench z Create zdejmuje materiał."
+				""
+				"Dobrze pasują do maszyn i pociągów z Create, bo są z tej samej rodziny. Rudę cynku znajdziesz pod ziemią, niemal na każdej wysokości."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000A10", type: "item", item: "copycats:copycat_slope", count: 4L }
+				{ id: "5103000000000A11", type: "item", item: "copycats:copycat_beam", count: 4L }
+			]
+			rewards: [
+				{ id: "5103000000000A21", type: "item", item: "create:zinc_ingot", count: 6 }
+				{ id: "5103000000000A22", type: "item", item: "copycats:copycat_block", count: 8 }
+			]
+		}
+		{
+			id: "5103000000000B00"
+			x: -2.0d
+			y: -1.5d
+			title: "Ściana jednym kliknięciem"
+			description: [
+				"Effortless Building stawia wiele bloków naraz. Przytrzymaj &6lewy Alt&r i wybierz tryb, na przykład linię, ścianę, podłogę albo koło. Potem klikasz początek i koniec."
+				""
+				"W tym samym menu ustawisz lustro i szyk, czyli powtarzanie całego wzoru. &6Ctrl+Z&r cofa ostatnią budowę. Bloki są zużywane z ekwipunku jak zwykle."
+				""
+				"Na początku jeden bok ma najwyżej 8 bloków. &6Reach Upgrade 1&r zwiększa ten limit i zasięg na stałe, gdy go użyjesz. &6Randomizer Bag&r stawia losowe bloki z worka, więc ściana wygląda naturalniej."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000B10", type: "item", item: "effortlessbuilding:randomizer_bag" }
+			]
+			rewards: [
+				{ id: "5103000000000B21", type: "item", item: "effortlessbuilding:reach_upgrade1" }
+				{ id: "5103000000000B22", type: "item", item: "minecraft:stone_bricks", count: 32 }
+			]
+		}
+		{
+			id: "5103000000000C00"
+			x: -2.0d
+			y: 0.0d
+			title: "Winda z wełny"
+			description: [
+				"Schody zajmują dużo miejsca, a &6Elevator&r tylko jeden blok na piętro. Postaw windy dokładnie jedna nad drugą, stań na bloku i &6skocz&r, żeby wjechać wyżej, albo &6kucnij&r, żeby zjechać niżej."
+				""
+				"Piętra może dzielić do 384 bloków, a ściany i sufity nie przeszkadzają. Nad windą zostaw dwa bloki wolnego miejsca."
+				""
+				"Kliknij windę innym blokiem, a przybierze jego wygląd i zniknie w podłodze."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000C10", type: "item", title: "Dowolny Elevator", icon: "elevatorid:elevator_white", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "elevatorid:elevators" } }, count: 2L }
+			]
+			rewards: [
+				{ id: "5103000000000C21", type: "item", item: "minecraft:ender_pearl", count: 2 }
+				{ id: "5103000000000C22", type: "item", item: "minecraft:white_wool", count: 16 }
+			]
+		}
+		{
+			id: "5103000000000D00"
+			x: -2.0d
+			y: 1.5d
+			title: "Własny obraz"
+			description: [
+				"W Joy of Painting namalujesz obraz piksel po pikselu. &6Canvas&r zrobisz ze stołu rzemieślniczego, a &6Palette&r z trzech desek w jednym rzędzie i co najmniej jednego barwnika obok."
+				""
+				"Trzymaj płótno w jednej ręce, a paletę w drugiej i kliknij. Możesz mieszać własne kolory. Kolejne barwniki dodasz do palety w stole."
+				""
+				"Na &6Easel&r wygodnie maluje się w domu. &cPo podpisaniu obrazu nie da się już zmienić.&r Gotowy powiesisz na ścianie jak zwykły obraz."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000D10", type: "item", item: "xercapaint:item_canvas" }
+				{ id: "5103000000000D11", type: "item", item: "xercapaint:item_palette" }
+				{ id: "5103000000000D12", type: "item", item: "xercapaint:item_easel" }
+			]
+			rewards: [
+				{ id: "5103000000000D21", type: "item", item: "xercapaint:item_canvas_large", count: 2 }
+				{ id: "5103000000000D22", type: "item", item: "minecraft:item_frame", count: 2 }
+			]
+		}
+		{
+			id: "5103000000000E00"
+			x: -2.0d
+			y: 3.0d
+			title: "Muzyka z internetu"
+			description: [
+				"&6Etching Table&r nagrywa na płytę utwór z podanego adresu. Działają SoundCloud, Bandcamp i bezpośrednie linki do plików mp3 lub ogg."
+				""
+				"&6Blank Music Disc&r powstaje po przetopieniu dowolnej płyty w piecu, a &6Music Label&r z papieru. Włóż oba do stołu, wklej adres i odbierz płytę. Odtworzy ją zwykły Jukebox."
+				""
+				"&6Radio&r gra bez płyty, od razu z adresu, więc nadaje się do stacji internetowych. &6Boombox&r nosisz ze sobą."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000E10", type: "item", item: "etched:etching_table" }
+				{ id: "5103000000000E11", type: "item", item: "etched:radio" }
+			]
+			rewards: [
+				{ id: "5103000000000E21", type: "item", item: "etched:blank_music_disc", count: 2 }
+				{ id: "5103000000000E22", type: "item", item: "etched:boombox" }
 			]
 		}
 	]

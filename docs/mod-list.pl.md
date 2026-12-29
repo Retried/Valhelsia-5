@@ -23,7 +23,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Create Ore Excavation 1.5.3 | MIT | klient i serwer | [1.19.2-1.5.3](https://github.com/Retried/Create-Ore-Excavation/releases/tag/1.19.2-1.5.3) |
 | Create Hypertube 0.6.0 | Apache-2.0 | klient i serwer | [1.19.2-0.6.0](https://github.com/Retried/CreateHypertubes/releases/tag/1.19.2-0.6.0) |
-| Create: Sound of Steam 0.5.1 | MIT | klient i serwer | [1.19.2-0.5.1](https://github.com/Retried/SoundOfSteam/releases/tag/1.19.2-0.5.1) |
+| Create: Sound of Steam 0.5.2 | MIT | klient i serwer | [1.19.2-0.5.2](https://github.com/Retried/SoundOfSteam/releases/tag/1.19.2-0.5.2) |
 | Embeddium 0.3.44 | LGPL-3.0 | klient | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
 | EMI 1.1.26 | MIT | klient i serwer | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
@@ -144,10 +144,10 @@ Złącza, które przesyłają płyny, przedmioty, energię (FE) i obroty Create 
 
 ## Create: Sound of Steam
 
-Piszczałki organowe do Create: siedem głosów w pięciu rozmiarach, zasilanych parą z kotła albo powietrzem z wiatrownicy (Windchest) i wentylatora. Autorem jest FinchyMcFinch, a [port wersji 0.5.1 na 1.19.2](https://github.com/Retried/SoundOfSteam/tree/1.19.2-0.5.1) jest nasz. Nagrania pochodzą od Piotra Grabowskiego, który zgodził się na ich użycie w modzie. Mod nie dodaje niczego do generowania świata.
+Piszczałki organowe do Create: siedem głosów w pięciu rozmiarach, zasilanych parą z kotła albo powietrzem z wiatrownicy (Windchest) i wentylatora. Autorem jest FinchyMcFinch, a [port wersji 0.5.1 na 1.19.2 z poprawkami](https://github.com/Retried/SoundOfSteam/tree/1.19.2-0.5.2) jest nasz. Nagrania pochodzą od Piotra Grabowskiego, który zgodził się na ich użycie w modzie. Mod nie dodaje niczego do generowania świata.
 
 - Każda piszczałka potrzebuje własnego sygnału redstone. Piszczałka na wiatrownicy gra tylko wtedy, gdy sygnał ma też główna wiatrownica (Windchest Controller), a wentylator dmucha w jej stronę.
-- Organy działają na statkach Valkyrien Skies 2. Gdy statek zamienia się z powrotem w bloki po obrocie, wiatrownice nie obracają się razem z resztą i trzeba je postawić ponownie. Piszczałki na kotle działają dalej.
+- Organy działają na statkach Valkyrien Skies 2. Wiatrownice, które wersja 0.5.1 źle ustawiła po rozłożeniu obróconego statku, trzeba zburzyć i postawić ponownie.
 - Piccolo robi się z kłody namorzynowej, bo w 1.19.2 nie ma wiśni.
 
 ## Create Railways Navigator

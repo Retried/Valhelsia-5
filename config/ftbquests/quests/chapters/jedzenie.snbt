@@ -229,6 +229,50 @@
 				{ id: "5102000000000A24", type: "item", item: "cookingforblockheads:cabinet", count: 2 }
 			]
 		}
+		{
+			id: "5102000000000B00"
+			x: 6.0d
+			y: 2.25d
+			title: "Kuchnia na obroty"
+			description: [
+				"Slice \\& Dice łączy Farmer's Delight z Create. &6Slicer&r to maszyna, która kroi za ciebie: włóż do niej nóż albo inne narzędzie i podłącz obroty."
+				""
+				"Ustaw go dwa bloki nad taśmą lub Depotem, tak jak Mechanical Press. Podawaj mu warzywa, a pokroi je według przepisów Cutting Board. Narzędzie z czasem się zużywa."
+				""
+				"&6Sprinkler&r powieś pod rurą z wodą, a będzie nawilżał pole. Obroty i rury poznasz w rozdziale Create."
+			]
+			dependencies: ["5102000000000400"]
+			tasks: [
+				{ id: "5102000000000B10", type: "item", item: "sliceanddice:slicer" }
+				{ id: "5102000000000B11", type: "item", item: "sliceanddice:sprinkler" }
+			]
+			rewards: [
+				{ id: "5102000000000B21", type: "item", item: "farmersdelight:diamond_knife" }
+				{ id: "5102000000000B22", type: "item", item: "create:fluid_pipe", count: 4 }
+			]
+		}
+		{
+			id: "5102000000000C00"
+			x: 6.0d
+			y: -3.25d
+			title: "Kuchnia z Netheru"
+			description: [
+				"Nether's Delight dodaje potrawy z piekielnych składników. Hoglina rozbierzesz &6Machete&r: pokonany tym narzędziem zostawia dodatkowe mięso i skórę."
+				""
+				"&6Blackstone Stove&r to kuchenka z tutejszych cegieł. Postaw na niej Cooking Pot tak samo jak na zwykłej."
+				""
+				"Z hoglina, stridera i tutejszych grzybów ugotujesz dania na dłuższą wyprawę, bez wracania na powierzchnię. Pełną listę zobaczysz w EMI pod &6@nethersdelight&r."
+			]
+			dependencies: ["5102000000000400"]
+			tasks: [
+				{ id: "5102000000000C10", type: "item", item: "nethersdelight:blackstone_stove" }
+				{ id: "5102000000000C11", type: "item", item: "nethersdelight:iron_machete" }
+			]
+			rewards: [
+				{ id: "5102000000000C21", type: "item", item: "nethersdelight:hoglin_loin", count: 4 }
+				{ id: "5102000000000C22", type: "item", item: "nethersdelight:nether_skewer", count: 4 }
+			]
+		}
 	]
 	quest_links: [ ]
 }

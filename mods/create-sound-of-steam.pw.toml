@@ -1,8 +1,8 @@
 name = "Create: Sound of Steam"
-filename = "pipeorgans-1.19.2-0.5.1.jar"
+filename = "pipeorgans-1.19.2-0.5.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Retried/SoundOfSteam/releases/download/1.19.2-0.5.1/pipeorgans-1.19.2-0.5.1.jar"
+url = "https://github.com/Retried/SoundOfSteam/releases/download/1.19.2-0.5.2/pipeorgans-1.19.2-0.5.2.jar"
 hash-format = "sha256"
-hash = "232ef83737e64b25f4c0238e08106a5661777d2c2e129c1d367b48a81f201d60"
+hash = "3111c9ff6dbfae6558c865cdb9e45125e26f762d523b003b8422c84fdb08f8ae"

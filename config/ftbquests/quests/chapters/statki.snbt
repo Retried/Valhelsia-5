@@ -275,6 +275,49 @@
 				{ id: "5113000000000D22", type: "item", item: "trackwork:track_level_controller" }
 			]
 		}
+		{
+			id: "5113000000000E00"
+			x: 8.0d
+			y: -1.5d
+			title: "Przewody między statkami"
+			description: [
+				"VS Hose Connectors łączy maszyny na statku z bazą albo z drugim statkiem. &6Hose Connector&r przesyła płyny, na przykład paliwo do zbiornika na pokładzie. Osobne złącza są dla przedmiotów, prądu (FE) i obrotów z Create."
+				""
+				"Postaw jedno złącze na lądzie, a drugie na statku, i kliknij oba po kolei pustą ręką. Mogą być od siebie najwyżej 10 bloków. Gdy statek odleci dalej, połączenie się zerwie i trzeba je zrobić od nowa. Łącz dopiero po złożeniu statku i zatrzymaj go kotwicą."
+				""
+				"Wersje &6Magnet&r łączą się same, gdy stoją naprzeciwko siebie w odległości do 5 bloków. Sygnał redstone je rozłącza. Do złączy potrzebujesz mosiądzu, więc dojdź najpierw do questa „Mosiądz” w rozdziale Create."
+			]
+			dependencies: ["5113000000000400"]
+			tasks: [{ id: "5113000000000E10", type: "item", item: "vsfluidlink:hose_connector", count: 2L }]
+			rewards: [
+				{ id: "5113000000000E21", type: "item", item: "vsfluidlink:chain_connector", count: 2 }
+				{ id: "5113000000000E22", type: "item", item: "create:fluid_pipe", count: 8 }
+			]
+		}
+		{
+			id: "5113000000000F00"
+			x: 2.0d
+			y: 3.5d
+			title: "Barki na rzece"
+			description: [
+				"Little Logistics wozi ładunki wodą bez twojego udziału. &6Steam Tug&r to holownik na zwykłe paliwo do pieca. Dołącz do niego &6Chest Barge&r: weź Vehicle Chain i kliknij oba po kolei."
+				""
+				"&6Tug Route&r zapisuje trasę. Klikaj nią wodę w kolejnych punktach, a potem włóż ją do holownika. Popłynie w kółko, od pierwszego do ostatniego."
+				""
+				"Przy brzegu ustaw &6Tug Dock&r, a za nim w linii &6Barge Dock&r. Lejek nad dokiem ładuje, a pod nim rozładowuje. Kucnij i kliknij dok barki, żeby zmienić kierunek."
+			]
+			dependencies: ["5113000000000100"]
+			tasks: [
+				{ id: "5113000000000F10", type: "item", item: "littlelogistics:tug" }
+				{ id: "5113000000000F11", type: "item", item: "littlelogistics:barge" }
+				{ id: "5113000000000F12", type: "item", item: "littlelogistics:tug_route" }
+			]
+			rewards: [
+				{ id: "5113000000000F21", type: "item", item: "littlelogistics:tug_dock" }
+				{ id: "5113000000000F22", type: "item", item: "littlelogistics:barge_dock", count: 2 }
+				{ id: "5113000000000F23", type: "item", item: "littlelogistics:guide_rail_corner", count: 4 }
+			]
+		}
 	]
 	quest_links: [ ]
 }
