@@ -296,7 +296,7 @@ preserve = true
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "ba2ff9a51ffd434b326d4032c2572f1d0d8e2b8dd723584509807b9db860952b"
+hash = "9846b27ee1c88d934f7dbec035ca7d7f864ba85887ed145c43a07f841041acec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
@@ -353,6 +353,10 @@ hash = "efd31b28553cab4c61c4f8f542489fd55a5f7284dc556537bf166e33cfb7903e"
 [[files]]
 file = "config/ftbquests/quests/chapters/swiat_i_walka.snbt"
 hash = "da4b2e5bf92522b85605a92cffe558de86a2ff1d50a96bd1028315cb9ab4592a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/trofea.snbt"
+hash = "1255f36795442339db00df7e631714ce47bacf2660930f626c48c0bf5a2f81bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wymiary.snbt"
@@ -3279,8 +3283,24 @@ file = "kubejs/assets/custom-menu/textures/gui/transparent-button.png"
 hash = "ee5c4eb36d66ce0b50b1f0f4546086b242e3c675b098a15684528ca354d9643e"
 
 [[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "ddbc34a44429e93308f8b18ddc8071e66338bfae20b26084a463c1a8c0dae5b7"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/pl_pl.json"
+hash = "05a49f1011b67aeff5a92a1a140792818a59011f487c97a4e9326b1fca28f6f1"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/item/entity_chest.json"
 hash = "c36fa2b3b926b7fe87b83cb8f369c7c2b086d8a93c0a02fef3859332b5f9a2fa"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/youngwilcy_star.png"
+hash = "4afdd8930b91842fab629ac3f3abc52699a0cdd9d57486b5e2d45b81e37b66ce"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/youngwilcy_star.png.mcmeta"
+hash = "f086225a35747f5b422adea84dcc6694d7db125ad1d3314287909254d11ddcb0"
 
 [[files]]
 file = "kubejs/assets/minecraft/sounds/music/menu/menu1.ogg"
@@ -3548,7 +3568,7 @@ hash = "1ecae4d08b0bdeacf62ad3fb73cc885645b725b504b8599f00f6c5c2bd49f079"
 
 [[files]]
 file = "kubejs/client_scripts/item_tooltip.js"
-hash = "e716abb42447eec71a2ab9fe7562deacaa07912f34af85f2054dec888d09b4ee"
+hash = "df56e8bbb246b3fb44accdc623bd2b6e1c3686817d165f0b29d1c0ce78300d5b"
 
 [[files]]
 file = "kubejs/client_scripts/jei_blacklist.js"
@@ -3753,6 +3773,10 @@ hash = "4b9f4c6a8af58f35b0ea6b8ebf500250e509f6cff6a081ba4f18ceaeee50fa75"
 [[files]]
 file = "kubejs/startup_scripts/brewing.js"
 hash = "1b2c31b2c486e7c8187a719b74e050129721d7283daa3b2494276bde0a5f8d00"
+
+[[files]]
+file = "kubejs/startup_scripts/items.js"
+hash = "9419da790c38cb47ad60c478b1f5159bd18f39e4efe8d0cf680bf733a4f24ebd"
 
 [[files]]
 file = "kubejs/startup_scripts/misc.js"

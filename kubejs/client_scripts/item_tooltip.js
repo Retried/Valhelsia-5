@@ -38,4 +38,6 @@ ItemEvents.tooltip(event => {
   addTooltip('sophisticatedbackpacks:netherite_backpack', 'valhelsia.tooltip.netherite_backpack');
   addTooltip('the_vmod:toolgun', 'valhelsia.tooltip.toolgun');
   addTooltip('the_vmod:simple_messager', 'valhelsia.tooltip.simple_messager');
+  addTooltip('kubejs:youngwilcy_star', 'kubejs.tooltip.youngwilcy_star');
+  addTooltip('kubejs:youngwilcy_star', 'kubejs.tooltip.youngwilcy_star.use');
 })
