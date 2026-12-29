@@ -114,7 +114,7 @@
 				{ id: "5103000000000511", type: "item", item: "framedblocks:framed_slope" }
 			]
 			rewards: [
-				{ id: "5103000000000521", type: "item", item: "framedblocks:framed_cube", count: 5 }
+				{ id: "5103000000000521", type: "item", item: "framedblocks:framed_cube", count: 2 }
 				{ id: "5103000000000522", type: "item", item: "framedblocks:framed_glowing_cube", count: 4 }
 			]
 		}
@@ -317,6 +317,279 @@
 			rewards: [
 				{ id: "5103000000000E21", type: "item", item: "etched:blank_music_disc", count: 2 }
 				{ id: "5103000000000E22", type: "item", item: "etched:boombox" }
+			]
+		}
+		{
+			id: "5103000000000F00"
+			x: 4.0d
+			y: -3.0d
+			title: "Światło z klimatem"
+			description: [
+				"Zwykła pochodnia na ścianie wygląda jak tymczasowe rozwiązanie. &6Sconce&r to kinkiet, który od razu pasuje do salonu."
+				""
+				"Pod sufitem zawieś &6Chandelier&r, a przed wejściem postaw &6Brazier&r, czyli kosz z ogniem. Oba zrobisz z tego, co masz w pierwszej skrzyni."
+				""
+				"Trzy źródła światła na różnych wysokościach robią z sześcianu pokój."
+			]
+			dependencies: ["5103000000000200"]
+			tasks: [
+				{ id: "5103000000000F10", type: "item", item: "supplementaries:sconce" }
+				{ id: "5103000000000F11", type: "item", item: "decorative_blocks:chandelier" }
+				{ id: "5103000000000F12", type: "item", item: "decorative_blocks:brazier" }
+			]
+			rewards: [
+				{ id: "5103000000000F21", type: "item", item: "supplementaries:candle_holder", count: 4 }
+				{ id: "5103000000000F22", type: "item", item: "supplementaries:soap", count: 2 }
+			]
+		}
+		{
+			id: "5103000000001200"
+			x: 6.0d
+			y: -3.0d
+			title: "Lampki na sznurku"
+			description: [
+				"&6Hanging Lights&r z Fairy Lights to girlanda, którą rozciągasz między dwoma płotami albo ścianami. Kliknij pierwszy punkt, potem drugi."
+				""
+				"W Crafting Table wybierasz kolor sznurka i kolejność lampek. Są latarnie, gwiazdy, serca, dynie i czaszki, a barwnik zmienia kolor każdej z nich."
+				""
+				"&6Pennant Bunting&r działa tak samo, tylko zamiast lampek wiesza chorągiewki. Rynek kolonii będzie wyglądał jak na festynie."
+			]
+			dependencies: ["5103000000000F00"]
+			tasks: [
+				{ id: "5103000000001210", type: "item", item: "fairylights:hanging_lights" }
+				{ id: "5103000000001211", type: "item", item: "fairylights:pennant_bunting" }
+			]
+			rewards: [
+				{ id: "5103000000001221", type: "item", item: "minecraft:firework_star", count: 2 }
+				{ id: "5103000000001222", type: "item", item: "minecraft:glowstone_dust", count: 8 }
+			]
+		}
+		{
+			id: "5103000000001000"
+			x: 4.0d
+			y: -1.5d
+			title: "Piec garncarza"
+			description: [
+				"&6Kiln&r wypala glinę, cegły, szkło i kamień szybciej niż zwykły piec. Do jedzenia i rud się nie nadaje."
+				""
+				"Wypal w nim terakotę jeszcze raz, a wyjdzie &6Glazed Terracotta&r. Kolorowe odmiany tworzą wzory, które łączą się w czterech sąsiednich blokach."
+				""
+				"Clayworks dodaje też cegły z terakoty we wszystkich kolorach, więc fasada nie musi być szara."
+			]
+			dependencies: ["5103000000000300"]
+			tasks: [
+				{ id: "5103000000001010", type: "item", item: "clayworks:kiln" }
+				{ id: "5103000000001011", type: "item", item: "clayworks:glazed_terracotta", count: 4L }
+			]
+			rewards: [
+				{ id: "5103000000001021", type: "item", item: "minecraft:clay", count: 16 }
+				{ id: "5103000000001022", type: "item", item: "rechiseled:chisel" }
+			]
+		}
+		{
+			id: "5103000000001100"
+			x: 4.0d
+			y: 0.0d
+			title: "Belki i podpory"
+			description: [
+				"Dach bez belek wygląda, jakby wisiał w powietrzu. &6Beam&r to gruba belka stropowa, a &6Support&r podpiera ją pod kątem."
+				""
+				"&6Palisade&r zastąpi płot tam, gdzie chcesz mieć prawdziwy ostrokół. Każdy z tych elementów istnieje w wersji z prawie każdego drewna w paczce."
+				""
+				"Podpory pod balkonem, belki pod sufitem i ostrokół wokół kolonii to najszybszy sposób na ładniejszą bazę."
+			]
+			dependencies: ["5103000000000400"]
+			tasks: [
+				{ id: "5103000000001110", type: "item", title: "4 dowolne belki (Beam)", icon: "decorative_blocks:oak_beam", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "decorative_blocks:beams" } }, count: 4L }
+				{ id: "5103000000001111", type: "item", title: "2 dowolne podpory (Support)", icon: "decorative_blocks:oak_support", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "decorative_blocks:supports" } }, count: 2L }
+				{ id: "5103000000001112", type: "item", title: "4 dowolne palisady (Palisade)", icon: "decorative_blocks:oak_palisade", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "decorative_blocks:palisades" } }, count: 4L }
+			]
+			rewards: [
+				{ id: "5103000000001121", type: "item", item: "decorative_blocks:lattice", count: 8 }
+				{ id: "5103000000001122", type: "item", item: "minecraft:iron_axe" }
+			]
+		}
+		{
+			id: "5103000000001300"
+			x: -4.0d
+			y: -3.0d
+			title: "Kładki nad fabryką"
+			description: [
+				"Fabryka na trzech piętrach potrzebuje przejść. &6Andesite Catwalk&r z Create Deco to ażurowa kładka, przez którą widać maszyny poniżej."
+				""
+				"Pod spód daj &6Andesite Support&r, a na brzegi barierki. Te same elementy zrobisz z mosiądzu, miedzi, żelaza i żeliwa, czyli Cast Iron."
+				""
+				"Przytrzymaj Shift, gdy schodzisz z krawędzi. Create nie zna litości."
+			]
+			dependencies: ["5103000000000A00"]
+			tasks: [
+				{ id: "5103000000001310", type: "item", item: "createdeco:andesite_catwalk", count: 6L }
+				{ id: "5103000000001311", type: "item", item: "createdeco:andesite_support", count: 4L }
+			]
+			rewards: [
+				{ id: "5103000000001321", type: "item", item: "createdeco:brass_catwalk", count: 6 }
+				{ id: "5103000000001322", type: "item", item: "createdeco:cast_iron_ingot", count: 8 }
+			]
+		}
+		{
+			id: "5103000000001400"
+			x: -4.0d
+			y: -1.5d
+			title: "Budowla z papieru"
+			description: [
+				"Create umie skopiować cały budynek. &6Schematic and Quill&r zapisuje zaznaczony obszar do pliku, a &6Schematic Table&r wgrywa go z powrotem na przedmiot."
+				""
+				"Rozłóż schemat w świecie i postaw obok &6Schematicannon&r. Armata sama wystrzeli bloki na miejsce, gdy dasz jej materiały i proch."
+				""
+				"Tak przenosi się budynki z trybu kreatywnego do survivalu. Skrzynia z materiałami musi stać przy armacie."
+			]
+			dependencies: ["5103000000000B00"]
+			tasks: [
+				{ id: "5103000000001410", type: "item", item: "create:schematic_table" }
+				{ id: "5103000000001411", type: "item", item: "create:schematic_and_quill" }
+				{ id: "5103000000001412", type: "item", item: "create:schematicannon" }
+			]
+			rewards: [
+				{ id: "5103000000001421", type: "item", item: "minecraft:gunpowder", count: 16 }
+				{ id: "5103000000001422", type: "item", item: "create:empty_schematic", count: 4 }
+			]
+		}
+		{
+			id: "5103000000001500"
+			x: -4.0d
+			y: 0.0d
+			title: "Meble zamiast schodów"
+			description: [
+				"Krzesło ze schodów było sprytne w 2012 roku. Teraz masz prawdziwe meble."
+				""
+				"&6Desk&r z Valhelsia Furniture łączy się z sąsiednim w długie biurko i ma wersję z szufladami. &6Chair&r z Interiors da się nawet usiąść, a obicie robisz z wełny w dowolnym kolorze."
+				""
+				"Barwniki i różne drewna dają setki połączeń, więc obejrzyj je w EMI pod &6@interiors&r i &6@valhelsia_furniture&r."
+			]
+			dependencies: ["5103000000000C00"]
+			tasks: [
+				{ id: "5103000000001510", type: "item", title: "Dowolne biurko (Desk)", icon: "valhelsia_furniture:oak_desk", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "valhelsia_furniture:desks" } } }
+				{ id: "5103000000001511", type: "item", title: "2 dowolne krzesła (Chair)", icon: "interiors:red_chair", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "interiors:chairs" } }, count: 2L }
+			]
+			rewards: [
+				{ id: "5103000000001521", type: "item", item: "interiors:wall_mounted_table", count: 2 }
+				{ id: "5103000000001522", type: "item", item: "minecraft:painting", count: 4 }
+			]
+		}
+		{
+			id: "5103000000001600"
+			x: -4.0d
+			y: 1.5d
+			title: "Kreda i tablica"
+			description: [
+				"&6Chalk&r rysuje strzałki i znaki na dowolnym bloku. W jaskini wskaże drogę do wyjścia, a w fabryce oznaczy skrzynie."
+				""
+				"Na &6Blackboard&r malujesz własne obrazki, piksel po pikselu. Kliknij tablicę barwnikiem albo otwórz pustą ręką, a skończony rysunek zabezpiecz woskiem z Honeycomb."
+				""
+				"Znaki kredą są ulotne. Zniszczysz je jednym uderzeniem."
+			]
+			dependencies: ["5103000000000D00"]
+			tasks: [
+				{ id: "5103000000001610", type: "item", title: "Dowolna kreda (Chalk)", icon: "chalk:white_chalk", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "chalk:chalks" } } }
+				{ id: "5103000000001611", type: "item", item: "supplementaries:blackboard" }
+			]
+			rewards: [
+				{ id: "5103000000001621", type: "item", item: "chalk:chalk_box" }
+				{ id: "5103000000001622", type: "item", item: "minecraft:honeycomb", count: 4 }
+			]
+		}
+		{
+			id: "5103000000001700"
+			x: -4.0d
+			y: 3.0d
+			title: "Własna orkiestra"
+			description: [
+				"Radio gra cudze piosenki, a ty możesz napisać własną. &6Music Sheet&r otwiera edytor nut, w którym układasz melodię."
+				""
+				"Weź do ręki instrument, na przykład &6Guitar&r, a kartkę do drugiej i zagraj. &6Metronome&r pomaga kilku graczom zacząć w tym samym momencie."
+				""
+				"Gotowy utwór podpisz jak książkę. Potem możesz go kopiować i wkładać do Music Box, który zagra bez ciebie."
+			]
+			dependencies: ["5103000000000E00"]
+			tasks: [
+				{ id: "5103000000001710", type: "item", item: "xercamusic:guitar" }
+				{ id: "5103000000001711", type: "item", item: "xercamusic:music_sheet" }
+			]
+			rewards: [
+				{ id: "5103000000001721", type: "item", item: "xercamusic:music_box" }
+				{ id: "5103000000001722", type: "item", item: "xercamusic:metronome" }
+				{ id: "5103000000001723", type: "item", item: "minecraft:ink_sac", count: 4 }
+			]
+		}
+		{
+			id: "5103000000001800"
+			x: 0.0d
+			y: 5.0d
+			title: "Beton i stal"
+			description: [
+				"Engineer's Decor buduje jak prawdziwa fabryka. &6Rebar Concrete&r to beton ze stalą w środku, który wytrzyma wybuch Creepera."
+				""
+				"&6Panzerglass&r jest równie twardy, ale przezroczysty, więc dobrze pasuje na okno reaktora. &6Steel Catwalk&r zamienia dziurę między maszynami w przejście."
+				""
+				"Wzmocnij tym chociaż ściany wokół maszyn, których naprawdę szkoda."
+			]
+			dependencies: ["5103000000000900"]
+			tasks: [
+				{ id: "5103000000001810", type: "item", item: "engineersdecor:rebar_concrete", count: 8L }
+				{ id: "5103000000001811", type: "item", item: "engineersdecor:panzerglass_block", count: 4L }
+				{ id: "5103000000001812", type: "item", item: "engineersdecor:steel_catwalk", count: 4L }
+			]
+			rewards: [
+				{ id: "5103000000001821", type: "item", item: "engineersdecor:iron_inset_light", count: 8 }
+				{ id: "5103000000001822", type: "item", item: "engineersdecor:sign_danger", count: 2 }
+				{ id: "5103000000001823", type: "item", item: "engineersdecor:iron_hatch" }
+			]
+		}
+		{
+			id: "5103000000001900"
+			x: 0.0d
+			y: -3.0d
+			title: "Bibeloty"
+			description: [
+				"Supplementaries to ponad sto drobiazgów, dzięki którym dom wygląda na zamieszkany."
+				""
+				"Do &6Jar&r włożysz ciastka, miksturę albo złapaną rybę, a &6Pedestal&r wyeksponuje ulubiony miecz. &6Notice Board&r pokaże treść włożonej książki każdemu, kto przechodzi."
+				""
+				"Zajrzyj do EMI pod &6@supplementaries&r. Są tam też klepsydry, globusy, flagi i zegar w bloku."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000001910", type: "item", item: "supplementaries:jar" }
+				{ id: "5103000000001911", type: "item", item: "supplementaries:pedestal" }
+				{ id: "5103000000001912", type: "item", item: "supplementaries:notice_board" }
+			]
+			rewards: [
+				{ id: "5103000000001921", type: "item", item: "supplementaries:clock_block" }
+				{ id: "5103000000001922", type: "item", item: "minecraft:cookie", count: 8 }
+				{ id: "5103000000001923", type: "item", item: "minecraft:book", count: 2 }
+			]
+		}
+		{
+			id: "5103000000001A00"
+			x: 0.0d
+			y: -5.0d
+			title: "Zieleń w oknie"
+			description: [
+				"Pusta fasada ożywa od kilku kwiatów. &6Flower Box&r wieszasz pod oknem i sadzisz w nim do trzech roślin."
+				""
+				"&6Planter&r to duża donica. Nie zadepczesz w niej upraw, więc zmieści się na tarasie i w kuchni."
+				""
+				"Wysokie kwiaty i trawy z Biomes O' Plenty wyglądają w skrzynkach najlepiej."
+			]
+			dependencies: ["5103000000001900"]
+			tasks: [
+				{ id: "5103000000001A10", type: "item", item: "supplementaries:flower_box", count: 2L }
+				{ id: "5103000000001A11", type: "item", item: "supplementaries:planter" }
+			]
+			rewards: [
+				{ id: "5103000000001A21", type: "item", item: "minecraft:rose_bush", count: 2 }
+				{ id: "5103000000001A22", type: "item", item: "minecraft:peony", count: 2 }
+				{ id: "5103000000001A23", type: "item", item: "minecraft:bone_meal", count: 16 }
 			]
 		}
 	]

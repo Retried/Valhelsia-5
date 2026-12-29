@@ -313,6 +313,338 @@
 				{ id: "5105000000000D23", type: "item", item: "immersivepetroleum:upgrade_reinforced_hull" }
 			]
 		}
+		{
+			id: "5105000000000E00"
+			x: 4.0d
+			y: 2.0d
+			title: "Porządny piec"
+			description: [
+				"Crude Blast Furnace trzeba karmić ręcznie. &6Improved Blast Furnace&r przyjmuje rudę i koks lejkiem od góry, a stal oddaje sam z przodu."
+				""
+				"Przebuduj stary piec na Reinforced Blast Bricks i dodaj Hopper na szczycie. Slag wychodzi z tyłu, więc postaw tam skrzynię."
+				""
+				"Po bokach mieszczą się dwa &6Blast Furnace Preheater&r. Zużywają prąd, ale stal powstaje z nimi wyraźnie szybciej."
+			]
+			dependencies: ["5105000000000400"]
+			tasks: [
+				{ id: "5105000000000E10", type: "advancement", advancement: "immersiveengineering:multiblocks/mb_improvedblastfurnace", criterion: "", title: "Zbuduj Improved Blast Furnace", icon: "immersiveengineering:advanced_blast_furnace" }
+			]
+			rewards: [
+				{ id: "5105000000000E21", type: "item", item: "immersiveengineering:conveyor_basic", count: 4 }
+				{ id: "5105000000000E22", type: "item", item: "immersiveengineering:blastfurnace_preheater" }
+			]
+		}
+		{
+			id: "5105000000000F00"
+			x: 6.0d
+			y: 2.0d
+			title: "Ogród pod szkłem"
+			description: [
+				"&6Garden Cloche&r to szklany klosz, pod którym rośliny rosną bez pola i bez światła. Potrzebuje prądu i wody."
+				""
+				"Włóż ziemię i nasiona. Każda roślina chce swojego podłoża, na przykład Nether Wart rośnie na Soul Sand. Nawóz w lewym slocie przyspiesza wzrost."
+				""
+				"Plony wypadają z przodu prosto do skrzyni. Zacznij od &6Hemp&r, bo włókna przydadzą się na każdym kroku."
+			]
+			dependencies: ["5105000000000600"]
+			tasks: [
+				{ id: "5105000000000F10", type: "item", item: "immersiveengineering:cloche" }
+			]
+			rewards: [
+				{ id: "5105000000000F21", type: "item", item: "immersiveengineering:seed", count: 16 }
+				{ id: "5105000000000F22", type: "item", item: "immersiveengineering:fertilizer", count: 8 }
+			]
+		}
+		{
+			id: "5105000000001000"
+			x: 8.0d
+			y: 2.0d
+			title: "Stół, który nie sprząta"
+			description: [
+				"&6Engineer's Crafting Table&r pamięta składniki, gdy odejdziesz, i ma własny schowek pod blatem."
+				""
+				"Podzespoły rób na Engineer's Workbench z planów. &6Electronic Component&r jest potrzebny niemal do wszystkiego, co dalej świeci, liczy albo strzela."
+				""
+				"Gdy ręczne składanie cię zmęczy, zajrzyj w podręczniku do hasła &6Assembler&r. Ta wielka maszyna wykonuje trzy przepisy po kolei, także taki, który zużywa wynik poprzedniego."
+			]
+			dependencies: ["5105000000000600"]
+			tasks: [
+				{ id: "5105000000001010", type: "item", item: "immersiveengineering:craftingtable" }
+				{ id: "5105000000001011", type: "item", item: "immersiveengineering:component_electronic", count: 4L }
+			]
+			rewards: [
+				{ id: "5105000000001021", type: "item", item: "immersiveengineering:electron_tube", count: 4 }
+				{ id: "5105000000001022", type: "item", item: "immersiveengineering:toolbox" }
+			]
+		}
+		{
+			id: "5105000000001100"
+			x: 10.0d
+			y: 2.0d
+			title: "Piec łukowy"
+			description: [
+				"&6Arc Furnace&r topi złom i rudy łukiem elektrycznym. Robi stal bez koksu w piecu, stopy bez osobnego pieca i pierze rudę na więcej sztabek."
+				""
+				"Potrzebuje trzech &6Graphite Electrode&r. Zużywają się, więc trzymaj zapas. Pobiera dużo prądu, dlatego podłącz go przewodem wysokiego napięcia."
+				""
+				"Zniszczone narzędzia i zbroje też przyjmie i odda z nich część metalu."
+			]
+			dependencies: ["5105000000000900"]
+			tasks: [
+				{ id: "5105000000001110", type: "advancement", advancement: "immersiveengineering:multiblocks/mb_arcfurnace", criterion: "", title: "Zbuduj Arc Furnace", icon: "immersiveengineering:arc_furnace" }
+			]
+			rewards: [
+				{ id: "5105000000001121", type: "item", item: "immersiveengineering:graphite_electrode" }
+				{ id: "5105000000001122", type: "item", item: "immersiveengineering:dust_hop_graphite", count: 4 }
+			]
+		}
+		{
+			id: "5105000000001200"
+			x: 12.0d
+			y: 2.0d
+			title: "Tyrolka po kablach"
+			description: [
+				"Kable wiszą nad całą bazą, więc zrób z nich drogę. &6Engineer's Skyhook&r zaczepia się o przewód i zjeżdża po nim."
+				""
+				"Podskocz do przewodu i przytrzymaj prawy przycisk myszy. W dół niesie cię grawitacja, a w górę pomagasz klawiszami ruchu. Shift puszcza hak."
+				""
+				"&cGołe przewody pod napięciem rażą prądem.&r Do jazdy rozciągnij osobną trasę ze Steel Cable albo Hemp Rope, bez prądu."
+			]
+			dependencies: ["5105000000000900"]
+			tasks: [
+				{ id: "5105000000001210", type: "item", item: "immersiveengineering:skyhook" }
+			]
+			rewards: [
+				{ id: "5105000000001221", type: "item", item: "immersiveengineering:wirecoil_structure_rope", count: 4 }
+				{ id: "5105000000001222", type: "item", item: "immersiveengineering:connector_structural", count: 4 }
+				{ id: "5105000000001223", type: "item", item: "minecraft:slime_block", count: 2 }
+			]
+		}
+		{
+			id: "5105000000001300"
+			x: 4.0d
+			y: -4.0d
+			title: "Skrzynia, która nie wysypuje"
+			description: [
+				"&6Wooden Storage Crate&r zachowuje zawartość po zniszczeniu. Możesz przenieść całą skrzynię w jednym slocie."
+				""
+				"&6Wooden Barrel&r robi to samo z płynem, choć nie przyjmie gorących płynów ani gazów. Ściankę ustawiasz młotkiem na wejście albo wyjście."
+				""
+				"Wzmocniona wersja, &6Reinforced Storage Crate&r, przetrwa też wybuch."
+			]
+			dependencies: ["5105000000000300"]
+			tasks: [
+				{ id: "5105000000001310", type: "item", item: "immersiveengineering:crate" }
+				{ id: "5105000000001311", type: "item", item: "immersiveengineering:wooden_barrel" }
+			]
+			rewards: [
+				{ id: "5105000000001321", type: "item", item: "immersiveengineering:reinforced_crate" }
+				{ id: "5105000000001322", type: "item", item: "immersiveengineering:fluid_pipe", count: 4 }
+			]
+		}
+		{
+			id: "5105000000001400"
+			x: 6.0d
+			y: -4.0d
+			title: "Sygnał po drucie"
+			description: [
+				"Redstone po ziemi kończy się po piętnastu blokach. &6Redstone Wire Connector&r i &6Redstone Wire Coil&r przeniosą sygnał na słupach obok linii energetycznych."
+				""
+				"Jedna sieć przenosi szesnaście kanałów naraz, po jednym na kolor. Kanał złącza ustawisz śrubokrętem &6Engineer's Screwdriver&r."
+				""
+				"&6Redstone Probe Connector&r działa jak komparator na drucie, więc odczyta z daleka, ile zostało w skrzyni."
+			]
+			dependencies: ["5105000000000500"]
+			tasks: [
+				{ id: "5105000000001410", type: "item", item: "immersiveengineering:connector_redstone", count: 2L }
+				{ id: "5105000000001411", type: "item", item: "immersiveengineering:wirecoil_redstone" }
+				{ id: "5105000000001412", type: "item", item: "immersiveengineering:connector_probe" }
+			]
+			rewards: [
+				{ id: "5105000000001421", type: "item", item: "immersiveengineering:connector_redstone", count: 4 }
+				{ id: "5105000000001422", type: "item", item: "immersiveengineering:screwdriver" }
+				{ id: "5105000000001423", type: "item", item: "minecraft:redstone_lamp", count: 2 }
+			]
+		}
+		{
+			id: "5105000000001800"
+			x: 12.0d
+			y: -2.0d
+			title: "Miejsce na wszystko"
+			description: [
+				"&6Silo&r mieści 41 472 sztuki jednego przedmiotu, czyli tyle, co 24 skrzynie. Sypiesz od góry, wyjmujesz od spodu."
+				""
+				"&6Tank&r trzyma 512 wiader dowolnego płynu. Sygnał redstone pod spodem włącza opróżnianie, a komparator pokazuje poziom."
+				""
+				"Oba stawiasz z blachy i płotów z Treated Wood. Zrób je, zanim ruszysz po ropę, bo beczki szybko się skończą."
+			]
+			dependencies: ["5105000000000900"]
+			tasks: [
+				{ id: "5105000000001810", type: "advancement", advancement: "immersiveengineering:multiblocks/mb_silo", criterion: "", title: "Zbuduj Silo", icon: "immersiveengineering:silo" }
+				{ id: "5105000000001811", type: "advancement", advancement: "immersiveengineering:multiblocks/mb_tank", criterion: "", title: "Zbuduj Tank", icon: "immersiveengineering:tank" }
+			]
+			rewards: [
+				{ id: "5105000000001821", type: "item", item: "immersiveengineering:fluid_pump" }
+				{ id: "5105000000001822", type: "item", item: "immersiveengineering:fluid_pipe", count: 8 }
+			]
+		}
+		{
+			id: "5105000000001500"
+			x: 8.0d
+			y: -4.0d
+			title: "Inżynier z rewolwerem"
+			description: [
+				"&6Revolver&r składasz z kilku części przy Engineer's Workbench. Zmieści osiem naboi i nie boi się deszczu, jak łuk."
+				""
+				"Na początek zrób &6Casull&r, zwykły nabój ołowiany. Dalej czekają naboje przeciwpancerne, wybuchowe, samonaprowadzające i srebrne na nieumarłych."
+				""
+				"Części z różnych źródeł miewają losowe premie, a na stole dołożysz magazynek, bagnet albo elektryczne wyzwalanie."
+			]
+			dependencies: ["5105000000000700"]
+			tasks: [
+				{ id: "5105000000001510", type: "item", item: "immersiveengineering:revolver" }
+				{ id: "5105000000001511", type: "item", item: "immersiveengineering:casull", count: 16L }
+			]
+			rewards: [
+				{ id: "5105000000001521", type: "item", item: "immersiveengineering:silver", count: 16 }
+				{ id: "5105000000001522", type: "item", item: "immersiveengineering:speedloader" }
+			]
+		}
+		{
+			id: "5105000000001600"
+			x: 10.0d
+			y: -4.0d
+			title: "Wieżyczki"
+			description: [
+				"Baza powinna bronić się sama. &6Gun Turret&r strzela zwykłymi nabojami do rewolweru i pamięta, kto ją postawił."
+				""
+				"Potrzebuje prądu i sygnału redstone. Na liście w oknie wpisujesz, do kogo ma nie strzelać, więc od razu dodaj kolegów."
+				""
+				"&6Tesla Coil&r razi wszystko dookoła. &cTakże ciebie&r, jeśli nie masz zbroi Faradaya."
+			]
+			dependencies: ["5105000000001500"]
+			tasks: [
+				{ id: "5105000000001610", type: "item", item: "immersiveengineering:turret_gun" }
+				{ id: "5105000000001611", type: "item", item: "immersiveengineering:tesla_coil" }
+			]
+			rewards: [
+				{ id: "5105000000001621", type: "item", item: "immersiveengineering:casull", count: 32 }
+				{ id: "5105000000001622", type: "item", item: "immersiveengineering:floodlight", count: 2 }
+			]
+		}
+		{
+			id: "5105000000001700"
+			x: 12.0d
+			y: -4.0d
+			title: "Prąd na plecach"
+			description: [
+				"&6Accumulator Backpack&r ładuje narzędzia w rękach i zbroję, którą nosisz. Bez ulepszeń sam nie trzyma dużo, więc na Workbenchu włóż do niego kondensator."
+				""
+				"Możesz go nosić zamiast napierśnika albo połączyć z napierśnikiem w Crafting Table. Z &6Charging Antenna&r naładuje się, gdy przejdziesz pod przewodem."
+				""
+				"Reszta stroju to &6Faraday Suit&r. Odprowadza prąd, więc Tesla Coil i gołe przewody przestają być groźne."
+			]
+			dependencies: ["5105000000001600"]
+			tasks: [
+				{ id: "5105000000001710", type: "item", item: "immersiveengineering:powerpack" }
+				{ id: "5105000000001711", type: "item", item: "immersiveengineering:armor_faraday_chest" }
+			]
+			rewards: [
+				{ id: "5105000000001721", type: "item", item: "immersiveengineering:armor_faraday_feet" }
+				{ id: "5105000000001722", type: "item", item: "immersiveengineering:armor_faraday_legs" }
+				{ id: "5105000000001723", type: "item", item: "immersiveengineering:armor_faraday_head" }
+			]
+		}
+		{
+			id: "5105000000001900"
+			x: 14.0d
+			y: 2.0d
+			title: "Beton prosto z rury"
+			description: [
+				"&6Industrial Mixer&r rozpuszcza składniki w płynie. Z wody, żwiru, piasku i gliny zrobi płynny &6Concrete&r, który zastyga po wylaniu."
+				""
+				"Ten sam mikser warzy mikstury od razu całymi wiadrami. Do butelek i naboi rozleje je &6Bottling Machine&r."
+				""
+				"Beton jest twardy i dobrze wygląda. W EMI zobaczysz kafle, cegły i wersję z ołowiem."
+			]
+			dependencies: ["5105000000000C00"]
+			tasks: [
+				{ id: "5105000000001910", type: "advancement", advancement: "immersiveengineering:multiblocks/mb_mixer", criterion: "", title: "Zbuduj Mixer", icon: "immersiveengineering:mixer" }
+				{ id: "5105000000001911", type: "item", item: "immersiveengineering:concrete", count: 16L }
+			]
+			rewards: [
+				{ id: "5105000000001921", type: "item", item: "immersiveengineering:concrete_leaded", count: 16 }
+				{ id: "5105000000001922", type: "item", item: "immersiveengineering:concrete_tile", count: 16 }
+			]
+		}
+		{
+			id: "5105000000001A00"
+			x: 16.0d
+			y: -2.0d
+			title: "Kropla smaru"
+			description: [
+				"Z ropy powstaje też &6Lubricant&r. Naoliwiona wiertnica, kruszarka i Excavator pracują o jedną czwartą szybciej."
+				""
+				"&6Lubricant Can&r pozwala smarować ręcznie. &6Automatic Lubricator&r robi to za ciebie, dopóki ma smar w zbiorniku."
+				""
+				"Iron Golem też lubi smar. Po takiej kuracji biega szybciej i mocniej bije."
+			]
+			dependencies: ["5105000000000D00"]
+			tasks: [
+				{ id: "5105000000001A10", type: "item", item: "immersivepetroleum:auto_lubricator" }
+				{ id: "5105000000001A11", type: "item", item: "immersivepetroleum:oil_can" }
+			]
+			rewards: [
+				{ id: "5105000000001A21", type: "item", item: "immersivepetroleum:auto_lubricator" }
+				{ id: "5105000000001A22", type: "item", item: "immersiveengineering:jerrycan" }
+			]
+		}
+		{
+			id: "5105000000001B00"
+			x: 16.0d
+			y: 2.0d
+			title: "Nic się nie marnuje"
+			description: [
+				"Bitumen z wieży zapycha skrzynie. &6Coker&r zamieni go w &6Petroleum Coke&r, czyli dobre paliwo stałe, i w dodatkową porcję diesla."
+				""
+				"To największy budynek w tym rozdziale. Podgląd postawi &6Projector&r, a zasilać trzeba go przewodem średniego albo wysokiego napięcia."
+				""
+				"Część bitumenu zostaw na &6Asphalt Concrete&r. Po takiej drodze chodzi się o jedną piątą szybciej."
+			]
+			dependencies: ["5105000000000D00"]
+			tasks: [
+				{ id: "5105000000001B10", type: "advancement", advancement: "immersivepetroleum:main/mb_cokerunit", criterion: "", title: "Zbuduj Coker", icon: "immersivepetroleum:coker_unit" }
+				{ id: "5105000000001B11", type: "item", item: "immersivepetroleum:asphalt", count: 16L }
+			]
+			rewards: [
+				{ id: "5105000000001B21", type: "item", item: "immersivepetroleum:asphalt_slab", count: 32 }
+				{ id: "5105000000001B22", type: "item", item: "immersivepetroleum:petcoke", count: 16 }
+			]
+		}
+		{
+			id: "5105000000001C00"
+			x: 18.0d
+			y: 0.0d
+			title: "Benzyna"
+			description: [
+				"Nafta z wieży to jeszcze nie koniec. &6High-Pressure Refinery Unit&r łamie i odsiarcza frakcje, a z dodatkami w zwykłej Refinery powstaje &6Gasoline&r."
+				""
+				"Benzyną zatankujesz łódź i &6Portable Generator&r. To mały generator, który podnosisz z całą zawartością i zabierasz na budowę."
+				""
+				"Lepsze paliwo starcza na dłużej. Tu kończy się droga, która zaczęła się od Coke Oven."
+			]
+			dependencies: ["5105000000000D00"]
+			tasks: [
+				{ id: "5105000000001C10", type: "advancement", advancement: "immersivepetroleum:main/mb_hydrotreater", criterion: "", title: "Zbuduj High-Pressure Refinery Unit", icon: "immersivepetroleum:hydrotreater" }
+				{ id: "5105000000001C11", type: "advancement", advancement: "immersivepetroleum:main/gasoline", criterion: "", title: "Zdobądź Gasoline", icon: "immersivepetroleum:gasoline_bucket" }
+				{ id: "5105000000001C12", type: "item", item: "immersivepetroleum:gas_generator" }
+			]
+			rewards: [
+				{ id: "5105000000001C21", type: "item", item: "immersivepetroleum:upgrade_rudders" }
+				{ id: "5105000000001C22", type: "item", item: "immersivepetroleum:upgrade_icebreaker" }
+				{ id: "5105000000001C23", type: "item", item: "immersivepetroleum:molotov", count: 4 }
+			]
+		}
 	]
 	quest_links: [ ]
 }
