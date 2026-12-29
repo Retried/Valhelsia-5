@@ -1,8 +1,8 @@
 name = "Nvidium"
-filename = "nvidium-0.3.1-forge.3+mc1.19.2.jar"
+filename = "nvidium-0.3.1-forge.4+mc1.19.2.jar"
 side = "client"
 
 [download]
-url = "https://github.com/Retried/nvidium/releases/download/0.3.1-forge.3-mc1.19.2/nvidium-0.3.1-forge.3%2Bmc1.19.2.jar"
+url = "https://github.com/Retried/nvidium/releases/download/0.3.1-forge.4-mc1.19.2/nvidium-0.3.1-forge.4%2Bmc1.19.2.jar"
 hash-format = "sha256"
-hash = "5718e44677e1ec02c2b45329cb88ca65665c93e1796086fe550ba404b9c5b00e"
+hash = "0b174bd2ce7939d30d151662dac90fe169fa5cd4f1c540ca28335ac655888882"
