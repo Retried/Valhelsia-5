@@ -31,7 +31,7 @@ On the list, downloaded from GitHub releases:
 | FramedBlocks BlueMap Compat 2.0.2 | MIT | server | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | client | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | ModernFix 5.28.3 | LGPL-3.0 | client and server | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
-| Nvidium 0.3.1-forge.3 | LGPL-3.0 | client | [0.3.1-forge.3-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.3-mc1.19.2) |
+| Nvidium 0.3.1-forge.4 | LGPL-3.0 | client | [0.3.1-forge.4-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.4-mc1.19.2) |
 | Sodium Dynamic Lights 2.0.3 | MIT | client | [2.0.3-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.3-mc1.19.2) |
 | Sodium Extras 2.1.2 | LGPL-3.0 | client | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | client and server | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
