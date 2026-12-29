@@ -155,7 +155,7 @@ Piszczałki organowe do Create: siedem głosów w pięciu rozmiarach, zasilanych
 Ostatnie wersje dla 1.19.2 (Estrogen 4.1.1, Biomancy 2.3.2.0, Broken Bad 2.4.1). Żaden z tych modów nie dodaje niczego do generowania świata, więc wszystko da się zdobyć także w starym świecie. Muszą być u graczy i na serwerze.
 
 - **Estrogen** na 1.19.2 ma część dla Create w środku. Osobny mod Create: Estrogen zaczyna się od 1.20.1, nie dodawaj go. Efekt nałożony na moba powodowałby błąd bez [łatki z Dryguy Essentials](../addons/dryguy-essentials/docs/smallfixes.md).
-- **Biomancy**: złośliwe mięso rozrasta się wokół postawionej kołyski (Primordial Cradle). Ogranicza to `primalEnergySupplyOfCradle` w `serverconfig/biomancy-server.toml` w folderze świata.
+- **Biomancy**: złośliwe mięso rośnie wokół kołyski (Primordial Cradle) dopiero po złożeniu ofiary i staje, gdy skończy się energia. W teście jedna ofiara dała zasięg ok. 14 bloków, a energia 25 ofiar ok. 55. Zamienia ziemię, piasek, żwir, liście i naturalne pnie; deski, kamień i skrzynie zostają. Mocniej ogranicza to `primalEnergySupplyOfCradle = "NONE"` w `serverconfig/biomancy-server.toml` w folderze świata (zmieniać przy wyłączonym serwerze).
 - **Broken Bad**: przęśl (Ephedra) kupuje się od farmera. Farmer, który ma już ustalone oferty, jej nie doda, więc potrzebny jest nowy.
 
 ## Create Railways Navigator

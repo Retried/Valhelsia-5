@@ -155,7 +155,7 @@ Organ pipes for Create: seven stops in five sizes, powered by steam from a boile
 The last versions for 1.19.2 (Estrogen 4.1.1, Biomancy 2.3.2.0, Broken Bad 2.4.1). None of these mods adds anything to world generation, so everything can be obtained in an old world too. Players and the server both need them.
 
 - **Estrogen** for 1.19.2 has its Create part built in. The separate Create: Estrogen mod starts at 1.20.1, do not add it. Giving the effect to a mob would cause an error without the [fix from Dryguy Essentials](../addons/dryguy-essentials/docs/smallfixes.md).
-- **Biomancy**: malignant flesh spreads around a placed Primordial Cradle. Limit it with `primalEnergySupplyOfCradle` in `serverconfig/biomancy-server.toml` in the world folder.
+- **Biomancy**: malignant flesh grows around a Primordial Cradle only after a sacrifice, and stops when the energy runs out. In a test one sacrifice reached about 14 blocks, the energy of 25 sacrifices about 55. It replaces dirt, sand, gravel, leaves and natural logs; planks, stone and chests stay. `primalEnergySupplyOfCradle = "NONE"` in `serverconfig/biomancy-server.toml` in the world folder limits it further (change it while the server is stopped).
 - **Broken Bad**: Ephedra is bought from a farmer. A farmer whose trades are already set will not add it, so a new one is needed.
 
 ## Create Railways Navigator
