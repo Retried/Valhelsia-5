@@ -23,7 +23,7 @@ On the list, downloaded from GitHub releases:
 | Chunky 1.5.122 | GPL-3.0 | client and server | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Create Ore Excavation 1.5.3 | MIT | client and server | [1.19.2-1.5.3](https://github.com/Retried/Create-Ore-Excavation/releases/tag/1.19.2-1.5.3) |
 | Create Hypertube 0.6.0 | Apache-2.0 | client and server | [1.19.2-0.6.0](https://github.com/Retried/CreateHypertubes/releases/tag/1.19.2-0.6.0) |
-| Create: Sound of Steam 0.5.1 | MIT | client and server | [1.19.2-0.5.1](https://github.com/Retried/SoundOfSteam/releases/tag/1.19.2-0.5.1) |
+| Create: Sound of Steam 0.5.2 | MIT | client and server | [1.19.2-0.5.2](https://github.com/Retried/SoundOfSteam/releases/tag/1.19.2-0.5.2) |
 | Embeddium 0.3.44 | LGPL-3.0 | client | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
 | EMI 1.1.26 | MIT | client and server | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | client and server | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
@@ -144,10 +144,10 @@ Connectors that move fluids, items, energy (FE) and Create rotation between Valk
 
 ## Create: Sound of Steam
 
-Organ pipes for Create: seven stops in five sizes, powered by steam from a boiler or by air from a windchest and a fan. The author is FinchyMcFinch; the [port of version 0.5.1 to 1.19.2](https://github.com/Retried/SoundOfSteam/tree/1.19.2-0.5.1) is ours. The recordings come from Piotr Grabowski, who allowed the mod to use them. The mod adds nothing to world generation.
+Organ pipes for Create: seven stops in five sizes, powered by steam from a boiler or by air from a windchest and a fan. The author is FinchyMcFinch; the [port of version 0.5.1 to 1.19.2, with fixes,](https://github.com/Retried/SoundOfSteam/tree/1.19.2-0.5.2) is ours. The recordings come from Piotr Grabowski, who allowed the mod to use them. The mod adds nothing to world generation.
 
 - Every pipe needs its own redstone signal. A pipe on a windchest only plays when the Windchest Controller is also powered and a fan blows towards it.
-- Organs work on Valkyrien Skies 2 ships. When a ship is turned back into blocks after rotating, the windchests do not rotate with the rest and have to be placed again. Pipes on a boiler keep working.
+- Organs work on Valkyrien Skies 2 ships. Windchests that version 0.5.1 left facing the wrong way after a rotated ship was turned back into blocks have to be broken and placed again.
 - The Piccolo is crafted with a mangrove log, because 1.19.2 has no cherry.
 
 ## Create Railways Navigator

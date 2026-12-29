@@ -4242,7 +4242,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-sound-of-steam.pw.toml"
-hash = "d60efdabaf10efb6089db164dd9155800ee9df568fba4e319c941c79ef256359"
+hash = "a5761ff7a8b6bbeac2d851a8b43c7a2ca1dc95a8cad3c5a0db13c5ef5e19c5b8"
 metafile = true
 
 [[files]]
