@@ -1,6 +1,10 @@
-# Toolgun z VMod w survivalu
+# Toolgun z VMod tylko w trybie kreatywnym
 
-Dodatkowe zasady dla VMod 1.9.1 (`vmodsurvival`). Dzięki nim gracze mogą używać Toolguna w survivalu, ale nie zniszczą nim zabawy ani cudzych statków.
+Dodatkowe zasady dla VMod 1.9.1 (`vmodsurvival`). Toolgun działa tylko w trybie kreatywnym. W survivalu odmawia każdemu, także operatorom, i pokazuje komunikat. Paczka nie ma na niego receptury, a statki w survivalu łączy się przez VS Hose Connectors.
+
+Połączenia zrobione wcześniej zostają w świecie. Usunąć je Toolgunem może tylko gracz w trybie kreatywnym.
+
+Reszta tego opisu dotyczy graczy w trybie kreatywnym.
 
 ## Co wolno
 
@@ -13,7 +17,7 @@ Listę trybów trzyma rola `default` w `config/VModData/role_data.json`, a limit
 | Physics Rope | najwyżej 32 odcinki, promień 1 blok, masa 5000 |
 | Strip i cofnięcie ostatniego połączenia | bez zmian |
 
-Pozostałe tryby są zablokowane: silniki, czujniki, grawitacja, zderzenia, schematy, skalowanie, usuwanie statków, masa i edycja gotowych połączeń. Physgun nie ma receptury.
+Pozostałe tryby są zablokowane: silniki, czujniki, grawitacja, zderzenia, schematy, skalowanie, usuwanie statków, masa i edycja gotowych połączeń. Physgun i Simple Messager też nie mają receptur.
 
 ## Co dodaje ta część
 
@@ -24,7 +28,7 @@ VMod sprawdza tylko uprawnienie do trybu. Łatka sprawdza przy każdym kliknięc
 - **Toolgun w ręce:** VMod sprawdza to tylko u gracza, więc zmodyfikowany klient mógł obejść się bez narzędzia.
 - **wartość NaN:** menu Toolguna przyjmuje ją jako liczbę, a żaden limit jej nie zatrzymywał. Teraz zmienia się w -1, czyli wartość domyślną.
 
-Operatorzy (poziom 4) omijają wszystkie zasady, tak jak w samym VMod.
+Operatorzy (poziom 4) w trybie kreatywnym omijają te cztery zasady i listę trybów, tak jak w samym VMod.
 
 ## O czym pamiętać
 

@@ -5,6 +5,6 @@
   "plugin": "io.github.retried.dryguyessentials.FixMixinPlugin",
   "compatibilityLevel": "JAVA_17",
   "refmap": "dryguy_essentials.refmap.json",
-  "mixins": ["DoubleLimitMixin", "FloatLimitMixin", "ServerRaycastAndActivateMixin"],
+  "mixins": ["DoubleLimitMixin", "FloatLimitMixin", "PlayerAccessManagerMixin", "ServerRaycastAndActivateMixin", "ServerToolGunStateMixin"],
   "injectors": {"defaultRequire": 1}
 }
