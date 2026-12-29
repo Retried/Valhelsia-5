@@ -5,7 +5,7 @@
 	filename: "statki"
 	title: "Statki i samoloty"
 	icon: "vs_eureka:oak_ship_helm"
-	subtitle: ["Latające statki, żagle i samoloty"]
+	subtitle: ["Latające statki, żagle, pojazdy i samoloty"]
 	default_quest_shape: ""
 	default_hide_dependency_lines: false
 	quests: [
@@ -18,9 +18,9 @@
 			icon: "vs_eureka:oak_ship_helm"
 			title: "Statki i samoloty"
 			description: [
-				"Ten rozdział pokaże ci dwa sposoby podróżowania w powietrzu i po wodzie."
+				"Ten rozdział pokaże ci, jak podróżować w powietrzu, po wodzie i po lądzie."
 				""
-				"&6Statki&r (na górze) budujesz sam, z dowolnych bloków. Po ożywieniu cała konstrukcja pływa lub lata, razem ze skrzyniami i maszynami na pokładzie. &6Samoloty&r (na dole) to gotowe pojazdy, które składasz w Crafting Table i stawiasz na ziemi."
+				"&6Statki&r (na górze) budujesz sam, z dowolnych bloków. Po ożywieniu cała konstrukcja pływa, lata albo jeździ, razem ze skrzyniami i maszynami na pokładzie. &6Samoloty&r (na dole) to gotowe pojazdy, które składasz w Crafting Table i stawiasz na ziemi."
 				""
 				"Na start zbierz drewno, żelazo, trochę złota, wełnę i nici. Obie ścieżki są niezależne, więc zacznij od tej, która bardziej ci się podoba."
 			]
@@ -224,13 +224,55 @@
 				""
 				"&6Scarlet Biplane&r powstaje z gotowego Biplane. Jest szybszy i wytrzymalszy, ma miejsce na dwie bronie, ale zużywa więcej paliwa."
 				""
-				"Oba prowadzisz tak samo jak Biplane. To ostatni przystanek w tym rozdziale."
+				"Oba prowadzisz tak samo jak Biplane. To ostatni przystanek na tej ścieżce."
 			]
 			dependencies: ["5113000000000900"]
 			tasks: [{ id: "5113000000000B10", type: "item", item: "man_of_many_planes:economy_plane" }]
 			rewards: [
 				{ id: "5113000000000B21", type: "item", item: "immersive_aircraft:nether_engine" }
 				{ id: "5113000000000B22", type: "item", item: "immersive_aircraft:rotary_cannon" }
+			]
+		}
+		{
+			id: "5113000000000C00"
+			x: 4.0d
+			y: 0.0d
+			title: "Pojazd na kołach"
+			description: [
+				"Trackwork pozwala jeździć statkom po lądzie. Zbuduj na równym terenie małe podwozie, po bokach postaw koła, a na górze Ship Helm i złóż całość przyciskiem &6Assemble&r. Koła działają dopiero wtedy."
+				""
+				"Napęd bierzesz z Create: doprowadź obroty wałem do wewnętrznej strony koła, na przykład z Electric Motor albo Diesel Engine na pokładzie. Koło bez napędu toczy się swobodnie."
+				""
+				"Sygnał redstone skręca koło, a to po drugiej stronie robi to razem z nim. Części kół składasz w Mechanical Crafter, więc przejdź najpierw początek rozdziału Create."
+			]
+			dependencies: ["5113000000000200"]
+			tasks: [{ id: "5113000000000C10", type: "item", item: "trackwork:small_simple_wheel", count: 4L }]
+			rewards: [
+				{ id: "5113000000000C21", type: "item", item: "minecraft:dried_kelp_block", count: 16 }
+				{ id: "5113000000000C22", type: "item", item: "create:andesite_alloy", count: 6 }
+				{ id: "5113000000000C23", type: "item", item: "trackwork:horn" }
+			]
+		}
+		{
+			id: "5113000000000D00"
+			x: 6.0d
+			y: 0.0d
+			title: "Gąsienice"
+			description: [
+				"Na nierówny teren lepsze są gąsienice. Ułóż je w rzędzie wzdłuż boku pojazdu, tak samo po drugiej stronie: &6Sprocket Track&r na końcach i &6Suspension Track&r pomiędzy nimi. Połączą się same."
+				""
+				"Obroty doprowadź do Sprocket Track. Każdy bok ma osobny napęd, więc żeby skręcić, zwolnij albo zatrzymaj jedną stronę. Pomoże w tym Clutch lub Gearshift z Create."
+				""
+				"Track Toolkit reguluje twardość zawieszenia, a Suspension Controller przechyla pojazd. Oba bloki gąsienic mają też większe wersje do ciężkich maszyn."
+			]
+			dependencies: ["5113000000000C00"]
+			tasks: [
+				{ id: "5113000000000D10", type: "item", item: "trackwork:phys_track", count: 4L }
+				{ id: "5113000000000D11", type: "item", item: "trackwork:suspension_track", count: 4L }
+			]
+			rewards: [
+				{ id: "5113000000000D21", type: "item", item: "trackwork:track_tool_kit" }
+				{ id: "5113000000000D22", type: "item", item: "trackwork:track_level_controller" }
 			]
 		}
 	]

@@ -300,11 +300,11 @@ hash = "2b5f2ac2deed3707734f4c65a86bf15b1682253027b59bfef98f0df89fae3523"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/budowanie.snbt"
-hash = "724bd4702780cc2edafd38c75f61863fa42517fc06732e06d324496f44b8d196"
+hash = "02a9653f8d972de56449dc0b98f14a052df37e52faec1661957db6dd7aa604ac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "2e9bf6d7595e468ab8378a5bb07ad6b6862737723a554e06f595b8a0f8051177"
+hash = "3f4f67bec4e3dfd94e803dfc7038a462b3a8cbe0ad64b19e1a1dc9051fb10a77"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
@@ -340,7 +340,7 @@ hash = "f7c537d7fc9470dcefd68926c0fdc98097131276362faa06d68b8fcd1020a421"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/statki.snbt"
-hash = "cc10b9d70eecd1dbe0214306b613afe036273519e2892997c3bd06912178e57a"
+hash = "9faff820a9b4c84c4f656eed0f48bdd1d95b43a458045fd57f4130ee8fd4c9d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/swiat_i_walka.snbt"
@@ -3700,7 +3700,7 @@ hash = "e1b8bce5fefba6b207acd0e25f4dbaf8056dba74c78d764c5f7bf8079630e55f"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace.js"
-hash = "4563f72d84dad9628f07d165b2bb754c093656bf12953381aab87d61517e2b40"
+hash = "e947b280718fa394022e2e9f09cdd77f8de1dd55220abf71a7b3421b7a1d43ab"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shaped.js"

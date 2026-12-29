@@ -186,6 +186,30 @@
 				{ id: "5103000000000823", type: "item", item: "minecraft:item_frame", count: 4 }
 			]
 		}
+		{
+			id: "5103000000000900"
+			x: 2.0d
+			y: 4.5d
+			title: "Fabryczny wystrój"
+			description: [
+				"Create: Design n' Decor to ozdoby do hal, warsztatów i statków. Na początek zrób kratownicę &6Ornate Grate&r, reflektor &6Andesite Floodlight&r i wentylator sufitowy &6Ceiling Fan&r, który kręci się po podłączeniu obrotów."
+				""
+				"Resztę wytniesz w Stonecutterze. Metalowe sztabki zamienisz w kładki Catwalk i barierki Railing, bloki metalu w kotły Boiler, a Item Vault w kolorowe kontenery."
+				""
+				"W EMI wpisz &6@design_decor&r, żeby zobaczyć wszystkie bloki. Potrzebujesz stopu Andesite Alloy z rozdziału Create."
+			]
+			dependencies: ["5103000000000100"]
+			tasks: [
+				{ id: "5103000000000910", type: "item", item: "design_decor:ornate_grate" }
+				{ id: "5103000000000911", type: "item", item: "design_decor:andesite_floodlight" }
+				{ id: "5103000000000912", type: "item", item: "design_decor:ceiling_fan" }
+			]
+			rewards: [
+				{ id: "5103000000000921", type: "item", item: "design_decor:breaker_switch", count: 2 }
+				{ id: "5103000000000922", type: "item", item: "design_decor:brass_light", count: 4 }
+				{ id: "5103000000000923", type: "item", item: "create:item_vault", count: 4 }
+			]
+		}
 	]
 	quest_links: [ ]
 }
