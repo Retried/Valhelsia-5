@@ -257,10 +257,42 @@ def check(name, data):
 
     for i in ids:
         visit(i)
+    errors += check_lines(quests)
     roots = [q for q in quests if not q.get("dependencies")]
     if len(roots) != 1:
         warnings.append(f"rozdział ma {len(roots)} questów bez zależności, zwykle powinien być jeden")
     return errors, warnings, len(quests)
+
+
+def check_lines(quests):
+    """Linie zależności nie mogą się przecinać ani przechodzić przez ikony innych questów."""
+    spot = {q["id"]: (float(q.get("x", 0)), float(q.get("y", 0)), float(q.get("size", 1))) for q in quests}
+    name = {q["id"]: f"„{q.get('title', '?')}”" for q in quests}
+    lines = [(d, q["id"]) for q in quests for d in q.get("dependencies", []) if d in spot]
+
+    def side(a, b, c):
+        return (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0])
+
+    def distance(p, a, b):
+        dx, dy = b[0] - a[0], b[1] - a[1]
+        length = dx * dx + dy * dy
+        t = max(0, min(1, ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / length)) if length else 0
+        return ((p[0] - a[0] - t * dx) ** 2 + (p[1] - a[1] - t * dy) ** 2) ** 0.5
+
+    errors = []
+    for n, (a, b) in enumerate(lines):
+        label = f"linia {name[a]} - {name[b]}"
+        for i, p in spot.items():
+            # Ikona ma promień 0,5; reszta to odstęp, żeby linia jej nie dotykała.
+            if i not in (a, b) and distance(p, spot[a], spot[b]) < p[2] / 2 + 0.12:
+                errors.append(f"{label} przechodzi przez ikonę {name[i]}")
+        for c, d in lines[n + 1:]:
+            if {a, b} & {c, d}:
+                continue
+            pa, pb, pc, pd = spot[a], spot[b], spot[c], spot[d]
+            if side(pa, pb, pc) * side(pa, pb, pd) < 0 and side(pc, pd, pa) * side(pc, pd, pb) < 0:
+                errors.append(f"{label} przecina linię {name[c]} - {name[d]}")
+    return errors
 
 
 def check_rewards(data):

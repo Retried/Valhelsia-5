@@ -101,7 +101,7 @@
 		{
 			id: "5106000000000500"
 			x: 6.0d
-			y: 0.0d
+			y: -2.0d
 			icon: "mekanism:enrichment_chamber"
 			title: "Dwa razy więcej z rudy"
 			description: [
@@ -125,7 +125,7 @@
 		{
 			id: "5106000000000600"
 			x: 6.0d
-			y: -2.0d
+			y: 4.0d
 			icon: "mekanism:basic_universal_cable"
 			title: "Sieć energetyczna"
 			description: [
@@ -148,8 +148,8 @@
 		}
 		{
 			id: "5106000000000700"
-			x: 6.0d
-			y: 2.0d
+			x: 8.0d
+			y: -4.0d
 			icon: "mekanism:configurator"
 			title: "Konfigurator i Factory"
 			description: [
@@ -220,8 +220,8 @@
 		}
 		{
 			id: "5106000000000A00"
-			x: 8.0d
-			y: -4.0d
+			x: 14.0d
+			y: -2.0d
 			icon: "mekanism:alloy_atomic"
 			title: "Refined Obsidian i Atomic Alloy"
 			description: [
@@ -244,8 +244,8 @@
 		}
 		{
 			id: "5106000000000B00"
-			x: 10.0d
-			y: -4.0d
+			x: 17.0d
+			y: 4.0d
 			icon: "mekanism:digital_miner"
 			title: "Kopanie na prąd"
 			description: [
@@ -343,8 +343,8 @@
 		}
 		{
 			id: "5106000000000F00"
-			x: 16.0d
-			y: 0.0d
+			x: 14.0d
+			y: 2.0d
 			icon: "mekanismgenerators:fission_reactor_casing"
 			title: "Reaktor rozszczepieniowy"
 			description: [
@@ -370,8 +370,8 @@
 		}
 		{
 			id: "5106000000001000"
-			x: 18.0d
-			y: 1.5d
+			x: 12.0d
+			y: 2.0d
 			icon: "mekanism:mekasuit_bodyarmor"
 			title: "Polon i MekaSuit"
 			description: [

@@ -109,6 +109,10 @@ ServerEvents.recipes(event => {
     'create_connected:crafting/kinetics/fluid_vessel',
     'create_dd:item_application/hydraulic_casing',
     'trackwork:track_tool_kit',
+    'vsfluidlink:electric_magnet_wire_connector',
+    'vsfluidlink:item_magnet_hose_connector',
+    'vsfluidlink:magnet_chain_connector',
+    'vsfluidlink:magnet_hose_connector',
   ].forEach((id) => replaceInputID(id, 'create:copper_sheet', '#forge:plates/copper'));
 
   // An unfiltered Mechanical Saw goes through all recipes of its input, so logs also became cast moulds.

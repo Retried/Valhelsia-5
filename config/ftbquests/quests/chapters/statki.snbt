@@ -275,6 +275,25 @@
 				{ id: "5113000000000D22", type: "item", item: "trackwork:track_level_controller" }
 			]
 		}
+		{
+			id: "5113000000000E00"
+			x: 8.0d
+			y: -1.5d
+			title: "Przewody między statkami"
+			description: [
+				"VS Hose Connectors łączy maszyny na statku z bazą albo z drugim statkiem. &6Hose Connector&r przesyła płyny, na przykład paliwo do zbiornika na pokładzie. Osobne złącza są dla przedmiotów, prądu (FE) i obrotów z Create."
+				""
+				"Postaw jedno złącze na lądzie, a drugie na statku, i kliknij oba po kolei pustą ręką. Mogą być od siebie najwyżej 10 bloków. Gdy statek odleci dalej, połączenie się zerwie i trzeba je zrobić od nowa. Łącz dopiero po złożeniu statku i zatrzymaj go kotwicą."
+				""
+				"Wersje &6Magnet&r łączą się same, gdy stoją naprzeciwko siebie w odległości do 5 bloków. Sygnał redstone je rozłącza. Do złączy potrzebujesz mosiądzu, więc dojdź najpierw do questa „Mosiądz” w rozdziale Create."
+			]
+			dependencies: ["5113000000000400"]
+			tasks: [{ id: "5113000000000E10", type: "item", item: "vsfluidlink:hose_connector", count: 2L }]
+			rewards: [
+				{ id: "5113000000000E21", type: "item", item: "vsfluidlink:chain_connector", count: 2 }
+				{ id: "5113000000000E22", type: "item", item: "create:fluid_pipe", count: 8 }
+			]
+		}
 	]
 	quest_links: [ ]
 }

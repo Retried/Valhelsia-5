@@ -16,7 +16,7 @@ Po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `con
 | 01 | `start` | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims | 13 |
 | 02 | `jedzenie` | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan | 10 |
 | 03 | `budowanie` | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure, Design n' Decor | 9 |
-| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons, Create Utilities, Dreams & Desires, Hypertube, Smarter Contraption Storage | 33 |
+| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons, Create Utilities, Dreams & Desires, Hypertube, Smarter Contraption Storage, Sound of Steam | 34 |
 | 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 13 |
 | 06 | `mekanism` | Mekanism, Generators, Tools | 16 |
 | 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 10 |
@@ -25,7 +25,7 @@ Po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `con
 | 10 | `magia` | Ars Nouveau z Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 25 |
 | 11 | `swiat_i_walka` | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation | 12 |
 | 12 | `kolonie` | MineColonies | 7 |
-| 13 | `statki` | Valkyrien Skies z Eureką, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork | 13 |
+| 13 | `statki` | Valkyrien Skies z Eureką, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork, VS Hose Connectors | 14 |
 | 14 | `wymiary` | Twilight Forest, Aether, Blue Skies, Deeper and Darker | 18 |
 | 15 | `kosmos` | Ad Astra | 9 |
 
@@ -79,7 +79,7 @@ Dowolny przedmiot z tagu: `item: { id: "itemfilters:tag", Count: 1b, tag: { valu
 - Nagroda nie może sama zaliczyć zadania z innego questa. Pilnuje tego `check`; bez `--data` nie sprawdza zadań na tag.
 - Nowe nagrody numeruj od `21`. Numer `20` miały dawne nagrody z doświadczeniem, a kto je odebrał, nie dostałby przedmiotu.
 
-**Układ:** pierwszy quest (`QQ` = `01`) leży w punkcie 0, 0 i jest jedynym bez zależności. Kolejne układaj w prawo co 2 jednostki, a odnogi w górę i w dół co 1,5–2. Questy nie mogą na siebie nachodzić. Zależności prowadzą tylko do questów z tego samego rozdziału.
+**Układ:** pierwszy quest (`QQ` = `01`) leży w punkcie 0, 0 i jest jedynym bez zależności. Kolejne układaj w prawo co 2 jednostki, a odnogi w górę i w dół co 1,5–2. Questy nie mogą na siebie nachodzić, a linie zależności nie mogą się przecinać ani przechodzić przez ikony innych questów. `check` tego pilnuje. Zależności prowadzą tylko do questów z tego samego rozdziału.
 
 ## Styl
 

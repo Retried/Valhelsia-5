@@ -188,8 +188,8 @@
 		}
 		{
 			id: "5103000000000900"
-			x: 2.0d
-			y: 4.5d
+			x: 0.0d
+			y: 3.0d
 			title: "Fabryczny wystrój"
 			description: [
 				"Create: Design n' Decor to ozdoby do hal, warsztatów i statków. Na początek zrób kratownicę &6Ornate Grate&r, reflektor &6Andesite Floodlight&r i wentylator sufitowy &6Ceiling Fan&r, który kręci się po podłączeniu obrotów."
