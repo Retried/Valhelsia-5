@@ -1,8 +1,8 @@
 name = "VS Hose Connectors"
-filename = "vsHoseConnectors-0.2.3-1.19.2.jar"
+filename = "vsHoseConnectors-0.2.4-1.19.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Retried/VS_Hose_Connectors/releases/download/1.19.2-0.2.3/vsHoseConnectors-0.2.3-1.19.2.jar"
+url = "https://github.com/Retried/VS_Hose_Connectors/releases/download/1.19.2-0.2.4/vsHoseConnectors-0.2.4-1.19.2.jar"
 hash-format = "sha256"
-hash = "719f2e7d186f29369dfd15b0f1b4820703b144c2e8d31cdb169aa4dfc78bb8be"
+hash = "263880fedac98cfdbd0e8c691f8896cf14d5b4d35c8f41e66c130824b670fcd3"
