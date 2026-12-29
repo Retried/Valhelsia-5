@@ -237,6 +237,50 @@
 				{ id: "5107000000000A23", type: "item", item: "pneumaticcraft:programming_puzzle", count: 16 }
 			]
 		}
+		{
+			id: "5107000000000B00"
+			x: 12.0d
+			y: -2.0d
+			title: "Pancerz na powietrze"
+			description: [
+				"&6Pneumatic Armor&r powstaje ze skompresowanego żelaza i Finished PCB. Każda część ma własny zapas powietrza i miejsca na ulepszenia, więc z czasem zastąpi ci kilka narzędzi."
+				""
+				"Włóż ją do &6Charging Station&r, żeby ją napełnić. W oknie stacji otwórz jej ekwipunek i dodaj ulepszenia. Hełm wskazuje moby i bloki, a buty z Jet Boots Upgrade latają."
+				""
+				"Funkcje włączasz w ekranie zbroi, domyślnie klawiszem &6U&r. &cBez powietrza ulepszenia przestają działać&r, więc doładuj pancerz przed lotem."
+			]
+			dependencies: ["5107000000000900"]
+			tasks: [
+				{ id: "5107000000000B10", type: "item", item: "pneumaticcraft:pneumatic_helmet" }
+				{ id: "5107000000000B11", type: "item", item: "pneumaticcraft:pneumatic_chestplate" }
+			]
+			rewards: [
+				{ id: "5107000000000B21", type: "item", item: "pneumaticcraft:jet_boots_upgrade_1" }
+				{ id: "5107000000000B22", type: "item", item: "pneumaticcraft:volume_upgrade", count: 4 }
+			]
+		}
+		{
+			id: "5107000000000C00"
+			x: 8.0d
+			y: 2.0d
+			title: "Winda na ciśnienie"
+			description: [
+				"Z plastiku zrobisz &6Pneumatic Cylinder&r, a z niego windę. Ustaw jeden na drugim kilka bloków &6Elevator Base&r. Każdy kolejny pozwala wjechać o sześć bloków wyżej."
+				""
+				"Na podstawie ułóż kolumnę &6Elevator Frame&r tak wysoką, jak ma jechać winda, i doprowadź do podstawy sprężone powietrze."
+				""
+				"Przy piętrach umieść &6Elevator Caller&r. Podpisz go i wybieraj piętro jednym kliknięciem."
+			]
+			dependencies: ["5107000000000700"]
+			tasks: [
+				{ id: "5107000000000C10", type: "item", item: "pneumaticcraft:elevator_base", count: 2L }
+				{ id: "5107000000000C11", type: "item", item: "pneumaticcraft:elevator_frame", count: 4L }
+			]
+			rewards: [
+				{ id: "5107000000000C21", type: "item", item: "pneumaticcraft:elevator_caller", count: 3 }
+				{ id: "5107000000000C22", type: "item", item: "pneumaticcraft:elevator_frame", count: 8 }
+			]
+		}
 	]
 	quest_links: [ ]
 }

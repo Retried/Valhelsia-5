@@ -748,6 +748,49 @@
 				{ id: "5104000000002223", type: "item", item: "pipeorgans:trompette", count: 2 }
 			]
 		}
+		{
+			id: "5104000000002300"
+			x: 26.0d
+			y: 0.0d
+			title: "Rozkład w kieszeni"
+			description: [
+				"Przy kilku stacjach łatwo się pogubić. &6Navigator&r z moda Create Railways Navigator wyszukuje połączenia między stacjami, pokazuje przesiadki i opóźnienia pociągów."
+				""
+				"Kliknij prawym, wybierz stację początkową i końcową, a dostaniesz listę kursów. Działa, gdy pociągi jeżdżą według rozkładów z poprzedniego questa."
+				""
+				"Na peronie i w wagonach powieś &6Advanced Display&r. Pokazuje odjazdy i kolejne przystanki, a kluczem Wrench ustawisz jego wygląd."
+			]
+			dependencies: ["5104000000001300"]
+			tasks: [
+				{ id: "5104000000002310", type: "item", item: "createrailwaysnavigator:navigator" }
+				{ id: "5104000000002311", type: "item", item: "createrailwaysnavigator:advanced_display", count: 2L }
+			]
+			rewards: [
+				{ id: "5104000000002321", type: "item", item: "createrailwaysnavigator:train_station_clock" }
+				{ id: "5104000000002322", type: "item", item: "createrailwaysnavigator:advanced_display_panel", count: 4 }
+			]
+		}
+		{
+			id: "5104000000002400"
+			x: 10.0d
+			y: 2.0d
+			title: "Wentylator bez lawy"
+			description: [
+				"Lawa i ogień przed Encased Fan potrafią spalić pół warsztatu. Mod Create Connected ma na to &6Fan Catalyst&r: blok, który daje ten sam efekt i niczego nie podpala."
+				""
+				"Zrób &6Empty Fan Catalyst&r i kliknij go wiadrem lawy, żeby przepalać rudy, albo wiadrem wody, żeby płukać. Postaw go przed wentylatorem tam, gdzie wcześniej stała lawa."
+				""
+				"Są też wersje do wędzenia i nawiedzania. Pusty katalizator odzyskasz w stole rzemieślniczym."
+			]
+			dependencies: ["5104000000000C00"]
+			tasks: [
+				{ id: "5104000000002410", type: "item", item: "create_connected:fan_blasting_catalyst" }
+			]
+			rewards: [
+				{ id: "5104000000002421", type: "item", item: "create_connected:empty_fan_catalyst", count: 2 }
+				{ id: "5104000000002422", type: "item", item: "create:cogwheel", count: 4 }
+			]
+		}
 	]
 	quest_links: [ ]
 }

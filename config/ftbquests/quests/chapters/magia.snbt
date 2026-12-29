@@ -37,7 +37,7 @@
 		{
 			id: "5110000000000200"
 			x: 2.0d
-			y: -4.0d
+			y: -5.0d
 			title: "Pierwsza księga czarów"
 			description: [
 				"&6Novice Spell Book&r to podstawa Ars Nouveau. Każdy czar zaczyna się od formy, na przykład Projectile, Touch albo Self. Za nią dokładasz efekty, na przykład Harm. Czary zużywają manę, która odnawia się sama."
@@ -56,7 +56,7 @@
 		{
 			id: "5110000000000300"
 			x: 4.0d
-			y: -4.0d
+			y: -5.0d
 			title: "Source Gem"
 			description: [
 				"&6Source&r to energia, którą zasilasz urządzenia Ars Nouveau. Kryształy &6Source Gem&r są składnikiem prawie wszystkich dalszych receptur."
@@ -76,7 +76,7 @@
 		{
 			id: "5110000000000400"
 			x: 4.0d
-			y: -6.0d
+			y: -7.0d
 			title: "Nowe glify"
 			description: [
 				"Każdą część czaru, czyli &6glif&r, trzeba najpierw poznać. Służy do tego &6Scribe's Table&r."
@@ -96,7 +96,7 @@
 		{
 			id: "5110000000000500"
 			x: 6.0d
-			y: -4.0d
+			y: -5.0d
 			title: "Zapas Source"
 			description: [
 				"Komora i większość urządzeń bierze energię ze słojów. &6Source Jar&r ją przechowuje, a &6Sourcelink&r produkuje."
@@ -117,7 +117,7 @@
 		{
 			id: "5110000000000600"
 			x: 8.0d
-			y: -4.0d
+			y: -5.0d
 			title: "Enchanting Apparatus"
 			description: [
 				"Na tym stanowisku powstają najciekawsze rzeczy z Ars Nouveau: szaty, pierścienie, różdżki i przywoływane stworzenia."
@@ -140,7 +140,7 @@
 		{
 			id: "5110000000000700"
 			x: 10.0d
-			y: -4.0d
+			y: -5.5d
 			icon: "ars_elemental:lesser_fire_focus"
 			title: "Mag jednego żywiołu"
 			description: [
@@ -158,7 +158,7 @@
 		{
 			id: "5110000000000800"
 			x: 6.0d
-			y: -6.0d
+			y: -7.0d
 			title: "Drugi stopień magii"
 			description: [
 				"&6Mage's Spell Book&r odblokowuje glify drugiego stopnia i dłuższe czary. Daje też więcej many."
@@ -177,7 +177,7 @@
 		{
 			id: "5110000000000900"
 			x: 10.0d
-			y: -6.0d
+			y: -7.0d
 			title: "Wilden Chimera"
 			description: [
 				"To boss Ars Nouveau. Przywołasz go rytuałem, więc przygotuj &6Ritual Brazier&r i tabliczkę &6Summon Wilden&r."
@@ -578,6 +578,71 @@
 			rewards: [
 				{ id: "5110000000001921", type: "item", item: "forbidden_arcanus:quantum_catcher" }
 				{ id: "5110000000001922", type: "item", item: "forbidden_arcanus:orb_of_temporary_flight" }
+			]
+		}
+		{
+			id: "5110000000001A00"
+			x: 10.0d
+			y: -4.0d
+			title: "Pomocnik z ogonem"
+			description: [
+				"&6Starbuncle&r to stworek, który zbiera przedmioty i roznosi je między skrzyniami. Dzikie mieszkają w lasach. Upuść obok Gold Nugget, a stworek zniknie i zostawi &6Starbuncle Shards&r."
+				""
+				"Z odłamków i złota zrób Starbuncle Charm w Enchanting Apparatus i użyj go na ziemi. &6Dominion Wand&r wskazuje trasę: kliknij skrzynię, a potem stworka, żeby z niej brał. W odwrotnej kolejności będzie do niej nosił."
+				""
+				"Zbiera też dojrzałe Source Berry. Dodatek Starbunclemania daje mu akcesoria do płynów i energii."
+			]
+			dependencies: ["5110000000000600"]
+			tasks: [
+				{ id: "5110000000001A10", type: "item", item: "ars_nouveau:starbuncle_shards" }
+				{ id: "5110000000001A11", type: "item", item: "ars_nouveau:dominion_wand" }
+			]
+			rewards: [
+				{ id: "5110000000001A21", type: "item", item: "starbunclemania:star_bucket" }
+				{ id: "5110000000001A22", type: "item", item: "starbunclemania:star_battery" }
+			]
+		}
+		{
+			id: "5110000000001B00"
+			x: 7.5d
+			y: -0.25d
+			title: "Kwiat, który sprząta"
+			description: [
+				"Kwiaty Botanii dzielą się na te, które robią manę, i te, które coś za nią robią. &6Hopperhock&r podnosi przedmioty z ziemi i wkłada je do skrzyni stojącej obok."
+				""
+				"Zrobisz go w Petal Apothecary. Posadź go przy skrzyni i podaj mu manę: wystarczy Mana Pool w pobliżu, który znajdzie sam. Item Frame na skrzyni określa, co ma do niej trafiać."
+				""
+				"Podobnie działają inne kwiaty, na przykład Agricarnation przyspiesza uprawy. Wszystkie opisuje Lexica Botania."
+			]
+			dependencies: ["5110000000000C00"]
+			tasks: [
+				{ id: "5110000000001B10", type: "item", item: "botania:hopperhock" }
+			]
+			rewards: [
+				{ id: "5110000000001B21", type: "item", item: "botania:agricarnation" }
+				{ id: "5110000000001B22", type: "item", item: "botania:exoflame" }
+			]
+		}
+		{
+			id: "5110000000001C00"
+			x: 12.0d
+			y: -2.0d
+			title: "Guardian of Gaia"
+			description: [
+				"To najtrudniejsza walka w Botanii. Na otwartym, płaskim terenie zbuduj aktywny Beacon i postaw wokół niego cztery &6Gaia Pylon&r. Dokładne miejsca pokaże Lexica Botania."
+				""
+				"Kucnij i kliknij Beacon sztabką &6Terrasteel&r. &cBoss teleportuje się, zostawia trujące pola i przywołuje moby&r, a arena nie wypuści cię do końca walki. Zabierz dobrą broń, zbroję i jedzenie."
+				""
+				"Zdobędziesz &6Gaia Spirits&r. Powstają z nich najmocniejsze przedmioty moda, w tym Flügel Tiara, czyli skrzydła na manę."
+			]
+			dependencies: ["5110000000000E00"]
+			tasks: [
+				{ id: "5110000000001C10", type: "item", item: "botania:gaia_pylon", count: 4L }
+				{ id: "5110000000001C11", type: "advancement", advancement: "botania:main/gaia_guardian_kill", criterion: "", title: "Pokonaj Guardian of Gaia", icon: "botania:life_essence" }
+			]
+			rewards: [
+				{ id: "5110000000001C21", type: "item", item: "botania:life_essence", count: 4 }
+				{ id: "5110000000001C22", type: "item", item: "botania:terrasteel_ingot" }
 			]
 		}
 	]

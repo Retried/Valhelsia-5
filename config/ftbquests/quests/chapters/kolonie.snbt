@@ -159,6 +159,50 @@
 				{ id: "5112000000000722", type: "item", item: "minecolonies:build_goggles" }
 			]
 		}
+		{
+			id: "5112000000000800"
+			x: 4.0d
+			y: -2.0d
+			title: "Własne drewno i kamień"
+			description: [
+				"Kolonia zużywa więcej materiałów, niż zdołasz nazbierać. &6Forester's Hut&r daje drewno: drwal ścina drzewa w okolicy i sadzi nowe. Możesz wyznaczyć mu obszar, żeby oszczędził twój ogród."
+				""
+				"&6Mine&r kopie szyb i kolejne poziomy pod ziemią. Postaw ją z dala od domów, bo wykop jest głęboki. Górnik potrzebuje kilofa, łopaty, drabin i pochodni."
+				""
+				"Oba budynki ulepszaj na bieżąco. Wyższy poziom pozwala używać lepszych narzędzi, a w kopalni schodzić głębiej."
+			]
+			dependencies: ["5112000000000300"]
+			tasks: [
+				{ id: "5112000000000810", type: "advancement", advancement: "minecolonies:production/build_lumberjack", criterion: "", title: "Ukończ budowę Forester's Hut", icon: "minecolonies:blockhutlumberjack" }
+				{ id: "5112000000000811", type: "advancement", advancement: "minecolonies:production/build_miner", criterion: "", title: "Ukończ budowę Mine", icon: "minecolonies:blockhutminer" }
+			]
+			rewards: [
+				{ id: "5112000000000821", type: "item", item: "minecraft:iron_axe" }
+				{ id: "5112000000000822", type: "item", item: "minecraft:iron_pickaxe" }
+				{ id: "5112000000000823", type: "item", item: "minecraft:ladder", count: 32 }
+			]
+		}
+		{
+			id: "5112000000000900"
+			x: 4.0d
+			y: 2.0d
+			title: "Bloki ze stylów budynków"
+			description: [
+				"Niektóre style budynków używają bloków, których nie zrobisz w zwykłym stole: krokwi, okiennic, drzwi i ścian szachulcowych w wybranych materiałach. Pochodzą z moda Domum Ornamentum."
+				""
+				"Wytniesz je w &6Architects Cutter&r. Wybierz kształt, włóż dwa materiały i odbierz blok. Przepis, o który prosi budowniczy, zobaczysz po najechaniu na przedmiot w jego oknie."
+				""
+				"Te same bloki przydadzą się w twoim domu."
+			]
+			dependencies: ["5112000000000300"]
+			tasks: [
+				{ id: "5112000000000910", type: "item", item: "domum_ornamentum:architectscutter" }
+			]
+			rewards: [
+				{ id: "5112000000000921", type: "item", item: "minecraft:oak_planks", count: 32 }
+				{ id: "5112000000000922", type: "item", item: "minecraft:bricks", count: 16 }
+			]
+		}
 	]
 	quest_links: [ ]
 }

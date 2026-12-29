@@ -18,7 +18,7 @@
 			icon: "minecraft:iron_sword"
 			title: "Przygotuj się do drogi"
 			description: [
-				"Ten rozdział ma cztery ścieżki: modułowa broń z &6Tetra&r, magiczne przedmioty z &6Artifacts&r, zwierzęta z &6Alex's Mobs&r i lodowy ocean z &6Aquamirae&r. Możesz iść nimi w dowolnej kolejności."
+				"Ten rozdział ma pięć ścieżek: modułowa broń z &6Tetra&r, magiczne przedmioty z &6Artifacts&r, zwierzęta z &6Alex's Mobs&r, lodowy ocean z &6Aquamirae&r i własne spawnery ze &6Spirit&r. Możesz iść nimi w dowolnej kolejności."
 				""
 				"Na początek zrób żelazny miecz i tarczę. Zabieraj je na każdą wyprawę razem z jedzeniem i łóżkiem."
 			]
@@ -239,6 +239,48 @@
 			rewards: [
 				{ id: "5111000000000C21", type: "item", item: "aquamirae:abyssal_amethyst", count: 4 }
 				{ id: "5111000000000C22", type: "item", item: "aquamirae:ship_graveyard_echo", count: 4 }
+			]
+		}
+		{
+			id: "5111000000000D00"
+			x: 2.0d
+			y: 6.0d
+			title: "Dusze w krysztale"
+			description: [
+				"Mod Spirit pozwala zbierać dusze pokonanych mobów. Zacznij w Netherze: rozpal ogień na Soul Sand, wrzuć do niego Glowstone, a dostaniesz &6Soul Powder&r. Deepslate zmieni się tak w Soul Slate."
+				""
+				"Potem ułóż krzyż z pięciu bloków i zapal ogień na środkowym. Kolejne etapy to Soul Crystal Shard, Crude Soul Crystal i &6Soul Crystal&r. Bloki krzyża się zużywają, a każdy przepis pokaże EMI."
+				""
+				"Kryształ noś w ekwipunku. Zapełnia się, gdy zabijasz moby jednego gatunku. Wyższe poziomy daje 64, 128, 256 i 512 dusz."
+			]
+			dependencies: ["5111000000000100"]
+			tasks: [
+				{ id: "5111000000000D10", type: "item", item: "spirit:soul_crystal" }
+			]
+			rewards: [
+				{ id: "5111000000000D21", type: "item", item: "spirit:soul_powder", count: 8 }
+				{ id: "5111000000000D22", type: "item", item: "minecraft:glowstone", count: 4 }
+			]
+		}
+		{
+			id: "5111000000000E00"
+			x: 4.0d
+			y: 6.0d
+			title: "Spawner na życzenie"
+			description: [
+				"Pełny kryształ wsadzisz do &6Soul Cage&r, a klatka zacznie przywoływać tego moba. Im więcej dusz, tym działa szybciej."
+				""
+				"Najpierw przetop żelazo w duszny stop: wrzuć je w ogień nad krzyżem z pięciu Soul Powder Block, a powstanie &6Soul Steel&r. Potem rozbij dowolny spawner w lochu. Wypadnie Broken Spawner, z którego w ogniu nad Soul Steel Block zrobisz klatkę."
+				""
+				"Moby z klatki nie dają dusz, więc kryształ napełnij wcześniej. Farmę zbuduj z dala od domu."
+			]
+			dependencies: ["5111000000000D00"]
+			tasks: [
+				{ id: "5111000000000E10", type: "item", item: "spirit:soul_steel_ingot" }
+				{ id: "5111000000000E11", type: "item", item: "spirit:soul_cage" }
+			]
+			rewards: [
+				{ id: "5111000000000E21", type: "item", item: "spirit:soul_steel_ingot", count: 6 }
 			]
 		}
 	]

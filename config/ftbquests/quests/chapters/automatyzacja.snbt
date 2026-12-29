@@ -240,6 +240,71 @@
 				{ id: "5109000000000B22", type: "item", item: "minecraft:diamond_pickaxe" }
 			]
 		}
+		{
+			id: "5109000000000C00"
+			x: 8.0d
+			y: 3.0d
+			title: "Okno na wszystkie skrzynie"
+			description: [
+				"&6Storage Terminal&r z dodatku Integrated Terminals pokazuje zawartość wszystkich skrzyń podłączonych do sieci. Przypnij go do kabla, a w jednym oknie znajdziesz, wyjmiesz i złożysz przedmioty."
+				""
+				"Skrzynia jest widoczna, gdy jej kabel ma Item Interface z poprzedniego questa. Nie potrzebujesz dysków ani kanałów, więc to prostszy magazyn niż AE2."
+				""
+				"Dodatek Integrated Crafting robi też rzeczy na zamówienie. Potrzebuje &6Crafting Interface&r przypiętego do maszyny i zmiennej z recepturą."
+			]
+			dependencies: ["5109000000000900"]
+			tasks: [
+				{ id: "5109000000000C10", type: "item", item: "integratedterminals:part_terminal_storage" }
+			]
+			rewards: [
+				{ id: "5109000000000C21", type: "item", item: "integratedcrafting:part_interface_crafting" }
+				{ id: "5109000000000C22", type: "item", item: "integratedtunnels:part_interface_item", count: 2 }
+			]
+		}
+		{
+			id: "5109000000000D00"
+			x: 0.0d
+			y: -2.5d
+			title: "Podłoga, która pracuje"
+			description: [
+				"Dark Utilities dodaje płytki, które działają na każdego, kto na nie wejdzie. &6Vector Plate&r przesuwa moby i przedmioty, więc z kilku ułożysz taśmociąg bez prądu i obrotów."
+				""
+				"Ustaw je w ciemnym pokoju tak, żeby spychały moby w jedno miejsce. Tam połóż &6Damage Plate&r. Wersja Player Damage Plate zalicza zabicia graczowi, więc wypada też doświadczenie i rzadkie łupy."
+				""
+				"&6Mob Filter&r to blok, przez który przejdą tylko wybrane stworzenia, na przykład ty, ale nie zombie."
+			]
+			dependencies: ["5109000000000100"]
+			tasks: [
+				{ id: "5109000000000D10", type: "item", item: "darkutils:vector_plate", count: 8L }
+				{ id: "5109000000000D11", type: "item", item: "darkutils:damage_plate" }
+			]
+			rewards: [
+				{ id: "5109000000000D21", type: "item", item: "darkutils:damage_plate_player" }
+				{ id: "5109000000000D22", type: "item", item: "darkutils:vector_plate_fast", count: 4 }
+			]
+		}
+		{
+			id: "5109000000000E00"
+			x: 4.0d
+			y: 6.5d
+			title: "Komputer, który widzi więcej"
+			description: [
+				"Advanced Peripherals dodaje urządzenia do komputerów z CC: Tweaked. Większość powstaje z &6Peripheral Casing&r. Postaw je obok komputera i odwołuj się do nich z programu."
+				""
+				"&6Player Detector&r wykrywa graczy, więc otworzy drzwi tylko tobie. &6Chat Box&r czyta i wysyła wiadomości na czacie, na przykład gdy skończy się paliwo."
+				""
+				"&6ME Bridge&r łączy program z magazynem AE2, a Colony Integrator z kolonią. Listę funkcji znajdziesz w dokumentacji moda w internecie."
+			]
+			dependencies: ["5109000000000A00"]
+			tasks: [
+				{ id: "5109000000000E10", type: "item", item: "advancedperipherals:player_detector" }
+				{ id: "5109000000000E11", type: "item", item: "advancedperipherals:chat_box" }
+			]
+			rewards: [
+				{ id: "5109000000000E21", type: "item", item: "advancedperipherals:geo_scanner" }
+				{ id: "5109000000000E22", type: "item", item: "computercraft:monitor_normal" }
+			]
+		}
 	]
 	quest_links: [ ]
 }

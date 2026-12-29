@@ -258,6 +258,27 @@
 				{ id: "5101000000000D22", type: "item", item: "farmersdelight:hamburger", count: 4 }
 			]
 		}
+		{
+			id: "5101000000000E00"
+			x: 8.0d
+			y: 2.0d
+			title: "Sklep dla sąsiadów"
+			description: [
+				"Na serwerze nie musisz być w bazie, żeby handlować. &6Bartering Station&r z moda Shoppy wymienia jeden przedmiot na drugi, na przykład 16 sztabek żelaza za diament."
+				""
+				"Postaw stację, kliknij ją i ustaw, co oddajesz i czego chcesz w zamian. Potem włóż towar. Kupujący tylko klika i dostaje rzecz od razu."
+				""
+				"Zarobek wyjmiesz, uderzając stację podczas kucania. Postaw ją na swoim zajętym terenie, żeby nikt jej nie rozebrał."
+			]
+			dependencies: ["5101000000000D00"]
+			tasks: [
+				{ id: "5101000000000E10", type: "item", item: "shoppy:bartering_station" }
+			]
+			rewards: [
+				{ id: "5101000000000E21", type: "item", item: "minecraft:emerald", count: 4 }
+				{ id: "5101000000000E22", type: "item", item: "minecraft:lantern", count: 4 }
+			]
+		}
 	]
 	quest_links: [ ]
 }
