@@ -179,7 +179,7 @@ hash = "443e30b8b1c13439d798304d2aa51b01b9b9cfde823bf882a712e18abc1b198e"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "7cf6949ac46e9e6ca82a082b23e2a8ab6609e31442f778950c32d6302b994dc3"
+hash = "edff72a6a6facb63999d3cab522f24f684ec047b22bab519b3c4bb5547d8cee1"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
