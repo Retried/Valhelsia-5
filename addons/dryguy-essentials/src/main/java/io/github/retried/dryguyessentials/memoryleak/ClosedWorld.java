@@ -58,6 +58,9 @@ public final class ClosedWorld {
         if (ModList.get().isLoaded("badpackets")) {
             forgetPacketHandlers();
         }
+        if (ModList.get().isLoaded("logprot")) {
+            forgetProtectedPlayers();
+        }
         // Machines that act as players never leave, so nothing else unregisters their advancement listeners.
         List<PlayerAdvancements> advancements = new ArrayList<>(ADVANCEMENTS);
         ADVANCEMENTS.clear();
@@ -78,6 +81,18 @@ public final class ClosedWorld {
             ((Collection<?>) handlers.get(registry)).clear();
         } catch (ReflectiveOperationException | RuntimeException e) {
             LOGGER.warn("Cannot clean the packet handlers of Bad Packets", e);
+        }
+    }
+
+    /** Login Protection only forgets a player when the protection ends, not when the player leaves earlier. */
+    private static void forgetProtectedPlayers() {
+        try {
+            Class<?> type = Class.forName("com.logprot.players.PlayerManager");
+            Field players = type.getDeclaredField("playerDataMap");
+            players.setAccessible(true);
+            ((Map<?, ?>) players.get(type.getMethod("getInstance").invoke(null))).clear();
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            LOGGER.warn("Cannot clean the player list of Login Protection", e);
         }
     }
 

@@ -60,6 +60,14 @@
       {
         "namespace": "^tetranomicon$",
         "path": "^recipes/netherite_opal\\.json$"
+      },
+      {
+        "namespace": "^design_decor$",
+        "path": "^recipes/stonecutting/metals/iron/(bolt|screw)\\.json$"
+      },
+      {
+        "namespace": "^minecraft$",
+        "path": "^tags/blocks/fan_transparent\\.json$"
       }
     ]
   }
