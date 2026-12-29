@@ -46,6 +46,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **VMod 1.9.1.** For players who are not operators, the Toolgun respects Open Parties and Claims, joins points up to 64 blocks apart, moves ships up to 32 blocks in snap mode and has to be in the main hand. Which modes are allowed is still up to VMod's own roles.
 - **Create Big Cannons 5.6.0 with Valkyrien Skies 2.4.12.** Firing a cannon on a ship no longer stops the ship.
 - **More Minecarts 1.5.7.** Using a Holo Remote at the height limit shows a message instead of causing an error.
+- **Estrogen 4.1.1.** Giving its effect to a mob no longer causes an error. The effect does nothing to mobs.
 - **Quark 3.4-418.** Pistons no longer push blocks from the tag `dryguy_essentials:not_pushed_by_pistons`, such as parts of multiblocks, ship helms and colony huts. Chests can still be pushed.
 - **Windswept 2.2.3 with Neapolitan 4.1.0.** Wooden buckets work with milk in cauldrons.
 - **Ad Astra 1.12.7 and newer 1.12.x.** Space stations always have air and a safe temperature. Planets are unchanged.

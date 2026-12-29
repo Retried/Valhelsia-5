@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.13.0'
+version = '1.14.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -62,6 +62,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:effortless-building-302113:4810762')
     compileOnly fg.deobf('curse.maven:engineers-decor-313866:4672319')
     compileOnly fg.deobf('curse.maven:ensorcellation-349447:4782921')
+    compileOnly fg.deobf('curse.maven:estrogen-850410:5538094')
     compileOnly fg.deobf('curse.maven:every-compat-628539:9391442')
     compileOnly fg.deobf('curse.maven:farmers-delight-398521:5051241')
     compileOnly fg.deobf('curse.maven:framedblocks-441647:4762544')

@@ -1,0 +1,13 @@
+name = "Create: Broken Bad"
+filename = "createbb-1.19.2-2.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "319431579b96941dc1e10256faafeb16e91e0c04"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5192479
+project-id = 635620

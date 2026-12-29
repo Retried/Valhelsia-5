@@ -18,6 +18,7 @@ W większości to błędy naprawione przez autorów w nowszych wersjach, któryc
 | `chiselingpage` | Rechiseled 1.3.0 z EMI 1.1.26 | strona rzeźbienia w EMI była pusta: jeden blok i strzałka, bez wariantów | osobna strona dla EMI z listą wszystkich wariantów |
 | `backtankinfo` | Jade Addons 3.6.0 z Create 0.5.1 | po spojrzeniu na postawiony Copper Backtank brakowało ilości powietrza | Jade pokazuje powietrze i pojemność |
 | `holoremote` | More Minecarts 1.5.7 | pilot Holo Remote powodował błąd na granicy wysokości świata | gracz dostaje zwykły komunikat o limicie wysokości |
+| `estrogen` | Estrogen 4.1.1 | efekt tabletki nałożony na moba powodował błąd serwera, bo potrzebne atrybuty ma tylko gracz | efekt na mobach nic nie robi, gracze dostają go bez zmian |
 
 Po dołożeniu brakujących składników ME Requester może ruszyć z opóźnieniem do 30 sekund. Zmiana zamówienia uruchamia je od razu.
 

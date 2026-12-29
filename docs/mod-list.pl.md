@@ -5,7 +5,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są dwa pliki jar: nasz mod Dryguy Essentials i kod [Trackwork](#trackwork).
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 369 modów z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia dwa to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 372 mody z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia dwa to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -149,6 +149,14 @@ Piszczałki organowe do Create: siedem głosów w pięciu rozmiarach, zasilanych
 - Każda piszczałka potrzebuje własnego sygnału redstone. Piszczałka na wiatrownicy gra tylko wtedy, gdy sygnał ma też główna wiatrownica (Windchest Controller), a wentylator dmucha w jej stronę.
 - Organy działają na statkach Valkyrien Skies 2. Wiatrownice, które wersja 0.5.1 źle ustawiła po rozłożeniu obróconego statku, trzeba zburzyć i postawić ponownie.
 - Piccolo robi się z kłody namorzynowej, bo w 1.19.2 nie ma wiśni.
+
+## Estrogen, Biomancy i Create: Broken Bad
+
+Ostatnie wersje dla 1.19.2 (Estrogen 4.1.1, Biomancy 2.3.2.0, Broken Bad 2.4.1). Żaden z tych modów nie dodaje niczego do generowania świata, więc wszystko da się zdobyć także w starym świecie. Muszą być u graczy i na serwerze.
+
+- **Estrogen** na 1.19.2 ma część dla Create w środku. Osobny mod Create: Estrogen zaczyna się od 1.20.1, nie dodawaj go. Efekt nałożony na moba powodowałby błąd bez [łatki z Dryguy Essentials](../addons/dryguy-essentials/docs/smallfixes.md).
+- **Biomancy**: złośliwe mięso rośnie wokół kołyski (Primordial Cradle) dopiero po złożeniu ofiary i staje, gdy skończy się energia. W teście jedna ofiara dała zasięg ok. 14 bloków, a energia 25 ofiar ok. 55. Zamienia ziemię, piasek, żwir, liście i naturalne pnie; deski, kamień i skrzynie zostają. Mocniej ogranicza to `primalEnergySupplyOfCradle = "NONE"` w `serverconfig/biomancy-server.toml` w folderze świata (zmieniać przy wyłączonym serwerze).
+- **Broken Bad**: przęśl (Ephedra) kupuje się od farmera. Farmer, który ma już ustalone oferty, jej nie doda, więc potrzebny jest nowy.
 
 ## Create Railways Navigator
 
