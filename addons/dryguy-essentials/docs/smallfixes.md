@@ -1,4 +1,4 @@
-# Drobne poprawki dziesięciu modów
+# Drobne poprawki
 
 W większości to błędy naprawione przez autorów w nowszych wersjach, których nie ma na Minecraft 1.19.2. Kod jest własny, nie skopiowany z tych modów.
 
@@ -14,6 +14,10 @@ W większości to błędy naprawione przez autorów w nowszych wersjach, któryc
 | `copycatgate` | Create: Connected 0.9.4 z Copycats+ | postawienie Copycat Fence Gate z Create: Connected wyłączało grę | stawia się furtka z Copycats+, tak jak przy innych blokach Copycat |
 | `milkcauldron` | Windswept 2.2.3 z Neapolitan 4.1.0 | Windswept szukał listy mleka w dawnym miejscu, więc drewniane wiadro nie działało z mlekiem w kotle | drewnianym wiadrem da się wlać i nabrać mleko |
 | `malumparticles` | Malum 1.5.0.4 z Lodestone 1.4.2.90 | Malum szukał cząsteczek ekranu pod dawnym typem; gra wyłączała się przy pasku Soul Ward, a przedmioty Malum nie miały cząsteczek w oknach | pasek i cząsteczki działają |
+| `shipcannons` | Create Big Cannons 5.6.0 z Valkyrien Skies 2.4.12 | strzał z działa na statku wczytywał chunk z blokami statku, a po chwili go zwalniał, przez co statek przestawał działać | wczytywany jest chunk pod statkiem; ten sam błąd autorzy naprawili w wersji 5.10.2 |
+| `chiselingpage` | Rechiseled 1.3.0 z EMI 1.1.26 | strona rzeźbienia w EMI była pusta: jeden blok i strzałka, bez wariantów | osobna strona dla EMI z listą wszystkich wariantów |
+| `backtankinfo` | Jade Addons 3.6.0 z Create 0.5.1 | po spojrzeniu na postawiony Copper Backtank brakowało ilości powietrza | Jade pokazuje powietrze i pojemność |
+| `holoremote` | More Minecarts 1.5.7 | pilot Holo Remote powodował błąd na granicy wysokości świata | gracz dostaje zwykły komunikat o limicie wysokości |
 
 Po dołożeniu brakujących składników ME Requester może ruszyć z opóźnieniem do 30 sekund. Zmiana zamówienia uruchamia je od razu.
 

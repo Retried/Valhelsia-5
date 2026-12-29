@@ -43,6 +43,8 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **Open Parties and Claims 0.34.x with Create Big Cannons 5.6.0.** Shells, autocannons, shrapnel and fluid shells no longer break blocks in claims that do not allow explosions. Shells have no owner, so this includes your own claim.
 - **Valkyrien Skies 2.4.12.** Menus of Engineer's Decor, Immersive Petroleum machines and the Create Big Cannons ammo container stay open on ships.
 - **VMod 1.9.1.** For players who are not operators, the Toolgun respects Open Parties and Claims, joins points up to 64 blocks apart, moves ships up to 32 blocks in snap mode and has to be in the main hand. Which modes are allowed is still up to VMod's own roles.
+- **Create Big Cannons 5.6.0 with Valkyrien Skies 2.4.12.** Firing a cannon on a ship no longer stops the ship.
+- **More Minecarts 1.5.7.** Using a Holo Remote at the height limit shows a message instead of causing an error.
 - **Quark 3.4-418.** Pistons no longer push blocks from the tag `dryguy_essentials:not_pushed_by_pistons`, such as parts of multiblocks, ship helms and colony huts. Chests can still be pushed.
 - **Windswept 2.2.3 with Neapolitan 4.1.0.** Wooden buckets work with milk in cauldrons.
 - **Ad Astra 1.12.7 and newer 1.12.x.** Space stations always have air and a safe temperature. Planets are unchanged.
@@ -52,6 +54,8 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - Just Enough Resources shows villager trades that it used to skip.
 - Immersive Engineering machines appear in EMI and JEI on servers.
 - Nitrogen 1.0.7 (a library inside The Aether): fluid tooltips work with JEI 11.81 and newer.
+- Rechiseled 1.3.0: EMI has a readable chiseling page with all variants of a block.
+- Jade Addons 3.6.0: looking at a placed Copper Backtank shows its air again.
 - Malum 1.5.0.4 with Lodestone 1.4.2.90: the Soul Ward bar no longer crashes the game and Malum items show their particles in menus.
 - Trackwork 1.2.4 (backport): tracks are drawn as soon as the vehicle is assembled. A build without assets can take them from the original jar in `trackwork/trackwork-assets.jar`.
 - Vivid Colors: more vivid world colors without shaders. With Embeddium 0.3.43 or newer there is a slider in Video Settings, Quality. Without it, change `vividColorsStrength` in `config/dryguy_essentials-client.toml`. 0 turns it off.

@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.11.0'
+version = '1.12.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -33,6 +33,7 @@ repositories {
             includeGroup 'Applied-Energistics-2'
             includeGroup 'CreateHypertubes'
             includeGroup 'embeddium'
+            includeGroup 'emi'
             includeGroup 'Eureka'
             includeGroup 'Valkyrien-Skies-2'
             includeGroup 'VMod'
@@ -74,6 +75,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:neapolitan-382016:4783978')
     compileOnly fg.deobf('curse.maven:open-parties-and-claims-636608:9927797')
     compileOnly fg.deobf('curse.maven:pneumaticcraft-repressurized-281849:5280236')
+    compileOnly fg.deobf('curse.maven:rechiseled-558998:10293223')
     compileOnly fg.deobf('curse.maven:selene-499980:5567102')
     compileOnly fg.deobf('curse.maven:smartercontraptionstorage-1050582:6624364')
     compileOnly fg.deobf('curse.maven:storage-drawers-223852:5648923')
@@ -87,6 +89,7 @@ dependencies {
     compileOnly fg.deobf('Applied-Energistics-2:appliedenergistics2-forge-12.10.0:v12.10.0')
     compileOnly fg.deobf('embeddium:embeddium-0.3.44+mc1.19.2:0.3.44-mc1.19.2')
     compileOnly fg.deobf('CreateHypertubes:create_hypertube-0.6.0-1.19.2-CREATE-0.5.1:1.19.2-0.6.0')
+    compileOnly fg.deobf('emi:emi-1.1.26+1.19.2+forge:1.1.26+1.19.2')
     compileOnly fg.deobf('Eureka:eureka-1192-1.7.0+8709cf13a7:1.19.2-1.7.0+8709cf13a7')
     compileOnly fg.deobf('Valkyrien-Skies-2:valkyrienskies-119-2.4.12+9660ebb0f6:1.19.2-2.4.12+9660ebb0f6')
     compileOnly fg.deobf('VMod:VMod-Forge-1.19.2-1.9.1+a6c0f78439:1.19.2-1.9.1+a6c0f78439')
