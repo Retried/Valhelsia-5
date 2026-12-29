@@ -791,6 +791,116 @@
 				{ id: "5104000000002422", type: "item", item: "create:cogwheel", count: 4 }
 			]
 		}
+		{
+			id: "5104000000002500"
+			x: 0.0d
+			y: 6.0d
+			title: "Puste szkło"
+			description: [
+				"Jestem puste i przezroczyste, a mieszczę ledwie trzy łyki. Zanieś mnie do kogoś, kto ma grzywę, kopyta i ani odrobiny wstydu."
+				""
+				"Podejdź blisko i kliknij. Nie pytaj, czym mnie napełni. &cI pod żadnym pozorem nie pij.&r"
+				""
+				"Starzy mechanicy mówią, że od tego zaczyna się wielka przemiana. Nikt nie chce powiedzieć jaka."
+			]
+			dependencies: ["5104000000000100"]
+			tasks: [
+				{ id: "5104000000002510", type: "item", item: "estrogen:horse_urine_bottle", title: "???", icon: "minecraft:glass_bottle" }
+			]
+			rewards: [
+				{ id: "5104000000002521", type: "item", item: "create:filter", count: 2 }
+				{ id: "5104000000002522", type: "item", item: "minecraft:golden_carrot", count: 4 }
+			]
+		}
+		{
+			id: "5104000000002600"
+			x: 2.0d
+			y: 6.0d
+			title: "Miedziany tancerz"
+			description: [
+				"Twój skarb jest mętny. Wlej go do misy razem z sitem, które zna każdy budowniczy taśm, a woda oczyści potem samo sito."
+				""
+				"Teraz znajdź tancerza z miedzi. Ma precyzyjne serce, ale ani jednej kieszeni. &6Pije od spodu, a oddaje górą.&r"
+				""
+				"Zatańczy dopiero wtedy, gdy świat zakręci się tak szybko, że szybciej już nie umie."
+			]
+			dependencies: ["5104000000002500"]
+			hide_details_until_startable: true
+			tasks: [
+				{ id: "5104000000002610", type: "item", item: "estrogen:centrifuge", title: "???", icon: "minecraft:music_disc_cat" }
+			]
+			rewards: [
+				{ id: "5104000000002621", type: "item", item: "minecraft:cookie", count: 8 }
+				{ id: "5104000000002622", type: "item", item: "create:fluid_tank", count: 2 }
+			]
+		}
+		{
+			id: "5104000000002700"
+			x: 4.0d
+			y: 6.0d
+			title: "Coś słodkiego"
+			description: [
+				"To, co wytańczył tancerz, wlej w coś okrągłego, kruchego i pełnego czekolady. Dzióbek, który umie nalewać, już znasz."
+				""
+				"Zjedz. Przez pięć minut nogi będą cię niosły inaczej niż dotąd."
+				""
+				"Na mapie piratów jeden znak pokazuje skarb. &6Ten sam znak masz na klawiaturze.&r Patrz tam, gdzie chcesz być, i naciśnij go w powietrzu."
+			]
+			dependencies: ["5104000000002600"]
+			hide_details_until_startable: true
+			tasks: [
+				{ id: "5104000000002710", type: "item", item: "estrogen:estrogen_pill", title: "???", icon: "minecraft:cookie" }
+			]
+			rewards: [
+				{ id: "5104000000002721", type: "item", item: "minecraft:amethyst_shard", count: 4 }
+				{ id: "5104000000002722", type: "item", item: "minecraft:slime_ball", count: 8 }
+			]
+		}
+		{
+			id: "5104000000002800"
+			x: 6.0d
+			y: 6.0d
+			title: "Pięć razy to samo"
+			description: [
+				"Pięć minut to mało? Weź kartkę i wyślij ją pięć razy tą samą drogą przez fabrykę. Za każdym razem dostanie roztopiony śluz, łyk od tancerza i drugą kartkę."
+				""
+				"To, co powstanie, nosi się tam, gdzie kończy się spódnica, a zaczyna kolano. &6Zajrzyj do miejsc na ozdoby obok zbroi.&r"
+				""
+				"Im więcej założysz, tym dalej cię poniesie. Reszty dowiesz się z lustra."
+			]
+			dependencies: ["5104000000002700"]
+			hide_details_until_startable: true
+			tasks: [
+				{ id: "5104000000002810", type: "item", item: "estrogen:estrogen_patches", title: "???", icon: "minecraft:paper" }
+			]
+			rewards: [
+				{ id: "5104000000002821", type: "item", item: "estrogen:crystal_estrogen_pill", count: 4 }
+				{ id: "5104000000002822", type: "item", item: "estrogen:estrogen_chip_cookie", count: 4 }
+			]
+		}
+		{
+			id: "5104000000002900"
+			x: 14.0d
+			y: 6.0d
+			title: "Chemia z serialu"
+			description: [
+				"Create: Broken Bad to mrugnięcie okiem do pewnego serialu o nauczycielu chemii. To żart dla dorosłych, więc możesz ten quest spokojnie pominąć."
+				""
+				"Wszystko zaczyna się od rośliny &6Ephedra&r. Nie rośnie dziko, tylko sprzedaje ją Farmer: 8 sztuk za 2 szmaragdy. Dawni farmerzy mają już ustalone oferty, więc postaw Composter i poczekaj na nowego."
+				""
+				"Z rośliny zrobisz nasiona i założysz pole. Dalszą drogę przez maszyny Create pokaże EMI pod &6@createbb&r. Gotowy towar farmerzy wyższych poziomów odkupują za szmaragdy."
+			]
+			dependencies: ["5104000000001800"]
+			tasks: [
+				{ id: "5104000000002910", type: "item", item: "createbb:ephedra" }
+				{ id: "5104000000002911", type: "item", item: "createbb:brass_call_bell" }
+			]
+			rewards: [
+				{ id: "5104000000002921", type: "item", item: "createbb:tray", count: 4 }
+				{ id: "5104000000002922", type: "item", item: "minecraft:emerald", count: 6 }
+				{ id: "5104000000002923", type: "item", item: "minecraft:composter" }
+			]
+		}
 	]
 	quest_links: [ ]
 }

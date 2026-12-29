@@ -18,7 +18,7 @@
 			icon: "minecraft:iron_sword"
 			title: "Przygotuj się do drogi"
 			description: [
-				"Ten rozdział ma pięć ścieżek: modułowa broń z &6Tetra&r, magiczne przedmioty z &6Artifacts&r, zwierzęta z &6Alex's Mobs&r, lodowy ocean z &6Aquamirae&r i własne spawnery ze &6Spirit&r. Możesz iść nimi w dowolnej kolejności."
+				"Ten rozdział ma sześć ścieżek: modułowa broń z &6Tetra&r, magiczne przedmioty z &6Artifacts&r, zwierzęta z &6Alex's Mobs&r, lodowy ocean z &6Aquamirae&r, własne spawnery ze &6Spirit&r i żywe maszyny z &6Biomancy&r. Możesz iść nimi w dowolnej kolejności."
 				""
 				"Na początek zrób żelazny miecz i tarczę. Zabieraj je na każdą wyprawę razem z jedzeniem i łóżkiem."
 			]
@@ -281,6 +281,118 @@
 			]
 			rewards: [
 				{ id: "5111000000000E21", type: "item", item: "spirit:soul_steel_ingot", count: 6 }
+			]
+		}
+		{
+			id: "5111000000000F00"
+			x: -2.0d
+			y: 0.0d
+			title: "Szept w mięsie"
+			description: [
+				"Biomancy to maszyny i broń z żywego mięsa. Nie ma poradnika w grze, więc ta ścieżka przeprowadzi cię przez początek."
+				""
+				"Zacznij od &6Primordial Core&r. Złożysz go z czterech surowych mięs, Spider Eye i trzech Ender Pearl."
+				""
+				"Drugi rdzeń zużyj na &6Despoil Sickle&r. Moby pokonane tym sierpem zostawiają kły, pazury i gruczoły, a z nich powstaną maszyny. Ostrze szybko się niszczy, więc poluj na drapieżniki i potwory, a nie na wszystko."
+			]
+			dependencies: ["5111000000000100"]
+			tasks: [
+				{ id: "5111000000000F10", type: "item", item: "biomancy:primordial_core" }
+				{ id: "5111000000000F11", type: "item", item: "biomancy:despoil_sickle" }
+			]
+			rewards: [
+				{ id: "5111000000000F21", type: "item", item: "minecraft:ender_pearl", count: 3 }
+				{ id: "5111000000000F22", type: "item", item: "biomancy:mob_fang", count: 2 }
+			]
+		}
+		{
+			id: "5111000000001000"
+			x: -4.0d
+			y: 0.0d
+			title: "Kołyska"
+			description: [
+				"&6Primordial Cradle&r tworzy życie z ofiar. Wrzuć do niej pięć sztuk surowego mięsa i kilka mikstur Instant Health. Kości zwiększają szansę, a pieczone mięso wszystko psuje."
+				""
+				"Odsuń się, bo nieudana ofiara atakuje kolcami. Z udanej wyjdzie Flesh Blob. Pokonaj go, a zostawi &6Living Flesh&r, serce każdej maszyny."
+				""
+				"&cPo każdej ofierze mięso rozrasta się wokół kołyski&r, nawet na kilkanaście bloków. Postaw ją daleko od bazy i nie wrzucaj do niej Totem of Undying ani Nether Star."
+			]
+			dependencies: ["5111000000000F00"]
+			tasks: [
+				{ id: "5111000000001010", type: "item", item: "biomancy:primordial_cradle" }
+				{ id: "5111000000001011", type: "item", item: "biomancy:living_flesh" }
+			]
+			rewards: [
+				{ id: "5111000000001021", type: "item", item: "biomancy:mob_claw", count: 2 }
+				{ id: "5111000000001022", type: "item", item: "biomancy:mob_gland" }
+				{ id: "5111000000001023", type: "item", item: "biomancy:living_flesh" }
+			]
+		}
+		{
+			id: "5111000000001100"
+			x: -6.0d
+			y: 0.0d
+			title: "Maszyny, które jedzą"
+			description: [
+				"&6Decomposer&r przeżuwa przedmioty na części: Flesh Bits, Bone Fragments, włókna i minerały. Wkładaj do niego mięso, kości i zdobyte organy."
+				""
+				"&6Bio-Forge&r składa z tych części wszystko inne. Wybierz przedmiot z listy, a kuźnia pokaże, czego brakuje."
+				""
+				"Obie maszyny trzeba karmić. Na początek wystarczy dowolne jedzenie, choć daje mało energii."
+			]
+			dependencies: ["5111000000001000"]
+			tasks: [
+				{ id: "5111000000001110", type: "item", item: "biomancy:decomposer" }
+				{ id: "5111000000001111", type: "item", item: "biomancy:bio_forge" }
+			]
+			rewards: [
+				{ id: "5111000000001121", type: "item", item: "biomancy:living_flesh" }
+				{ id: "5111000000001122", type: "item", item: "biomancy:nutrient_paste", count: 8 }
+			]
+		}
+		{
+			id: "5111000000001200"
+			x: -8.0d
+			y: -1.25d
+			title: "Porządna karma"
+			description: [
+				"&6Digester&r zamienia rośliny i jedzenie w &6Nutrient Paste&r, czyli najlepszą karmę dla maszyn. Najwięcej dają melony, dynie i bloki z Nether Wart."
+				""
+				"Podłącz do niego farmę lejkami, a reszta maszyn nie zgłodnieje. Z dziewięciu porcji złożysz Nutrient Bar, wygodny zapas na drogę."
+				""
+				"W Bio-Forge zrobisz też &6Maw-Hopper&r, który przenosi do 16 przedmiotów naraz."
+			]
+			dependencies: ["5111000000001100"]
+			tasks: [
+				{ id: "5111000000001210", type: "item", item: "biomancy:digester" }
+				{ id: "5111000000001211", type: "item", item: "biomancy:nutrient_paste", count: 16L }
+			]
+			rewards: [
+				{ id: "5111000000001221", type: "item", item: "biomancy:maw_hopper", count: 2 }
+				{ id: "5111000000001222", type: "item", item: "biomancy:nutrient_bar", count: 2 }
+			]
+		}
+		{
+			id: "5111000000001300"
+			x: -8.0d
+			y: 1.25d
+			title: "Serum"
+			description: [
+				"&6Bio-Lab&r warzy sera z płynów, które Decomposer wyciska z organów. Jedno odmładza lub postarza zwierzęta, inne usuwa efekty, a jeszcze inne sprawia, że długo nie musisz spać."
+				""
+				"Serum podasz &6Injectorem&r. Wstrzykniesz je mobowi, innemu graczowi albo sobie. Fiolki do warzenia zrobisz w Bio-Forge."
+				""
+				"W kuźni czeka też broń. &6Ravenous Claws&r to żywe pazury, które trzeba karmić jedzeniem, za to zabójstwa dają im dodatkową moc."
+			]
+			dependencies: ["5111000000001100"]
+			tasks: [
+				{ id: "5111000000001310", type: "item", item: "biomancy:bio_lab" }
+				{ id: "5111000000001311", type: "item", item: "biomancy:injector" }
+			]
+			rewards: [
+				{ id: "5111000000001321", type: "item", item: "biomancy:insomnia_cure", count: 2 }
+				{ id: "5111000000001322", type: "item", item: "biomancy:healing_additive", count: 2 }
+				{ id: "5111000000001323", type: "item", item: "biomancy:fleshkin_chest" }
 			]
 		}
 	]

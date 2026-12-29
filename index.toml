@@ -312,7 +312,7 @@ hash = "5c636d0f06841e6d5e68712628d7a148c3452a3521c003e0b500e8c5e946c35d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "336e2c670aad66f627eebda57a8b900a1947cf087b07c6fa5cc93c91971ec7f6"
+hash = "e6662fcd140e1191051a956be4a07b78a62f18484c5177905f400f1d90c8330a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
@@ -352,7 +352,7 @@ hash = "efd31b28553cab4c61c4f8f542489fd55a5f7284dc556537bf166e33cfb7903e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/swiat_i_walka.snbt"
-hash = "9fcb7434a00e3813ab22a037196eff7850c617c2f4bc1d574c8c0ff07c0dcef6"
+hash = "da4b2e5bf92522b85605a92cffe558de86a2ff1d50a96bd1028315cb9ab4592a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wymiary.snbt"
