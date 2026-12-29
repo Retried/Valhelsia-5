@@ -29,7 +29,7 @@
 				{ id: "5107000000000121", type: "item", item: "pneumaticcraft:reinforced_bricks", count: 6 }
 				{ id: "5107000000000122", type: "item", item: "pneumaticcraft:pressure_gauge" }
 				{ id: "5107000000000123", type: "item", item: "pneumaticcraft:manometer" }
-				{ id: "5107000000000124", type: "item", item: "pneumaticcraft:ingot_iron_compressed", count: 8 }
+				{ id: "5107000000000124", type: "item", item: "pneumaticcraft:ingot_iron_compressed", count: 4 }
 			]
 		}
 		{
@@ -160,8 +160,7 @@
 			]
 			rewards: [
 				{ id: "5107000000000721", type: "item", item: "pneumaticcraft:air_canister" }
-				{ id: "5107000000000722", type: "item", item: "pneumaticcraft:plastic", count: 7 }
-				{ id: "5107000000000723", type: "item", item: "minecraft:emerald", count: 8 }
+				{ id: "5107000000000722", type: "item", item: "pneumaticcraft:plastic", count: 4 }
 			]
 		}
 		{
@@ -207,8 +206,9 @@
 				{ id: "5107000000000912", type: "item", item: "pneumaticcraft:printed_circuit_board" }
 			]
 			rewards: [
-				{ id: "5107000000000921", type: "item", item: "pneumaticcraft:turbine_rotor", count: 6 }
-				{ id: "5107000000000922", type: "item", item: "pneumaticcraft:plastic", count: 10 }
+				{ id: "5107000000000921", type: "item", item: "pneumaticcraft:turbine_rotor", count: 2 }
+				{ id: "5107000000000922", type: "item", item: "pneumaticcraft:plastic", count: 4 }
+				{ id: "5107000000000923", type: "item", item: "pneumaticcraft:charging_upgrade" }
 			]
 		}
 		{
@@ -279,6 +279,346 @@
 			rewards: [
 				{ id: "5107000000000C21", type: "item", item: "pneumaticcraft:elevator_caller", count: 3 }
 				{ id: "5107000000000C22", type: "item", item: "pneumaticcraft:elevator_frame", count: 8 }
+			]
+		}
+		{
+			id: "5107000000000D00"
+			x: 2.0d
+			y: -2.0d
+			title: "Ciepło i zimno z rury"
+			description: [
+				"&6Vortex Tube&r rozdziela powietrze na gorące i zimne. Jedna strona się grzeje, druga stygnie."
+				""
+				"To darmowe ciepło dla rafinerii i chłodzenie dla kompresorów, które od gorąca tracą wydajność. Gorący koniec ustawia się w twoją stronę."
+				""
+				"Po nieużywanej stronie postaw &6Heat Sink&r, żeby oddawał temperaturę do otoczenia. Bez niego oba końce wyrównują się przez środek."
+			]
+			dependencies: ["5107000000000200"]
+			tasks: [
+				{ id: "5107000000000D10", type: "item", item: "pneumaticcraft:vortex_tube" }
+				{ id: "5107000000000D11", type: "item", item: "pneumaticcraft:heat_sink", count: 2L }
+			]
+			rewards: [
+				{ id: "5107000000000D21", type: "item", item: "pneumaticcraft:heat_pipe", count: 4 }
+				{ id: "5107000000000D22", type: "item", item: "pneumaticcraft:compressed_stone", count: 16 }
+			]
+		}
+		{
+			id: "5107000000000E00"
+			x: 0.0d
+			y: 2.0d
+			title: "Lejek w każdą stronę"
+			description: [
+				"&6Omnidirectional Hopper&r ciągnie i pcha w dowolnym kierunku, nawet do góry. Nie potrzebuje powietrza, więc przyda się od pierwszego dnia."
+				""
+				"Przyjmuje ulepszenia. Speed Upgrade przyspiesza, Dispenser Upgrade wyrzuca przedmioty na ziemię, a Entity Tracker Upgrade wyjmuje je z wagoników i zwierząt."
+				""
+				"&6Reinforced Chest&r obok niego przetrwa wybuch i zachowa zawartość po zniszczeniu."
+			]
+			dependencies: ["5107000000000100"]
+			tasks: [
+				{ id: "5107000000000E10", type: "item", item: "pneumaticcraft:omnidirectional_hopper" }
+				{ id: "5107000000000E11", type: "item", item: "pneumaticcraft:reinforced_chest" }
+			]
+			rewards: [
+				{ id: "5107000000000E21", type: "item", item: "pneumaticcraft:speed_upgrade", count: 2 }
+				{ id: "5107000000000E22", type: "item", item: "pneumaticcraft:omnidirectional_hopper" }
+			]
+		}
+		{
+			id: "5107000000000F00"
+			x: 8.0d
+			y: -2.0d
+			title: "Młot pneumatyczny"
+			description: [
+				"&6Jackhammer&r kopie kamień, ziemię i drewno równie szybko. Zamiast wytrzymałości zużywa powietrze, które uzupełnisz w Charging Station."
+				""
+				"Sam niczego nie wykopie. Otwórz go prawym przyciskiem i włóż &6Drill Bit&r w prawy górny slot."
+				""
+				"Lepsze wiertło odblokowuje kolejne tryby, od szybu po całą żyłę rudy naraz. Kompresowane żelazo to dopiero drugie z czterech."
+			]
+			dependencies: ["5107000000000700"]
+			tasks: [
+				{ id: "5107000000000F10", type: "item", item: "pneumaticcraft:jackhammer" }
+				{ id: "5107000000000F11", type: "item", item: "pneumaticcraft:drill_bit_compressed_iron" }
+			]
+			rewards: [
+				{ id: "5107000000000F21", type: "item", item: "pneumaticcraft:reinforced_air_canister" }
+				{ id: "5107000000000F22", type: "item", item: "pneumaticcraft:speed_upgrade", count: 2 }
+			]
+		}
+		{
+			id: "5107000000001000"
+			x: 6.0d
+			y: -2.0d
+			title: "Poczta lotnicza"
+			description: [
+				"&6Air Cannon&r wystrzeli przedmiot na drugi koniec bazy. Cel zapisujesz w &6GPS Tool&r i wkładasz do armaty, a impuls redstone oddaje strzał."
+				""
+				"Na GPS potrzebujesz plastiku, więc jeśli go jeszcze nie masz, zajrzyj najpierw do rafinerii."
+				""
+				"Z Entity Tracker Upgrade armata wystrzeli najbliższą istotę. &cCiebie też&r, więc przygotuj lądowisko."
+			]
+			dependencies: ["5107000000000300"]
+			tasks: [
+				{ id: "5107000000001010", type: "item", item: "pneumaticcraft:air_cannon" }
+				{ id: "5107000000001011", type: "item", item: "pneumaticcraft:gps_tool" }
+			]
+			rewards: [
+				{ id: "5107000000001021", type: "item", item: "pneumaticcraft:dispenser_upgrade" }
+				{ id: "5107000000001022", type: "item", item: "pneumaticcraft:entity_tracker_upgrade" }
+				{ id: "5107000000001023", type: "item", item: "minecraft:slime_block", count: 2 }
+			]
+		}
+		{
+			id: "5107000000001100"
+			x: 4.0d
+			y: -4.0d
+			title: "Drony kurierskie"
+			description: [
+				"&6Logistics Drone&r roznosi przedmioty bez jednej rury. Na skrzyniach wieszasz ramki, które mówią mu, skąd brać i gdzie kłaść."
+				""
+				"&6Storage Frame&r przyjmuje nadmiar, &6Requester Frame&r zamawia to, czego brakuje, a Provider udostępnia zawartość. Ustawienia zmienia &6Logistics Configurator&r."
+				""
+				"Dron pilnuje obszaru 33 na 33 bloki wokół siebie. Zostaw mu Charging Station z Dispenser Upgrade."
+			]
+			dependencies: ["5107000000000500"]
+			tasks: [
+				{ id: "5107000000001110", type: "item", item: "pneumaticcraft:logistics_drone" }
+				{ id: "5107000000001111", type: "item", item: "pneumaticcraft:logistics_configurator" }
+				{ id: "5107000000001112", type: "item", item: "pneumaticcraft:logistics_frame_storage", count: 4L }
+			]
+			rewards: [
+				{ id: "5107000000001121", type: "item", item: "pneumaticcraft:logistics_frame_requester", count: 4 }
+				{ id: "5107000000001122", type: "item", item: "pneumaticcraft:logistics_frame_passive_provider", count: 4 }
+				{ id: "5107000000001123", type: "item", item: "pneumaticcraft:dispenser_upgrade" }
+			]
+		}
+		{
+			id: "5107000000001200"
+			x: 12.0d
+			y: 2.0d
+			title: "Linia montażowa"
+			description: [
+				"Pięć maszyn stoi obok siebie i pracuje jak zespół. &6Assembly Controller&r dowodzi, dwa ramiona IO podają i zabierają, a &6Assembly Laser&r tnie."
+				""
+				"Powietrze doprowadź tylko do kontrolera. Maszyny muszą się stykać bokami, po jednej każdego rodzaju."
+				""
+				"Zadanie wskazuje &6Assembly Program&r. Nie zrobisz go w Crafting Table. Kupisz go u Amadrona albo u mechanika w wiosce. Laser robi między innymi płytki bez wytrawiania."
+			]
+			dependencies: ["5107000000000900"]
+			tasks: [
+				{ id: "5107000000001210", type: "item", item: "pneumaticcraft:assembly_controller" }
+				{ id: "5107000000001211", type: "item", item: "pneumaticcraft:assembly_platform" }
+				{ id: "5107000000001212", type: "item", item: "pneumaticcraft:assembly_laser" }
+				{ id: "5107000000001213", type: "item", item: "pneumaticcraft:assembly_io_unit_import" }
+				{ id: "5107000000001214", type: "item", item: "pneumaticcraft:assembly_io_unit_export" }
+				{ id: "5107000000001215", type: "item", item: "pneumaticcraft:assembly_program_laser" }
+			]
+			rewards: [
+				{ id: "5107000000001221", type: "item", item: "pneumaticcraft:assembly_program_drill" }
+				{ id: "5107000000001222", type: "item", item: "pneumaticcraft:speed_upgrade", count: 4 }
+			]
+		}
+		{
+			id: "5107000000001300"
+			x: 12.0d
+			y: 4.0d
+			title: "Dwadzieścia barów"
+			description: [
+				"Drugi poziom ciśnienia daje najmocniejsze maszyny. &6Advanced Pressure Tube&r wytrzymuje 20 barów i powstaje na linii montażowej, z programem Drill \\& Laser."
+				""
+				"&6Advanced Air Compressor&r napełnia te rury, ale mocno się grzeje. Bez chłodzenia zwalnia, aż w końcu przestaje tłoczyć."
+				""
+				"Zaworów bezpieczeństwa nie oszczędzaj. &cPrzekroczone ciśnienie dalej kończy się wybuchem.&r"
+			]
+			dependencies: ["5107000000001200"]
+			tasks: [
+				{ id: "5107000000001310", type: "item", item: "pneumaticcraft:advanced_pressure_tube", count: 4L }
+				{ id: "5107000000001311", type: "item", item: "pneumaticcraft:advanced_air_compressor" }
+			]
+			rewards: [
+				{ id: "5107000000001321", type: "item", item: "pneumaticcraft:vortex_tube" }
+				{ id: "5107000000001322", type: "item", item: "pneumaticcraft:safety_tube_module", count: 2 }
+				{ id: "5107000000001323", type: "item", item: "pneumaticcraft:heat_sink", count: 4 }
+			]
+		}
+		{
+			id: "5107000000001400"
+			x: 14.0d
+			y: 4.0d
+			title: "Potwory na żądanie"
+			description: [
+				"&6Vacuum Trap&r łapie moby i zamyka ich esencję w &6Spawner Core&r. Potrzebuje podciśnienia, czyli &6Vacuum Pump&r."
+				""
+				"Rdzeń zdobędziesz też z prawdziwego spawnera, stawiając na nim &6Spawner Extractor&r. Broni się zaciekle, więc załóż zbroję. Po wszystkim zostaje Empty Spawner, który warto zabrać."
+				""
+				"&6Pressurized Spawner&r z rdzeniem w środku przyzywa moby bez względu na światło. Pracuje od 10 barów, a redstone go wyłącza."
+			]
+			dependencies: ["5107000000001300"]
+			tasks: [
+				{ id: "5107000000001410", type: "item", item: "pneumaticcraft:vacuum_pump" }
+				{ id: "5107000000001411", type: "item", item: "pneumaticcraft:vacuum_trap" }
+				{ id: "5107000000001412", type: "item", item: "pneumaticcraft:pressurized_spawner" }
+			]
+			rewards: [
+				{ id: "5107000000001421", type: "item", item: "pneumaticcraft:speed_upgrade", count: 4 }
+				{ id: "5107000000001422", type: "item", item: "minecraft:diamond_sword" }
+			]
+		}
+		{
+			id: "5107000000001500"
+			x: 10.0d
+			y: 2.0d
+			title: "Prąd w powietrze i z powrotem"
+			description: [
+				"&6Flux Compressor&r zamienia energię Forge w sprężone powietrze, więc podłączysz go do Mekanism, Flux Networks albo Immersive Engineering."
+				""
+				"&6Pneumatic Dynamo&r robi odwrotnie. Gdy masz za dużo ciśnienia, nakarmi nim resztę bazy."
+				""
+				"Oba grzeją się przy pracy i tracą wydajność. Heat Sink albo zimny koniec Vortex Tube rozwiązuje sprawę."
+			]
+			dependencies: ["5107000000000900"]
+			tasks: [
+				{ id: "5107000000001510", type: "item", item: "pneumaticcraft:flux_compressor" }
+				{ id: "5107000000001511", type: "item", item: "pneumaticcraft:pneumatic_dynamo" }
+			]
+			rewards: [
+				{ id: "5107000000001521", type: "item", item: "pneumaticcraft:speed_upgrade", count: 4 }
+				{ id: "5107000000001522", type: "item", item: "pneumaticcraft:heat_sink", count: 4 }
+			]
+		}
+		{
+			id: "5107000000001600"
+			x: 10.0d
+			y: -2.0d
+			title: "Miniguny"
+			description: [
+				"&6Minigun&r strzela, dopóki trzymasz prawy przycisk. Zużywa powietrze i &6Gun Ammo&r, które musi leżeć w jego własnym magazynku, a nie w ekwipunku."
+				""
+				"&6Sentry Turret&r to ten sam minigun na statywie. Pilnuje 16 bloków dookoła, wystarczy mu amunicja, bez ciśnienia."
+				""
+				"Nowa wieżyczka celuje tylko we wrogie moby. Jeśli zmienisz filtr, postaw Security Station, żeby nie strzelała do znajomych."
+			]
+			dependencies: ["5107000000000800"]
+			tasks: [
+				{ id: "5107000000001610", type: "item", item: "pneumaticcraft:minigun" }
+				{ id: "5107000000001611", type: "item", item: "pneumaticcraft:gun_ammo" }
+				{ id: "5107000000001612", type: "item", item: "pneumaticcraft:sentry_turret" }
+			]
+			rewards: [
+				{ id: "5107000000001621", type: "item", item: "pneumaticcraft:gun_ammo_incendiary" }
+				{ id: "5107000000001622", type: "item", item: "pneumaticcraft:gun_ammo_freezing" }
+				{ id: "5107000000001623", type: "item", item: "pneumaticcraft:range_upgrade", count: 2 }
+			]
+		}
+		{
+			id: "5107000000001800"
+			x: 6.0d
+			y: 2.0d
+			title: "Paliwo z cukru"
+			description: [
+				"Ropa się kończy, a trzcina odrasta. W Thermopneumatic Processing Plant zrobisz drożdże, a z nich i cukru &6Ethanol&r. Trzymaj od 30 do 60 stopni."
+				""
+				"&6Fluid Mixer&r połączy etanol z olejem roślinnym w &6Biodiesel&r. Pali się tak dobrze jak zwykły diesel i też nadaje się na plastik."
+				""
+				"Od tej chwili plastik rośnie na polu."
+			]
+			dependencies: ["5107000000000700"]
+			tasks: [
+				{ id: "5107000000001810", type: "item", item: "pneumaticcraft:fluid_mixer" }
+				{ id: "5107000000001811", type: "item", item: "pneumaticcraft:biodiesel_bucket" }
+			]
+			rewards: [
+				{ id: "5107000000001821", type: "item", item: "pneumaticcraft:medium_tank", count: 2 }
+				{ id: "5107000000001822", type: "item", item: "pneumaticcraft:plastic", count: 8 }
+			]
+		}
+		{
+			id: "5107000000001900"
+			x: 14.0d
+			y: -2.0d
+			title: "Doświadczenie na patyku"
+			description: [
+				"&6Memory Stick&r przechowuje twoje poziomy. Prawy przycisk chowa jeden poziom, a z Shiftem oddaje go z powrotem."
+				""
+				"Lewy przycisk włącza samo zbieranie, więc doświadczenie z walki trafia od razu do środka i nie przepadnie po śmierci, jeśli odłożysz patyk do skrzyni."
+				""
+				"Kliknij nim zbiornik, a poziomy zamienią się w płyn &6Memory Essence&r."
+			]
+			dependencies: ["5107000000000900"]
+			tasks: [
+				{ id: "5107000000001910", type: "item", item: "pneumaticcraft:memory_stick" }
+			]
+			rewards: [
+				{ id: "5107000000001921", type: "item", item: "minecraft:experience_bottle", count: 16 }
+				{ id: "5107000000001922", type: "item", item: "pneumaticcraft:small_tank" }
+			]
+		}
+		{
+			id: "5107000000001A00"
+			x: 8.0d
+			y: 4.0d
+			title: "Drzwi jak na statku"
+			description: [
+				"&6Pneumatic Door&r otwiera się sama, gdy podejdziesz. Obok, na wysokości górnej połowy, musi stać &6Pneumatic Door Base&r z powietrzem."
+				""
+				"Razem ze Security Station wpuści tylko tych, którym ufasz. Podstawę zamaskujesz blokiem ze ściany."
+				""
+				"&6Aphorism Tile&r powieś obok drzwi. Zmieści dowolnie długi tekst i sama dobierze rozmiar liter."
+			]
+			dependencies: ["5107000000000C00"]
+			tasks: [
+				{ id: "5107000000001A10", type: "item", item: "pneumaticcraft:pneumatic_door" }
+				{ id: "5107000000001A11", type: "item", item: "pneumaticcraft:pneumatic_door_base" }
+				{ id: "5107000000001A12", type: "item", item: "pneumaticcraft:aphorism_tile" }
+			]
+			rewards: [
+				{ id: "5107000000001A21", type: "item", item: "pneumaticcraft:range_upgrade" }
+				{ id: "5107000000001A22", type: "item", item: "pneumaticcraft:aphorism_tile", count: 4 }
+				{ id: "5107000000001A23", type: "item", item: "pneumaticcraft:camo_applicator" }
+			]
+		}
+		{
+			id: "5107000000001B00"
+			x: 14.0d
+			y: 2.0d
+			title: "Skrzynia, którą jesteś ty"
+			description: [
+				"&6Aerial Interface&r łączy maszyny prosto z twoim ekwipunkiem. Przedmiot włożony do bloku ląduje w kieszeni, gdziekolwiek jesteś."
+				""
+				"Przez boki wchodzisz do plecaka, przez górę i dół do zbroi. Dispenser Upgrade nakarmi cię podanym jedzeniem."
+				""
+				"Zużywa powietrze cały czas i kosztuje Nether Star, więc to nagroda za ten rozdział, a nie początek."
+			]
+			dependencies: ["5107000000000900"]
+			tasks: [
+				{ id: "5107000000001B10", type: "item", item: "pneumaticcraft:aerial_interface" }
+			]
+			rewards: [
+				{ id: "5107000000001B21", type: "item", item: "pneumaticcraft:dispenser_upgrade" }
+				{ id: "5107000000001B22", type: "item", item: "minecraft:golden_carrot", count: 16 }
+			]
+		}
+		{
+			id: "5107000000001700"
+			x: 16.0d
+			y: 2.0d
+			title: "Skrzynia, która myśli"
+			description: [
+				"&6Smart Chest&r ma 72 sloty i sama pcha albo ciągnie przedmioty każdą ścianką. Lejki przestają być potrzebne."
+				""
+				"Alt i lewy przycisk na slocie zapamiętuje przedmiot, więc do tego miejsca nic innego nie wejdzie. Ten sam skrót na pustym slocie zamyka resztę skrzyni."
+				""
+				"Speed Upgrade przyspiesza przenoszenie. Zawartość zostaje w środku nawet po zniszczeniu."
+			]
+			dependencies: ["5107000000001B00"]
+			tasks: [
+				{ id: "5107000000001710", type: "item", item: "pneumaticcraft:smart_chest" }
+			]
+			rewards: [
+				{ id: "5107000000001721", type: "item", item: "pneumaticcraft:speed_upgrade", count: 4 }
+				{ id: "5107000000001722", type: "item", item: "minecraft:diamond", count: 2 }
 			]
 		}
 	]

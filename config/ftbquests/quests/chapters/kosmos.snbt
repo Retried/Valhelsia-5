@@ -29,7 +29,7 @@
 				{ id: "5115000000000111", type: "item", item: "ad_astra:coal_generator" }
 			]
 			rewards: [
-				{ id: "5115000000000121", type: "item", item: "ad_astra:steel_plate", count: 8 }
+				{ id: "5115000000000121", type: "item", item: "ad_astra:steel_plate", count: 4 }
 				{ id: "5115000000000122", type: "item", item: "minecraft:coal_block", count: 4 }
 			]
 		}
@@ -162,7 +162,7 @@
 				{ id: "5115000000000711", type: "dimension", dimension: "ad_astra:mars", icon: "ad_astra:mars_stone", title: "Wyląduj na Marsie" }
 				{ id: "5115000000000712", type: "item", item: "ad_astra:raw_ostrum" }
 			]
-			rewards: [{ id: "5115000000000721", type: "item", item: "ad_astra:ostrum_ingot", count: 18 }]
+			rewards: [{ id: "5115000000000721", type: "item", item: "ad_astra:ostrum_ingot", count: 9 }]
 		}
 		{
 			id: "5115000000000800"
@@ -227,7 +227,7 @@
 				{ id: "5115000000000A10", type: "dimension", dimension: "ad_astra:earth_orbit", icon: "ad_astra:launch_pad", title: "Wejdź na orbitę Ziemi" }
 			]
 			rewards: [
-				{ id: "5115000000000A21", type: "item", item: "ad_astra:steel_plate", count: 16 }
+				{ id: "5115000000000A21", type: "item", item: "ad_astra:steel_plate", count: 8 }
 				{ id: "5115000000000A22", type: "item", item: "ad_astra:launch_pad" }
 			]
 		}
@@ -250,6 +250,134 @@
 			rewards: [
 				{ id: "5115000000000B21", type: "item", item: "ad_astra_giselle_addon:oxygen_can", count: 2 }
 				{ id: "5115000000000B22", type: "item", item: "ad_astra:fuel_bucket" }
+			]
+		}
+		{
+			id: "5115000000000C00"
+			x: 5.0d
+			y: 3.0d
+			title: "A jednak jest z sera"
+			description: [
+				"Astronauci tego nie powiedzą, ale w księżycowym kamieniu naprawdę jest ser. Szukaj rudy &6Moon Cheese Ore&r i przepuść ją przez Create Crushing Wheels albo wykop."
+				""
+				"&6Cheese&r syci szybko i nie zajmuje dużo miejsca, więc nadaje się na prowiant."
+				""
+				"Na Księżycu mieszkają też Lunarianie. W wiosce wymienisz z nimi to i owo, a pod ziemią czeka loch."
+			]
+			dependencies: ["5115000000000500"]
+			tasks: [
+				{ id: "5115000000000C10", type: "item", item: "ad_astra:cheese", count: 16L }
+			]
+			rewards: [
+				{ id: "5115000000000C21", type: "item", item: "ad_astra:cheese", count: 16 }
+				{ id: "5115000000000C22", type: "item", item: "minecraft:emerald", count: 6 }
+			]
+		}
+		{
+			id: "5115000000001100"
+			x: 4.0d
+			y: -2.0d
+			title: "Tlen z zapasem"
+			description: [
+				"Zbiornik w skafandrze kończy się w najgorszej chwili. &6Oxygen Can&r nosisz w ekwipunku, a sama dopełnia skafander."
+				""
+				"Napełnisz ją w Oxygen Loaderze, tak jak zbiorniki. Weź dwie na dłuższy spacer."
+				""
+				"Netherytowa wersja mieści znacznie więcej. Jest też ulepszenie do plecaka z Sophisticated Backpacks, które robi to samo."
+			]
+			dependencies: ["5115000000000400"]
+			tasks: [
+				{ id: "5115000000001110", type: "item", item: "ad_astra_giselle_addon:netherite_oxygen_can" }
+			]
+			rewards: [
+				{ id: "5115000000001121", type: "item", item: "ad_astra:space_painting" }
+				{ id: "5115000000001122", type: "item", item: "ad_astra:oxygen_tank", count: 2 }
+			]
+		}
+		{
+			id: "5115000000000D00"
+			x: 8.0d
+			y: 1.5d
+			title: "Drzwi do próżni"
+			description: [
+				"Baza bez drzwi to skafander na cały dzień. &6Airlock&r i &6Steel Sliding Door&r to rozsuwane wrota na kilka bloków, które otworzysz ręką albo sygnałem redstone."
+				""
+				"Postaw dwoje drzwi jedne za drugimi. W małej śluzie między nimi ucieknie najmniej tlenu."
+				""
+				"Tlen rozchodzi się po szczelnym pomieszczeniu. Otwarte drzwi robią z bazy próżnię szybciej, niż myślisz."
+			]
+			dependencies: ["5115000000000A00"]
+			tasks: [
+				{ id: "5115000000000D10", type: "item", item: "ad_astra:airlock" }
+				{ id: "5115000000000D11", type: "item", item: "ad_astra:steel_sliding_door" }
+			]
+			rewards: [
+				{ id: "5115000000000D21", type: "item", item: "ad_astra:steel_plating", count: 16 }
+				{ id: "5115000000000D22", type: "item", item: "ad_astra_giselle_addon:sliding_door_key" }
+			]
+		}
+		{
+			id: "5115000000000E00"
+			x: 8.0d
+			y: -1.5d
+			title: "Kabel przez ścianę"
+			description: [
+				"Prąd i woda muszą jakoś wejść do bazy, a dziura w ścianie wypuszcza tlen. &6Cable Duct&r i &6Fluid Pipe Duct&r to szczelne bloki z przewodem w środku."
+				""
+				"Wstaw je w ścianę, a po obu stronach podłącz kable i rury. Pomieszczenie pozostaje szczelne."
+				""
+				"Oxygen Sensor pokaże sygnałem redstone, czy w danym miejscu da się oddychać. Podłącz do niego lampę przy wejściu."
+			]
+			dependencies: ["5115000000000600"]
+			tasks: [
+				{ id: "5115000000000E10", type: "item", item: "ad_astra:cable_duct" }
+				{ id: "5115000000000E11", type: "item", item: "ad_astra:fluid_pipe_duct" }
+			]
+			rewards: [
+				{ id: "5115000000000E21", type: "item", item: "ad_astra:steel_cable", count: 16 }
+				{ id: "5115000000000E22", type: "item", item: "ad_astra:desh_fluid_pipe", count: 8 }
+			]
+		}
+		{
+			id: "5115000000000F00"
+			x: 10.0d
+			y: 1.5d
+			title: "Najbliżej słońca"
+			description: [
+				"&6Merkury&r leży w zasięgu tej samej rakiety, co Wenus. Bez netherytowego skafandra spłoniesz, zanim zrobisz pierwszy krok."
+				""
+				"Nie ma tam wody ani cienia, za to jest dużo żelaza. Przylecisz, wykopiesz, odlecisz."
+				""
+				"Sprawdź paliwo na powrót przed startem. Tutaj nie kupisz go od nikogo."
+			]
+			dependencies: ["5115000000000800"]
+			tasks: [
+				{ id: "5115000000000F10", type: "dimension", dimension: "ad_astra:mercury", title: "Wyląduj na Merkurym", icon: "ad_astra:mercury_stone" }
+			]
+			rewards: [
+				{ id: "5115000000000F21", type: "item", item: "minecraft:golden_apple", count: 2 }
+				{ id: "5115000000000F22", type: "item", item: "ad_astra:fuel_bucket" }
+			]
+		}
+		{
+			id: "5115000000001000"
+			x: 12.0d
+			y: 0.0d
+			title: "Grawitacja jak w domu"
+			description: [
+				"Skakanie na dziesięć bloków bawi przez godzinę, a potem przeszkadza w budowie. &6Gravity Normalizer&r przywraca ziemską grawitację w wybranym obszarze."
+				""
+				"Potrzebuje prądu. Rozmiar i przesunięcie obszaru ustawisz w oknie, więc jedna maszyna wystarczy na całą bazę."
+				""
+				"Masz tlen, drzwi i ciążenie. Od teraz to nie baza, tylko dom."
+			]
+			dependencies: ["5115000000000900"]
+			tasks: [
+				{ id: "5115000000001010", type: "item", item: "ad_astra_giselle_addon:gravity_normalizer" }
+			]
+			rewards: [
+				{ id: "5115000000001021", type: "item", item: "ad_astra:calorite_plate", count: 8 }
+				{ id: "5115000000001022", type: "item", item: "minecraft:cake" }
 			]
 		}
 	]

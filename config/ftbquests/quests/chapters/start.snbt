@@ -116,7 +116,7 @@
 			dependencies: ["5101000000000500"]
 			tasks: [{ id: "5101000000000610", type: "item", item: "sophisticatedbackpacks:upgrade_base" }, { id: "5101000000000611", type: "item", item: "sophisticatedbackpacks:pickup_upgrade" }]
 			rewards: [
-				{ id: "5101000000000621", type: "item", item: "minecraft:iron_ingot", count: 8 }
+				{ id: "5101000000000621", type: "item", item: "minecraft:iron_ingot", count: 4 }
 				{ id: "5101000000000622", type: "item", item: "sophisticatedbackpacks:stack_upgrade_starter_tier" }
 			]
 		}

@@ -17,19 +17,19 @@ The quests are written in Polish, and so are the chapter file names.
 |---|---|---|---|
 | 01 | `start` (getting started) | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims, Shoppy | 14 |
 | 02 | `jedzenie` (food) | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan, Slice & Dice, Nether's Delight | 12 |
-| 03 | `budowanie` (building) | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure, Design n' Decor, Copycats+, Effortless Building, Elevator Mod, Joy of Painting, Etched | 14 |
+| 03 | `budowanie` (building) | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure, Design n' Decor, Copycats+, Effortless Building, Elevator Mod, Joy of Painting, Etched, Fairy Lights, Clayworks, Decorative Blocks, Create Deco, Valhelsia Furniture, Interiors, Chalk, XercaMusic, Engineer's Decor | 26 |
 | 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons, Create Utilities, Dreams & Desires, Hypertube, Smarter Contraption Storage, Sound of Steam, Railways Navigator, Create Connected, Estrogen, Broken Bad | 41 |
-| 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 13 |
+| 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 28 |
 | 06 | `mekanism` | Mekanism, Generators, Tools, Additions | 30 |
-| 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 12 |
-| 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester, Ars Énergistique, Applied Botanics | 18 |
-| 09 | `automatyzacja` (automation) | Integrated Dynamics and Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked, Integrated Terminals, Dark Utilities, Advanced Peripherals | 14 |
-| 10 | `magia` (magic) | Ars Nouveau with Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 28 |
-| 11 | `swiat_i_walka` (world and combat) | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation, Spirit, Biomancy | 19 |
-| 12 | `kolonie` (colonies) | MineColonies, Domum Ornamentum | 9 |
-| 13 | `statki` (ships) | Valkyrien Skies with Eureka, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork, VS Hose Connectors, Little Logistics | 15 |
-| 14 | `wymiary` (dimensions) | Twilight Forest, Aether, Blue Skies, Deeper and Darker, Enlightend | 20 |
-| 15 | `kosmos` (space) | Ad Astra, Ad Astra Giselle Addon | 11 |
+| 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 27 |
+| 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester, Ars Énergistique, Applied Botanics | 29 |
+| 09 | `automatyzacja` (automation) | Integrated Dynamics and Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked, Integrated Terminals, Dark Utilities, Advanced Peripherals, Engineer's Decor | 28 |
+| 10 | `magia` (magic) | Ars Nouveau with Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus, Ars Creo, Too Many Glyphs | 35 |
+| 11 | `swiat_i_walka` (world and combat) | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation, Spirit, Biomancy, Guard Villagers, Goblin Traders, YUNG's Better Dungeons, YUNG's Better Desert Temples, The Conjurer | 29 |
+| 12 | `kolonie` (colonies) | MineColonies, Domum Ornamentum | 17 |
+| 13 | `statki` (ships) | Valkyrien Skies with Eureka, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork, VS Hose Connectors, Little Logistics, Little Contraptions, More Minecarts | 22 |
+| 14 | `wymiary` (dimensions) | Twilight Forest, Aether, Blue Skies, Deeper and Darker, Enlightend | 25 |
+| 15 | `kosmos` (space) | Ad Astra, Ad Astra Giselle Addon | 17 |
 | 16 | `trofea` (trophies) | the hardest item from each of 20 mods, and the Youngwilcy Star for all of them | 21 |
 
 ## Format
@@ -75,6 +75,7 @@ Any item from a tag: `item: { id: "itemfilters:tag", Count: 1b, tag: { value: "m
 
 - In the middle of a path, give a decent portion of materials for the next quest. The reward should be noticeable, but the player makes the finished item on their own.
 - Work out the amounts from the recipe or structure: give at most what the next quest will really use, so that leftovers do not clutter the inventory.
+- A reward must not settle the next quest right away. Work out what can be made from it: it should cover half of the task at most, and the missing part should take some work, not a single stick.
 - Add something that helps in using what this quest is about: an upgrade, a tool or a second machine, for example a second Inscriber. Instead of speed upgrades, give ones that save or store energy, because the player has little power early on.
 - Do not give worthless things such as cobblestone or plain furnaces, or large amounts of machine blocks that could be used to build walls.
 - A simple quest, especially early on, can give a portion of interesting food. No soups, drinks, ice cream or anything on a stick: eating it must not leave a bowl, bottle or stick behind.

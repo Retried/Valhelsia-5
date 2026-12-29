@@ -102,8 +102,9 @@
 			dependencies: ["5109000000000100"]
 			tasks: [{ id: "5109000000000510", type: "item", item: "fluxnetworks:flux_dust" }]
 			rewards: [
-				{ id: "5109000000000521", type: "item", item: "fluxnetworks:flux_core", count: 4 }
+				{ id: "5109000000000521", type: "item", item: "fluxnetworks:flux_core" }
 				{ id: "5109000000000522", type: "item", item: "fluxnetworks:flux_configurator" }
+				{ id: "5109000000000523", type: "item", item: "minecraft:obsidian", count: 8 }
 			]
 		}
 		{
@@ -147,7 +148,7 @@
 				{ id: "5109000000000712", type: "item", item: "integrateddynamics:crystalized_menril_block" }
 			]
 			rewards: [
-				{ id: "5109000000000721", type: "item", item: "integrateddynamics:crystalized_menril_chunk", count: 14 }
+				{ id: "5109000000000721", type: "item", item: "integrateddynamics:crystalized_menril_chunk", count: 4 }
 				{ id: "5109000000000722", type: "item", item: "integrateddynamics:wrench" }
 			]
 		}
@@ -216,7 +217,7 @@
 			dependencies: ["5109000000000100"]
 			tasks: [{ id: "5109000000000A10", type: "item", item: "computercraft:computer_normal" }]
 			rewards: [
-				{ id: "5109000000000A21", type: "item", item: "minecraft:iron_ingot", count: 7 }
+				{ id: "5109000000000A21", type: "item", item: "computercraft:cable", count: 8 }
 				{ id: "5109000000000A22", type: "item", item: "computercraft:disk_drive" }
 				{ id: "5109000000000A23", type: "item", item: "computercraft:disk" }
 			]
@@ -303,6 +304,319 @@
 			rewards: [
 				{ id: "5109000000000E21", type: "item", item: "advancedperipherals:geo_scanner" }
 				{ id: "5109000000000E22", type: "item", item: "computercraft:monitor_normal" }
+			]
+		}
+		{
+			id: "5109000000000F00"
+			x: 6.0d
+			y: -3.0d
+			title: "Router buduje i burzy"
+			description: [
+				"&6Breaker Module&r niszczy blok obok routera, a &6Placer Module&r stawia go z powrotem. Dwa moduły i generator bruku gotowy."
+				""
+				"Breaker robi się z pustego modułu i kilofa. Moduł zapamiętuje jego moc i zaklęcia, więc użyj kilofa z Fortune albo Silk Touch, jeśli taki masz."
+				""
+				"Kierunek ustawiasz w oknie modułu, a kolejność modułów w routerze to kolejność pracy."
+			]
+			dependencies: ["5109000000000300"]
+			tasks: [
+				{ id: "5109000000000F10", type: "item", item: "modularrouters:breaker_module" }
+				{ id: "5109000000000F11", type: "item", item: "modularrouters:placer_module" }
+			]
+			rewards: [
+				{ id: "5109000000000F21", type: "item", item: "modularrouters:speed_upgrade", count: 4 }
+				{ id: "5109000000000F22", type: "item", item: "modularrouters:augment_core", count: 2 }
+			]
+		}
+		{
+			id: "5109000000001000"
+			x: 8.0d
+			y: -3.0d
+			title: "Przez cały świat"
+			description: [
+				"&6Sender Module Mk2&r wyśle przedmiot do skrzyni oddalonej o kilkadziesiąt bloków. &6Mk3&r nie zna odległości i działa nawet między wymiarami."
+				""
+				"Cel zapisujesz, klikając skrzynię modułem z wciśniętym Shiftem. Skrzynia po drugiej stronie musi leżeć we wczytanym chunku."
+				""
+				"Na końcu tej drogi jest &6Player Module&r. Łączy router z twoim ekwipunkiem i dorzuca ci strzały albo jedzenie w środku walki."
+			]
+			dependencies: ["5109000000000F00"]
+			tasks: [
+				{ id: "5109000000001010", type: "item", item: "modularrouters:sender_module_2" }
+				{ id: "5109000000001011", type: "item", item: "modularrouters:sender_module_3" }
+			]
+			rewards: [
+				{ id: "5109000000001021", type: "item", item: "modularrouters:stack_upgrade", count: 4 }
+				{ id: "5109000000001022", type: "item", item: "modularrouters:range_up_augment", count: 4 }
+			]
+		}
+		{
+			id: "5109000000001100"
+			x: 6.0d
+			y: -1.5d
+			title: "Nie tylko przedmioty"
+			description: [
+				"Router umie więcej, niż mówi jego nazwa. &6Fluid Module&r przelewa płyny między zbiornikami i nabiera je prosto ze świata."
+				""
+				"&6Energy Upgrade&r daje routerowi baterię, a &6Energy Output Module&r oddaje z niej prąd sąsiedniej maszynie."
+				""
+				"Do pracy z płynami połóż w buforze routera wiadro albo inny pojemnik."
+			]
+			dependencies: ["5109000000000300"]
+			tasks: [
+				{ id: "5109000000001110", type: "item", item: "modularrouters:fluid_module" }
+				{ id: "5109000000001111", type: "item", item: "modularrouters:energy_upgrade" }
+				{ id: "5109000000001112", type: "item", item: "modularrouters:energy_output_module" }
+			]
+			rewards: [
+				{ id: "5109000000001121", type: "item", item: "modularrouters:fluid_upgrade", count: 4 }
+				{ id: "5109000000001122", type: "item", item: "modularrouters:energy_upgrade", count: 2 }
+			]
+		}
+		{
+			id: "5109000000001300"
+			x: 6.0d
+			y: 1.25d
+			title: "Sieć, która patrzy"
+			description: [
+				"Czytniki zamieniają świat w zmienne. &6Entity Reader&r wie, co stoi na sąsiednim bloku, a Inventory Reader policzy przedmioty w skrzyni."
+				""
+				"Zapisz odczyt na karcie Variable i włóż ją do &6Redstone Writera&r. Lampa zapali się wtedy, gdy zmienna jest prawdą."
+				""
+				"Porównania i warunki układasz w Logic Programmerze. Od prostego „czy skrzynia jest pełna” dojdziesz do całej sterowni."
+			]
+			dependencies: ["5109000000000800"]
+			tasks: [
+				{ id: "5109000000001310", type: "item", item: "integrateddynamics:part_redstone_writer" }
+				{ id: "5109000000001311", type: "item", item: "integrateddynamics:part_entity_reader" }
+			]
+			rewards: [
+				{ id: "5109000000001321", type: "item", item: "integrateddynamics:variable", count: 8 }
+				{ id: "5109000000001322", type: "item", item: "integrateddynamics:part_redstone_reader" }
+			]
+		}
+		{
+			id: "5109000000001400"
+			x: 8.0d
+			y: 1.25d
+			title: "Żywica bez skakania"
+			description: [
+				"Koniec ze skakaniem po Squeezerze. &6Mechanical Squeezer&r wyciska żywicę z menrilu na prąd, a &6Mechanical Drying Basin&r suszy ją w kryształy."
+				""
+				"Oba potrzebują baterii &6Energy Battery&r w przepisie i energii w pracy. Przyjmą ją z dowolnego kabla."
+				""
+				"Podłącz je do sieci z importerem i eksporterem, a kryształy będą czekały w skrzyni."
+			]
+			dependencies: ["5109000000001300"]
+			tasks: [
+				{ id: "5109000000001410", type: "item", item: "integrateddynamics:mechanical_squeezer" }
+				{ id: "5109000000001411", type: "item", item: "integrateddynamics:mechanical_drying_basin" }
+			]
+			rewards: [
+				{ id: "5109000000001421", type: "item", item: "integrateddynamics:crystalized_menril_block", count: 4 }
+				{ id: "5109000000001422", type: "item", item: "integrateddynamics:menril_sapling", count: 2 }
+			]
+		}
+		{
+			id: "5109000000001500"
+			x: 10.0d
+			y: 3.0d
+			title: "Rzemiosło bez rąk"
+			description: [
+				"&6Crafting Interface&r zna przepisy i zleca je maszynom. Przystaw go do Crafting Table albo pieca, a przepis podaj na karcie Variable z Logic Programmera."
+				""
+				"&6Crafting Writer&r zamawia przedmiot, gdy zmienna jest prawdą, na przykład gdy w skrzyni zostało mało desek."
+				""
+				"Postęp zleceń pokaże &6Crafting Jobs Terminal&r. Jeśli czegoś brakuje, zaznaczy to na czerwono."
+			]
+			dependencies: ["5109000000000C00"]
+			tasks: [
+				{ id: "5109000000001510", type: "item", item: "integratedcrafting:part_crafting_writer" }
+				{ id: "5109000000001511", type: "item", item: "integratedterminals:part_terminal_crafting_job" }
+			]
+			rewards: [
+				{ id: "5109000000001521", type: "item", item: "integrateddynamics:variable_transformer_output", count: 2 }
+				{ id: "5109000000001522", type: "item", item: "integrateddynamics:variable_transformer_input", count: 2 }
+				{ id: "5109000000001523", type: "item", item: "integrateddynamics:variable", count: 8 }
+			]
+		}
+		{
+			id: "5109000000001600"
+			x: 10.0d
+			y: 1.5d
+			title: "Terminal w plecaku"
+			description: [
+				"&6Portable Storage Terminal&r pokazuje to samo okno, co terminal na ścianie, tylko z ręki."
+				""
+				"Najpierw połącz go z siecią. Kliknij nim &6Omni-Directional Connector&r podłączony do kabla, a terminal zapamięta jego grupę."
+				""
+				"Działa w każdej części świata, dopóki chunk z siecią jest wczytany."
+			]
+			dependencies: ["5109000000000C00"]
+			tasks: [
+				{ id: "5109000000001610", type: "item", item: "integratedterminals:terminal_storage_portable" }
+				{ id: "5109000000001611", type: "item", item: "integrateddynamics:part_connector_omni_directional" }
+			]
+			rewards: [
+				{ id: "5109000000001621", type: "item", item: "integrateddynamics:invisible_light", count: 8 }
+				{ id: "5109000000001622", type: "item", item: "integrateddynamics:part_static_light_panel", count: 2 }
+			]
+		}
+		{
+			id: "5109000000001700"
+			x: 8.0d
+			y: 4.5d
+			title: "Kabel, który kopie"
+			description: [
+				"&6World Block Importer&r niszczy blok przed sobą i wciąga go do sieci. &6World Block Exporter&r stawia bloki z magazynu."
+				""
+				"Zmienną ustawisz dokładnie, co wolno ruszyć, na przykład tylko dojrzałą pszenicę. Tego zwykły kabel z filtrem nie potrafi."
+				""
+				"Przepis zużywa diamentowe kilofy, więc przygotuj dwa zniszczone, które i tak leżą w skrzyni."
+			]
+			dependencies: ["5109000000000900"]
+			tasks: [
+				{ id: "5109000000001710", type: "item", item: "integratedtunnels:part_importer_world_block" }
+				{ id: "5109000000001711", type: "item", item: "integratedtunnels:part_exporter_world_block" }
+			]
+			rewards: [
+				{ id: "5109000000001721", type: "item", item: "integratedtunnels:part_importer_world_item" }
+				{ id: "5109000000001722", type: "item", item: "integratedtunnels:part_exporter_world_item" }
+				{ id: "5109000000001723", type: "item", item: "integrateddynamics:variable", count: 4 }
+			]
+		}
+		{
+			id: "5109000000001800"
+			x: 6.0d
+			y: 5.0d
+			title: "Żółw, który nie zasypia"
+			description: [
+				"Turtle staje w połowie tunelu, gdy odejdziesz za daleko. Załóż mu &6Chunk Controller&r, a sam utrzyma wczytany teren wokół siebie."
+				""
+				"Ulepszenie zakładasz w Crafting Table albo komendą &6turtle.equipLeft&r, gdy leży w wybranym slocie."
+				""
+				"Od teraz górnik pracuje także wtedy, gdy zwiedzasz inny wymiar. Pilnuj tylko, żeby nie zabrakło mu paliwa."
+			]
+			dependencies: ["5109000000000B00"]
+			tasks: [
+				{ id: "5109000000001810", type: "item", item: "advancedperipherals:chunk_controller" }
+			]
+			rewards: [
+				{ id: "5109000000001821", type: "item", item: "minecraft:coal_block", count: 8 }
+				{ id: "5109000000001822", type: "item", item: "advancedperipherals:end_automata_core" }
+			]
+		}
+		{
+			id: "5109000000001900"
+			x: 2.0d
+			y: 7.0d
+			title: "Biuro w pikselach"
+			description: [
+				"&6Pocket Computer&r mieści się w kieszeni i uruchamia te same programy. Z modemem steruje bazą z daleka."
+				""
+				"&6Printer&r drukuje kartki i całe książki, a &6Speaker&r gra dźwięki i pliki z internetu. Wpisz &6speaker play&r i adres nagrania w formacie DFPWM."
+				""
+				"Komputery widzą urządzenia, które ich dotykają. Dalsze połączysz przewodem Networking Cable i modemami."
+			]
+			dependencies: ["5109000000000A00"]
+			tasks: [
+				{ id: "5109000000001910", type: "item", item: "computercraft:pocket_computer_normal" }
+				{ id: "5109000000001911", type: "item", item: "computercraft:printer" }
+				{ id: "5109000000001912", type: "item", item: "computercraft:speaker" }
+			]
+			rewards: [
+				{ id: "5109000000001921", type: "item", item: "computercraft:monitor_normal", count: 6 }
+				{ id: "5109000000001922", type: "item", item: "computercraft:wired_modem", count: 3 }
+			]
+		}
+		{
+			id: "5109000000001A00"
+			x: 6.0d
+			y: 6.5d
+			title: "Komputer z dostępem do magazynu"
+			description: [
+				"&6ME Bridge&r wpina komputer w sieć Applied Energistics. Program sprawdzi zapasy, wyda przedmiot i zleci wytwarzanie."
+				""
+				"&6Inventory Manager&r zajrzy do twojego ekwipunku. Potrzebuje karty &6Memory Card&r, którą najpierw podpiszesz, klikając ją w ręce."
+				""
+				"Pusty sklep z monitorem, który sam wydaje towar? Od tego questa to tylko kwestia programu."
+			]
+			dependencies: ["5109000000000E00"]
+			tasks: [
+				{ id: "5109000000001A10", type: "item", item: "advancedperipherals:me_bridge" }
+				{ id: "5109000000001A11", type: "item", item: "advancedperipherals:inventory_manager" }
+			]
+			rewards: [
+				{ id: "5109000000001A21", type: "item", item: "advancedperipherals:memory_card" }
+				{ id: "5109000000001A22", type: "item", item: "advancedperipherals:energy_detector" }
+				{ id: "5109000000001A23", type: "item", item: "computercraft:cable", count: 16 }
+			]
+		}
+		{
+			id: "5109000000001B00"
+			x: 0.0d
+			y: -4.5d
+			title: "Kto tędy przejdzie"
+			description: [
+				"Filtry z Dark Utilities wyglądają jak ściana, a przepuszczają tylko wybranych. Przez &6Player Filter&r przejdziesz ty, a zombie już nie."
+				""
+				"&6Animal Filter&r działa na zwierzęta, a w EMI znajdziesz podobne na wieśniaków, dzieci, nieumarłych i pająki."
+				""
+				"Połącz je z płytkami, które popychają moby. Zagroda zacznie sama rozdzielać zwierzęta."
+			]
+			dependencies: ["5109000000000D00"]
+			tasks: [
+				{ id: "5109000000001B10", type: "item", item: "darkutils:filter_player" }
+				{ id: "5109000000001B11", type: "item", item: "darkutils:filter_animal" }
+			]
+			rewards: [
+				{ id: "5109000000001B21", type: "item", item: "darkutils:filter_child", count: 4 }
+				{ id: "5109000000001B22", type: "item", item: "darkutils:charm_sleep" }
+			]
+		}
+		{
+			id: "5109000000001C00"
+			x: 0.0d
+			y: 2.5d
+			title: "Lepsze lejki i podajniki"
+			description: [
+				"&6Factory Hopper&r z Engineer's Decor zbiera przedmioty z obszaru do dziewięciu na dziewięć bloków. Zasięg, tempo i wielkość porcji ustawiasz w oknie."
+				""
+				"&6Factory Placer&r stawia bloki i sadzi rośliny, a &6Small Block Breaker&r niszczy to, co stoi przed nim. Razem zrobią prostą farmę bez Redstone."
+				""
+				"Breaker pracuje szybciej, gdy dasz mu prąd. Bez prądu też działa, tylko powoli."
+			]
+			dependencies: ["5109000000000100"]
+			tasks: [
+				{ id: "5109000000001C10", type: "item", item: "engineersdecor:factory_hopper" }
+				{ id: "5109000000001C11", type: "item", item: "engineersdecor:factory_placer" }
+				{ id: "5109000000001C12", type: "item", item: "engineersdecor:small_block_breaker" }
+			]
+			rewards: [
+				{ id: "5109000000001C21", type: "item", item: "engineersdecor:small_tree_cutter" }
+				{ id: "5109000000001C22", type: "item", item: "minecraft:bone_meal", count: 16 }
+			]
+		}
+		{
+			id: "5109000000001D00"
+			x: -2.0d
+			y: 0.0d
+			title: "Rury bez prądu"
+			description: [
+				"&6Pipe&r z Quark to najprostszy transport w paczce. Przedmioty z lejka popłyną nią do najbliższej skrzyni, bez prądu i bez okien."
+				""
+				"Sygnał redstone zamyka rurę, więc zrobisz z niej zawór. Bez skrzyni na końcu przedmioty wypadną na ziemię."
+				""
+				"&6Chute&r to drewniany lejek bez pamięci. Tylko zrzuca rzeczy w dół, za to nie kosztuje ani grama żelaza."
+			]
+			dependencies: ["5109000000000100"]
+			tasks: [
+				{ id: "5109000000001D10", type: "item", item: "quark:pipe", count: 6L }
+				{ id: "5109000000001D11", type: "item", item: "quark:chute" }
+			]
+			rewards: [
+				{ id: "5109000000001D21", type: "item", item: "minecraft:comparator" }
+				{ id: "5109000000001D22", type: "item", item: "quark:pipe", count: 12 }
 			]
 		}
 	]
