@@ -20,6 +20,7 @@ public enum Fix {
     FANCY_MENU("fancymenufix", "fancymenu"),
     FERRITE_CORE(null, "ferritecore"),
     FLUID_TOOLTIP(null, "nitrogen_internals", "jei"),
+    HARVESTER(null, "create"),
     HYPERTUBE_SHIPS(null, "create_hypertube", "valkyrienskies"),
     MEKANISM(null, "mekanism"),
     MEMORY_LEAK("leakfix"),
