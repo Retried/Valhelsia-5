@@ -32,6 +32,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **Immersive Aircraft 0.7.11.** Arrows shot by the Heavy Crossbow cannot be picked up, because one arrow gives two shots.
 - **FramedBlocks 6.8.6.** A blueprint with two equal camos takes 2 items instead of 64.
 - **Ensorcellation 4.3.1.** Soulbound items wait for the respawn outside the inventory of the dead player.
+- **Create 0.5.1.i.** On a contraption, a Toolbox no longer crashes the server after a restart when Smarter Contraption Storage is installed, a Quark Crate keeps its items after a restart, and items no longer vanish in a Tetra workbench or a PneumaticCraft Programmable Controller.
 - **Create Utilities 0.3.0.** Taking apart a contraption on a chest minecart no longer deletes the items in the minecart. Items moved into a Void Chest with shift-click are saved.
 - **Smarter Contraption Storage 1.3.2.** Items collected into empty Storage Drawers stay after the contraption is taken apart, compacting drawers keep their full capacity, and the Sophisticated Backpacks magnet no longer duplicates items. Keep `AutoDumping = false` in the config of that mod: it can delete fluids and empty buckets, and this fix does not cover it.
 - **Create: Dreams n' Desires 1.2c.** Players can break blocks on a dedicated server again, a Giant Gear on a chunk border no longer freezes world loading, and a Brass Gearbox no longer crashes the client. Also fixes the Modular Drill heads and its missing model, the Excavation Drill, Deforester Saw, Block Zapper, Jetpack and Item Stockpile.

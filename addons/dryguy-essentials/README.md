@@ -23,7 +23,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Effortless Building](docs/effortlessbuilding.md) | tryb budowania nie wyłącza gry przy części bloków | Effortless Building 3.5 | gracz |
 | [FerriteCore](docs/ferritecore.md) | zmiany z nowszych wersji: mniej pamięci, szybsze modele, poprawne błędy | FerriteCore 5.0.3 | obie strony |
 | [Drobne poprawki](docs/smallfixes.md) | mniej duplikacji przedmiotów, dwie awarie mniej i mniejsze obciążenie serwera | AE2WTLib, Atmospheric, ME Requester, Farmer's Delight, Immersive Aircraft, FramedBlocks, Ensorcellation, Create: Connected, Windswept, Malum, Create Big Cannons, Rechiseled, Jade Addons, More Minecarts | obie strony |
-| [Magazyny na kontrapcjach](docs/contraptionstorage.md) | rzeczy na konstrukcjach Create nie znikają i się nie powielają | Create Utilities 0.3.0, Smarter Contraption Storage 1.3.2 | świat |
+| [Magazyny na kontrapcjach](docs/contraptionstorage.md) | rzeczy na konstrukcjach Create nie znikają i się nie powielają, a skrzynka Toolbox nie wywraca serwera | Create 0.5.1.i, Quark, Tetra, PneumaticCraft, Create Utilities 0.3.0, Smarter Contraption Storage 1.3.2 | świat |
 | [Dreams & Desires](docs/dreamsdesires.md) | gracze mogą niszczyć bloki na serwerze, świat się nie zawiesza, wiertła i narzędzia działają | Create: Dreams & Desires 1.2c | obie strony |
 | [Harvester i uprawy](docs/harvester.md) | Mechanical Harvester zbiera sześć roślin z modów, które wcześniej omijał lub niszczył | Create 0.5.1 | świat |
 | [Rury na statkach](docs/hypertubeships.md) | jazda rurą, kamera i wylot obracają się razem ze statkiem | Create Hypertube 0.6.0, Valkyrien Skies 2.4.x | obie strony |

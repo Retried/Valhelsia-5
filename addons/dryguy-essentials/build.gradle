@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.12.0'
+version = '1.13.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -75,6 +75,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:neapolitan-382016:4783978')
     compileOnly fg.deobf('curse.maven:open-parties-and-claims-636608:9927797')
     compileOnly fg.deobf('curse.maven:pneumaticcraft-repressurized-281849:5280236')
+    compileOnly fg.deobf('curse.maven:quark-243121:4812006')
     compileOnly fg.deobf('curse.maven:rechiseled-558998:10293223')
     compileOnly fg.deobf('curse.maven:selene-499980:5567102')
     compileOnly fg.deobf('curse.maven:smartercontraptionstorage-1050582:6624364')

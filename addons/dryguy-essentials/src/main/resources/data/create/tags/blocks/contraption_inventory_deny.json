@@ -1,0 +1,6 @@
+{
+  "values": [
+    {"id": "pneumaticcraft:programmable_controller", "required": false},
+    {"id": "tetra:basic_workbench", "required": false}
+  ]
+}
