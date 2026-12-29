@@ -480,7 +480,7 @@ hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
 [[files]]
 file = "config/openloader/data/Log Fixes/pack.mcmeta"
-hash = "04d8f06572855a9045eac51f3b45c5e1431c5e8ad01c5f2a4401140b699655f8"
+hash = "39054c27d7c178dfed5f63e46775fb956ac53d4a2344ae50086c47d08a03f070"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/aether/sounds.json"
@@ -505,6 +505,10 @@ hash = "7b69d3b53c509cb20260381ade86ced9cf40dc1fd16e467814bcfa1db33ec922"
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/ars_nouveau/models/item/temporary_block.json"
 hash = "1c1d7a2333abad683ffa24e63d811d1ba2586f0557393db6b1e0caeea1a25b07"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/betterjukebox/textures/block/blue_skies/defying_starlight.png"
+hash = "9b96d24fa1b3ebb2a5922a6e376dbccfb533d6749c2a0f9a236a5b7e552d388c"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/carpeted/models/block/label.json"
@@ -840,6 +844,18 @@ hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/autumnity/swirl.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/biomancy/mascot_accent.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/biomancy/mascot_base.png"
+hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/supplementaries/textures/entity/flags/biomancy/mascot_outline.png"
 hash = "9aefa61408bb18ebfdb56547a09ec8556de898cfa226b47a6fe13f57eb962e0c"
 
 [[files]]
@@ -3051,7 +3067,7 @@ hash = "655fadf445076699d8855d9741b7c6524f880a2867e3f5df9a14a5c9e0dab6d4"
 
 [[files]]
 file = "config/simple-rpc/simple-rpc.toml"
-hash = "81f90934f07ec7e3de8176cec79fc78da5cc518b4bf0a150501f0b3ce973db74"
+hash = "34dd5724e5d64ada06c985dd21eb589fc07b66aa841757ad018d48aca9259a1c"
 
 [[files]]
 file = "config/simplebackups-common.toml"
@@ -4418,8 +4434,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.15.0.jar"
-hash = "2e84c56b0d45e88706a7dd97bd790105dc5afd9985478949029bac33f24ec127"
+file = "mods/dryguy_essentials-1.16.0.jar"
+hash = "abb0009c86ca97f682fa8438e6b1a9a7a2d3b8ec5f669d5b37c7eaa9b063536c"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"

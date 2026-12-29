@@ -66,6 +66,10 @@
         "path": "^recipes/stonecutting/metals/iron/(bolt|screw)\\.json$"
       },
       {
+        "namespace": "^createbb$",
+        "path": "^recipes/misc/smelt_(copper|zinc)_dust\\.json$"
+      },
+      {
         "namespace": "^minecraft$",
         "path": "^tags/blocks/fan_transparent\\.json$"
       }
