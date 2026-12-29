@@ -6,8 +6,10 @@ import net.minecraftforge.fml.loading.LoadingModList;
 /** The parts of this mod. Each one works only with the mods it needs and does nothing without them. */
 public enum Fix {
     BACKUP("backupfix", "simplebackups"),
+    BACKTANK_INFO(null, "jadeaddons", "create"),
     BLUEPRINT(null, "framedblocks"),
     CANNON_CLAIMS(null, "createbigcannons", "openpartiesandclaims"),
+    CHISELING_PAGE(null, "emi", "rechiseled"),
     CHUNK_SENDING(null, "chunksending"),
     CONTRAPTION_STORAGE(null, "smartercontraptionstorage"),
     COOKING_POT(null, "farmersdelight"),
@@ -22,6 +24,7 @@ public enum Fix {
     FERRITE_CORE(null, "ferritecore"),
     FLUID_TOOLTIP(null, "nitrogen_internals", "jei"),
     HARVESTER(null, "create"),
+    HOLO_REMOTE(null, "moreminecarts"),
     HYPERTUBE_SHIPS(null, "create_hypertube", "valkyrienskies"),
     MALUM_PARTICLES(null, "malum", "lodestone"),
     MEKANISM(null, "mekanism"),
@@ -34,6 +37,7 @@ public enum Fix {
     PISTONS(null, "quark"),
     PNEUMATICCRAFT(null, "pneumaticcraft"),
     REQUESTER(null, "merequester"),
+    SHIP_CANNONS(null, "createbigcannons", "valkyrienskies"),
     SHIP_CLAIMS(null, "valkyrienskies", "openpartiesandclaims"),
     SHIP_DELETION(null, "valkyrienskies"),
     SHIP_MENUS(null, "valkyrienskies"),
