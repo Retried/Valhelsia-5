@@ -1,6 +1,12 @@
 # Magazyny na kontrapcjach
 
-Poprawki dwóch dodatków do Create. Bez nich można stracić albo powielić przedmioty. Działają w grze jednoosobowej i na serwerze.
+Poprawki Create i dwóch dodatków do niego. Bez nich można stracić albo powielić przedmioty. Działają w grze jednoosobowej i na serwerze.
+
+## Create 0.5.1.i z innymi modami (`mountedstorage`)
+
+- **Toolbox ze Smarter Contraption Storage:** po ponownym wczytaniu świata zmiana zawartości skrzynki narzędziowej na konstrukcji albo rozłożenie tej konstrukcji powodowało błąd, który wywraca serwer. Teraz skrzynka działa normalnie.
+- **Crate z Quarka:** po ponownym wczytaniu świata konstrukcja nie widziała rzeczy w skrzyni, a rozłożenie kasowało pierwszy stos. Teraz zawartość zostaje, także ta zmieniona w trakcie ruchu.
+- **Stół Tetry (`tetra:basic_workbench`) i Programmable Controller z PneumaticCraft:** konstrukcja wkładała do nich zebrane rzeczy, a po rozłożeniu te rzeczy znikały. Teraz te bloki nie są magazynem konstrukcji. To, co było w nich wcześniej, zostaje. Kolejne takie bloki można dopisać do tagu `create:contraption_inventory_deny`.
 
 ## Create Utilities 0.3.0 (`voidstorage`)
 

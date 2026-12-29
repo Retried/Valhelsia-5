@@ -30,6 +30,7 @@ public enum Fix {
     MEKANISM(null, "mekanism"),
     MEMORY_LEAK("leakfix"),
     MILK_CAULDRON(null, "windswept", "neapolitan"),
+    MOUNTED_STORAGE(null, "create"),
     MULTIBLOCK_LIST("multiblocklistfix", "immersiveengineering"),
     OLD_PLANTS("environmentalfix", "environmental"),
     OLD_WORLD("oldworldfix", "terrablender", "blueprint", "atmospheric", "environmental"),
