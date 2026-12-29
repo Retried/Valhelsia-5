@@ -30,6 +30,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Statki i działa na zajętym terenie](docs/shipclaims.md) | obcy nie rozbije ani nie okradnie statku nad cudzym terenem, a działa nie przebiją jego ścian | Open Parties and Claims 0.34.x, Valkyrien Skies 2.4.12, Create Big Cannons 5.6.0 | świat |
 | [Okna maszyn na statkach](docs/shipmenus.md) | okna kilku modów nie zamykają się od razu po otwarciu na statku | Valkyrien Skies 2.4.12, Engineer's Decor, Create Big Cannons, Immersive Petroleum | obie strony |
 | [Tłoki Quarka](docs/pistons.md) | tłoki nie rozrywają maszyn z wielu bloków ani bloków przypisanych do miejsca | Quark 3.4-418 | świat |
+| [Toolgun w survivalu](docs/vmodsurvival.md) | Toolgun nie działa na cudzym terenie ani na duże odległości | VMod 1.9.1, Valkyrien Skies 2.4.12 | świat |
 | [Znikanie pojazdów i statków](docs/shipdeletion.md) | usunięty pojazd z gąsienicami nie zawiesza świata | Valkyrien Skies 2.4.12 | świat |
 | [Chunki po teleporcie](docs/chunksending.md) | gracz nie dostaje chunków z wymiaru, z którego właśnie wyszedł | Chunk Sending 2.8 | świat |
 | [Opisy płynów z Aethera](docs/fluidtooltip.md) | opisy płynów w EMI i JEI działają z nowszym JEI | Aether (biblioteka Nitrogen 1.0.7), JEI od 11.81 | gracz |

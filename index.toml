@@ -35,6 +35,14 @@ file = "config/Smarter_Contraption_Storage.toml"
 hash = "76858ce8ced570a1d4d05fdd6630f434ef3e0543df5531d484d9bf0660724a35"
 
 [[files]]
+file = "config/VModData/ServerLimits.json"
+hash = "cd922b05c988b64094c7379d97c0bd205a64dbdd4e34f0f934a54cc9b8ac934e"
+
+[[files]]
+file = "config/VModData/role_data.json"
+hash = "734b6a2a778b7becdbcab90b67c2e91600a6afd4e19379e2d49a5dbf5a740f69"
+
+[[files]]
 file = "config/advancementplaques-common.toml"
 hash = "6423bfc2779a45c078da478c2b62ff025739ff3cc252113819d34b4485f57327"
 
@@ -3328,7 +3336,7 @@ hash = "bcfccc2818ed462ceebd776a6cbe9233beb81677c2cf9170a7a57628e57680dc"
 
 [[files]]
 file = "kubejs/assets/valhelsia/lang/en_us.json"
-hash = "167e2331de92a13944fc446eb3cacebbc0bcf3bdcd2c7999a4238115117bce6b"
+hash = "3c99b9dd409f8bc6417b78d8bf55f667636a54f85deb805fca42dd95fb7761b9"
 
 [[files]]
 file = "kubejs/assets/valhelsia/tips/abacus.json"
@@ -3540,7 +3548,7 @@ hash = "1ecae4d08b0bdeacf62ad3fb73cc885645b725b504b8599f00f6c5c2bd49f079"
 
 [[files]]
 file = "kubejs/client_scripts/item_tooltip.js"
-hash = "0a8fe3d4dedea91eadb11380e57f1103d50784049cef9bf7c2b46df326673bb8"
+hash = "e716abb42447eec71a2ab9fe7562deacaa07912f34af85f2054dec888d09b4ee"
 
 [[files]]
 file = "kubejs/client_scripts/jei_blacklist.js"
@@ -3636,7 +3644,7 @@ hash = "a37ba5268efd18903ec377d95b9c67efcac4365564d068ad9c8edb9de36e23ea"
 
 [[files]]
 file = "kubejs/server_scripts/loot_tables/blocks.js"
-hash = "5b3f7c982f428c7638d05b37cec369a568ed2351d3001a04f49f591c6620afb1"
+hash = "9bc3499b5c431d2287a7666306bf7d2d42a2ab5bbe3ce6b97f5b49976eb41980"
 
 [[files]]
 file = "kubejs/server_scripts/loot_tables/chests.js"
@@ -3660,7 +3668,7 @@ hash = "28c93fca5f88b6892f1ab5c88e54e182d8f1f9b5ff6c8166073d9303c95871bc"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create.js"
-hash = "7c77d430c7ba3da4733dd674d639f0e0f9376ecef08a656b9c562a57be56d46d"
+hash = "b1b01e7a347e09d664de9dc84c156e832c66e3c5c5ea6e2d843b1c17f7c76d21"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/crushing.js"
@@ -3708,7 +3716,7 @@ hash = "729775aef561f75c2b518a90a82c7b2525cb9026759fcaf3023e6dd37dfec8df"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
-hash = "4f741c94311b75e860c0ad376509607fcc7d310747115ee5b4b81392dfe6d1ae"
+hash = "2cedf0db2bd6967907f9ed1bd9abedadae37b6df11743f8fe92a7cb4ef793aa1"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/smelting.js"
@@ -4356,8 +4364,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.10.0.jar"
-hash = "3a68ca3ce6333d85b65b7babc8896ef6eb29138919bbfe356a02c387ee4c02e8"
+file = "mods/dryguy_essentials-1.11.0.jar"
+hash = "6ff7705c531b2d9524f2308eed29bb5c2d4b7650f7b73fa831a56635adb3c870"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"

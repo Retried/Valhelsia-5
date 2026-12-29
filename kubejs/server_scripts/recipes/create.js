@@ -94,6 +94,22 @@ ServerEvents.recipes(event => {
     B: 'create:blaze_cake',
   }).id(`${ID_PREFIX}mechanical_crafting/fan_seething_catalyst`);
 
+  // VMod. What the toolgun may do in survival is set in config/VModData and in Dryguy Essentials.
+  event.recipes.create.mechanical_crafting('the_vmod:toolgun', [
+    ' SSSS',
+    'NMXMR',
+    ' EH  ',
+    ' N   '
+  ], {
+    S: 'create:sturdy_sheet',
+    N: '#forge:ingots/netherite',
+    M: 'create:precision_mechanism',
+    X: 'minecraft:nether_star',
+    R: 'create:rope_pulley',
+    E: 'create:electron_tube',
+    H: 'create:mechanical_piston',
+  }).id(`${ID_PREFIX}mechanical_crafting/toolgun`);
+
   // Mixing
   event.recipes.create.mixing([Fluid.of('minecraft:milk 250')], [Fluid.of('minecraft:water 250'), '#modpack:nuts']).heated().id(`${ID_PREFIX}mixing/milk_from_nuts`);
   event.recipes.create.mixing([Fluid.of('immersiveengineering:phenolic_resin 250')], [Fluid.of('immersiveengineering:acetaldehyde 250'), 'darkerdepths:resin']).heated().id(`${ID_PREFIX}mixing/phenolic_resin_from_resin`);

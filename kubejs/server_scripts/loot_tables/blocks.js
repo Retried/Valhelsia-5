@@ -45,5 +45,8 @@ ServerEvents.blockLootTables(event => {
       pool.addCondition({condition: 'minecraft:inverted', term: SILK_TOUCH_CONDITION});
     });
   });
-  
+
+  // VMod has no loot table for it, so the block would be lost when broken.
+  event.addSimpleBlock('the_vmod:simple_messager');
+
 });

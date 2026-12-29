@@ -1,0 +1,18 @@
+{
+  "rolesPermissions": {
+    "default": [
+      "Allow ConnectionMode",
+      "Allow RopeMode",
+      "Allow HydraulicsMode",
+      "Allow PhysRopeMode",
+      "Allow SliderMode",
+      "Allow SyncRotation",
+      "Allow StripMode",
+      "Allow Removal of Last VEntity"
+    ]
+  },
+  "playersRoles": {},
+  "allRoles": [
+    "default"
+  ]
+}

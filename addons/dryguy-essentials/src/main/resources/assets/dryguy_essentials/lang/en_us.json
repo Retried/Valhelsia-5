@@ -1,4 +1,7 @@
 {
   "dryguy_essentials.options.vivid_colors": "Vivid Colors",
-  "dryguy_essentials.options.vivid_colors.tooltip": "Makes the colors of the world more vivid. Pale colors change the most, strong ones only a little. The interface and items in the inventory stay the same. 0% turns the effect off."
+  "dryguy_essentials.options.vivid_colors.tooltip": "Makes the colors of the world more vivid. Pale colors change the most, strong ones only a little. The interface and items in the inventory stay the same. 0% turns the effect off.",
+  "dryguy_essentials.toolgun.claimed": "The toolgun does not work on claimed land without the owner's permission.",
+  "dryguy_essentials.toolgun.too_far": "Too far. The toolgun joins points up to %s blocks apart.",
+  "dryguy_essentials.toolgun.not_held": "Hold the toolgun in your main hand."
 }

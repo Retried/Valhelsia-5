@@ -36,4 +36,6 @@ ItemEvents.tooltip(event => {
   addTooltip('sophisticatedbackpacks:gold_backpack', 'valhelsia.tooltip.gold_backpack');
   addTooltip('sophisticatedbackpacks:diamond_backpack', 'valhelsia.tooltip.diamond_backpack');
   addTooltip('sophisticatedbackpacks:netherite_backpack', 'valhelsia.tooltip.netherite_backpack');
+  addTooltip('the_vmod:toolgun', 'valhelsia.tooltip.toolgun');
+  addTooltip('the_vmod:simple_messager', 'valhelsia.tooltip.simple_messager');
 })
