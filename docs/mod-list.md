@@ -5,7 +5,7 @@
 The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains two jar files: our own mod, Dryguy Essentials, and the code of [Trackwork](#trackwork).
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 368 mods (nine of them server-only). Twenty-one are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `mods/`: 369 mods (nine of them server-only). Twenty-two are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
@@ -23,6 +23,7 @@ On the list, downloaded from GitHub releases:
 | Chunky 1.5.122 | GPL-3.0 | client and server | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Create Ore Excavation 1.5.3 | MIT | client and server | [1.19.2-1.5.3](https://github.com/Retried/Create-Ore-Excavation/releases/tag/1.19.2-1.5.3) |
 | Create Hypertube 0.6.0 | Apache-2.0 | client and server | [1.19.2-0.6.0](https://github.com/Retried/CreateHypertubes/releases/tag/1.19.2-0.6.0) |
+| Create: Sound of Steam 0.5.1 | MIT | client and server | [1.19.2-0.5.1](https://github.com/Retried/SoundOfSteam/releases/tag/1.19.2-0.5.1) |
 | Embeddium 0.3.44 | LGPL-3.0 | client | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
 | EMI 1.1.26 | MIT | client and server | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | client and server | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
@@ -39,7 +40,7 @@ On the list, downloaded from GitHub releases:
 | VMod 1.9.1 | MIT | client and server | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
 | VS Hose Connectors 0.2.4 | MIT | client and server | [1.19.2-0.2.4](https://github.com/Retried/VS_Hose_Connectors/releases/tag/1.19.2-0.2.4) |
 
-AE2, Carry On, Create Hypertube, Create Ore Excavation, FastSuite, ModernFix, Valkyrien Skies 2 and its add-ons (Eureka, Valkyrien Sails, VMod, VS Hose Connectors) must be the same version for players and on the server. AE2, FastSuite and Valkyrien Skies 2 also require Forge 43.5.2 or newer.
+AE2, Carry On, Create Hypertube, Create Ore Excavation, Create: Sound of Steam, FastSuite, ModernFix, Valkyrien Skies 2 and its add-ons (Eureka, Valkyrien Sails, VMod, VS Hose Connectors) must be the same version for players and on the server. AE2, FastSuite and Valkyrien Skies 2 also require Forge 43.5.2 or newer.
 
 Do not replace a file in an existing release. The list contains its checksum, so installation would stop working. A new build means a new release and an updated entry in `mods/`.
 
@@ -140,6 +141,14 @@ Connectors that move fluids, items, energy (FE) and Create rotation between Valk
 - Regular connectors are linked by hand, by clicking one and then the other. Magnet connectors link by themselves when they face each other within 5 blocks.
 - A link breaks beyond 10 blocks. Regular connectors then have to be linked again. The distances are set in `serverconfig/vsfluidlink-server.toml` in the world folder.
 - Connectors on one structure are unlinked when it is turned into a ship. Link them after assembling the ship.
+
+## Create: Sound of Steam
+
+Organ pipes for Create: seven stops in five sizes, powered by steam from a boiler or by air from a windchest and a fan. The author is FinchyMcFinch; the [port of version 0.5.1 to 1.19.2](https://github.com/Retried/SoundOfSteam/tree/1.19.2-0.5.1) is ours. The recordings come from Piotr Grabowski, who allowed the mod to use them. The mod adds nothing to world generation.
+
+- Every pipe needs its own redstone signal. A pipe on a windchest only plays when the Windchest Controller is also powered and a fan blows towards it.
+- Organs work on Valkyrien Skies 2 ships. When a ship is turned back into blocks after rotating, the windchests do not rotate with the rest and have to be placed again. Pipes on a boiler keep working.
+- The Piccolo is crafted with a mangrove log, because 1.19.2 has no cherry.
 
 ## Create Railways Navigator
 

@@ -5,7 +5,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są dwa pliki jar: nasz mod Dryguy Essentials i kod [Trackwork](#trackwork).
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 368 modów z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia jeden to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 369 modów z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia dwa to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -23,6 +23,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Chunky 1.5.122 | GPL-3.0 | klient i serwer | [1.5.122-forge-1.19.2](https://github.com/Retried/Chunky/releases/tag/1.5.122-forge-1.19.2) |
 | Create Ore Excavation 1.5.3 | MIT | klient i serwer | [1.19.2-1.5.3](https://github.com/Retried/Create-Ore-Excavation/releases/tag/1.19.2-1.5.3) |
 | Create Hypertube 0.6.0 | Apache-2.0 | klient i serwer | [1.19.2-0.6.0](https://github.com/Retried/CreateHypertubes/releases/tag/1.19.2-0.6.0) |
+| Create: Sound of Steam 0.5.1 | MIT | klient i serwer | [1.19.2-0.5.1](https://github.com/Retried/SoundOfSteam/releases/tag/1.19.2-0.5.1) |
 | Embeddium 0.3.44 | LGPL-3.0 | klient | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
 | EMI 1.1.26 | MIT | klient i serwer | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
@@ -39,7 +40,7 @@ Na liście, pobierane z wydań na GitHubie:
 | VMod 1.9.1 | MIT | klient i serwer | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
 | VS Hose Connectors 0.2.4 | MIT | klient i serwer | [1.19.2-0.2.4](https://github.com/Retried/VS_Hose_Connectors/releases/tag/1.19.2-0.2.4) |
 
-AE2, Carry On, Create Hypertube, Create Ore Excavation, FastSuite, ModernFix, Valkyrien Skies 2 i dodatki do niego (Eureka, Valkyrien Sails, VMod, VS Hose Connectors) muszą być w tej samej wersji u graczy i na serwerze. AE2, FastSuite i Valkyrien Skies 2 wymagają też Forge 43.5.2 lub nowszego.
+AE2, Carry On, Create Hypertube, Create Ore Excavation, Create: Sound of Steam, FastSuite, ModernFix, Valkyrien Skies 2 i dodatki do niego (Eureka, Valkyrien Sails, VMod, VS Hose Connectors) muszą być w tej samej wersji u graczy i na serwerze. AE2, FastSuite i Valkyrien Skies 2 wymagają też Forge 43.5.2 lub nowszego.
 
 Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną, więc instalacja przestałaby działać. Nowy build to nowe wydanie i zmiana wpisu w `mods/`.
 
@@ -140,6 +141,14 @@ Złącza, które przesyłają płyny, przedmioty, energię (FE) i obroty Create 
 - Zwykłe złącza łączy się ręcznie, klikając oba po kolei. Magnetyczne łączą się same, gdy stoją naprzeciw siebie w odległości do 5 bloków.
 - Połączenie zrywa się powyżej 10 bloków. Zwykłe trzeba potem połączyć ponownie. Odległości zmienia się w `serverconfig/vsfluidlink-server.toml` w folderze świata.
 - Złącza na jednej budowli rozłączają się, gdy zamienia się ona w statek. Łącz je dopiero po złożeniu statku.
+
+## Create: Sound of Steam
+
+Piszczałki organowe do Create: siedem głosów w pięciu rozmiarach, zasilanych parą z kotła albo powietrzem z wiatrownicy (Windchest) i wentylatora. Autorem jest FinchyMcFinch, a [port wersji 0.5.1 na 1.19.2](https://github.com/Retried/SoundOfSteam/tree/1.19.2-0.5.1) jest nasz. Nagrania pochodzą od Piotra Grabowskiego, który zgodził się na ich użycie w modzie. Mod nie dodaje niczego do generowania świata.
+
+- Każda piszczałka potrzebuje własnego sygnału redstone. Piszczałka na wiatrownicy gra tylko wtedy, gdy sygnał ma też główna wiatrownica (Windchest Controller), a wentylator dmucha w jej stronę.
+- Organy działają na statkach Valkyrien Skies 2. Gdy statek zamienia się z powrotem w bloki po obrocie, wiatrownice nie obracają się razem z resztą i trzeba je postawić ponownie. Piszczałki na kotle działają dalej.
+- Piccolo robi się z kłody namorzynowej, bo w 1.19.2 nie ma wiśni.
 
 ## Create Railways Navigator
 
