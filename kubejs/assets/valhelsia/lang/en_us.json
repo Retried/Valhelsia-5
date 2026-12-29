@@ -176,8 +176,7 @@
   "valhelsia.tooltip.gold_backpack": "Contains 27 inventory slots and 3 upgrade slots.",
   "valhelsia.tooltip.diamond_backpack": "Contains 27 inventory slots and 5 upgrade slots.",
   "valhelsia.tooltip.netherite_backpack": "Contains 27 inventory slots and 7 upgrade slots.",
-  "valhelsia.tooltip.toolgun": "Joins ships in survival: Connection, Rope, Hydraulics, Physics Rope, Slider, Sync Rotation and Strip.",
-  "valhelsia.tooltip.simple_messager": "Moves Toolgun hydraulics on the same channel. All players share channels, so pick a unique name.",
+  "valhelsia.tooltip.toolgun": "Only works in creative mode.",
 
   "valhelsia.comment.jei_information": "-----JEI Information Entries-----",
   "valhelsia.information.minecraft.crafting_firework_stars": "Firework stars are craftable with Gunpowder, any Dye, and optional Effect items (see the Minecraft Wiki).",

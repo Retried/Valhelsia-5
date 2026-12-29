@@ -48,7 +48,7 @@ Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną
 
 To backport wersji 2.4 z 1.20.1. Dodatki do Valkyrien Skies wydane na 1.19.2 powstały dla starego 2.1.2 i w większości odwołują się do kodu, którego w 2.4 już nie ma. Dotyczy to między innymi oficjalnej Eureki na 1.19.2, Clockwork, CC: VS, KubeVS i Create: Interactive. Nie dodawaj ich, choć launcher nie zgłosi braku zależności.
 
-Eureka, Valkyrien Sails i VMod na liście to osobne backporty z 1.20.1, zbudowane dla Valkyrien Skies 2.4.12. Eureka i VMod nie przyjmą wersji 2.4.13 ani nowszej, więc przy takiej aktualizacji trzeba zbudować je od nowa. VMod sam nie ma receptur. Paczka dodaje drogą recepturę na Toolgun i blok Simple Messager, a w survivalu zostawia tylko łączenie statków (`config/VModData` i [Dryguy Essentials](../addons/dryguy-essentials/docs/vmodsurvival.md)). Physgun jest tylko w trybie kreatywnym.
+Eureka, Valkyrien Sails i VMod na liście to osobne backporty z 1.20.1, zbudowane dla Valkyrien Skies 2.4.12. Eureka i VMod nie przyjmą wersji 2.4.13 ani nowszej, więc przy takiej aktualizacji trzeba zbudować je od nowa. VMod sam nie ma receptur. Toolgun działa tylko w trybie kreatywnym ([Dryguy Essentials](../addons/dryguy-essentials/docs/vmodsurvival.md)). W survivalu statki łączy VS Hose Connectors.
 
 Wyjątkiem jest Jade VS 1.0.0 z Modrinth, sprawdzony z tym backportem na kliencie i serwerze. Bez niego Jade pokazuje przy blokach na statku zawartość poprzednio oglądanego bloku.
 

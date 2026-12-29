@@ -25,7 +25,7 @@ import net.spaceeye.vmod.utils.RaycastFunctions.RaycastResult;
 import net.spaceeye.vmod.utils.Vector3d;
 import org.valkyrienskies.mod.common.VSGameUtilsKt;
 
-/** What the toolgun must not do in survival, on top of the permissions and limits that VMod has. Operators can do everything. */
+/** What the toolgun must not do for creative players who are not operators, on top of the permissions and limits that VMod has. Operators can do everything. */
 public final class ToolgunRules {
     /** Without it a player could click a ship, walk away and pull the ship across the whole world. */
     private static final int MAX_LINK_LENGTH = 64;
