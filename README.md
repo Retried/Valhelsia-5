@@ -36,4 +36,5 @@ The heading and large image of the Discord status depend on the application set 
 
 - [Mod list](docs/mod-list.md)
 - [Server](server/README.md)
+- [Automatic updates in Prism](docs/auto-update.md)
 - [Quest book](docs/questbook.md)

@@ -36,4 +36,5 @@ Nagłówek i duży obrazek statusu na Discordzie zależą od aplikacji wskazanej
 
 - [Lista modów](docs/mod-list.pl.md)
 - [Serwer](server/README.pl.md)
+- [Automatyczne aktualizacje w Prism](docs/auto-update.pl.md)
 - [Książka z questami](docs/questbook.pl.md)

@@ -56,9 +56,22 @@ To backport wersji 1.5.3 z 1.20.1. Żyły zapisane już w świecie przez wersję
 
 W tej wersji żyły są oddzielone od receptur wiercenia, więc skrypty KubeJS i paczki danych napisane dla 1.2.x nie zadziałają. Nowy format opisuje [README moda](https://github.com/Retried/Create-Ore-Excavation/tree/1.19.2-1.5.3#kubejs).
 
+## Mody pobierane z Modrinth
+
+Design n' Decor, Dreams & Desires, EntityCulling i Not Enough Animations nie pobierają się automatycznie z CurseForge, bo wyłączyli to ich autorzy. Ci sami autorzy udostępniają identyczne pliki na Modrinth, więc wpisy w `mods/` mają dwa źródła:
+
+- `[download]`: adres z Modrinth, z którego korzysta packwiz-installer (serwer i instancja z automatycznymi aktualizacjami),
+- `[update.curseforge]`: numer pliku na CurseForge, którego używa eksport `tools/export-client.py`.
+
+**Nie usuwaj `[update.curseforge]`.** Bez niego eksport włożyłby pliki jar do zipa, a na to licencje tych modów nie pozwalają. Po zmianie wersji przez packwiz adres trzeba wpisać na nowo i sprawdzić, że suma SHA-1 na obu stronach jest taka sama.
+
+Przy imporcie zwykłego pliku zip Prism nadal poprosi o ręczne pobranie tych czterech modów z CurseForge.
+
+Galosphere Delight zawsze pobiera się ręcznie. Mod jest tylko na CurseForge, ma zastrzeżone wszystkie prawa, a autor nie pozwala umieszczać go nigdzie indziej.
+
 ## EntityCulling
 
-Na liście jest oficjalne wydanie 1.6.1 z CurseForge, najnowsze dla Forge 1.19.2. Własnego buildu 1.12.3 nie wolno rozdawać: autor pozwala używać moda w paczkach na CurseForge i Modrinth, ale zabrania umieszczania plików jar gdziekolwiek indziej. Wpis musi wskazywać CurseForge.
+Na liście jest oficjalne wydanie 1.6.1 z CurseForge, najnowsze dla Forge 1.19.2. Własnego buildu 1.12.3 nie wolno rozdawać: autor pozwala używać moda w paczkach na CurseForge i Modrinth, ale zabrania umieszczania plików jar gdziekolwiek indziej. Wpis musi zachować numer pliku z CurseForge, zobacz [Mody pobierane z Modrinth](#mody-pobierane-z-modrinth).
 
 ## FancyMenu
 
@@ -88,7 +101,7 @@ To najnowsze wersje dla 1.19.2. Żaden z tych modów nie dodaje niczego do gener
 
 W `config/Smarter_Contraption_Storage.toml` ustawienie `AutoDumping` ma zostać wyłączone. Włączone potrafi skasować płyn i puste wiadra.
 
-Autor Design n' Decor nie pozwala pobierać moda automatycznie poza aplikacją CurseForge. W Prism i na serwerze trzeba pobrać plik ręcznie, tak jak Galosphere Delight. Wpisu z Modrinth nie używamy, bo wtedy plik trafiłby do środka paczki, a prawa do grafiki moda są zastrzeżone.
+Plik pobiera się sam, zobacz [Mody pobierane z Modrinth](#mody-pobierane-z-modrinth).
 
 ## Dreams & Desires
 
@@ -96,7 +109,7 @@ Beta 1.2c, ostatnia dla 1.19.2. Potrzebuje [łatek z Dryguy Essentials](../addon
 
 Mod nie dodaje niczego do generowania świata. W `config/create_dd-common.toml` każde złoże ma `frequency = 0.0`, bo sama opcja `disableWorldGen` w tej wersji nie działa. Nie kasuj tego pliku.
 
-Pliku `Create-DnDesire-1.19.2-1.2c.Beta Mid-Dev.jar` też nie da się pobrać automatycznie. Weź go z [CurseForge](https://www.curseforge.com/minecraft/mc-mods/create-dreams-desires/files/5790716). Wpisu z Modrinth nie używamy z tego samego powodu co przy Design n' Decor.
+Plik pobiera się sam, zobacz [Mody pobierane z Modrinth](#mody-pobierane-z-modrinth).
 
 ## Create Hypertube
 
