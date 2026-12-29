@@ -22,11 +22,14 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Mekanism](docs/mekanism.md) | kable i rury bez sieci nie wyłączają gry, pewniejszy zapis dużych konstrukcji | Mekanism 10.3.9 | obie strony |
 | [Effortless Building](docs/effortlessbuilding.md) | tryb budowania nie wyłącza gry przy części bloków | Effortless Building 3.5 | gracz |
 | [FerriteCore](docs/ferritecore.md) | zmiany z nowszych wersji: mniej pamięci, szybsze modele, poprawne błędy | FerriteCore 5.0.3 | obie strony |
-| [Drobne poprawki ośmiu modów](docs/smallfixes.md) | mniej duplikacji przedmiotów, dwie awarie mniej i mniejsze obciążenie serwera | AE2WTLib, Atmospheric, ME Requester, Farmer's Delight, Immersive Aircraft, FramedBlocks, Ensorcellation, Create: Connected | świat |
+| [Drobne poprawki dziesięciu modów](docs/smallfixes.md) | mniej duplikacji przedmiotów, dwie awarie mniej i mniejsze obciążenie serwera | AE2WTLib, Atmospheric, ME Requester, Farmer's Delight, Immersive Aircraft, FramedBlocks, Ensorcellation, Create: Connected, Windswept, Malum | obie strony |
 | [Magazyny na kontrapcjach](docs/contraptionstorage.md) | rzeczy na konstrukcjach Create nie znikają i się nie powielają | Create Utilities 0.3.0, Smarter Contraption Storage 1.3.2 | świat |
 | [Dreams & Desires](docs/dreamsdesires.md) | gracze mogą niszczyć bloki na serwerze, świat się nie zawiesza, wiertła i narzędzia działają | Create: Dreams & Desires 1.2c | obie strony |
 | [Harvester i uprawy](docs/harvester.md) | Mechanical Harvester zbiera sześć roślin z modów, które wcześniej omijał lub niszczył | Create 0.5.1 | świat |
 | [Rury na statkach](docs/hypertubeships.md) | jazda rurą, kamera i wylot obracają się razem ze statkiem | Create Hypertube 0.6.0, Valkyrien Skies 2.4.x | obie strony |
+| [Statki i działa na zajętym terenie](docs/shipclaims.md) | obcy nie rozbije ani nie okradnie statku nad cudzym terenem, a działa nie przebiją jego ścian | Open Parties and Claims 0.34.x, Valkyrien Skies 2.4.12, Create Big Cannons 5.6.0 | świat |
+| [Okna maszyn na statkach](docs/shipmenus.md) | okna kilku modów nie zamykają się od razu po otwarciu na statku | Valkyrien Skies 2.4.12, Engineer's Decor, Create Big Cannons, Immersive Petroleum | obie strony |
+| [Tłoki Quarka](docs/pistons.md) | tłoki nie rozrywają maszyn z wielu bloków ani bloków przypisanych do miejsca | Quark 3.4-418 | świat |
 | [Znikanie pojazdów i statków](docs/shipdeletion.md) | usunięty pojazd z gąsienicami nie zawiesza świata | Valkyrien Skies 2.4.12 | świat |
 | [Chunki po teleporcie](docs/chunksending.md) | gracz nie dostaje chunków z wymiaru, z którego właśnie wyszedł | Chunk Sending 2.8 | świat |
 | [Opisy płynów z Aethera](docs/fluidtooltip.md) | opisy płynów w EMI i JEI działają z nowszym JEI | Aether (biblioteka Nitrogen 1.0.7), JEI od 11.81 | gracz |

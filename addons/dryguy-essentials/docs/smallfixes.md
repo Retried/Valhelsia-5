@@ -1,4 +1,4 @@
-# Drobne poprawki ośmiu modów
+# Drobne poprawki dziesięciu modów
 
 W większości to błędy naprawione przez autorów w nowszych wersjach, których nie ma na Minecraft 1.19.2. Kod jest własny, nie skopiowany z tych modów.
 
@@ -12,6 +12,8 @@ W większości to błędy naprawione przez autorów w nowszych wersjach, któryc
 | `blueprint` | FramedBlocks 6.8.6 | projekt bloku z dwoma takimi samymi kamuflażami wymagał i zabierał 64 sztuki | zabiera 2 sztuki |
 | `soulbound` | Ensorcellation 4.3.1 | przedmioty z Soulbound czekały na odrodzenie w ekwipunku martwego gracza, co mogło je zdublować | czekają w osobnych danych gracza |
 | `copycatgate` | Create: Connected 0.9.4 z Copycats+ | postawienie Copycat Fence Gate z Create: Connected wyłączało grę | stawia się furtka z Copycats+, tak jak przy innych blokach Copycat |
+| `milkcauldron` | Windswept 2.2.3 z Neapolitan 4.1.0 | Windswept szukał listy mleka w dawnym miejscu, więc drewniane wiadro nie działało z mlekiem w kotle | drewnianym wiadrem da się wlać i nabrać mleko |
+| `malumparticles` | Malum 1.5.0.4 z Lodestone 1.4.2.90 | Malum szukał cząsteczek ekranu pod dawnym typem; gra wyłączała się przy pasku Soul Ward, a przedmioty Malum nie miały cząsteczek w oknach | pasek i cząsteczki działają |
 
 Po dołożeniu brakujących składników ME Requester może ruszyć z opóźnieniem do 30 sekund. Zmiana zamówienia uruchamia je od razu.
 
