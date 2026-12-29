@@ -115,4 +115,7 @@ ServerEvents.recipes(event => {
   event.shapeless('v_slab_compat:create/waxed_oxidized_copper_tile_vertical_slab', ['v_slab_compat:create/oxidized_copper_tile_vertical_slab', '#modpack:wax']).id(`${ID_PREFIX}waxed_oxidized_copper_tile_vertical_slab`);
   event.shapeless('v_slab_compat:create/waxed_weathered_copper_tile_vertical_slab', ['v_slab_compat:create/weathered_copper_tile_vertical_slab', '#modpack:wax']).id(`${ID_PREFIX}waxed_weathered_copper_tile_vertical_slab`);
   event.shapeless('v_slab_compat:enlightened_end/waxed_bismuth_sheet_vertical_slab', ['v_slab_compat:enlightened_end/bismuth_sheet_vertical_slab', '#modpack:wax']).id(`${ID_PREFIX}waxed_bismuth_sheet_vertical_slab`);
+
+  // VMod: sends a redstone signal to hydraulics
+  event.shapeless('the_vmod:simple_messager', ['create:redstone_link', 'create:brass_casing', 'create:electron_tube']).id(`${ID_PREFIX}simple_messager`);
 });

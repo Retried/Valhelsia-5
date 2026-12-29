@@ -43,6 +43,7 @@ public enum Fix {
     TRADE_LIST("tradelistfix", "jeresources"),
     TWILIGHT_FOREST("twilightforestfix", "twilightforest"),
     VIVID_COLORS("vividcolors"),
+    VMOD_SURVIVAL(null, "the_vmod", "valkyrienskies"),
     VOID_STORAGE(null, "createutilities"),
     WIRELESS_TERMINAL(null, "ae2wtlib");
 

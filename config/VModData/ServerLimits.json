@@ -1,0 +1,93 @@
+{
+  "scale": {
+    "minValue": 0.001,
+    "maxValue": 1.7976931348623157e+308
+  },
+  "maxDistance": {
+    "minValue": 0.0,
+    "maxValue": 100.0
+  },
+  "maxForce": {
+    "minValue": -3.4028235e+38,
+    "maxValue": 3.4028235e+38
+  },
+  "stiffness": {
+    "minValue": -3.4028235e+38,
+    "maxValue": 3.4028235e+38
+  },
+  "damping": {
+    "minValue": -3.4028235e+38,
+    "maxValue": 3.4028235e+38
+  },
+  "gearRatio": {
+    "minValue": 0.001,
+    "maxValue": 3.4028235e+38
+  },
+  "extensionDistance": {
+    "minValue": 0.001,
+    "maxValue": 16.0
+  },
+  "massPerBlock": {
+    "minValue": 1.0,
+    "maxValue": 1.7976931348623157e+308
+  },
+  "extensionSpeed": {
+    "minValue": 0.001,
+    "maxValue": 4.0
+  },
+  "fixedDistance": {
+    "minValue": -1.0,
+    "maxValue": 32.0
+  },
+  "channelLength": {
+    "sizeLimit": 50
+  },
+  "physRopeSegments": {
+    "minValue": 1,
+    "maxValue": 32
+  },
+  "totalMassOfPhysRope": {
+    "minValue": 10.0,
+    "maxValue": 5000.0
+  },
+  "physRopeRadius": {
+    "minValue": 0.05,
+    "maxValue": 1.0
+  },
+  "physRopeAngleLimit": {
+    "minValue": 0.0,
+    "maxValue": 180.0
+  },
+  "physRopeSides": {
+    "minValue": 2,
+    "maxValue": 10
+  },
+  "thrusterForce": {
+    "minValue": 1.0,
+    "maxValue": 1e+100
+  },
+  "thrusterScale": {
+    "minValue": 0.001,
+    "maxValue": 10.0
+  },
+  "stripRadius": {
+    "minValue": 0.0,
+    "maxValue": 10.0
+  },
+  "massLimit": {
+    "minValue": 5e-324,
+    "maxValue": 1.7976931348623157e+308
+  },
+  "precisePlacementAssistSides": {
+    "minValue": 2,
+    "maxValue": 11
+  },
+  "distanceFromBlock": {
+    "minValue": 0.0,
+    "maxValue": 16.0
+  },
+  "sensorScale": {
+    "minValue": 0.001,
+    "maxValue": 10.0
+  }
+}
