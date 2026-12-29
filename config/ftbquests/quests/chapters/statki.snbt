@@ -45,8 +45,8 @@
 			dependencies: ["5113000000000100"]
 			tasks: [{ id: "5113000000000210", type: "item", title: "Dowolny Ship Helm", icon: "vs_eureka:oak_ship_helm", item: { id: "itemfilters:tag", Count: 1b, tag: { value: "vs_eureka:ship_helms" } } }]
 			rewards: [
-				{ id: "5113000000000221", type: "item", item: "minecraft:white_wool", count: 16 }
-				{ id: "5113000000000222", type: "item", item: "vs_eureka:floater", count: 8 }
+				{ id: "5113000000000221", type: "item", item: "vs_eureka:floater", count: 8 }
+				{ id: "5113000000000222", type: "item", item: "minecraft:spyglass" }
 			]
 		}
 		{
@@ -150,7 +150,7 @@
 			dependencies: ["5113000000000100"]
 			tasks: [{ id: "5113000000000710", type: "item", item: "immersive_aircraft:gyrodyne" }]
 			rewards: [
-				{ id: "5113000000000721", type: "item", item: "immersive_aircraft:sail", count: 6 }
+				{ id: "5113000000000721", type: "item", item: "immersive_aircraft:sail", count: 3 }
 				{ id: "5113000000000722", type: "item", item: "immersive_aircraft:hull" }
 			]
 		}
@@ -316,6 +316,166 @@
 				{ id: "5113000000000F21", type: "item", item: "littlelogistics:tug_dock" }
 				{ id: "5113000000000F22", type: "item", item: "littlelogistics:barge_dock", count: 2 }
 				{ id: "5113000000000F23", type: "item", item: "littlelogistics:guide_rail_corner", count: 4 }
+			]
+		}
+		{
+			id: "5113000000001000"
+			x: 4.0d
+			y: 3.5d
+			title: "Pociąg bez napędu Create"
+			description: [
+				"Little Logistics ma też kolej. &6Steam Locomotive&r pali węgiel i ciągnie wagony po zwykłych torach."
+				""
+				"Kliknij tory przedmiotem &6Locomotive Route&r, żeby zapisać przystanki, i włóż trasę do lokomotywy. Potem uruchom silnik w jej oknie."
+				""
+				"&6Chest Car&r wozi przedmioty, Fluid Car płyny. Wagony łączysz sprężyną Spring. Zarejestrowana lokomotywa jedzie także poza wczytanym terenem."
+			]
+			dependencies: ["5113000000000F00"]
+			tasks: [
+				{ id: "5113000000001010", type: "item", item: "littlelogistics:steam_locomotive" }
+				{ id: "5113000000001011", type: "item", item: "littlelogistics:chest_car" }
+				{ id: "5113000000001012", type: "item", item: "littlelogistics:locomotive_route" }
+			]
+			rewards: [
+				{ id: "5113000000001021", type: "item", item: "littlelogistics:locomotive_dock_rail" }
+				{ id: "5113000000001022", type: "item", item: "littlelogistics:car_dock_rail", count: 2 }
+				{ id: "5113000000001023", type: "item", item: "littlelogistics:junction_rail", count: 2 }
+				{ id: "5113000000001024", type: "item", item: "littlelogistics:spring", count: 4 }
+			]
+		}
+		{
+			id: "5113000000001100"
+			x: 4.0d
+			y: 5.0d
+			title: "Barka z wiertłem"
+			description: [
+				"&6Contraption Barge&r wozi na pokładzie maszynę z Create. Zbuduj na barce konstrukcję z wiertłem albo piłą i ruszaj w rejs."
+				""
+				"Przepłyń obok &6Barge Assemblera&r. Z sygnałem redstone przyczepi budowlę do barki, a bez sygnału rozłoży ją z powrotem na bloki."
+				""
+				"Tug pociągnie ją jak każdą inną. Tak powstaje kopalnia, która sama płynie wzdłuż wybrzeża."
+			]
+			dependencies: ["5113000000000F00"]
+			tasks: [
+				{ id: "5113000000001110", type: "item", item: "littlecontraptions:contraption_barge" }
+				{ id: "5113000000001111", type: "item", item: "littlecontraptions:barge_assembler" }
+			]
+			rewards: [
+				{ id: "5113000000001121", type: "item", item: "create:super_glue" }
+				{ id: "5113000000001122", type: "item", item: "create:mechanical_saw", count: 2 }
+			]
+		}
+		{
+			id: "5113000000001200"
+			x: 0.0d
+			y: 3.0d
+			title: "Wagoniki na nowo"
+			description: [
+				"More Minecarts poprawia kolej, którą już znasz. Podstawą jest &6Silica Steel&r, czyli stop żelaza, węgla i kwarcu z pieca."
+				""
+				"&6Minecart Loader&r napełni przejeżdżający wagonik, a &6Minecart Unloader&r go opróżni."
+				""
+				"&6Coupler&r łączy wagoniki w skład. Kliknij jeden, potem drugi."
+			]
+			dependencies: ["5113000000000100"]
+			tasks: [
+				{ id: "5113000000001210", type: "item", item: "moreminecarts:minecart_loader" }
+				{ id: "5113000000001211", type: "item", item: "moreminecarts:minecart_unloader" }
+				{ id: "5113000000001212", type: "item", item: "moreminecarts:coupler" }
+			]
+			rewards: [
+				{ id: "5113000000001221", type: "item", item: "moreminecarts:parallel_rail", count: 16 }
+				{ id: "5113000000001222", type: "item", item: "moreminecarts:wooden_rail", count: 32 }
+				{ id: "5113000000001223", type: "item", item: "moreminecarts:rail_turn", count: 8 }
+			]
+		}
+		{
+			id: "5113000000001300"
+			x: 0.0d
+			y: 5.0d
+			title: "Kolej magnetyczna"
+			description: [
+				"Zwykły wagonik zwalnia bez napędu. &6Maglev Rail&r unosi go nad torem, więc jedzie szybciej i nie traci prędkości."
+				""
+				"Potrzebny jest &6Levitation Powder&r, który powstaje z owoców chorusu albo błon Phantomów."
+				""
+				"&6High Speed Upgrade&r załóż na wagonik, żeby wycisnął z torów wszystko. Zostaw długą prostą przed zakrętem."
+			]
+			dependencies: ["5113000000001200"]
+			tasks: [
+				{ id: "5113000000001310", type: "item", item: "moreminecarts:maglev_rail", count: 16L }
+				{ id: "5113000000001311", type: "item", item: "moreminecarts:maglev_powered_rail", count: 8L }
+				{ id: "5113000000001312", type: "item", item: "moreminecarts:high_speed_upgrade" }
+			]
+			rewards: [
+				{ id: "5113000000001321", type: "item", item: "moreminecarts:maglev_rail_turn", count: 8 }
+				{ id: "5113000000001322", type: "item", item: "moreminecarts:maglev_powered_rail", count: 8 }
+				{ id: "5113000000001323", type: "item", item: "moreminecarts:powered_locking_rail", count: 2 }
+			]
+		}
+		{
+			id: "5113000000001400"
+			x: 6.0d
+			y: -3.5d
+			title: "Statek na sygnał"
+			description: [
+				"&6Redstone Helm&r to ster, którym rządzi redstone. Podłącz do niego dźwignie, Redstone Link albo komputer i pływaj bez trzymania koła."
+				""
+				"Z kilku takich sterów zbudujesz autopilota, który zawraca przy nabrzeżu."
+				""
+				"Przygotuj też &6Buoy&r. Boje trzymają kadłub na wodzie, więc przeładowany statek nie pójdzie na dno."
+			]
+			dependencies: ["5113000000000600"]
+			tasks: [
+				{ id: "5113000000001410", type: "item", item: "vs_sails:redstone_helm_block" }
+				{ id: "5113000000001411", type: "item", item: "vs_sails:buoy_block", count: 4L }
+			]
+			rewards: [
+				{ id: "5113000000001421", type: "item", item: "vs_sails:magma_sail_block", count: 8 }
+				{ id: "5113000000001422", type: "item", item: "vs_sails:rigging_block", count: 8 }
+			]
+		}
+		{
+			id: "5113000000001500"
+			x: 8.0d
+			y: 0.0d
+			title: "Czołg czy ciężarówka"
+			description: [
+				"Małe gąsienice uniosą łazik. Cięższy pojazd potrzebuje &6Medium Tracks&r i &6Medium Suspension Track&r, a na końcu wersji Large."
+				""
+				"Większe koła i gąsienice pokonują wyższe progi, ale chcą też więcej obrotów. Daj im mocniejszy silnik."
+				""
+				"Koła i gąsienice możesz mieszać. Z przodu kierowane koła, z tyłu gąsienice, i jedziesz półciężarówką."
+			]
+			dependencies: ["5113000000000D00"]
+			tasks: [
+				{ id: "5113000000001510", type: "item", item: "trackwork:med_phys_track", count: 2L }
+				{ id: "5113000000001511", type: "item", item: "trackwork:med_suspension_track", count: 2L }
+			]
+			rewards: [
+				{ id: "5113000000001521", type: "item", item: "trackwork:oleo_wheel", count: 2 }
+				{ id: "5113000000001522", type: "item", item: "trackwork:med_simple_wheel", count: 2 }
+			]
+		}
+		{
+			id: "5113000000001600"
+			x: 8.0d
+			y: 3.5d
+			title: "Latająca drabina"
+			description: [
+				"&6Quadrocopter&r wisi w miejscu i nie spada, gdy puścisz ster. Idealny do budowania wysokich ścian i nic poza tym."
+				""
+				"Jest powolny, więc na wyprawę weź coś innego. Za to zmieści się na dachu i nie potrzebuje pasa startowego."
+				""
+				"Pali jak każda maszyna, więc zerknij na paliwo, zanim zawiśniesz nad przepaścią."
+			]
+			dependencies: ["5113000000000A00"]
+			tasks: [
+				{ id: "5113000000001610", type: "item", item: "immersive_aircraft:quadrocopter" }
+			]
+			rewards: [
+				{ id: "5113000000001621", type: "item", item: "minecraft:scaffolding", count: 32 }
+				{ id: "5113000000001622", type: "item", item: "minecraft:charcoal", count: 16 }
 			]
 		}
 	]

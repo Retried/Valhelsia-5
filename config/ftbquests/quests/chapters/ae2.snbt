@@ -29,8 +29,8 @@
 				{ id: "5108000000000111", type: "item", item: "ae2:crank" }
 			]
 			rewards: [
-				{ id: "5108000000000121", type: "item", item: "minecraft:compass" }
-				{ id: "5108000000000122", type: "item", item: "ae2:charger" }
+				{ id: "5108000000000121", type: "item", item: "ae2:charger" }
+				{ id: "5108000000000122", type: "item", item: "minecraft:torch", count: 32 }
 			]
 		}
 		{
@@ -124,7 +124,7 @@
 			rewards: [
 				{ id: "5108000000000521", type: "item", item: "ae2:quartz_fiber", count: 2 }
 				{ id: "5108000000000522", type: "item", item: "ae2:fluix_crystal", count: 4 }
-				{ id: "5108000000000523", type: "item", item: "ae2:certus_quartz_crystal", count: 8 }
+				{ id: "5108000000000523", type: "item", item: "ae2:certus_quartz_crystal", count: 4 }
 			]
 		}
 		{
@@ -192,9 +192,8 @@
 				{ id: "5108000000000812", type: "item", item: "ae2:crafting_terminal" }
 			]
 			rewards: [
-				{ id: "5108000000000821", type: "item", item: "ae2:smooth_sky_stone_block", count: 4 }
-				{ id: "5108000000000822", type: "item", item: "ae2:fluix_crystal", count: 4 }
-				{ id: "5108000000000823", type: "item", item: "ae2:item_storage_cell_4k" }
+				{ id: "5108000000000821", type: "item", item: "ae2:item_storage_cell_4k" }
+				{ id: "5108000000000822", type: "item", item: "ae2:fluix_glass_cable", count: 16 }
 			]
 		}
 		{
@@ -420,6 +419,248 @@
 			rewards: [
 				{ id: "5108000000001221", type: "item", item: "ae2:me_p2p_tunnel", count: 2 }
 				{ id: "5108000000001222", type: "item", item: "ae2:fluix_covered_dense_cable", count: 8 }
+			]
+		}
+		{
+			id: "5108000000001D00"
+			x: 4.0d
+			y: 2.0d
+			title: "Klucz z kwarcu"
+			description: [
+				"&6Certus Quartz Wrench&r obraca maszyny, a z Shiftem zdejmuje je razem z zawartością. Kable z częściami też rozbierzesz nim bez szkody."
+				""
+				"&6Network Tool&r to ten sam klucz z ekranem. Kliknij nim kontroler albo kabel, a zobaczysz zużycie prądu i listę urządzeń. Jego schowek przechowa karty ulepszeń."
+				""
+				"Kwarcowy nóż &6Certus Quartz Cutting Knife&r nada nazwę skrzyni albo terminalowi, zanim zgubisz się w dziesięciu podobnych."
+			]
+			dependencies: ["5108000000000500"]
+			tasks: [
+				{ id: "5108000000001D10", type: "item", item: "ae2:certus_quartz_wrench" }
+				{ id: "5108000000001D11", type: "item", item: "ae2:certus_quartz_cutting_knife" }
+			]
+			rewards: [
+				{ id: "5108000000001D21", type: "item", item: "ae2:certus_quartz_pickaxe" }
+				{ id: "5108000000001D22", type: "item", item: "ae2:quartz_glass", count: 4 }
+			]
+		}
+		{
+			id: "5108000000001300"
+			x: 8.0d
+			y: -2.0d
+			title: "Płyny w tym samym oknie"
+			description: [
+				"Magazyn ME przyjmie też wodę, lawę i ropę. Wystarczy włożyć do Drive &6ME Fluid Storage Cell&r obok zwykłych komórek."
+				""
+				"Płyn trafia do sieci przez Import Bus albo Storage Bus przystawiony do zbiornika. W terminalu zobaczysz go obok przedmiotów."
+				""
+				"W terminalu wlejesz i nabierzesz go wiadrem, które trzymasz na kursorze. Jedna komórka mieści najwyżej pięć rodzajów."
+			]
+			dependencies: ["5108000000000800"]
+			tasks: [
+				{ id: "5108000000001310", type: "item", item: "ae2:fluid_storage_cell_1k" }
+			]
+			rewards: [
+				{ id: "5108000000001321", type: "item", item: "ae2:sky_stone_tank" }
+				{ id: "5108000000001322", type: "item", item: "ae2:cell_component_1k", count: 2 }
+			]
+		}
+		{
+			id: "5108000000001400"
+			x: 8.0d
+			y: 2.0d
+			title: "Magazyn do kieszeni"
+			description: [
+				"&6Portable Item Cell&r to komórka z własnym ekranem i baterią. Zmieści kilkadziesiąt stosów z wyprawy w jednym slocie."
+				""
+				"Ładujesz ją w Chargerze. Po powrocie włóż ją do Drive albo ME Chest, a sieć zobaczy całą zawartość."
+				""
+				"Potrzebna do niej &6ME Chest&r przyda się też sama. To najmniejszy magazyn na jedną komórkę, dobry przy farmie."
+			]
+			dependencies: ["5108000000000700"]
+			tasks: [
+				{ id: "5108000000001410", type: "item", item: "ae2:portable_item_cell_1k" }
+				{ id: "5108000000001411", type: "item", item: "ae2:chest" }
+			]
+			rewards: [
+				{ id: "5108000000001421", type: "item", item: "ae2:cell_component_4k" }
+				{ id: "5108000000001422", type: "item", item: "ae2:energy_card" }
+			]
+		}
+		{
+			id: "5108000000001500"
+			x: 12.0d
+			y: -4.0d
+			title: "Sieć, która kopie i stawia"
+			description: [
+				"&6ME Annihilation Plane&r niszczy blok, który stoi tuż przed nim, i chowa go w sieci. Zbiera też leżące przedmioty."
+				""
+				"&6ME Formation Plane&r robi odwrotnie. Postawi przed sobą blok, który trafi do sieci, albo rzuci przedmiot na ziemię."
+				""
+				"Postaw Annihilation Plane nad kryształami kwarcu, a farma będzie zbierać się sama. Ustaw filtr na Formation Plane, bo inaczej wyrzuci całą sieć na podłogę."
+			]
+			dependencies: ["5108000000000A00"]
+			tasks: [
+				{ id: "5108000000001510", type: "item", item: "ae2:annihilation_plane" }
+				{ id: "5108000000001511", type: "item", item: "ae2:formation_plane" }
+			]
+			rewards: [
+				{ id: "5108000000001521", type: "item", item: "ae2:speed_card", count: 2 }
+				{ id: "5108000000001522", type: "item", item: "ae2:redstone_card" }
+			]
+		}
+		{
+			id: "5108000000001600"
+			x: 16.0d
+			y: -2.0d
+			title: "Okno dla maszyn"
+			description: [
+				"&6ME Interface&r trzyma w sobie stały zapas. Wpisz, co i ile ma w nim leżeć, a sieć uzupełni brakujące sztuki."
+				""
+				"Wszystko, co maszyna włoży do niego z powrotem, wraca do magazynu. Dzięki temu dowolna fabryka obsłuży się jednym blokiem."
+				""
+				"Storage Bus jednej sieci postawiony na Interface drugiej łączy dwa magazyny. Tak dzieli się wielką bazę na mniejsze podsieci."
+			]
+			dependencies: ["5108000000000B00"]
+			tasks: [
+				{ id: "5108000000001610", type: "item", item: "ae2:interface", count: 2L }
+			]
+			rewards: [
+				{ id: "5108000000001621", type: "item", item: "ae2:crafting_card" }
+				{ id: "5108000000001622", type: "item", item: "ae2:speed_card", count: 2 }
+			]
+		}
+		{
+			id: "5108000000001700"
+			x: 16.0d
+			y: 2.0d
+			title: "Porządek we wzorach"
+			description: [
+				"Przy trzydziestu wzorach zaczyna się bałagan. &6ME Pattern Access Terminal&r pokazuje wszystkie Pattern Providery w jednym oknie, więc wzór wkładasz bez biegania."
+				""
+				"&6Crafting Monitor&r wbudowany w procesor zamówień pokazuje, co właśnie powstaje. Przycisk statusu w terminalu pokaże to samo i pozwoli anulować zlecenie."
+				""
+				"Nadaj Providerom nazwy, zanim je postawisz. Terminal pogrupuje je pod tymi nazwami."
+			]
+			dependencies: ["5108000000000C00"]
+			tasks: [
+				{ id: "5108000000001710", type: "item", item: "ae2:pattern_access_terminal" }
+				{ id: "5108000000001711", type: "item", item: "ae2:crafting_monitor" }
+			]
+			rewards: [
+				{ id: "5108000000001721", type: "item", item: "ae2:blank_pattern", count: 16 }
+				{ id: "5108000000001722", type: "item", item: "ae2:capacity_card", count: 2 }
+			]
+		}
+		{
+			id: "5108000000001800"
+			x: 18.0d
+			y: -2.0d
+			title: "Duży magazyn"
+			description: [
+				"&664k ME Item Storage Cell&r mieści kilkaset razy więcej niż skrzynia, ale dalej tylko 63 rodzaje. Przeznacz ją na kamień, żelazo i inną masówkę."
+				""
+				"W &6Cell Workbench&r ustawisz komórce filtr, a karta Equal Distribution albo Overflow Destruction pilnuje, żeby jedna rzecz nie zapchała reszty."
+				""
+				"&6ME IO Port&r przepompuje zawartość starych komórek do sieci. Nie musisz niczego przekładać ręcznie."
+			]
+			dependencies: ["5108000000000C00"]
+			tasks: [
+				{ id: "5108000000001810", type: "item", item: "ae2:item_storage_cell_64k" }
+				{ id: "5108000000001811", type: "item", item: "ae2:cell_workbench" }
+				{ id: "5108000000001812", type: "item", item: "ae2:io_port" }
+			]
+			rewards: [
+				{ id: "5108000000001821", type: "item", item: "ae2:item_cell_housing", count: 2 }
+				{ id: "5108000000001822", type: "item", item: "ae2:equal_distribution_card", count: 2 }
+				{ id: "5108000000001823", type: "item", item: "ae2:void_card" }
+			]
+		}
+		{
+			id: "5108000000001900"
+			x: 14.0d
+			y: -4.0d
+			title: "Cała sieć w jednym tablecie"
+			description: [
+				"&6Wireless Universal Terminal&r łączy bezprzewodowe terminale w jeden. Połóż dwa w Crafting Table, a kolejne dokładaj później."
+				""
+				"Zwykły zasięg kończy się przy Wireless Access Point. &6Quantum Bridge Card&r włożona do terminala zdejmuje to ograniczenie i działa nawet z innego wymiaru."
+				""
+				"Potrzebuje do tego własnego Quantum Bridge w bazie i pary Entangled Singularity, więc przyda się wiedza z sąsiedniego questa."
+			]
+			dependencies: ["5108000000000E00"]
+			tasks: [
+				{ id: "5108000000001910", type: "item", item: "ae2wtlib:wireless_universal_terminal" }
+				{ id: "5108000000001911", type: "item", item: "ae2wtlib:quantum_bridge_card" }
+			]
+			rewards: [
+				{ id: "5108000000001921", type: "item", item: "ae2:energy_card", count: 2 }
+				{ id: "5108000000001922", type: "item", item: "ae2:wireless_booster", count: 8 }
+			]
+		}
+		{
+			id: "5108000000001A00"
+			x: 12.0d
+			y: 4.0d
+			title: "Bruk zamienia się w skarb"
+			description: [
+				"&6Matter Condenser&r ściska śmieci w coś cennego. Po 256 przedmiotach daje Matter Ball, a po 256 tysiącach &6Singularity&r."
+				""
+				"Włóż do niego komponent od 64k w górę, inaczej nie pomieści energii na osobliwość. Podłącz lejek z farmy bruku i zostaw go w spokoju."
+				""
+				"Kulki materii to amunicja do &6Matter Cannon&r. Cięższy metal bije mocniej, a z barwnikami działo maluje ściany."
+			]
+			dependencies: ["5108000000001000"]
+			tasks: [
+				{ id: "5108000000001A10", type: "item", item: "ae2:condenser" }
+				{ id: "5108000000001A11", type: "item", item: "ae2:matter_cannon" }
+			]
+			rewards: [
+				{ id: "5108000000001A21", type: "item", item: "ae2:matter_ball", count: 32 }
+				{ id: "5108000000001A22", type: "item", item: "ae2:speed_card", count: 2 }
+			]
+		}
+		{
+			id: "5108000000001B00"
+			x: 14.0d
+			y: 4.0d
+			title: "Pokój w pudełku"
+			description: [
+				"&6Spatial Pylon&r wyznacza krawędzie sześcianu, a &6Spatial IO Port&r zamienia jego wnętrze z komórką. Cały pokój z maszynami mieści się potem w kieszeni."
+				""
+				"Słupy muszą być z jednej sieci i świecić na fioletowo. Czerwony kolor oznacza zły kształt. Zmiana zużywa bardzo dużo prądu naraz, więc naładuj Dense Energy Cells."
+				""
+				"&cNie stój w środku.&r W przestrzeni komórki nie ma wyjścia, więc bez teleportu wrócisz dopiero, gdy ktoś uruchomi port z zewnątrz."
+			]
+			dependencies: ["5108000000001000"]
+			tasks: [
+				{ id: "5108000000001B10", type: "item", item: "ae2:spatial_io_port" }
+				{ id: "5108000000001B11", type: "item", item: "ae2:spatial_pylon", count: 8L }
+				{ id: "5108000000001B12", type: "item", item: "ae2:spatial_storage_cell_2" }
+			]
+			rewards: [
+				{ id: "5108000000001B21", type: "item", item: "ae2:fluix_glass_cable", count: 16 }
+				{ id: "5108000000001B22", type: "item", item: "ae2:spatial_cell_component_16" }
+			]
+		}
+		{
+			id: "5108000000001C00"
+			x: 16.0d
+			y: 4.0d
+			title: "Świat, który nie zasypia"
+			description: [
+				"Gdy odejdziesz daleko, chunk zasypia razem z maszynami. &6Spatial Anchor&r trzyma wczytane wszystkie chunki, w których stoi twoja sieć."
+				""
+				"Wystarczy jeden na sieć. Zużywa prąd zależnie od liczby chunków, a w oknie zobaczysz ich dokładną listę."
+				""
+				"&cKażdy wczytany chunk obciąża serwer.&r Kotwicę postaw przy fabryce, która naprawdę musi pracować bez ciebie."
+			]
+			dependencies: ["5108000000001B00"]
+			tasks: [
+				{ id: "5108000000001C10", type: "item", item: "ae2:spatial_anchor" }
+			]
+			rewards: [
+				{ id: "5108000000001C21", type: "item", item: "ae2:dense_energy_cell", count: 2 }
+				{ id: "5108000000001C22", type: "item", item: "ae2:color_applicator" }
 			]
 		}
 	]

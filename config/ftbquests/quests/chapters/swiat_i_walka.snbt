@@ -18,7 +18,7 @@
 			icon: "minecraft:iron_sword"
 			title: "Przygotuj się do drogi"
 			description: [
-				"Ten rozdział ma sześć ścieżek: modułowa broń z &6Tetra&r, magiczne przedmioty z &6Artifacts&r, zwierzęta z &6Alex's Mobs&r, lodowy ocean z &6Aquamirae&r, własne spawnery ze &6Spirit&r i żywe maszyny z &6Biomancy&r. Możesz iść nimi w dowolnej kolejności."
+				"Ten rozdział ma sześć ścieżek: modułowa broń z &6Tetra&r, magiczne przedmioty z &6Artifacts&r, zwierzęta z &6Alex's Mobs&r, lodowy ocean z &6Aquamirae&r, własne spawnery ze &6Spirit&r i żywe maszyny z &6Biomancy&r. Osobno czekają lochy, a w wioskach strażnicy. Możesz iść nimi w dowolnej kolejności."
 				""
 				"Na początek zrób żelazny miecz i tarczę. Zabieraj je na każdą wyprawę razem z jedzeniem i łóżkiem."
 			]
@@ -155,10 +155,9 @@
 			dependencies: ["5111000000000700"]
 			tasks: [{ id: "5111000000000810", type: "advancement", advancement: "minecraft:husbandry/tame_an_animal", criterion: "", title: "Oswój dowolne zwierzę", icon: "minecraft:bone" }]
 			rewards: [
-				{ id: "5111000000000821", type: "item", item: "minecraft:chain" }
-				{ id: "5111000000000822", type: "item", item: "minecraft:copper_ingot" }
-				{ id: "5111000000000823", type: "item", item: "minecraft:name_tag", count: 2 }
-				{ id: "5111000000000824", type: "item", item: "minecraft:lead", count: 2 }
+				{ id: "5111000000000821", type: "item", item: "minecraft:name_tag" }
+				{ id: "5111000000000822", type: "item", item: "minecraft:lead", count: 2 }
+				{ id: "5111000000000823", type: "item", item: "minecraft:bone", count: 8 }
 			]
 		}
 		{
@@ -280,7 +279,8 @@
 				{ id: "5111000000000E11", type: "item", item: "spirit:soul_cage" }
 			]
 			rewards: [
-				{ id: "5111000000000E21", type: "item", item: "spirit:soul_steel_ingot", count: 6 }
+				{ id: "5111000000000E21", type: "item", item: "spirit:soul_steel_ingot" }
+				{ id: "5111000000000E22", type: "item", item: "spirit:soul_glass", count: 8 }
 			]
 		}
 		{
@@ -347,7 +347,7 @@
 			]
 			rewards: [
 				{ id: "5111000000001121", type: "item", item: "biomancy:living_flesh" }
-				{ id: "5111000000001122", type: "item", item: "biomancy:nutrient_paste", count: 8 }
+				{ id: "5111000000001122", type: "item", item: "biomancy:flesh_bits", count: 8 }
 			]
 		}
 		{
@@ -393,6 +393,226 @@
 				{ id: "5111000000001321", type: "item", item: "biomancy:insomnia_cure", count: 2 }
 				{ id: "5111000000001322", type: "item", item: "biomancy:healing_additive", count: 2 }
 				{ id: "5111000000001323", type: "item", item: "biomancy:fleshkin_chest" }
+			]
+		}
+		{
+			id: "5111000000001400"
+			x: 6.0d
+			y: -2.0d
+			title: "Ostrzejszy z każdą walką"
+			description: [
+				"Broń z Tetra uczy się razem z tobą. Po wielu ciosach na mieczu pojawi się pasek gotowości do ostrzenia."
+				""
+				"Zanieś go wtedy na Workbench i wybierz jedno z ulepszeń. &6Honing&r wzmacnia ostrze, uchwyt albo efekt, który już ma."
+				""
+				"Każde ostrzenie jest trwałe. Dobrze prowadzony miecz przegoni ten, który wyszedł prosto z Crafting Table."
+			]
+			dependencies: ["5111000000000300"]
+			tasks: [
+				{ id: "5111000000001410", type: "advancement", advancement: "tetra:upgrades/sword_hone", criterion: "", title: "Naostrz używany miecz", icon: "minecraft:iron_sword" }
+			]
+			rewards: [
+				{ id: "5111000000001421", type: "item", item: "minecraft:diamond", count: 2 }
+				{ id: "5111000000001422", type: "item", item: "minecraft:grindstone" }
+			]
+		}
+		{
+			id: "5111000000001500"
+			x: 6.0d
+			y: -3.5d
+			title: "Kuźnia pod lodem"
+			description: [
+				"Pod zimnymi i górskimi biomami leżą &6Ancient Ruins&r, opuszczona kuźnia tych, którzy wymyślili Tetra."
+				""
+				"W środku działa jeszcze ogromny młot. Naładowany kuje rzeczy, których zwykły młotek nie ruszy."
+				""
+				"Szukaj głęboko, między głębokim łupkiem. Weź pochodnie, jedzenie i kilof, bo korytarze bywają zasypane."
+			]
+			dependencies: ["5111000000000300"]
+			tasks: [
+				{ id: "5111000000001510", type: "advancement", advancement: "tetra:spelunking/ancient_ruins", criterion: "", title: "Znajdź Ancient Ruins", icon: "tetra:forged_workbench" }
+			]
+			rewards: [
+				{ id: "5111000000001521", type: "item", item: "tetra:pristine_diamond" }
+				{ id: "5111000000001522", type: "item", item: "minecraft:golden_apple", count: 2 }
+			]
+		}
+		{
+			id: "5111000000001600"
+			x: 6.0d
+			y: 0.0d
+			title: "Targ goblinów"
+			description: [
+				"Głęboko pod ziemią kręci się &6Goblin Trader&r. Jest mały, zielony i ma plecak większy od siebie. W Netherze spotkasz jego kuzyna, Vein Goblina."
+				""
+				"Handluje nietypowo. Często chce dwóch rzeczy naraz, za to daje przedmioty z mocniejszymi zaklęciami, niż pozwala stół."
+				""
+				"Nie bij go, bo odda. Pojawia się rzadko, więc spotkanie w jaskini potraktuj jak małe święto."
+			]
+			dependencies: ["5111000000000600"]
+			tasks: [
+				{ id: "5111000000001610", type: "checkmark", title: "Pohandluj z goblinem" }
+			]
+			rewards: [
+				{ id: "5111000000001621", type: "item", item: "minecraft:emerald", count: 8 }
+				{ id: "5111000000001622", type: "item", item: "minecraft:golden_carrot", count: 4 }
+			]
+		}
+		{
+			id: "5111000000001700"
+			x: 0.0d
+			y: 2.0d
+			title: "Własna straż"
+			description: [
+				"W wioskach stoją strażnicy z Guard Villagers. Walczą z potworami i odpierają najazdy, a ranni sami jedzą."
+				""
+				"Nowego zwerbujesz z bezrobotnego wieśniaka. Kucnij i kliknij go mieczem albo kuszą. Kto handluje, ten strażnikiem nie zostanie."
+				""
+				"Gdy wioska cię lubi, otworzysz jego ekwipunek i dasz mu lepszą zbroję. Możesz mu też wyznaczyć miejsce, którego ma pilnować."
+			]
+			dependencies: ["5111000000000100"]
+			tasks: [
+				{ id: "5111000000001710", type: "checkmark", title: "Zwerbuj strażnika" }
+			]
+			rewards: [
+				{ id: "5111000000001721", type: "item", item: "minecraft:crossbow" }
+				{ id: "5111000000001722", type: "item", item: "minecraft:iron_helmet" }
+				{ id: "5111000000001723", type: "item", item: "minecraft:bell" }
+			]
+		}
+		{
+			id: "5111000000001800"
+			x: 0.0d
+			y: -2.0d
+			title: "Trzy lochy"
+			description: [
+				"Pokój z jednym spawnerem to już przeszłość. Pod ziemią czekają trzy wielkie lochy, każdy z innym gospodarzem."
+				""
+				"&6Zombie Dungeon&r to katakumby, &6Skeleton Dungeon&r twierdza pełna łuczników, a &6Spider Dungeon&r plątanina tuneli z pajęczyn."
+				""
+				"Weź tarczę, mleko na truciznę i stos pochodni. Skrzynie najgłębiej są najlepsze."
+			]
+			dependencies: ["5111000000000100"]
+			tasks: [
+				{ id: "5111000000001810", type: "advancement", advancement: "betterdungeons:zombie_dungeon", criterion: "", title: "Znajdź Zombie Dungeon", icon: "minecraft:zombie_head" }
+				{ id: "5111000000001811", type: "advancement", advancement: "betterdungeons:skeleton_dungeon", criterion: "", title: "Znajdź Skeleton Dungeon", icon: "minecraft:skeleton_skull" }
+				{ id: "5111000000001812", type: "advancement", advancement: "betterdungeons:spider_dungeon", criterion: "", title: "Znajdź Spider Dungeon", icon: "minecraft:cobweb" }
+			]
+			rewards: [
+				{ id: "5111000000001821", type: "item", item: "minecraft:golden_apple", count: 2 }
+				{ id: "5111000000001822", type: "item", item: "minecraft:ender_pearl", count: 4 }
+				{ id: "5111000000001823", type: "item", item: "minecraft:tnt", count: 4 }
+			]
+		}
+		{
+			id: "5111000000001900"
+			x: 0.0d
+			y: -4.0d
+			title: "Klątwa faraona"
+			description: [
+				"Pustynne świątynie urosły. Zamiast czterech skrzyń nad TNT znajdziesz komnaty, pułapki i strażników."
+				""
+				"W środku ciąży na tobie zmęczenie, więc przekopanie się na skróty prawie nie działa. Trzeba przejść całą drogę."
+				""
+				"Na końcu czeka &6faraon&r. Pokonaj go, a klątwa zniknie i spokojnie wyniesiesz skarby."
+			]
+			dependencies: ["5111000000001800"]
+			tasks: [
+				{ id: "5111000000001910", type: "advancement", advancement: "betterdeserttemples:temple_clear", criterion: "", title: "Pokonaj faraona w Desert Temple", icon: "minecraft:chiseled_sandstone" }
+			]
+			rewards: [
+				{ id: "5111000000001921", type: "item", item: "minecraft:golden_apple", count: 3 }
+				{ id: "5111000000001922", type: "item", item: "minecraft:gold_block" }
+			]
+		}
+		{
+			id: "5111000000001E00"
+			x: 0.0d
+			y: -6.0d
+			title: "Ostatni występ"
+			description: [
+				"W Dark Forest stoi teatr. Światła się palą, kurtyna jest odsłonięta, a widowni brak."
+				""
+				"Na scenie czeka &6The Conjurer&r, iluzjonista z rodziny Illagerów. Rzuca kartami i kulami, a w środku walki wyciąga z kapelusza królika."
+				""
+				"Zajrzyj do garderoby, zanim wejdziesz na scenę. Po występie zostanie ci pamiątka."
+			]
+			dependencies: ["5111000000001900"]
+			tasks: [
+				{ id: "5111000000001E10", type: "advancement", advancement: "conjurer_illager:find_theatre", criterion: "", title: "Znajdź teatr", icon: "minecraft:red_wool" }
+				{ id: "5111000000001E11", type: "advancement", advancement: "conjurer_illager:kill_conjurer", criterion: "", title: "Pokonaj Conjurera", icon: "conjurer_illager:conjurer_hat" }
+			]
+			rewards: [
+				{ id: "5111000000001E21", type: "item", item: "conjurer_illager:throwing_card", count: 16 }
+				{ id: "5111000000001E22", type: "item", item: "minecraft:rabbit_foot", count: 2 }
+			]
+		}
+		{
+			id: "5111000000001A00"
+			x: 8.0d
+			y: 2.0d
+			title: "Orzeł na ręce"
+			description: [
+				"&6Bald Eagle&r z Alex's Mobs oswoisz olejem &6Fish Oil&r. Szukaj go w górach i na klifach."
+				""
+				"Załóż &6Falconry Glove&r. Orzeł usiądzie na rękawicy, a kliknięciem wyślesz go na cel. Futro na rękawicę zgubi niedźwiedź Grizzly."
+				""
+				"Z kapturkiem Falconry Hood orzeł słucha cię w locie, więc prowadzisz go spojrzeniem i patrzysz na świat z góry."
+			]
+			dependencies: ["5111000000000900"]
+			tasks: [
+				{ id: "5111000000001A10", type: "advancement", advancement: "alexsmobs:alexsmobs/tame_bald_eagle", criterion: "", title: "Oswój Bald Eagle", icon: "alexsmobs:fish_oil" }
+				{ id: "5111000000001A11", type: "item", item: "alexsmobs:falconry_glove" }
+			]
+			rewards: [
+				{ id: "5111000000001A21", type: "item", item: "alexsmobs:falconry_hood" }
+				{ id: "5111000000001A22", type: "item", item: "minecraft:cooked_salmon", count: 8 }
+			]
+		}
+		{
+			id: "5111000000001C00"
+			x: 8.0d
+			y: 4.0d
+			title: "Zbroja z głębin"
+			description: [
+				"&6Abyssal Amethyst&r z zamarzniętych mórz to nie tylko ozdoba. Połączony z netherytem daje &6Abyssal Armor&r."
+				""
+				"Więcej kryształów upuszcza Maze Mother, matka lodowego labiryntu. Pływa tam, gdzie woda jest najciemniejsza."
+				""
+				"Zbierz pełny zestaw, a otchłań zacznie cię chronić. Opis premii przeczytasz na samej zbroi."
+			]
+			dependencies: ["5111000000000C00"]
+			tasks: [
+				{ id: "5111000000001C10", type: "item", item: "aquamirae:abyssal_heaume" }
+				{ id: "5111000000001C11", type: "item", item: "aquamirae:abyssal_brigantine" }
+				{ id: "5111000000001C12", type: "item", item: "aquamirae:abyssal_leggings" }
+				{ id: "5111000000001C13", type: "item", item: "aquamirae:abyssal_boots" }
+			]
+			rewards: [
+				{ id: "5111000000001C21", type: "item", item: "aquamirae:luminescent_lamp", count: 4 }
+				{ id: "5111000000001C22", type: "item", item: "aquamirae:sea_casserole", count: 8 }
+			]
+		}
+		{
+			id: "5111000000001D00"
+			x: 6.0d
+			y: 6.0d
+			title: "Broń, która pamięta"
+			description: [
+				"&6Soul Steel&r nadaje się nie tylko na klatki. &6Soul Steel Sword&r i &6Soul Steel Bow&r to broń dla łowcy dusz."
+				""
+				"Łuk nie potrzebuje strzał, ale strzela tylko wtedy, gdy masz przy sobie Soul Crystal."
+				""
+				"Złapaną duszę wyeksponujesz na &6Soul Pedestal&r. Trofeum lepsze niż głowa na ścianie."
+			]
+			dependencies: ["5111000000000E00"]
+			tasks: [
+				{ id: "5111000000001D10", type: "item", item: "spirit:soul_steel_sword" }
+				{ id: "5111000000001D11", type: "item", item: "spirit:soul_steel_bow" }
+			]
+			rewards: [
+				{ id: "5111000000001D21", type: "item", item: "spirit:soul_pedestal" }
+				{ id: "5111000000001D22", type: "item", item: "spirit:soul_glass", count: 8 }
 			]
 		}
 	]

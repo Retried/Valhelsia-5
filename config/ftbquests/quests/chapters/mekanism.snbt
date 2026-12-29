@@ -308,11 +308,7 @@
 				{ id: "5106000000000D11", type: "item", item: "mekanism:chemical_washer" }
 				{ id: "5106000000000D12", type: "item", item: "mekanism:chemical_crystallizer" }
 			]
-			rewards: [
-				{ id: "5106000000000D21", type: "item", item: "mekanism:ingot_lead", count: 16 }
-				{ id: "5106000000000D22", type: "item", item: "mekanism:upgrade_energy", count: 4 }
-				{ id: "5106000000000D23", type: "item", item: "mekanism:dosimeter" }
-			]
+			rewards: [{ id: "5106000000000D21", type: "item", item: "mekanism:ingot_lead", count: 8 }]
 		}
 		{
 			id: "5106000000000E00"
