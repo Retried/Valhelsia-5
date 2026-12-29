@@ -43,7 +43,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **Open Parties and Claims 0.34.x with Valkyrien Skies 2.4.12.** A ship over a claim is protected like the claim: strangers cannot break it, open its chests or blow it up. Helms and seats still work with an empty hand, so a pilot is never stuck.
 - **Open Parties and Claims 0.34.x with Create Big Cannons 5.6.0.** Shells, autocannons, shrapnel and fluid shells no longer break blocks in claims that do not allow explosions. Shells have no owner, so this includes your own claim.
 - **Valkyrien Skies 2.4.12.** Menus of Engineer's Decor, Immersive Petroleum machines and the Create Big Cannons ammo container stay open on ships.
-- **VMod 1.9.1.** For players who are not operators, the Toolgun respects Open Parties and Claims, joins points up to 64 blocks apart, moves ships up to 32 blocks in snap mode and has to be in the main hand. Which modes are allowed is still up to VMod's own roles.
+- **VMod 1.9.1.** The Toolgun only works in creative mode, also for operators. For creative players who are not operators, the Toolgun respects Open Parties and Claims, joins points up to 64 blocks apart, moves ships up to 32 blocks in snap mode and has to be in the main hand. Which modes are allowed is still up to VMod's own roles.
 - **Create Big Cannons 5.6.0 with Valkyrien Skies 2.4.12.** Firing a cannon on a ship no longer stops the ship.
 - **More Minecarts 1.5.7.** Using a Holo Remote at the height limit shows a message instead of causing an error.
 - **Estrogen 4.1.1.** Giving its effect to a mob no longer causes an error. The effect does nothing to mobs.

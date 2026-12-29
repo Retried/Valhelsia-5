@@ -1,6 +1,7 @@
 {
   "dryguy_essentials.options.vivid_colors": "Żywe kolory",
   "dryguy_essentials.options.vivid_colors.tooltip": "Wzmacnia kolory świata. Najmocniej zmieniają się blade kolory, a już nasycone tylko trochę. Interfejs i przedmioty w ekwipunku pozostają bez zmian. 0% wyłącza efekt.",
+  "dryguy_essentials.toolgun.creative_only": "Toolgun działa tylko w trybie kreatywnym.",
   "dryguy_essentials.toolgun.claimed": "Na zajętym terenie Toolgun działa tylko za zgodą właściciela.",
   "dryguy_essentials.toolgun.too_far": "Za daleko. Toolgun łączy punkty odległe najwyżej o %s bloków.",
   "dryguy_essentials.toolgun.not_held": "Trzymaj Toolgun w głównej ręce."

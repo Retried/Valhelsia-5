@@ -2,7 +2,7 @@
 
 [English](mod-list.md) | **Polski**
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są trzy pliki jar: nasz mod Dryguy Essentials, kod [Trackwork](#trackwork) i [poprawione Nvidium](../patched/nvidium/README.md).
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są dwa pliki jar: nasz mod Dryguy Essentials i kod [Trackwork](#trackwork).
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 372 mody z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia dwa to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -31,7 +31,7 @@ Na liście, pobierane z wydań na GitHubie:
 | FramedBlocks BlueMap Compat 2.0.2 | MIT | serwer | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | klient | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | ModernFix 5.28.3 | LGPL-3.0 | klient i serwer | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
-| Nvidium 0.3.1-forge.3.1 | LGPL-3.0 | klient | [poprawka w tym repozytorium](../patched/nvidium/README.md) |
+| Nvidium 0.3.1-forge.4 | LGPL-3.0 | klient | [0.3.1-forge.4-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.4-mc1.19.2) |
 | Sodium Dynamic Lights 2.0.3 | MIT | klient | [2.0.3-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.3-mc1.19.2) |
 | Sodium Extras 2.1.2 | LGPL-3.0 | klient | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | klient i serwer | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
@@ -48,7 +48,7 @@ Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną
 
 To backport wersji 2.4 z 1.20.1. Dodatki do Valkyrien Skies wydane na 1.19.2 powstały dla starego 2.1.2 i w większości odwołują się do kodu, którego w 2.4 już nie ma. Dotyczy to między innymi oficjalnej Eureki na 1.19.2, Clockwork, CC: VS, KubeVS i Create: Interactive. Nie dodawaj ich, choć launcher nie zgłosi braku zależności.
 
-Eureka, Valkyrien Sails i VMod na liście to osobne backporty z 1.20.1, zbudowane dla Valkyrien Skies 2.4.12. Eureka i VMod nie przyjmą wersji 2.4.13 ani nowszej, więc przy takiej aktualizacji trzeba zbudować je od nowa. VMod sam nie ma receptur. Paczka dodaje drogą recepturę na Toolgun i blok Simple Messager, a w survivalu zostawia tylko łączenie statków (`config/VModData` i [Dryguy Essentials](../addons/dryguy-essentials/docs/vmodsurvival.md)). Physgun jest tylko w trybie kreatywnym.
+Eureka, Valkyrien Sails i VMod na liście to osobne backporty z 1.20.1, zbudowane dla Valkyrien Skies 2.4.12. Eureka i VMod nie przyjmą wersji 2.4.13 ani nowszej, więc przy takiej aktualizacji trzeba zbudować je od nowa. VMod sam nie ma receptur. Toolgun działa tylko w trybie kreatywnym ([Dryguy Essentials](../addons/dryguy-essentials/docs/vmodsurvival.md)). W survivalu statki łączy VS Hose Connectors.
 
 Wyjątkiem jest Jade VS 1.0.0 z Modrinth, sprawdzony z tym backportem na kliencie i serwerze. Bez niego Jade pokazuje przy blokach na statku zawartość poprzednio oglądanego bloku.
 

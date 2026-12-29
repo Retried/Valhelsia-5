@@ -71,9 +71,8 @@
 			dependencies: ["5102000000000100"]
 			tasks: [{ id: "5102000000000310", type: "item", item: "farmersdelight:cutting_board" }]
 			rewards: [
-				{ id: "5102000000000321", type: "item", item: "minecraft:brick", count: 2 }
-				{ id: "5102000000000322", type: "item", item: "minecraft:iron_ingot", count: 5 }
-				{ id: "5102000000000323", type: "item", item: "farmersdelight:stove" }
+				{ id: "5102000000000321", type: "item", item: "farmersdelight:stove" }
+				{ id: "5102000000000322", type: "item", item: "minecraft:golden_carrot", count: 4 }
 			]
 		}
 		{
@@ -200,9 +199,9 @@
 				{ id: "5102000000000911", type: "item", item: "cookingforblockheads:cooking_table" }
 			]
 			rewards: [
-				{ id: "5102000000000921", type: "item", item: "minecraft:iron_door" }
-				{ id: "5102000000000922", type: "item", item: "minecraft:iron_ingot", count: 8 }
-				{ id: "5102000000000923", type: "item", item: "cookingforblockheads:tool_rack" }
+				{ id: "5102000000000921", type: "item", item: "minecraft:iron_ingot", count: 4 }
+				{ id: "5102000000000922", type: "item", item: "cookingforblockheads:tool_rack" }
+				{ id: "5102000000000923", type: "item", item: "cookingforblockheads:spice_rack" }
 			]
 		}
 		{

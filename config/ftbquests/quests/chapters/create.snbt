@@ -26,7 +26,7 @@
 			]
 			tasks: [{ id: "5104000000000110", type: "item", item: "create:andesite_alloy", count: 8L }]
 			rewards: [
-				{ id: "5104000000000121", type: "item", item: "create:andesite_alloy", count: 8 }
+				{ id: "5104000000000121", type: "item", item: "create:andesite_alloy", count: 3 }
 				{ id: "5104000000000122", type: "item", item: "create:hand_crank" }
 			]
 		}
@@ -218,9 +218,9 @@
 			dependencies: ["5104000000000900"]
 			tasks: [{ id: "5104000000000A10", type: "item", item: "create:blaze_burner" }]
 			rewards: [
-				{ id: "5104000000000A21", type: "item", item: "create:zinc_ingot", count: 8 }
-				{ id: "5104000000000A22", type: "item", item: "minecraft:copper_ingot", count: 8 }
-				{ id: "5104000000000A23", type: "item", item: "create:blaze_cake", count: 2 }
+				{ id: "5104000000000A21", type: "item", item: "create:blaze_cake", count: 4 }
+				{ id: "5104000000000A22", type: "item", item: "minecraft:copper_ingot", count: 4 }
+				{ id: "5104000000000A23", type: "item", item: "create:empty_blaze_burner" }
 			]
 		}
 		{
@@ -319,7 +319,7 @@
 			dependencies: ["5104000000000D00"]
 			tasks: [{ id: "5104000000000F10", type: "item", item: "create:mechanical_crafter", count: 9L }]
 			rewards: [
-				{ id: "5104000000000F21", type: "item", item: "create:andesite_alloy", count: 16 }
+				{ id: "5104000000000F21", type: "item", item: "create:andesite_alloy", count: 8 }
 				{ id: "5104000000000F22", type: "item", item: "create:mechanical_crafter", count: 4 }
 			]
 		}
@@ -338,9 +338,8 @@
 			dependencies: ["5104000000000F00"]
 			tasks: [{ id: "5104000000001010", type: "item", item: "create:crushing_wheel", count: 2L }]
 			rewards: [
-				{ id: "5104000000001021", type: "item", item: "minecraft:obsidian", count: 2 }
-				{ id: "5104000000001022", type: "item", item: "create:brass_ingot", count: 8 }
-				{ id: "5104000000001023", type: "item", item: "create:smart_chute", count: 2 }
+				{ id: "5104000000001021", type: "item", item: "create:brass_ingot", count: 8 }
+				{ id: "5104000000001022", type: "item", item: "create:smart_chute", count: 2 }
 			]
 		}
 		{
@@ -360,8 +359,8 @@
 				{ id: "5104000000001112", type: "item", item: "create:sturdy_sheet" }
 			]
 			rewards: [
-				{ id: "5104000000001121", type: "item", item: "create:railway_casing", count: 3 }
-				{ id: "5104000000001122", type: "item", item: "create:track", count: 16 }
+				{ id: "5104000000001121", type: "item", item: "create:railway_casing", count: 2 }
+				{ id: "5104000000001122", type: "item", item: "railways:semaphore", count: 2 }
 			]
 		}
 		{

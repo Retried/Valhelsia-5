@@ -27,8 +27,8 @@
 			tasks: [{ id: "5112000000000110", type: "advancement", advancement: "minecolonies:minecolonies/root", criterion: "", title: "Postaw Supply Camp lub Supply Ship", icon: "minecolonies:supplycampdeployer" }]
 			rewards: [
 				{ id: "5112000000000121", type: "item", item: "minecolonies:sugary_bread", count: 6 }
-				{ id: "5112000000000122", type: "item", item: "minecraft:oak_planks", count: 14 }
-				{ id: "5112000000000123", type: "item", item: "minecraft:emerald", count: 4 }
+				{ id: "5112000000000122", type: "item", item: "minecraft:emerald", count: 4 }
+				{ id: "5112000000000123", type: "item", item: "minecraft:lantern", count: 8 }
 			]
 		}
 		{
@@ -201,6 +201,181 @@
 			rewards: [
 				{ id: "5112000000000921", type: "item", item: "minecraft:oak_planks", count: 32 }
 				{ id: "5112000000000922", type: "item", item: "minecraft:bricks", count: 16 }
+			]
+		}
+		{
+			id: "5112000000000E00"
+			x: 6.0d
+			y: 2.0d
+			title: "Dziesięciu mieszkańców"
+			description: [
+				"Tavern przyjmie tylko pierwszych osadników. Każdy następny potrzebuje własnego łóżka, więc zbuduj &6Residence&r."
+				""
+				"Dom na wyższym poziomie mieści więcej osób i podnosi zadowolenie. Szczęśliwi mieszkańcy szybciej się uczą i pracują."
+				""
+				"Karczma dalej przyda się do werbowania. Goście przy stole mają lepsze umiejętności, ale za przeprowadzkę chcą zapłaty."
+			]
+			dependencies: ["5112000000000400"]
+			tasks: [
+				{ id: "5112000000000E10", type: "advancement", advancement: "minecolonies:minecolonies/build_citizen", criterion: "", title: "Ukończ budowę Residence", icon: "minecolonies:blockhutcitizen" }
+				{ id: "5112000000000E11", type: "advancement", advancement: "minecolonies:minecolonies/colony_population_10", criterion: "", title: "Zgromadź 10 mieszkańców", icon: "minecolonies:blockhuttavern" }
+			]
+			rewards: [
+				{ id: "5112000000000E21", type: "item", item: "minecraft:red_bed", count: 2 }
+				{ id: "5112000000000E22", type: "item", item: "minecraft:lantern", count: 4 }
+				{ id: "5112000000000E23", type: "item", item: "minecraft:bookshelf", count: 2 }
+			]
+		}
+		{
+			id: "5112000000000D00"
+			x: 10.0d
+			y: -2.5d
+			title: "Zapach świeżego chleba"
+			description: [
+				"Restaurant podaje to, co ma w skrzyni, a gotuje tylko proste rzeczy. &6Bakery&r piecze chleb, ciasta i wypieki z mąki od farmera."
+				""
+				"Naucz piekarza przepisów w oknie jego chatki. Lepsze jedzenie syci na dłużej, więc ludzie rzadziej odchodzą od pracy."
+				""
+				"Różnorodna kuchnia poprawia też nastrój całej osady."
+			]
+			dependencies: ["5112000000000500"]
+			tasks: [
+				{ id: "5112000000000D10", type: "advancement", advancement: "minecolonies:production/build_baker", criterion: "", title: "Ukończ budowę Bakery", icon: "minecolonies:blockhutbaker" }
+			]
+			rewards: [
+				{ id: "5112000000000D21", type: "item", item: "minecraft:hay_block", count: 8 }
+				{ id: "5112000000000D22", type: "item", item: "minecolonies:golden_bread", count: 4 }
+			]
+		}
+		{
+			id: "5112000000000A00"
+			x: 12.0d
+			y: 0.0d
+			title: "Warsztaty"
+			description: [
+				"Budowniczy ciągle prosi o płyty, schody i narzędzia. Niech robi je ktoś inny."
+				""
+				"W &6Sawmill&r stolarz przerobi deski, a &6Blacksmith's Hut&r wykuje kilofy, miecze i zbroje. Każdemu trzeba najpierw pokazać przepis w oknie chatki."
+				""
+				"Kurier przeniesie materiały i gotowe rzeczy sam, o ile Warehouse działa. Od tej pory prośby budowniczego załatwiają się bez ciebie."
+			]
+			dependencies: ["5112000000000700"]
+			tasks: [
+				{ id: "5112000000000A10", type: "advancement", advancement: "minecolonies:production/build_sawmill", criterion: "", title: "Ukończ budowę Sawmill", icon: "minecolonies:blockhutsawmill" }
+				{ id: "5112000000000A11", type: "advancement", advancement: "minecolonies:production/build_blacksmith", criterion: "", title: "Ukończ budowę Blacksmith's Hut", icon: "minecolonies:blockhutblacksmith" }
+			]
+			rewards: [
+				{ id: "5112000000000A21", type: "item", item: "minecraft:iron_block", count: 2 }
+				{ id: "5112000000000A22", type: "item", item: "minecraft:anvil" }
+			]
+		}
+		{
+			id: "5112000000000B00"
+			x: 12.0d
+			y: -1.75d
+			title: "Czytelnia"
+			description: [
+				"Praca idzie szybciej, gdy ktoś coś umie. W &6Library&r mieszkańcy ćwiczą umysł, a papier i książki przyspieszają naukę."
+				""
+				"Dalej postaw &6University&r. Tam badacze odkrywają ulepszenia dla całej kolonii, między innymi szybszych robotników i mocniejszych strażników."
+				""
+				"Niektóre chatki pozostają zablokowane, dopóki nie skończysz właściwego badania. Drzewko badań pokaże, którego."
+			]
+			dependencies: ["5112000000000700"]
+			tasks: [
+				{ id: "5112000000000B10", type: "advancement", advancement: "minecolonies:production/build_library", criterion: "", title: "Ukończ budowę Library", icon: "minecolonies:blockhutlibrary" }
+			]
+			rewards: [
+				{ id: "5112000000000B21", type: "item", item: "minecraft:book", count: 8 }
+				{ id: "5112000000000B22", type: "item", item: "minecraft:lectern" }
+			]
+		}
+		{
+			id: "5112000000000C00"
+			x: 10.0d
+			y: 2.5d
+			title: "Koszary"
+			description: [
+				"Jedna wieża wystarczy na pierwszy najazd, ale barbarzyńcy wracają coraz większą grupą. &6Barracks&r to serce prawdziwej obrony."
+				""
+				"Wokół koszar staną do czterech &6Barracks Tower&r. Każda mieści więcej strażników niż zwykła Guard Tower."
+				""
+				"Daj im dobry ekwipunek. Strażnik w żelazie i z łukiem przeżyje najazd, a w skórze zniknie w pierwszej fali."
+			]
+			dependencies: ["5112000000000600"]
+			tasks: [
+				{ id: "5112000000000C10", type: "advancement", advancement: "minecolonies:military/build_barracks", criterion: "", title: "Ukończ budowę Barracks", icon: "minecolonies:blockhutbarracks" }
+			]
+			rewards: [
+				{ id: "5112000000000C21", type: "item", item: "minecraft:shield", count: 2 }
+				{ id: "5112000000000C22", type: "item", item: "minecraft:arrow", count: 32 }
+				{ id: "5112000000000C23", type: "item", item: "minecraft:iron_chestplate" }
+			]
+		}
+		{
+			id: "5112000000000F00"
+			x: 14.0d
+			y: 0.0d
+			title: "Prawdziwe miasto"
+			description: [
+				"Mała osada właśnie staje się miastem. &6Town Hall&r na najwyższym poziomie i 25 mieszkańców to cel, na który zapracują wszyscy."
+				""
+				"Budynek nie może mieć wyższego poziomu niż chatka jego budowniczego, więc najpierw ulepsz &6Builder's Hut&r."
+				""
+				"Potrzeba tu góry materiałów. Zajrzyj na listę w chatce budowniczego i przygotuj zapas, zanim klikniesz ulepszenie."
+			]
+			dependencies: ["5112000000000A00"]
+			tasks: [
+				{ id: "5112000000000F10", type: "advancement", advancement: "minecolonies:minecolonies/build_town_hall_5", criterion: "", title: "Ulepsz Town Hall do 5. poziomu", icon: "minecolonies:blockhuttownhall" }
+				{ id: "5112000000000F11", type: "advancement", advancement: "minecolonies:minecolonies/colony_population_25", criterion: "", title: "Zgromadź 25 mieszkańców", icon: "minecolonies:blockhutcitizen" }
+			]
+			rewards: [
+				{ id: "5112000000000F21", type: "item", item: "minecraft:beacon" }
+				{ id: "5112000000000F22", type: "item", item: "minecraft:emerald_block", count: 4 }
+			]
+		}
+		{
+			id: "5112000000001000"
+			x: 12.0d
+			y: 1.75d
+			title: "Magia na usługach miasta"
+			description: [
+				"&6Enchanter's Tower&r zatrudni kogoś, kto zaklina książki. Zbiera do tego doświadczenie od innych pracowników."
+				""
+				"&6Mystical Site&r to budowla dla przyjemności. Nikt w niej nie pracuje, ale każdy poziom poprawia nastrój wszystkich."
+				""
+				"Wybierz styl, który pasuje do reszty, bo to najbardziej widowiskowe budynki w kolonii."
+			]
+			dependencies: ["5112000000000700"]
+			tasks: [
+				{ id: "5112000000001010", type: "advancement", advancement: "minecolonies:production/build_enchanter", criterion: "", title: "Ukończ budowę Enchanter's Tower", icon: "minecolonies:blockhutenchanter" }
+				{ id: "5112000000001011", type: "advancement", advancement: "minecolonies:minecolonies/build_mysticalsite", criterion: "", title: "Ukończ budowę Mystical Site", icon: "minecolonies:blockhutmysticalsite" }
+			]
+			rewards: [
+				{ id: "5112000000001021", type: "item", item: "minecraft:experience_bottle", count: 16 }
+				{ id: "5112000000001022", type: "item", item: "minecraft:lapis_block", count: 4 }
+			]
+		}
+		{
+			id: "5112000000001100"
+			x: 6.0d
+			y: -2.0d
+			title: "Huty"
+			description: [
+				"Kopalnia oddaje rudę i bruk, a budowniczy chce sztabek i gładkiego kamienia. &6Smeltery&r przetopi metal, a lepszy hutnik wyciśnie z rudy więcej."
+				""
+				"&6Stone Smeltery&r wypala kamień, cegły i terakotę. Naucz ją przepisów, które powtarzają się na liście budowniczego."
+				""
+				"Obie potrzebują opału. Forester's Hut dostarczy drewno na węgiel drzewny."
+			]
+			dependencies: ["5112000000000800"]
+			tasks: [
+				{ id: "5112000000001110", type: "advancement", advancement: "minecolonies:production/build_smeltery", criterion: "", title: "Ukończ budowę Smeltery", icon: "minecolonies:blockhutsmeltery" }
+				{ id: "5112000000001111", type: "advancement", advancement: "minecolonies:production/build_stone_smeltery", criterion: "", title: "Ukończ budowę Stone Smeltery", icon: "minecolonies:blockhutstonesmeltery" }
+			]
+			rewards: [
+				{ id: "5112000000001121", type: "item", item: "minecraft:coal_block", count: 8 }
+				{ id: "5112000000001122", type: "item", item: "minecraft:blast_furnace", count: 2 }
 			]
 		}
 	]

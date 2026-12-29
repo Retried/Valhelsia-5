@@ -48,8 +48,7 @@
 			tasks: [{ id: "5114000000000210", type: "dimension", dimension: "twilightforest:twilight_forest" }]
 			rewards: [
 				{ id: "5114000000000221", type: "item", item: "twilightforest:raven_feather" }
-				{ id: "5114000000000222", type: "item", item: "twilightforest:torchberries" }
-				{ id: "5114000000000223", type: "item", item: "twilightforest:maze_wafer", count: 6 }
+				{ id: "5114000000000222", type: "item", item: "twilightforest:maze_wafer", count: 6 }
 			]
 		}
 		{
@@ -249,10 +248,9 @@
 				{ id: "5114000000000B11", type: "advancement", advancement: "aether:gold_dungeon", criterion: "", title: "Pokonaj Sun Spirita" }
 			]
 			rewards: [
-				{ id: "5114000000000B21", type: "item", item: "aether:incubator" }
-				{ id: "5114000000000B22", type: "item", item: "aether:blue_moa_egg" }
+				{ id: "5114000000000B21", type: "item", item: "aether:golden_parachute" }
+				{ id: "5114000000000B22", type: "item", item: "aether:healing_stone", count: 4 }
 				{ id: "5114000000000B23", type: "item", item: "aether:ambrosium_shard", count: 8 }
-				{ id: "5114000000000B24", type: "item", item: "aether:aechor_petal", count: 4 }
 			]
 		}
 		{
@@ -435,8 +433,118 @@
 				{ id: "5114000000001410", type: "item", item: "enlightened_end:adamantite_ingot", count: 2L }
 			]
 			rewards: [
-				{ id: "5114000000001421", type: "item", item: "enlightened_end:adamantite_ingot", count: 3 }
+				{ id: "5114000000001421", type: "item", item: "enlightened_end:adamantite_ingot" }
 				{ id: "5114000000001422", type: "item", item: "minecraft:phantom_membrane", count: 4 }
+			]
+		}
+		{
+			id: "5114000000001500"
+			x: 6.0d
+			y: 4.0d
+			title: "W skórze Wardena"
+			description: [
+				"&6Warden Carapace&r i wzmocnione odłamki echa zamieniają netheryt w &6Warden Armor&r, najtwardszą zbroję z tej ścieżki."
+				""
+				"Ulepszasz ją w Smithing Table, więc zaklęcia przechodzą na nową wersję."
+				""
+				"Potrzebujesz czterech wzmocnionych odłamków. Szukaj ich w Ancient City i w świątyniach Otherside, ale chodź cicho, bo sculk dalej słucha."
+			]
+			dependencies: ["5114000000001200"]
+			tasks: [
+				{ id: "5114000000001510", type: "advancement", advancement: "deeperdarker:main/warden_armor", criterion: "", title: "Załóż pełną Warden Armor", icon: "deeperdarker:warden_chestplate" }
+			]
+			rewards: [
+				{ id: "5114000000001521", type: "item", item: "minecraft:enchanted_golden_apple" }
+				{ id: "5114000000001522", type: "item", item: "deeperdarker:soul_crystal" }
+			]
+		}
+		{
+			id: "5114000000001600"
+			x: 0.0d
+			y: 7.0d
+			title: "Zbroja spod wysp"
+			description: [
+				"&6Adamantite&r wzmacnia żelazną zbroję w Smithing Table, więc nie potrzebujesz do niej netherytu."
+				""
+				"Jeden element to jeden ingot. Złoża wiszą pod wyspami Endu, dlatego przygotuj bloki, Slow Falling i dużo cierpliwości."
+				""
+				"&cPrzy tajemniczo świecących rudach nie stój za długo.&r Promieniowanie w tym wymiarze jest prawdziwe."
+			]
+			dependencies: ["5114000000001400"]
+			tasks: [
+				{ id: "5114000000001610", type: "item", item: "enlightened_end:adamantite_armor_helmet" }
+				{ id: "5114000000001611", type: "item", item: "enlightened_end:adamantite_armor_chestplate" }
+				{ id: "5114000000001612", type: "item", item: "enlightened_end:adamantite_armor_leggings" }
+				{ id: "5114000000001613", type: "item", item: "enlightened_end:adamantite_armor_boots" }
+			]
+			rewards: [
+				{ id: "5114000000001621", type: "item", item: "enlightened_end:adamantite_pickaxe" }
+				{ id: "5114000000001622", type: "item", item: "minecraft:shulker_shell", count: 2 }
+			]
+		}
+		{
+			id: "5114000000001700"
+			x: 10.0d
+			y: 1.5d
+			title: "Lochy natury i trucizny"
+			description: [
+				"Za Blinding Dungeon czekają dwa trudniejsze. &6Nature Dungeon&r kryje się w Everbright, a &6Poison Dungeon&r w Everdawn."
+				""
+				"Każdy ma czterokrotnie zamknięte drzwi, własne potwory i bossa na końcu. Klucze zdobędziesz w środku albo z wymiany."
+				""
+				"Tutejsze narzędzia działają w lochach lepiej niż diament z zewnątrz, więc nie zostawiaj ich w domu."
+			]
+			dependencies: ["5114000000001000"]
+			tasks: [
+				{ id: "5114000000001710", type: "advancement", advancement: "blue_skies:everbright/enter_nature_dungeon", criterion: "", title: "Wejdź do Nature Dungeon", icon: "blue_skies:pine_fruit" }
+				{ id: "5114000000001711", type: "advancement", advancement: "blue_skies:everdawn/enter_poison_dungeon", criterion: "", title: "Wejdź do Poison Dungeon", icon: "blue_skies:horizonite_ingot" }
+			]
+			rewards: [
+				{ id: "5114000000001721", type: "item", item: "blue_skies:warding_pearl", count: 2 }
+				{ id: "5114000000001722", type: "item", item: "minecraft:golden_apple", count: 4 }
+			]
+		}
+		{
+			id: "5114000000001800"
+			x: 10.0d
+			y: -1.0d
+			title: "Skrzydlaty wierzchowiec"
+			description: [
+				"&6Moa&r to wielki ptak, który skacze w powietrzu kilka razy z rzędu. Gniazda z jajami znajdziesz na wyspach Aetheru."
+				""
+				"Włóż jajo do &6Incubatora&r i podgrzej go odłamkami Ambrosium. Pisklę karm płatkami Aechor Petal, aż dorośnie, a potem załóż mu siodło."
+				""
+				"Kolor zależy od jaja. Czarne Moa skacze najwięcej razy, więc jest warte dłuższych poszukiwań."
+			]
+			dependencies: ["5114000000000B00"]
+			tasks: [
+				{ id: "5114000000001810", type: "item", item: "aether:incubator" }
+				{ id: "5114000000001811", type: "advancement", advancement: "aether:incubate_moa", criterion: "", title: "Wykluj Moa", icon: "aether:blue_moa_egg" }
+			]
+			rewards: [
+				{ id: "5114000000001821", type: "item", item: "minecraft:saddle" }
+				{ id: "5114000000001822", type: "item", item: "aether:aechor_petal", count: 8 }
+			]
+		}
+		{
+			id: "5114000000001900"
+			x: -2.0d
+			y: 3.0d
+			title: "Skrzydła z Endu"
+			description: [
+				"Za bramą, która otworzyła się po smoku, zaczynają się dalekie wyspy. Szukaj &6End City&r, a obok niego statku."
+				""
+				"W kadłubie wisi &6Elytra&r. Z tymi skrzydłami i zapasem rakiet przelecisz mapę szybciej niż niejeden samolot."
+				""
+				"Shulkery wyrzucają cię w powietrze. Miej pod ręką wiadro wody albo Ender Pearl na miękkie lądowanie."
+			]
+			dependencies: ["5114000000001300"]
+			tasks: [
+				{ id: "5114000000001910", type: "item", item: "minecraft:elytra" }
+			]
+			rewards: [
+				{ id: "5114000000001921", type: "item", item: "minecraft:firework_rocket", count: 16 }
+				{ id: "5114000000001922", type: "item", item: "minecraft:phantom_membrane", count: 2 }
 			]
 		}
 	]

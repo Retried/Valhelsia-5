@@ -300,59 +300,59 @@ hash = "9846b27ee1c88d934f7dbec035ca7d7f864ba85887ed145c43a07f841041acec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
-hash = "bb34d45607108527bde28212e622b3366524f73a5ed5598a5895d542617702a9"
+hash = "a7bf2814adddbcccb752956fb53c3f44817779dcd0dc833d633e9187f710db50"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/automatyzacja.snbt"
-hash = "4df7a162d44b0953b56a5e15c3f8f6e04cdac52d154254477ea277aca46d2425"
+hash = "c14eb195e730bb0a6856fa7e8ebd344430ec6389bbeb353383822825918fa864"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/budowanie.snbt"
-hash = "5c636d0f06841e6d5e68712628d7a148c3452a3521c003e0b500e8c5e946c35d"
+hash = "8a5e55ed93fbcf4a95a5021965f2139bf2dafb218b413b131f1f0f582e3302c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "e6662fcd140e1191051a956be4a07b78a62f18484c5177905f400f1d90c8330a"
+hash = "55059bbd3335275734444ce1287ffc5b2377a19039240f51f4aeacce540f3e5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "d41574df0e3dbefb4aacdc9b3898785327aa44a8001bc9fe795d309ab447aa3c"
+hash = "262f21f7498d13ae3b393f19cf67cb1f97abc7afab74dd44827ea2282d7a3ae9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/jedzenie.snbt"
-hash = "0e5d5efba9b1e76ecf18bab4a1b866bf698972b78b20ff8a58416882d42c91c8"
+hash = "9291422b54f9f835a0ab46b127c628754213eda3ee79286f74f3ebadfbf8b7a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kolonie.snbt"
-hash = "c1855f9260f2aff325a218776663748f7b8bdf3527db522c77f05910d5b005a7"
+hash = "a7ed946df990691a29f5dbc595a2aa7fe2ac3fabec06e7ceff79f28d8d8d1b21"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kosmos.snbt"
-hash = "1961a7ed87988b39fcfa112272f15ad18febc4f09624c8202312cabf40d695e8"
+hash = "191d2f4476180fa3685a479eb00e472af656fc4d69c7e57c5d95b7ea69c751ac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/magia.snbt"
-hash = "1d6afa70fc368f4fa34d9f05dcb8f91da8d485e31411182e3543577f63df17dd"
+hash = "827b9b84a9f0e14a311d15f8c12adbd632e2dc37bcd91d7b65dc311cf22287aa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "5683c549f21c39be02dfbba22e3db6703dce713fcfe9c84ed561e26a8e855cff"
+hash = "34cc39a316b9a9cc4e78833bf0b8eba1360d492decf894a5ff05b60dc55ea968"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pneumaticcraft.snbt"
-hash = "0b538dbeea4e2b1b35764276e02ead7111ddafab270883e0a5da09b6462e4c27"
+hash = "5febed5070f96fc41cff56f40d222e89f57c065d3c1483642ca7d1c97305b2f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
-hash = "6612eb0b199d526a0cb5a8e0b5d31e37525d3832dd2d49692100807d51092d80"
+hash = "1eebc6cd621405d13367d5f6b85bfc167e99cffa0b484e83c89dc0735d6984a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/statki.snbt"
-hash = "efd31b28553cab4c61c4f8f542489fd55a5f7284dc556537bf166e33cfb7903e"
+hash = "7be7937a19079434cff9a49b6142d888410a4ad0e2df52c9fc81a49af76a5aa9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/swiat_i_walka.snbt"
-hash = "da4b2e5bf92522b85605a92cffe558de86a2ff1d50a96bd1028315cb9ab4592a"
+hash = "2c9b52a0c710de81e2ae1c8fbbe541963536da2c468e4b69baa9609e1276e237"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trofea.snbt"
@@ -360,7 +360,7 @@ hash = "1255f36795442339db00df7e631714ce47bacf2660930f626c48c0bf5a2f81bf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wymiary.snbt"
-hash = "558b781125ec311687943abbb531190eac53bb9ec874958aa351391d18e5e395"
+hash = "cb0a11e1787c237e462dd71f75c9787ec79c618dc75145bae2b5ece22a4e0c75"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -3376,7 +3376,7 @@ hash = "bcfccc2818ed462ceebd776a6cbe9233beb81677c2cf9170a7a57628e57680dc"
 
 [[files]]
 file = "kubejs/assets/valhelsia/lang/en_us.json"
-hash = "3c99b9dd409f8bc6417b78d8bf55f667636a54f85deb805fca42dd95fb7761b9"
+hash = "332c6d9142bd2071742f47044f731a1e627ef6eaf95683b686c427ad30df668f"
 
 [[files]]
 file = "kubejs/assets/valhelsia/tips/abacus.json"
@@ -3588,7 +3588,7 @@ hash = "1ecae4d08b0bdeacf62ad3fb73cc885645b725b504b8599f00f6c5c2bd49f079"
 
 [[files]]
 file = "kubejs/client_scripts/item_tooltip.js"
-hash = "df56e8bbb246b3fb44accdc623bd2b6e1c3686817d165f0b29d1c0ce78300d5b"
+hash = "5dc688a8ba9de3526956e80b664c47bb7c5c5069f94fb72104d70b3adc728a34"
 
 [[files]]
 file = "kubejs/client_scripts/jei_blacklist.js"
@@ -3708,7 +3708,7 @@ hash = "28c93fca5f88b6892f1ab5c88e54e182d8f1f9b5ff6c8166073d9303c95871bc"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create.js"
-hash = "b1b01e7a347e09d664de9dc84c156e832c66e3c5c5ea6e2d843b1c17f7c76d21"
+hash = "7c77d430c7ba3da4733dd674d639f0e0f9376ecef08a656b9c562a57be56d46d"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/crushing.js"
@@ -3756,7 +3756,7 @@ hash = "729775aef561f75c2b518a90a82c7b2525cb9026759fcaf3023e6dd37dfec8df"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/shapeless.js"
-hash = "2cedf0db2bd6967907f9ed1bd9abedadae37b6df11743f8fe92a7cb4ef793aa1"
+hash = "4f741c94311b75e860c0ad376509607fcc7d310747115ee5b4b81392dfe6d1ae"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/smelting.js"
@@ -4418,8 +4418,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.14.0.jar"
-hash = "b9ad7b188641a43c3ca040a64d508daa817c96e310b0e374257e67d929cbb8d8"
+file = "mods/dryguy_essentials-1.15.0.jar"
+hash = "2e84c56b0d45e88706a7dd97bd790105dc5afd9985478949029bac33f24ec127"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"
@@ -5118,7 +5118,7 @@ metafile = true
 
 [[files]]
 file = "mods/nvidium.pw.toml"
-hash = "00a41caef370830b5fc4c3839d1d66234a256ec250609c7a84f29abf77189562"
+hash = "2e1e23f19ba78ecea78ce36823f46bb0553bbf47aec984a218e0bed2da0fe84c"
 metafile = true
 
 [[files]]
