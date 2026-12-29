@@ -1,5 +1,6 @@
 package io.github.retried.dryguyessentials;
 
+import io.github.retried.dryguyessentials.malumparticles.ParticleTypes;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -11,15 +12,19 @@ import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 public class FixMixinPlugin implements IMixinConfigPlugin {
 
     /** Mixins that need one more mod than the rest of their fix. */
-    private static final Map<String, String> EXTRA_MODS = Map.of(
-            "CraftingCalculationMixin", "ae2",
-            "TickHandlerMixin", "ae2",
-            "ScheduleRuntimeMixin", "create",
-            "ModularModelLoaderInvoker", "tetra",
-            "BackpackBehaviourMixin", "sophisticatedbackpacks",
-            "CompactingHandlerMixin", "storagedrawers",
-            "DrawersHandlerHelperMixin", "storagedrawers",
-            "NormalDrawerHandlerMixin", "storagedrawers");
+    private static final Map<String, String> EXTRA_MODS = Map.ofEntries(
+            Map.entry("CraftingCalculationMixin", "ae2"),
+            Map.entry("TickHandlerMixin", "ae2"),
+            Map.entry("ScheduleRuntimeMixin", "create"),
+            Map.entry("ModularModelLoaderInvoker", "tetra"),
+            Map.entry("BackpackBehaviourMixin", "sophisticatedbackpacks"),
+            Map.entry("CompactingHandlerMixin", "storagedrawers"),
+            Map.entry("DrawersHandlerHelperMixin", "storagedrawers"),
+            Map.entry("NormalDrawerHandlerMixin", "storagedrawers"),
+            Map.entry("AmmoContainerMixin", "createbigcannons"),
+            Map.entry("AmmoContainerWrapperMixin", "createbigcannons"),
+            Map.entry("MultiblockAwareGuiContainerMixin", "immersivepetroleum"),
+            Map.entry("StorageInventoryMixin", "engineersdecor"));
 
     private boolean active;
 
@@ -51,6 +56,9 @@ public class FixMixinPlugin implements IMixinConfigPlugin {
 
     @Override
     public void preApply(String targetClassName, ClassNode targetClass, String mixinClassName, IMixinInfo mixinInfo) {
+        if (mixinClassName.endsWith(".MalumParticlesMixin")) {
+            ParticleTypes.update(targetClass);
+        }
     }
 
     @Override

@@ -1,0 +1,25 @@
+{
+  "values": [
+    {"id": "#create:seats", "required": false},
+    {"id": "create:controls", "required": false},
+    {"id": "vs_eureka:oak_ship_helm", "required": false},
+    {"id": "vs_eureka:spruce_ship_helm", "required": false},
+    {"id": "vs_eureka:birch_ship_helm", "required": false},
+    {"id": "vs_eureka:jungle_ship_helm", "required": false},
+    {"id": "vs_eureka:acacia_ship_helm", "required": false},
+    {"id": "vs_eureka:dark_oak_ship_helm", "required": false},
+    {"id": "vs_eureka:crimson_ship_helm", "required": false},
+    {"id": "vs_eureka:warped_ship_helm", "required": false},
+    {"id": "vs_sails:oak_helm", "required": false},
+    {"id": "vs_sails:spruce_helm", "required": false},
+    {"id": "vs_sails:birch_helm", "required": false},
+    {"id": "vs_sails:jungle_helm", "required": false},
+    {"id": "vs_sails:dark_oak_helm", "required": false},
+    {"id": "vs_sails:acacia_helm", "required": false},
+    {"id": "vs_sails:mangrove_helm", "required": false},
+    {"id": "vs_sails:crimson_helm", "required": false},
+    {"id": "vs_sails:warped_helm", "required": false},
+    {"id": "vs_sails:helm_block", "required": false},
+    {"id": "vs_sails:redstone_helm_block", "required": false}
+  ]
+}
