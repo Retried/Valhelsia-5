@@ -16,14 +16,14 @@ Po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `con
 | 01 | `start` | Akashic Tome, Sophisticated Backpacks, Waystones, Storage Drawers, Nature's Compass, Carry On, Open Parties and Claims, Shoppy | 14 |
 | 02 | `jedzenie` | Farmer's Delight, Cooking for Blockheads, Brewin' and Chewin', Farmer's Respite, Neapolitan, Slice & Dice, Nether's Delight | 12 |
 | 03 | `budowanie` | Supplementaries, Quark, FramedBlocks, Rechiseled, Exposure, Design n' Decor, Copycats+, Effortless Building, Elevator Mod, Joy of Painting, Etched | 14 |
-| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons, Create Utilities, Dreams & Desires, Hypertube, Smarter Contraption Storage, Sound of Steam, Railways Navigator, Create Connected | 36 |
+| 04 | `create` | Create, Vintage Improvements, Crafts & Additions, Steam 'n' Rails, Enchantment Industry, Diesel Generators, Ore Excavation, Big Cannons, Create Utilities, Dreams & Desires, Hypertube, Smarter Contraption Storage, Sound of Steam, Railways Navigator, Create Connected, Estrogen, Broken Bad | 41 |
 | 05 | `immersive_engineering` | Immersive Engineering, Immersive Petroleum | 13 |
 | 06 | `mekanism` | Mekanism, Generators, Tools, Additions | 30 |
 | 07 | `pneumaticcraft` | PneumaticCraft, Compressed Creativity | 12 |
 | 08 | `ae2` | Applied Energistics 2, Wireless Terminals, Applied Mekanistics, ME Requester, Ars Énergistique, Applied Botanics | 18 |
 | 09 | `automatyzacja` | Integrated Dynamics i Tunnels, Modular Routers, Flux Networks, Ender Storage, CC: Tweaked, Integrated Terminals, Dark Utilities, Advanced Peripherals | 14 |
 | 10 | `magia` | Ars Nouveau z Ars Elemental, Botania, Iron's Spells, Malum, Forbidden & Arcanus | 28 |
-| 11 | `swiat_i_walka` | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation, Spirit | 14 |
+| 11 | `swiat_i_walka` | Tetra, Artifacts, Alex's Mobs, Aquamirae, Domestication Innovation, Spirit, Biomancy | 19 |
 | 12 | `kolonie` | MineColonies, Domum Ornamentum | 9 |
 | 13 | `statki` | Valkyrien Skies z Eureką, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork, VS Hose Connectors, Little Logistics | 15 |
 | 14 | `wymiary` | Twilight Forest, Aether, Blue Skies, Deeper and Darker, Enlightend | 20 |
