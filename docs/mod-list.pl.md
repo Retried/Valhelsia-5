@@ -5,7 +5,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są dwa pliki jar: nasz mod Dryguy Essentials i kod [Trackwork](#trackwork).
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 367 modów z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 368 modów z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia jeden to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -37,8 +37,9 @@ Na liście, pobierane z wydań na GitHubie:
 | Valkyrien Sails 0.3.2 | LGPL-3.0 (plik `LICENSE`; metadane moda podają MIT) | klient i serwer | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
 | Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+9660ebb0f6](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B9660ebb0f6) |
 | VMod 1.9.1 | MIT | klient i serwer | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
+| VS Hose Connectors 0.2.3 | MIT | klient i serwer | [1.19.2-0.2.3](https://github.com/Retried/VS_Hose_Connectors/releases/tag/1.19.2-0.2.3) |
 
-AE2, Carry On, Create Hypertube, Create Ore Excavation, FastSuite, ModernFix, Valkyrien Skies 2 i dodatki do niego (Eureka, Valkyrien Sails, VMod) muszą być w tej samej wersji u graczy i na serwerze. AE2, FastSuite i Valkyrien Skies 2 wymagają też Forge 43.5.2 lub nowszego.
+AE2, Carry On, Create Hypertube, Create Ore Excavation, FastSuite, ModernFix, Valkyrien Skies 2 i dodatki do niego (Eureka, Valkyrien Sails, VMod, VS Hose Connectors) muszą być w tej samej wersji u graczy i na serwerze. AE2, FastSuite i Valkyrien Skies 2 wymagają też Forge 43.5.2 lub nowszego.
 
 Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną, więc instalacja przestałaby działać. Nowy build to nowe wydanie i zmiana wpisu w `mods/`.
 
@@ -131,6 +132,15 @@ Eksport `tools/export-client.py` wkłada ten drugi plik do zipa. Zanim zip trafi
 Nowy plik z kodem: `./gradlew build` w repozytorium portu, potem `zip -d <plik>.jar 'assets/*'`, dołączenie `LICENSE.txt` jako `LICENSE_trackwork` i `packwiz refresh`.
 
 Trackwork i Dryguy Essentials muszą być w tej samej wersji u graczy i na serwerze.
+
+## VS Hose Connectors
+
+Złącza, które przesyłają płyny, przedmioty, energię (FE) i obroty Create między statkami Valkyrien Skies 2 albo między statkiem a lądem. Autorem jest M_K2525, a [port wersji 0.2.3 na 1.19.2](https://github.com/Retried/VS_Hose_Connectors/tree/1.19.2-0.2.3) jest nasz. Mod nie dodaje niczego do generowania świata.
+
+- Zwykłe złącza łączy się ręcznie, klikając oba po kolei. Magnetyczne łączą się same, gdy stoją naprzeciw siebie w odległości do 5 bloków.
+- Połączenie zrywa się powyżej 10 bloków. Zwykłe trzeba potem połączyć ponownie. Odległości zmienia się w `serverconfig/vsfluidlink-server.toml` w folderze świata.
+- Złącza na jednej budowli rozłączają się, gdy zamienia się ona w statek. Łącz je dopiero po złożeniu statku.
+- Rozbicie złącza przedmiotów niszczy to, co jest w jego buforze (domyślnie jeden stos). Najpierw je opróżnij.
 
 ## Create Railways Navigator
 
