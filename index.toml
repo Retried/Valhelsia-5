@@ -5118,7 +5118,7 @@ metafile = true
 
 [[files]]
 file = "mods/nvidium.pw.toml"
-hash = "2beef27bff80fad6ba5240c1c5daee97a5ddb0b22a21c5b7201ef6244be99070"
+hash = "2e1e23f19ba78ecea78ce36823f46bb0553bbf47aec984a218e0bed2da0fe84c"
 metafile = true
 
 [[files]]
