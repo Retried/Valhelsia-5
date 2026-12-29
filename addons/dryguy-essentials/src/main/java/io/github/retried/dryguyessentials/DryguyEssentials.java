@@ -1,5 +1,6 @@
 package io.github.retried.dryguyessentials;
 
+import io.github.retried.dryguyessentials.backup.RunningBackups;
 import io.github.retried.dryguyessentials.dreamsdesires.InvertedTools;
 import io.github.retried.dryguyessentials.oldplants.OldPlantNames;
 import io.github.retried.dryguyessentials.oldworld.OldWorldFix;
@@ -22,6 +23,9 @@ public final class DryguyEssentials {
 
     public DryguyEssentials() {
         LOGGER.info("Active fixes: {}", Arrays.stream(Fix.values()).filter(Fix::isActive).toList());
+        if (Fix.BACKUP.isActive()) {
+            RunningBackups.register();
+        }
         if (Fix.DREAMS_DESIRES.isActive()) {
             InvertedTools.register();
         }

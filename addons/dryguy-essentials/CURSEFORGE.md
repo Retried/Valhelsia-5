@@ -6,7 +6,8 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 
 - **Worlds from older mod versions.** Worlds made with older versions of Atmospheric, Environmental, Every Compat, Create, Iron's Spells and a few other mods keep their biome layout, blocks, items and block contents. Install this mod *before* you open the old world for the first time, and keep it installed. Needs Blueprint 6.2.0 and TerraBlender 2.0.1.166.
 - **Every Compat 2.5.32 and newer.** Brings back Valhelsia Structures posts and Twilight Forest mangrove leaf blocks, and adds recipes and models that some of its items miss.
-- **Simple Backups 2.1.15.** Writes all changed chunks to disk before a backup, also with Smooth Chunk Save.
+- **Simple Backups 2.1.15.** Writes all changed chunks to disk before a backup, also with Smooth Chunk Save. A backup that is still running no longer keeps the closed world in memory, so opening a world again does not run out of memory.
+- **Chunk Sending 2.8.** After a teleport to another dimension, players no longer get waiting chunks of the dimension they left.
 
 ## Stability and memory
 
@@ -43,6 +44,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 
 - Just Enough Resources shows villager trades that it used to skip.
 - Immersive Engineering machines appear in EMI and JEI on servers.
+- Nitrogen 1.0.7 (a library inside The Aether): fluid tooltips work with JEI 11.81 and newer.
 - Trackwork 1.2.4 (backport): tracks are drawn as soon as the vehicle is assembled. A build without assets can take them from the original jar in `trackwork/trackwork-assets.jar`.
 - Vivid Colors: more vivid world colors without shaders. With Embeddium 0.3.43 or newer there is a slider in Video Settings, Quality. Without it, change `vividColorsStrength` in `config/dryguy_essentials-client.toml`. 0 turns it off.
 

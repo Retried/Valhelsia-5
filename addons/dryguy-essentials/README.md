@@ -12,7 +12,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Kolejność danych mobów](docs/entitydata.md) | klient i serwer tak samo numerują dane mobów | — | obie strony |
 | [Twilight Forest](docs/twilightforest.md) | poprawki i dwie zmiany walk z bossami z nowszych wersji | Twilight Forest 4.2.1518 | obie strony |
 | [Wycieki pamięci](docs/memoryleak.md) | zamknięte światy i stare modele zwalniają pamięć, AE2 nie zawiesza ponownego wejścia | części dla Create, AE2, Tetra i Eureka | obie strony |
-| [Kopie zapasowe](docs/backup.md) | przed kopią zapisują się wszystkie zmienione chunki | Simple Backups 2.1.15 | świat |
+| [Kopie zapasowe](docs/backup.md) | przed kopią zapisują się wszystkie zmienione chunki, a kopia w toku nie trzyma w pamięci zamkniętego świata | Simple Backups 2.1.15 | świat |
 | [Spawnery i forceload](docs/spawner.md) | farmy na forceloadowanych chunkach działają bez gracza, limit 100 mobów | Open Parties and Claims 0.34.x | świat |
 | [Powietrze na orbicie](docs/orbitair.md) | na stacjach kosmicznych zawsze jest powietrze | Ad Astra 1.12.x od 1.12.7 | świat |
 | [Pusty przycisk FancyMenu](docs/fancymenu.md) | gra nie wyłącza się przy bardzo wąskich przyciskach | FancyMenu od 3.10.0 | gracz |
@@ -27,6 +27,8 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Dreams & Desires](docs/dreamsdesires.md) | gracze mogą niszczyć bloki na serwerze, świat się nie zawiesza, wiertła i narzędzia działają | Create: Dreams & Desires 1.2c | obie strony |
 | [Rury na statkach](docs/hypertubeships.md) | jazda rurą, kamera i wylot obracają się razem ze statkiem | Create Hypertube 0.6.0, Valkyrien Skies 2.4.x | obie strony |
 | [Znikanie pojazdów i statków](docs/shipdeletion.md) | usunięty pojazd z gąsienicami nie zawiesza świata | Valkyrien Skies 2.4.12 | świat |
+| [Chunki po teleporcie](docs/chunksending.md) | gracz nie dostaje chunków z wymiaru, z którego właśnie wyszedł | Chunk Sending 2.8 | świat |
+| [Opisy płynów z Aethera](docs/fluidtooltip.md) | opisy płynów w EMI i JEI działają z nowszym JEI | Aether (biblioteka Nitrogen 1.0.7), JEI od 11.81 | gracz |
 | [Trackwork](docs/trackwork.md) | tekstury i dźwięki z oryginalnego pliku autora, gąsienice widoczne od razu po złożeniu pojazdu | Trackwork 1.2.4 | gracz |
 | [Żywe kolory](docs/vividcolors.md) | mocniejsze kolory świata z suwakiem w ustawieniach grafiki | suwak wymaga Embeddium od 0.3.43 | gracz |
 

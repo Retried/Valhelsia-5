@@ -7,6 +7,7 @@ import net.minecraftforge.fml.loading.LoadingModList;
 public enum Fix {
     BACKUP("backupfix", "simplebackups"),
     BLUEPRINT(null, "framedblocks"),
+    CHUNK_SENDING(null, "chunksending"),
     CONTRAPTION_STORAGE(null, "smartercontraptionstorage"),
     COOKING_POT(null, "farmersdelight"),
     COPYCAT_GATE(null, "create_connected", "copycats"),
@@ -18,6 +19,7 @@ public enum Fix {
     EVERY_COMPAT("everycompfix", "everycomp"),
     FANCY_MENU("fancymenufix", "fancymenu"),
     FERRITE_CORE(null, "ferritecore"),
+    FLUID_TOOLTIP(null, "nitrogen_internals", "jei"),
     HYPERTUBE_SHIPS(null, "create_hypertube", "valkyrienskies"),
     MEKANISM(null, "mekanism"),
     MEMORY_LEAK("leakfix"),

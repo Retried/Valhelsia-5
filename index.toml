@@ -431,6 +431,10 @@ file = "config/openloader/advanced_options.json"
 hash = "97c64147276f55cad728249dd77602661e2327fa178aeb8e0db12866df448211"
 
 [[files]]
+file = "config/openloader/data/Log Fixes/data/create/tags/blocks/fan_transparent.json"
+hash = "2fd3b8e41568f252d9d1c9668b31e401df3edafe6f9006c300aa2567c8121bb8"
+
+[[files]]
 file = "config/openloader/data/Log Fixes/data/enlightened_end/tags/items/cerulean_stalk_blocks.json"
 hash = "e8cfaa0f550673a7e050cdb1febd1c8bbd815bff53b164d9d333028c24a4979b"
 
@@ -464,7 +468,7 @@ hash = "f2ef2d7bc8fa2d343b0a7dd834f0eb550f84937bc0ce41f37b2cbae81c945496"
 
 [[files]]
 file = "config/openloader/data/Log Fixes/pack.mcmeta"
-hash = "911cc6fb4f049045e3ac7cf78a7ddb6647d75c0419d84c4e9a43417f507ff335"
+hash = "04d8f06572855a9045eac51f3b45c5e1431c5e8ad01c5f2a4401140b699655f8"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/aether/sounds.json"
@@ -501,6 +505,14 @@ hash = "1cfcf2efc75a059394b2a7314d428da1fc8d2c79355724548516abbab70aa6d5"
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/cnb/models/item/cactem_spear.json"
 hash = "cdb9fd270cb6efa41c632581cc8e8a358e712aa273247bf71c3c6fd6dfa297c6"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/create/models/block/belt.json"
+hash = "70c7c34e0e719aa7f3e6535462303af2c49c2c833c91f90adda4f453de398e5d"
+
+[[files]]
+file = "config/openloader/resources/Log Fixes/assets/create/models/block/small_tire.json"
+hash = "70c7c34e0e719aa7f3e6535462303af2c49c2c833c91f90adda4f453de398e5d"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/assets/create_enchantment_industry/models/block/blaze_enchanter.json"
@@ -1480,7 +1492,7 @@ hash = "eb9aa2944d419113da1b58a3835267611b05e3ea85e8e61c495663e32e53cd1b"
 
 [[files]]
 file = "config/openloader/resources/Log Fixes/pack.mcmeta"
-hash = "94f33df0f2bf09555254157e2321c5ede04a2a21d9746e75c39a8491a032d453"
+hash = "65ad1e6758feadfd7848a37c60b686be09a194a2642a1c30c1a18baf3f4018e4"
 
 [[files]]
 file = "config/openloader/resources/Updated Engineering/assets/immersiveengineering/models/block/alu_fence_inventory.json"
@@ -4339,8 +4351,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.7.0.jar"
-hash = "be877e0c7a0067434c45333c49c1005d95698ffa96fcba4b598fc57341b5f88f"
+file = "mods/dryguy_essentials-1.8.0.jar"
+hash = "ec002f53dbba99dc743838a2c8f2436ea678fe2852e198aed49e892cbd1954ad"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"

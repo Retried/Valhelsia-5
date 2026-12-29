@@ -8,6 +8,10 @@
       {
         "namespace": "^galosphere$",
         "path": "^blockstates/lichen_cordyceps\\.json$"
+      },
+      {
+        "namespace": "^twilightdelight$",
+        "path": "^blockstates/(aurora|glacier|phytochemical|torchberry)_milkshake_cauldron\\.json$"
       }
     ]
   }
