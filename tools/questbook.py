@@ -20,7 +20,10 @@ CHAPTERS = {
     "pneumaticcraft": (7, 2), "ae2": (8, 2), "automatyzacja": (9, 2),
     "magia": (10, 3), "swiat_i_walka": (11, 3), "kolonie": (12, 3),
     "statki": (13, 3), "wymiary": (14, 3), "kosmos": (15, 3),
+    "trofea": (16, 4),
 }
+# Kolekcja: wszystkie questy są dostępne od razu, a środkowy zależy od każdego z nich.
+COLLECTIONS = {"trofea"}
 TASKS = {"item", "checkmark", "kill", "dimension", "advancement"}
 MAX_REWARD = 32
 PLACEHOLDER = "Ten rozdział jest jeszcze pisany."
@@ -259,7 +262,13 @@ def check(name, data):
         visit(i)
     errors += check_lines(quests)
     roots = [q for q in quests if not q.get("dependencies")]
-    if len(roots) != 1:
+    if name in COLLECTIONS:
+        final = quests[0] if quests else {}
+        if set(final.get("dependencies", [])) != ids - {final.get("id")}:
+            errors.append("pierwszy quest kolekcji musi zależeć od wszystkich pozostałych")
+        if final.get("progression_mode") != "linear":
+            errors.append("pierwszy quest kolekcji musi mieć progression_mode: \"linear\", inaczej da się go odhaczyć za wcześnie")
+    elif len(roots) != 1:
         warnings.append(f"rozdział ma {len(roots)} questów bez zależności, zwykle powinien być jeden")
     return errors, warnings, len(quests)
 

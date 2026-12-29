@@ -4,7 +4,7 @@
 
 Poradnik, który prowadzi gracza przez większość modów w paczce. Działa na FTB Quests. Pliki są w `config/ftbquests/quests/`:
 
-- `data.snbt` i `chapter_groups.snbt`: ustawienia książki i trzy grupy rozdziałów. Autorzy rozdziałów ich nie zmieniają.
+- `data.snbt` i `chapter_groups.snbt`: ustawienia książki i cztery grupy rozdziałów. Autorzy rozdziałów ich nie zmieniają.
 - `chapters/<nazwa>.snbt`: jeden rozdział, razem z tekstami.
 
 Po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `config`.
@@ -28,6 +28,7 @@ Po każdej zmianie uruchom `packwiz refresh`, tak jak przy innych plikach w `con
 | 13 | `statki` | Valkyrien Skies z Eureką, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork, VS Hose Connectors, Little Logistics | 15 |
 | 14 | `wymiary` | Twilight Forest, Aether, Blue Skies, Deeper and Darker, Enlightend | 20 |
 | 15 | `kosmos` | Ad Astra, Ad Astra Giselle Addon | 11 |
+| 16 | `trofea` | najtrudniejszy przedmiot z każdego z 20 modów i Youngwilcy Star za całość | 21 |
 
 ## Format
 
@@ -80,6 +81,8 @@ Dowolny przedmiot z tagu: `item: { id: "itemfilters:tag", Count: 1b, tag: { valu
 - Nowe nagrody numeruj od `21`. Numer `20` miały dawne nagrody z doświadczeniem, a kto je odebrał, nie dostałby przedmiotu.
 
 **Układ:** pierwszy quest (`QQ` = `01`) leży w punkcie 0, 0 i jest jedynym bez zależności. Kolejne układaj w prawo co 2 jednostki, a odnogi w górę i w dół co 1,5–2. Questy nie mogą na siebie nachodzić, a linie zależności nie mogą się przecinać ani przechodzić przez ikony innych questów. `check` tego pilnuje. Zależności prowadzą tylko do questów z tego samego rozdziału.
+
+**Rozdział `trofea`** jest wyjątkiem: 20 questów nie ma zależności, a środkowy (`QQ` = `01`) zależy od każdego z nich. Po dodaniu questa dopisz go do zależności środkowego, `check` tego pilnuje. Środkowy ma `progression_mode: "linear"`, bo inaczej dałoby się go odhaczyć od razu. Nagroda, `kubejs:youngwilcy_star`, powstaje w `kubejs/startup_scripts/items.js`, nie ma receptury ani żadnej funkcji.
 
 ## Styl
 

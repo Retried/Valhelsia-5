@@ -4,7 +4,7 @@
 
 A guide that leads the player through most of the mods in the pack. It runs on FTB Quests. The files are in `config/ftbquests/quests/`:
 
-- `data.snbt` and `chapter_groups.snbt`: the book's settings and its three chapter groups. Chapter authors do not change them.
+- `data.snbt` and `chapter_groups.snbt`: the book's settings and its four chapter groups. Chapter authors do not change them.
 - `chapters/<name>.snbt`: one chapter, including its texts.
 
 Run `packwiz refresh` after every change, as with other files in `config`.
@@ -30,6 +30,7 @@ The quests are written in Polish, and so are the chapter file names.
 | 13 | `statki` (ships) | Valkyrien Skies with Eureka, Valkyrien Sails, Immersive Aircraft, Man of Many Planes, Trackwork, VS Hose Connectors, Little Logistics | 15 |
 | 14 | `wymiary` (dimensions) | Twilight Forest, Aether, Blue Skies, Deeper and Darker, Enlightend | 20 |
 | 15 | `kosmos` (space) | Ad Astra, Ad Astra Giselle Addon | 11 |
+| 16 | `trofea` (trophies) | the hardest item from each of 20 mods, and the Youngwilcy Star for all of them | 21 |
 
 ## Format
 
@@ -82,6 +83,8 @@ Any item from a tag: `item: { id: "itemfilters:tag", Count: 1b, tag: { value: "m
 - Number new rewards from `21`. The number `20` belonged to the former experience rewards, and anyone who claimed one would not receive the item.
 
 **Layout:** the first quest (`QQ` = `01`) is at 0, 0 and is the only one without dependencies. Place the following ones to the right, 2 units apart, and branches up and down by 1.5–2. Quests must not overlap, and dependency lines must not cross or pass through the icons of other quests; `check` watches for this. Dependencies only lead to quests in the same chapter.
+
+**The `trofea` chapter** is an exception: its 20 quests have no dependencies, and the one in the middle (`QQ` = `01`) depends on all of them. When you add a quest, add it to those dependencies; `check` watches for this. The middle quest has `progression_mode: "linear"`, because otherwise it could be ticked off right away. Its reward, `kubejs:youngwilcy_star`, is defined in `kubejs/startup_scripts/items.js` and has no recipe and no function.
 
 ## Style
 

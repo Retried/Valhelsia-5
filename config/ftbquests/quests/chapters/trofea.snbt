@@ -1,0 +1,343 @@
+{
+	id: "5116000000000000"
+	group: "5100000000000400"
+	order_index: 16
+	filename: "trofea"
+	title: "Kolekcja trofeów"
+	icon: "kubejs:youngwilcy_star"
+	subtitle: ["Najrzadsze skarby paczki i jedna gwiazda"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5116000000000100"
+			x: 0.0d
+			y: 0.0d
+			shape: "octagon"
+			size: 2.5d
+			icon: "kubejs:youngwilcy_star"
+			progression_mode: "linear"
+			title: "Youngwilcy Star"
+			description: [
+				"Dookoła czeka 20 zadań, każde z innego moda. To najrzadsze albo najtrudniejsze do zdobycia skarby w paczce. Kolejność jest dowolna, a przedmioty zostają u ciebie."
+				""
+				"Gdy drużyna zdobędzie &6wszystkie&r, odblokuje się ten środek i każdy odbierze własną &6Youngwilcy Star&r."
+				""
+				"Gwiazda nic nie robi i do niczego nie służy. Powieś ją w ramce, niech inni zazdroszczą."
+			]
+			dependencies: [
+				"5116000000000200"
+				"5116000000000300"
+				"5116000000000400"
+				"5116000000000500"
+				"5116000000000600"
+				"5116000000000700"
+				"5116000000000800"
+				"5116000000000900"
+				"5116000000000A00"
+				"5116000000000B00"
+				"5116000000000C00"
+				"5116000000000D00"
+				"5116000000000E00"
+				"5116000000000F00"
+				"5116000000001000"
+				"5116000000001100"
+				"5116000000001200"
+				"5116000000001300"
+				"5116000000001400"
+				"5116000000001500"
+			]
+			tasks: [{ id: "5116000000000110", type: "checkmark", title: "Mam wszystkie skarby" }]
+			rewards: [{ id: "5116000000000121", type: "item", item: "kubejs:youngwilcy_star" }]
+		}
+		{
+			id: "5116000000000200"
+			x: 0.0d
+			y: -6.5d
+			icon: "twilightforest:hydra_trophy"
+			title: "Trofea Twilight Forest"
+			description: [
+				"Osiem bossów &6Twilight Forest&r zostawia po sobie głowę. Na ścianie obok kominka powinny wisieć wszystkie."
+				""
+				"Część bossów pojawia się dopiero po pokonaniu poprzednich, więc trzymaj się kolejności z rozdziału Wymiary. Jeśli jakaś głowa przepadła, poszukaj na Magic Map następnej kryjówki tego samego bossa."
+			]
+			tasks: [
+				{ id: "5116000000000210", type: "item", item: "twilightforest:naga_trophy" }
+				{ id: "5116000000000211", type: "item", item: "twilightforest:lich_trophy" }
+				{ id: "5116000000000212", type: "item", item: "twilightforest:minoshroom_trophy" }
+				{ id: "5116000000000213", type: "item", item: "twilightforest:hydra_trophy" }
+				{ id: "5116000000000214", type: "item", item: "twilightforest:knight_phantom_trophy" }
+				{ id: "5116000000000215", type: "item", item: "twilightforest:ur_ghast_trophy" }
+				{ id: "5116000000000216", type: "item", item: "twilightforest:alpha_yeti_trophy" }
+				{ id: "5116000000000217", type: "item", item: "twilightforest:snow_queen_trophy" }
+			]
+			rewards: [{ id: "5116000000000221", type: "item", item: "twilightforest:charm_of_keeping_3" }]
+		}
+		{
+			id: "5116000000000300"
+			x: 0.94d
+			y: -4.54d
+			title: "Okruch życia"
+			description: [
+				"&6Life Shard&r dodaje jedno serce na stałe. Bywa w skrzyni za &6Sun Spirit&r, bossem złotego lochu w Aetherze, ale nie w każdej, więc przygotuj się na kilka wypraw."
+				""
+				"Nie zjadaj go od razu. Najpierw poczekaj, aż to zadanie się zaliczy."
+			]
+			tasks: [{ id: "5116000000000310", type: "item", item: "aether:life_shard" }]
+			rewards: [{ id: "5116000000000321", type: "item", item: "aether:golden_gummy_swet", count: 4 }]
+		}
+		{
+			id: "5116000000000400"
+			x: 1.88d
+			y: -2.59d
+			icon: "blue_skies:summoner_trophy"
+			title: "Cztery puchary"
+			description: [
+				"Każdy z czterech bossów &6Blue Skies&r daje puchar: Summoner i Starlit Crusher w Everbright, Alchemist i Arachnarch w Everdawn."
+				""
+				"Puchar może być z brązu, srebra, złota albo platyny. Tu liczy się każdy, a lepszy dostaniesz za trudniejszą walkę."
+			]
+			tasks: [
+				{ id: "5116000000000410", type: "item", item: "blue_skies:summoner_trophy" }
+				{ id: "5116000000000411", type: "item", item: "blue_skies:starlit_crusher_trophy" }
+				{ id: "5116000000000412", type: "item", item: "blue_skies:alchemist_trophy" }
+				{ id: "5116000000000413", type: "item", item: "blue_skies:arachnarch_trophy" }
+			]
+			rewards: [{ id: "5116000000000421", type: "item", item: "blue_skies:horizonite_ingot", count: 4 }]
+		}
+		{
+			id: "5116000000000500"
+			x: 4.03d
+			y: -2.3d
+			title: "Skrzydła z Otherside"
+			description: [
+				"&6Soul Elytra&r powstaje ze zwykłych skrzydeł i łupów z &6Otherside&r. Potrzebny &6Soul Crystal&r zostawia Stalker, który budzi się w starożytnych świątyniach."
+				""
+				"To wyprawa dla kogoś, kto Wardena ma już za sobą."
+			]
+			tasks: [{ id: "5116000000000510", type: "item", item: "deeperdarker:soul_elytra" }]
+			rewards: [{ id: "5116000000000521", type: "item", item: "minecraft:firework_rocket", count: 32 }]
+		}
+		{
+			id: "5116000000000600"
+			x: 6.18d
+			y: -2.01d
+			title: "Rozcinacz wymiarów"
+			description: [
+				"&6Dimensional Carver&r wycina przejście do innego wymiaru. Robi się go z oka i żuwaczek &6Void Worma&r."
+				""
+				"Żeby go wezwać, wrzuć &6Mysterious Worm&r w pustkę w Endzie. Robak jest długi i szybki, a trafiony w środek dzieli się na dwa. Celuj w głowę."
+			]
+			tasks: [{ id: "5116000000000610", type: "item", item: "alexsmobs:dimensional_carver" }]
+			rewards: [{ id: "5116000000000621", type: "item", item: "alexsmobs:mysterious_worm" }]
+		}
+		{
+			id: "5116000000000700"
+			x: 4.61d
+			y: -0.51d
+			title: "Ostrze z głębin"
+			description: [
+				"&6Divider&r to broń z łupów lodowego labiryntu &6Aquamirae&r. Wymaga dwóch sztabek netherytu, kilku &6Abyssal Amethyst&r i echa z cmentarzyska statków."
+				""
+				"Ametysty zostawia między innymi Mother of the Maze. Zabierz zapas powietrza i nie pływaj tam bez drużyny."
+			]
+			tasks: [{ id: "5116000000000710", type: "item", item: "aquamirae:divider" }]
+			rewards: [{ id: "5116000000000721", type: "item", item: "aquamirae:treasure_pouch", count: 2 }]
+		}
+		{
+			id: "5116000000000800"
+			x: 3.04d
+			y: 0.99d
+			title: "Żywe pazury"
+			description: [
+				"&6Ravenous Claws&r to broń, która żyje i trzeba ją karmić. Wyhodujesz ją w &6Bio-Forge&r z modu Biomancy."
+				""
+				"Najwięcej zachodu jest z materiałem: pazury mobów, włókna, okruchy minerałów i &6Living Flesh&r z kołyski."
+			]
+			tasks: [{ id: "5116000000000810", type: "item", item: "biomancy:ravenous_claws" }]
+			rewards: [{ id: "5116000000000821", type: "item", item: "biomancy:nutrient_bar", count: 8 }]
+		}
+		{
+			id: "5116000000000900"
+			x: 3.43d
+			y: 3.12d
+			title: "Skok w kosmos bez rakiety"
+			description: [
+				"&6Jet Suit&r to najlepszy skafander w Ad Astra. Chroni tak jak netherytowy, a do tego lata."
+				""
+				"Potrzebujesz calorite z &6Wenus&r, całkiem sporo: na płyty, bloki, zbiorniki i silnik."
+			]
+			tasks: [{ id: "5116000000000910", type: "item", item: "ad_astra:jet_suit" }]
+			rewards: [{ id: "5116000000000921", type: "item", item: "ad_astra:cryo_fuel_bucket", count: 2 }]
+		}
+		{
+			id: "5116000000000A00"
+			x: 3.82d
+			y: 5.26d
+			title: "Plecak bez dna"
+			description: [
+				"&6Stack Upgrade Tier 4&r kosztuje osiem &6bloków&r netherytu, czyli 72 sztabki. To chyba najdroższe ulepszenie w całej paczce."
+				""
+				"Przyda się wiertło, Digital Miner albo bardzo cierpliwa drużyna."
+			]
+			tasks: [{ id: "5116000000000A10", type: "item", item: "sophisticatedbackpacks:stack_upgrade_tier_4" }]
+			rewards: [{ id: "5116000000000A21", type: "item", item: "sophisticatedbackpacks:everlasting_upgrade" }]
+		}
+		{
+			id: "5116000000000B00"
+			x: 1.91d
+			y: 4.23d
+			title: "Ocean energii"
+			description: [
+				"&6Gargantuan Flux Storage&r to największy magazyn w Flux Networks. Składa się z sześciu &6Herculean Flux Storage&r, a każdy z nich z sześciu mniejszych."
+				""
+				"Zanim zaczniesz, postaw automatyczną produkcję Flux Dust. Ręcznie zajmie to wieczność."
+			]
+			tasks: [{ id: "5116000000000B10", type: "item", item: "fluxnetworks:gargantuan_flux_storage" }]
+			rewards: [{ id: "5116000000000B21", type: "item", item: "fluxnetworks:herculean_flux_storage" }]
+		}
+		{
+			id: "5116000000000C00"
+			x: 0.0d
+			y: 3.2d
+			title: "Władca grawitacji"
+			description: [
+				"&6Gravitational Modulating Unit&r pozwala latać w MekaSuit jak w trybie kreatywnym."
+				""
+				"Moduł wymaga trzech &6Antimatter Pellet&r, Nether Star i Ultimate Induction Provider. Jeśli go masz, znasz Mekanism na wylot."
+			]
+			tasks: [{ id: "5116000000000C10", type: "item", item: "mekanism:module_gravitational_modulating_unit" }]
+			rewards: [{ id: "5116000000000C21", type: "item", item: "mekanism:ultimate_induction_cell" }]
+		}
+		{
+			id: "5116000000000D00"
+			x: -1.91d
+			y: 4.23d
+			title: "Ćwierć miliona bajtów"
+			description: [
+				"&6256k ME Item Storage Cell&r to największa komórka na przedmioty w Applied Energistics 2. W środku siedzi 81 komponentów 1k, bo każdy większy składa się z trzech mniejszych."
+				""
+				"Zleć to swojej sieci: zapisz wzory i pozwól, żeby policzyła wszystko sama."
+			]
+			tasks: [{ id: "5116000000000D10", type: "item", item: "ae2:item_storage_cell_256k" }]
+			rewards: [{ id: "5116000000000D21", type: "item", item: "ae2:cell_component_64k" }]
+		}
+		{
+			id: "5116000000000E00"
+			x: -3.82d
+			y: 5.26d
+			title: "Buty odrzutowe"
+			description: [
+				"&6Jet Boots Upgrade: Tier V&r to ostatni stopień butów odrzutowych PneumaticCraft. Powstaje z czterech poprzednich, a na koniec trzeba dołożyć skrzydła i oddech smoka."
+				""
+				"Im wyższy stopień, tym szybszy lot i większy apetyt na powietrze."
+			]
+			tasks: [{ id: "5116000000000E10", type: "item", item: "pneumaticcraft:jet_boots_upgrade_5" }]
+			rewards: [
+				{ id: "5116000000000E21", type: "item", item: "pneumaticcraft:micromissiles" }
+				{ id: "5116000000000E22", type: "item", item: "pneumaticcraft:armor_upgrade", count: 2 }
+			]
+		}
+		{
+			id: "5116000000000F00"
+			x: -3.43d
+			y: 3.12d
+			icon: "immersiveengineering:railgun"
+			title: "Działo elektromagnetyczne"
+			description: [
+				"&6Railgun&r z Immersive Engineering wystrzeliwuje metalowe pręty z ogromną prędkością."
+				""
+				"Dołóż do niego ulepszenie &6Advanced Heatsinks&r, żeby ładował się szybciej. Zamontujesz je na Engineer's Workbench."
+			]
+			tasks: [
+				{ id: "5116000000000F10", type: "item", item: "immersiveengineering:railgun" }
+				{ id: "5116000000000F11", type: "item", item: "immersiveengineering:toolupgrade_railgun_capacitors" }
+			]
+			rewards: [
+				{ id: "5116000000000F21", type: "item", item: "immersiveengineering:toolupgrade_railgun_scope" }
+				{ id: "5116000000000F22", type: "item", item: "immersiveengineering:stick_steel", count: 16 }
+			]
+		}
+		{
+			id: "5116000000001000"
+			x: -3.04d
+			y: 0.99d
+			title: "Lufa z piekła rodem"
+			description: [
+				"&6Nethersteel&r to najmocniejszy metal w Create Big Cannons. Robi się go w mieszadle na niebieskim ogniu ze stali i &6Netherite Scrap&r."
+				""
+				"Odlej z niego trzy warstwy komory: Very Small, Small i Medium. Każdą rozwierć, włóż jedną w drugą i rozgrzej wentylatorem."
+			]
+			tasks: [{ id: "5116000000001010", type: "item", item: "createbigcannons:nethersteel_cannon_chamber" }]
+			rewards: [
+				{ id: "5116000000001021", type: "item", item: "createbigcannons:ap_shell", count: 4 }
+				{ id: "5116000000001022", type: "item", item: "createbigcannons:timed_fuze", count: 4 }
+			]
+		}
+		{
+			id: "5116000000001100"
+			x: -4.61d
+			y: -0.51d
+			title: "Księga arcymaga"
+			description: [
+				"&6Archmage Spell Book&r to ostatni stopień księgi w Ars Nouveau i jedyny, który mieści najsilniejsze glify."
+				""
+				"Potrzebujesz &6Wilden Tribute&r z Wilden Chimery, Nether Star i Totem of Undying."
+			]
+			tasks: [{ id: "5116000000001110", type: "item", item: "ars_nouveau:archmage_spell_book" }]
+			rewards: [{ id: "5116000000001121", type: "item", item: "ars_nouveau:greater_experience_gem", count: 8 }]
+		}
+		{
+			id: "5116000000001200"
+			x: -6.18d
+			y: -2.01d
+			title: "Kości losu"
+			description: [
+				"&6Dice of Fate&r dostaniesz tylko za drugą, trudniejszą walkę z &6Guardian of Gaia&r. Wezwiesz go, gdy zamiast Terrasteel Ingot poświęcisz &6Gaia Spirit Ingot&r."
+				""
+				"Rzut kośćmi daje jeden z sześciu reliktów Botanii. Najpierw poczekaj, aż zadanie się zaliczy, bo kości znikają po rzucie."
+			]
+			tasks: [{ id: "5116000000001210", type: "item", item: "botania:dice" }]
+			rewards: [{ id: "5116000000001221", type: "item", item: "botania:gaia_ingot" }]
+		}
+		{
+			id: "5116000000001300"
+			x: -4.03d
+			y: -2.3d
+			title: "Księga ze smoczej skóry"
+			description: [
+				"&6Dragonskin Spell Book&r oprawia się w skórę smoka z Endu. Smoka można wezwać ponownie czterema End Crystal."
+				""
+				"Trudniejsza jest &6Ruined Book&r. Leży tylko w skrzyniach &6Ancient City&r i to rzadko."
+			]
+			tasks: [{ id: "5116000000001310", type: "item", item: "irons_spellbooks:dragonskin_spell_book" }]
+			rewards: [{ id: "5116000000001321", type: "item", item: "irons_spellbooks:legendary_ink" }]
+		}
+		{
+			id: "5116000000001400"
+			x: -1.88d
+			y: -2.59d
+			title: "Ukryte ostrze"
+			description: [
+				"&6Necklace of the Hidden Blade&r to jedna z najbardziej wymagających rzeczy na Spirit Altar w Malum."
+				""
+				"Sam rdzeń, czyli &6Corrupted Resonance&r, pochłania garść diamentów i duchy &6Eldritch&r z najgroźniejszych mobów. Kosa w dłoń!"
+			]
+			tasks: [{ id: "5116000000001410", type: "item", item: "malum:necklace_of_the_hidden_blade" }]
+			rewards: [{ id: "5116000000001421", type: "item", item: "malum:corrupted_resonance" }]
+		}
+		{
+			id: "5116000000001500"
+			x: -0.94d
+			y: -4.54d
+			title: "Berło smoka"
+			description: [
+				"&6Draco Arcanus Scepter&r to najpotężniejsza broń magiczna w Forbidden \\& Arcanus."
+				""
+				"W czubku tkwi &6Dark Nether Star&r, czyli Nether Star w oprawie z obsydianowych sztabek. Wither czeka."
+			]
+			tasks: [{ id: "5116000000001510", type: "item", item: "forbidden_arcanus:draco_arcanus_scepter" }]
+			rewards: [{ id: "5116000000001521", type: "item", item: "forbidden_arcanus:dragon_scale", count: 2 }]
+		}
+	]
+}
