@@ -52,6 +52,8 @@ There is no public release yet. Players get a zip file with a ready instance for
 1. In Prism choose **Add Instance**, then **Import**, and select the zip file.
 2. Start the instance. The first start downloads the whole pack, about 1 GB.
 
+Coming from Valhelsia 5? A script moves your worlds and settings: [moving from Valhelsia 5](docs/migration.md).
+
 From then on, the instance downloads changes to the pack by itself on every start. Worlds, screenshots and key bindings stay as they are. More: [automatic updates](docs/auto-update.md).
 
 | Memory for the game | |
@@ -84,6 +86,7 @@ The server installs from the same mod list as the game, so the versions always m
 | [Mod list](docs/mod-list.md) | how the list works, our own builds, notes on individual mods |
 | [Server](server/README.md) | installing, updating and moving a server |
 | [Automatic updates in Prism](docs/auto-update.md) | what an update changes and what it keeps |
+| [Moving from Valhelsia 5](docs/migration.md) | moving worlds, maps and settings from the old instance |
 | [Quest book](docs/questbook.md) | chapters and rules for writing quests |
 | [Pack name and branding](docs/pack-name.md) | naming rules, changing the name, icon and logo |
 
