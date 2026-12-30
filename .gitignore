@@ -11,10 +11,11 @@
 /mods/*.jar
 # Our own mod, built in addons/dryguy-essentials
 !/mods/dryguy_essentials-*.jar
-# Trackwork backport without the files that may not be shared, see docs/mod-list.md
-!/mods/trackwork-*-code.jar
 /mods/*.jar.disabled
 
 # Build output of our own mod
 /addons/*/build/
 /addons/*/.gradle/
+# The physics engine is downloaded from the server of its authors. Its files, and the folder that the game makes from them, must not be committed.
+/valkyrienskies-engine/*.jar
+/valkyrienskies-engine/cache/

@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.18.0'
+version = '1.19.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -21,6 +21,10 @@ repositories {
         url = 'https://api.modrinth.com/maven'
         content { includeGroup 'maven.modrinth' }
     }
+    maven {
+        url = 'https://maven.valkyrienskies.org'
+        content { includeGroup 'org.valkyrienskies.core' }
+    }
     ivy {
         name = 'Releases of the forks used in the pack'
         url = 'https://github.com/Retried/'
@@ -36,6 +40,7 @@ repositories {
             includeGroup 'emi'
             includeGroup 'Eureka'
             includeGroup 'ModernFix'
+            includeGroup 'trackwork'
             includeGroup 'Valkyrien-Skies-2'
             includeGroup 'VMod'
         }
@@ -98,16 +103,18 @@ dependencies {
     compileOnly fg.deobf('emi:emi-1.1.26+1.19.2+forge:1.1.26+1.19.2')
     compileOnly fg.deobf('Eureka:eureka-1192-1.7.0+8709cf13a7:1.19.2-1.7.0+8709cf13a7')
     compileOnly fg.deobf('ModernFix:modernfix-forge-5.28.3+mc1.19.2:5.28.3+mc1.19.2')
-    compileOnly fg.deobf('Valkyrien-Skies-2:valkyrienskies-119-2.4.12+9660ebb0f6:1.19.2-2.4.12+9660ebb0f6')
     compileOnly fg.deobf('VMod:VMod-Forge-1.19.2-1.9.1+a6c0f78439:1.19.2-1.9.1+a6c0f78439')
     // VMod is written in Kotlin.
     compileOnly 'org.jetbrains.kotlin:kotlin-stdlib:1.8.21'
-    compileOnly files('../../mods/trackwork-1.19.2-1.2.4-code.jar')
-    // Valkyrien Skies keeps its API and its maths library in jars inside its own jar.
-    valkyrienSkies 'Valkyrien-Skies-2:valkyrienskies-119-2.4.12+9660ebb0f6:1.19.2-2.4.12+9660ebb0f6'
-    compileOnly files({ zipTree(configurations.valkyrienSkies.singleFile).matching {
-        include 'META-INF/jars/api-*.jar', 'META-INF/jars/joml-*.jar'
-    } })
+    compileOnly 'trackwork:trackwork-1.19.2-1.2.4.1:1.19.2-1.2.4.1'
+    // The release of Valkyrien Skies holds the mod in a jar inside its own jar, and the maths library in a jar inside that one.
+    // The physics engine is not in it. It comes from the server of its authors, in the version from valkyrienskies-engine/.
+    valkyrienSkies 'Valkyrien-Skies-2:valkyrienskies-119-2.4.12+fd9c4e70c0:1.19.2-2.4.12+fd9c4e70c0'
+    def valkyrienSkiesMod = { zipTree(configurations.valkyrienSkies.singleFile).matching { include 'META-INF/valkyrienskies/mod.jar' }.singleFile }
+    compileOnly files(valkyrienSkiesMod)
+    compileOnly files({ zipTree(valkyrienSkiesMod()).matching { include 'META-INF/jars/joml-*.jar' } })
+    compileOnly('org.valkyrienskies.core:api:1.1.0+2d6eb6ff55') { transitive = false }
+    compileOnly('org.valkyrienskies.core:impl:1.1.0+2d6eb6ff55') { transitive = false }
     // Create Big Cannons keeps the library of its projectiles in a jar inside its own jar.
     bigCannons 'curse.maven:create-big-cannons-646668:5812622'
     compileOnly files({ zipTree(configurations.bigCannons.singleFile).matching { include 'META-INF/jars/ritchiesprojectilelib-*.jar' } })

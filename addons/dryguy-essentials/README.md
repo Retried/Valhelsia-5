@@ -36,7 +36,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Znikanie pojazdów i statków](docs/shipdeletion.md) | usunięty pojazd z gąsienicami nie zawiesza świata | Valkyrien Skies 2.4.12 | świat |
 | [Chunki po teleporcie](docs/chunksending.md) | gracz nie dostaje chunków z wymiaru, z którego właśnie wyszedł | Chunk Sending 2.8 | świat |
 | [Opisy płynów z Aethera](docs/fluidtooltip.md) | opisy płynów w EMI i JEI działają z nowszym JEI | Aether (biblioteka Nitrogen 1.0.7), JEI od 11.81 | gracz |
-| [Trackwork](docs/trackwork.md) | tekstury i dźwięki z oryginalnego pliku autora, gąsienice widoczne od razu po złożeniu pojazdu | Trackwork 1.2.4 | gracz |
+| [Trackwork](docs/trackwork.md) | gąsienice widoczne od razu po złożeniu pojazdu | Trackwork 1.2.4.1 | gracz |
 | [Żywe kolory](docs/vividcolors.md) | mocniejsze kolory świata z suwakiem w ustawieniach grafiki | suwak wymaga Embeddium od 0.3.43 | gracz |
 
 "Świat" oznacza serwer albo grę jednoosobową.

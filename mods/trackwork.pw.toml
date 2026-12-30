@@ -1,0 +1,8 @@
+name = "Trackwork"
+filename = "trackwork-1.19.2-1.2.4.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Retried/trackwork/releases/download/1.19.2-1.2.4.1/trackwork-1.19.2-1.2.4.1.jar"
+hash-format = "sha256"
+hash = "cca1fcc3b16c3d3caa36f5b1ea28c28fd97a1500de689f9a4fc52f0cc45d189a"
