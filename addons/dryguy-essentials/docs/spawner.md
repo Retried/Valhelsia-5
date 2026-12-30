@@ -10,6 +10,8 @@ Dotyczy chunków oznaczonych do forceloadu w Open Parties and Claims i komendą 
 
 **Zapchane farmy.** Spawnery liczą tylko moby tuż obok siebie, a Loonium nie liczy ich wcale. Farma, która odprowadza moby dalej, mogła więc zapełniać się bez końca. Z dodatkiem nowe moby ze spawnerów nie pojawiają się, jeśli w którymś kwadracie 3×3 chunków w tym miejscu jest ich już 100. Limit działa wszędzie, także bez działki. Nie usuwa mobów, które już są w świecie. Nie obejmuje naturalnie pojawiających się mobów ani spawnerów, które mają zapisane własne dane moba (na przykład ekwipunek), bo gra nie oznacza takich mobów jako pochodzących ze spawnera.
 
+**Wiedźmy i złosadnicy stojący na granicy chunka** (część `raiderclaims`). Opcja działki „Allow Village Raids”, domyślnie wyłączona, zatrzymuje każdego moba, który mógłby dołączyć do najazdu, przed wejściem do zajętego chunka. Open Parties and Claims robi to także między dwoma chunkami tej samej działki, więc wiedźmy z Soul Cage lub zwykłego spawnera stawały na granicy chunka, nawet popychane przez Vector Plate. Z dodatkiem chodzą po całej działce. Nadal nie wejdą na nią z zewnątrz ani z działki innego gracza, a uczestników trwającego najazdu ochrona zatrzymuje jak dotąd.
+
 ## Czego nie zmienia
 
 - Zwykły spawner potrzebuje gracza w odległości 16 bloków, a Soul Cage poziomów 1, 2 i 3 w odległości 16, 24 i 32 bloków.
