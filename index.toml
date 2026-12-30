@@ -5724,28 +5724,6 @@ hash = "330d0c9fc69613d1ba900c133f40bafb2a34edd53ebc08138a8cf19b2767b3f4"
 metafile = true
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.1.1.zip.txt"
-hash = "3158e5ad0fa591a5a928d930489c209ed6561a996f528bbdd2b1081b5caefa4e"
-
-[[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.1.1.zip.txt"
-hash = "cc4b034f4b6a8a6c5c0b364dedae254ce8d1ac99098cfc5b9844d3ff5263d64b"
-
-[[files]]
-file = "shaderpacks/Spooklementary_1.1.zip.txt"
-hash = "26c712c5db1cca5d4ca3efaeb37442b0efa2c41a91b641e7d2ecf314484dc16a"
-
-[[files]]
-file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "8a2330ece332599090664da5613ebf74741e65958375af782d5f01b36cee8edf"
-metafile = true
-
-[[files]]
-file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "d6e12c488d1c682f8756822d3ca4a28d54b1bef047c50f829375e7997f7163ad"
-metafile = true
-
-[[files]]
 file = "valkyrienskies-engine/api.pw.toml"
 hash = "aa3ed90d6b57e2a7a8ffeeb85580a0025003f5a31ed30ceac23049a4941dca7e"
 metafile = true
