@@ -11,10 +11,9 @@ You need Java 17 and about 8 GB of free RAM for the server alone.
 ## First installation
 
 1. Copy the contents of this folder to a new, empty folder. Do not install over an old Valhelsia 5 server.
-2. Download [Galosphere Delight 1.1.0](https://www.curseforge.com/minecraft/mc-mods/galosphere-delight-a-farmers-delight-add-on/files/4458374) and put the file `galosphere_delight_1.1.0_forge_1.19.2.jar` in the `mods` folder (create it). The same file is in the `mods` folder of the old server. The author does not allow it to be downloaded automatically.
-3. Run `update.bat` (Windows) or `./update.sh` (Linux). The script downloads Forge, the mods and the configuration.
-4. Run `start.bat` or `./start.sh`. The server stops the first time: read the [Minecraft EULA](https://aka.ms/MinecraftEULA) and, if you agree, set `eula=true` in `eula.txt`.
-5. Start the server again.
+2. Run `update.bat` (Windows) or `./update.sh` (Linux). The script downloads Forge, the mods and the configuration.
+3. Run `start.bat` or `./start.sh`. The server stops the first time: read the [Minecraft EULA](https://aka.ms/MinecraftEULA) and, if you agree, set `eula=true` in `eula.txt`.
+4. Start the server again.
 
 Set the memory in `user_jvm_args.txt`, and the port, number of players and everything else in `server.properties`.
 

@@ -5,7 +5,7 @@
 The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains two jar files: our own mod, Dryguy Essentials, and the code of [Trackwork](#trackwork).
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 373 mods (nine of them server-only). Twenty-three are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `mods/`: 373 mods (nine of them server-only). Twenty-four are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
@@ -29,6 +29,7 @@ On the list, downloaded from GitHub releases:
 | Eureka 1.7.0 | Apache-2.0 | client and server | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
 | FastSuite 7.0.0 | MIT | client and server | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
 | FramedBlocks BlueMap Compat 2.0.2 | MIT | server | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
+| Galospheric Delight 6.42.2 | MIT | client and server | [1.19.2-6.42.2](https://github.com/Retried/Galospheric-Delight/releases/tag/1.19.2-6.42.2) |
 | ImmediatelyFast 1.4.1 | LGPL-3.0 | client | [v1.4.1](https://github.com/Retried/ImmediatelyFast/releases/tag/v1.4.1) |
 | ModernFix 5.28.3 | LGPL-3.0 | client and server | [5.28.3+mc1.19.2](https://github.com/Retried/ModernFix/releases/tag/5.28.3%2Bmc1.19.2) |
 | Nvidium 0.3.1-forge.4 | LGPL-3.0 | client | [0.3.1-forge.4-mc1.19.2](https://github.com/Retried/nvidium/releases/tag/0.3.1-forge.4-mc1.19.2) |
@@ -69,8 +70,6 @@ Design n' Decor, Dreams & Desires, EntityCulling and Not Enough Animations do no
 **Do not remove `[update.curseforge]`.** Without it the export would put the jar files in the zip, which the licenses of these mods do not allow. After changing a version with packwiz, enter the address again and check that the SHA-1 checksum is the same on both sites.
 
 When you import the regular zip file, Prism still asks you to download these four mods from CurseForge by hand.
-
-Galosphere Delight always has to be downloaded by hand. It is only on CurseForge, it is all rights reserved, and the author does not allow it to be put anywhere else.
 
 ## EntityCulling
 
@@ -150,6 +149,14 @@ Organ pipes for Create: seven stops in five sizes, powered by steam from a boile
 - Every pipe needs its own redstone signal. A pipe on a windchest only plays when the Windchest Controller is also powered and a fan blows towards it.
 - Organs work on Valkyrien Skies 2 ships. Windchests that version 0.5.1 left facing the wrong way after a rotated ship was turned back into blocks have to be broken and placed again.
 - The Piccolo is crafted with a mangrove log, because 1.19.2 has no cherry.
+
+## Galospheric Delight
+
+A Farmer's Delight add-on with dishes and tools based on Galosphere. It is made by Nub5s, Cucuber and Rofoo, and the [port of version 6.42 to 1.19.2](https://github.com/Retried/Galospheric-Delight/tree/1.19.2-6.42.2) is ours. It replaces Galosphere Delight, which had to be downloaded by hand. The mod adds nothing to world generation.
+
+- Items and blocks from Galosphere Delight turn into their counterparts from this mod in an old world. Do not install both, because then nothing is converted.
+- We added the silver, allurite and lumiere knives ourselves, so that the old knives have counterparts.
+- Galosphere for 1.19.2 has no pink salt, so it is made from salt and pink dye. Phantom membrane replaces the cured membrane.
 
 ## Estrogen, Biomancy and Create: Broken Bad
 

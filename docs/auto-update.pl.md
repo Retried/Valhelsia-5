@@ -8,7 +8,6 @@ Instancja z `tools/export-prism.py` przy każdym starcie porównuje się z list�
 
 1. W Prism wybierz `Add Instance`, potem `Import`, i wskaż plik zip.
 2. Uruchom instancję. Przy pierwszym starcie pobierze się cała paczka, około 1 GB.
-3. Pojawi się okno `Failed file downloads` z Galosphere Delight, jedynym modem do ręcznego pobrania. Kliknij `Open missing mods`, zapisz plik w folderze `minecraft/mods` tej instancji i kliknij `Continue`. Ten krok jest potrzebny tylko raz.
 
 Bez internetu pojawi się okno błędu. `Continue without updating` uruchamia grę w wersji, która jest już na dysku.
 

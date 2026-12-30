@@ -359,7 +359,10 @@ ServerEvents.recipes(event => {
   // Stick / Rod Compatibility
   event.replaceInput({output:'#minecraft:arrows'}, 'minecraft:stick', '#forge:rods/wooden');
   replaceInputID([
-    'galosphere_delight:silver_kitchen_hammer',
+    'galospheric_delight:allurite_knife',
+    'galospheric_delight:lumiere_knife',
+    'galospheric_delight:silver_hammer_recipe',
+    'galospheric_delight:silver_knife',
     // TODO: Check which other recipes need sticks changed to use tags.
   ], 'minecraft:stick', '#forge:rods/wooden');
 

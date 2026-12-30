@@ -20,7 +20,7 @@ Platform.mods.kubejs.name = PACK_NAME;
 // Better names for some mods. An error in a startup script stops the game, so skip the mods that are not installed.
 const MOD_NAMES = {
   abnormals_delight: 'Abnormals\' Delight',
-  galosphere_delight: 'Galosphere Delight',
+  galospheric_delight: 'Galospheric Delight',
 };
 
 Object.keys(MOD_NAMES).forEach(id => {

@@ -8,7 +8,6 @@ An instance made with `tools/export-prism.py` compares itself with the mod list 
 
 1. In Prism choose `Add Instance`, then `Import`, and select the zip file.
 2. Start the instance. The first start downloads the whole pack, about 1 GB.
-3. A `Failed file downloads` window appears with Galosphere Delight, the only mod you have to download by hand. Click `Open missing mods`, save the file in the `minecraft/mods` folder of this instance and click `Continue`. This step is needed only once.
 
 Without internet access an error window appears. `Continue without updating` starts the game in the version that is already on the disk.
 

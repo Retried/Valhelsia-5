@@ -428,8 +428,8 @@ ServerEvents.tags('item', event => {
     'create:wheat_flour',
     'deeperdarker:soul_dust',
     'enlightened_end:stardust',
-    'galosphere_delight:allurite_shiny_powder',
-    'galosphere_delight:lumiere_shiny_powder',
+    'galospheric_delight:allurite_dust',
+    'galospheric_delight:lumiere_dust',
     'malum:crushed_soulstone',
     'malum:hex_ash',
     'spirit:soul_powder',
@@ -437,7 +437,7 @@ ServerEvents.tags('item', event => {
   ]);
 
   event.add('forge:dusts/allurite', [
-    'galosphere_delight:allurite_shiny_powder',
+    'galospheric_delight:allurite_dust',
   ]);
 
   event.add('forge:dusts/hex_ash', [
@@ -445,7 +445,7 @@ ServerEvents.tags('item', event => {
   ]);
 
   event.add('forge:dusts/lumiere', [
-    'galosphere_delight:lumiere_shiny_powder',
+    'galospheric_delight:lumiere_dust',
   ]);
 
   event.add('forge:dusts/pixie', [
@@ -825,7 +825,7 @@ ServerEvents.tags('item', event => {
 
   // Create Slice & Dice
   event.add('sliceanddice:allowed_tools', [
-    'galosphere_delight:silver_kitchen_hammer',
+    'galospheric_delight:silver_hammer',
   ]);
 
   // Environmental
