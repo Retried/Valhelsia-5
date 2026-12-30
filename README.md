@@ -91,4 +91,6 @@ The server installs from the same mod list as the game, so the versions always m
 
 This modpack is based on [Valhelsia 5](https://www.curseforge.com/minecraft/modpacks/valhelsia-5) by **ValhelsiaTeam**. The team agreed to it being shared on two conditions: we give them credit, and we do not use their name or logo. ValhelsiaTeam does not make or support this version, so please do not send them questions or bug reports about it.
 
+Small texture fixes and the optional old sounds come from Vanilla Tweaks: https://vanillatweaks.net/
+
 The full notice for players is in [`CREDITS.txt`](CREDITS.txt), which is included in every copy of the pack.

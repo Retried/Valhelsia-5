@@ -7,6 +7,8 @@ The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mo
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 373 mods (nine of them server-only). Twenty-four are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/`: three resource packs by xali, all of which were already in the original Valhelsia 5.
+- `resourcepacks/Old Sounds.zip`: old damage, explosion and door sounds from [Vanilla Tweaks](https://vanillatweaks.net/). It is off by default. Players turn it on in Options, Resource Packs.
+- `config/openloader/resources/`: resource packs that are always on, also in instances that already have their own `options.txt`. Vanilla Details is a selection of eight Vanilla Tweaks. Chibi Spirits is downloaded from [CurseForge](https://www.curseforge.com/minecraft/texture-packs/chibi-spirits), because its license does not allow copying it into this repository. The CurseForge app puts it in `resourcepacks/`, so it is also turned on in `config/defaultoptions/options.txt`.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
 ## Our own builds

@@ -102,4 +102,6 @@ Serwer instaluje się z tej samej listy modów co gra, więc wersje zawsze do si
 
 Ta paczka powstała na podstawie [Valhelsia 5](https://www.curseforge.com/minecraft/modpacks/valhelsia-5), którą zrobił zespół **ValhelsiaTeam**. Zespół zgodził się na jej udostępnianie pod dwoma warunkami: podajemy autorów i nie używamy ich nazwy ani logo. ValhelsiaTeam nie tworzy tej wersji ani za nią nie odpowiada, więc pytań i zgłoszeń błędów nie kieruj do niego.
 
+Drobne poprawki tekstur i opcjonalne stare dźwięki pochodzą z Vanilla Tweaks: https://vanillatweaks.net/
+
 Pełna informacja dla graczy jest w [`CREDITS.txt`](CREDITS.txt), który trafia do każdej kopii paczki.

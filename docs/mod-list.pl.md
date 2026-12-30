@@ -7,6 +7,8 @@ Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mo
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 373 mody z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia cztery to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/`: trzy paczki zasobów xali, które były już w oryginalnej Valhelsii 5.
+- `resourcepacks/Old Sounds.zip`: stare dźwięki obrażeń, wybuchów i drzwi z [Vanilla Tweaks](https://vanillatweaks.net/). Domyślnie wyłączony. Gracz włącza go w Opcje, Paczki zasobów.
+- `config/openloader/resources/`: paczki zasobów włączone zawsze, także w instancjach, które mają już własny `options.txt`. Vanilla Details to wybór ośmiu tweaków z Vanilla Tweaks. Chibi Spirits pobiera się z [CurseForge](https://www.curseforge.com/minecraft/texture-packs/chibi-spirits), bo licencja nie pozwala kopiować go do tego repozytorium. Aplikacja CurseForge wkłada go do `resourcepacks/`, dlatego jest włączony także w `config/defaultoptions/options.txt`.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
 ## Własne buildy

@@ -1,0 +1,13 @@
+name = "Chibi Spirits"
+filename = "chibi_spirits.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "a1bcfbd990d630641fcbf652ed97eb695948f725"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3762129
+project-id = 615887
