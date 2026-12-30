@@ -27,7 +27,7 @@ On the list, downloaded from GitHub releases:
 | Create Hypertube 0.6.0 | Apache-2.0 | client and server | [1.19.2-0.6.0](https://github.com/Retried/CreateHypertubes/releases/tag/1.19.2-0.6.0) |
 | Create: Sound of Steam 0.5.2 | MIT | client and server | [1.19.2-0.5.2](https://github.com/Retried/SoundOfSteam/releases/tag/1.19.2-0.5.2) |
 | Embeddium 0.3.44 | LGPL-3.0 | client | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
-| EMI 1.1.26 | MIT | client and server | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
+| EMI 1.1.27 | MIT | client and server | [1.1.27+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.27%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | client and server | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
 | FastSuite 7.0.0 | MIT | client and server | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
 | FramedBlocks BlueMap Compat 2.0.2 | MIT | server | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
@@ -103,7 +103,7 @@ The list uses the official version 5.0.3, the last one for 1.19.2. [Dryguy Essen
 
 ## EMI, JEI and Polymorph
 
-EMI shows recipes in the game, and JEI provides it with data from mods that do not support EMI directly. EMI 1.1.26 is our own build, compatible with the new JEI API: when JEI is installed, it requires version 11.81.0 or newer. Polymorph 0.46.7 requires JEI 11.63 or newer.
+EMI shows recipes in the game, and JEI provides it with data from mods that do not support EMI directly. EMI 1.1.27 is our own build, compatible with the new JEI API: when JEI is installed, it requires version 11.81.0 or newer. Polymorph 0.46.7 requires JEI 11.63 or newer.
 
 Change these three mods together. The official EMI 1.1.24, the last one for 1.19.2, only works with an older JEI (tested with 11.16.0.1048 and Polymorph 0.46.6).
 
@@ -228,6 +228,8 @@ Default Options copies the starting settings into a new instance. `config/defaul
 [Dryguy Essentials](../addons/dryguy-essentials/docs/vividcolors.md) (page in Polish) makes the world's colors more vivid in every graphics mode, by 25% by default. The slider is in the video settings, on the Quality page. It replaces packs such as Vibrant Vanilla, which require Fabulous graphics. It only works on the player's side.
 
 `extra/config/sodiumdynamiclights-client.toml` sets the `FAST` mode (lights refreshed every 250 ms) and turns on light from entities, items, TNT and creepers. The default `REALTIME` mode (every 50 ms) rebuilds terrain about twice as often and causes stutter with thrown torches and lit TNT.
+
+`extra/config/sodiumextras-client.toml` turns off the Sodium Extras option "Hide JEI and EMI Until Searching". By default it leaves the EMI list on the right empty until something is typed into the search field. Sodium Extras adds the remaining settings itself.
 
 Do not add `config/embeddium-options.json`, `config/sodiumdynamiclights-client.toml` or `options.txt` directly to the pack, because an update would overwrite players' settings.
 
