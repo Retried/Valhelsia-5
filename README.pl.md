@@ -63,6 +63,8 @@ Gracze dostają plik zip z gotową instancją dla [Prism Launchera](https://pris
 1. W Prism wybierz **Add Instance**, potem **Import**, i wskaż plik zip.
 2. Uruchom instancję. Pierwszy start pobiera całą paczkę, około 1 GB.
 
+Grasz teraz w Valhelsię 5? Skrypt przeniesie Twoje światy i ustawienia: [przejście z Valhelsii 5](docs/migration.pl.md).
+
 Od tej pory instancja przy każdym starcie sama pobiera kolejne wydane wersje paczki. Światy, zrzuty ekranu i ustawienia klawiszy zostają. Więcej: [automatyczne aktualizacje](docs/auto-update.pl.md).
 
 | Pamięć dla gry | |
@@ -95,6 +97,7 @@ Serwer instaluje się z tej samej listy modów co gra, więc wersje zawsze do si
 | [Lista modów](docs/mod-list.pl.md) | jak działa lista, własne buildy, uwagi o poszczególnych modach |
 | [Serwer](server/README.pl.md) | instalacja, aktualizacja i przenoszenie serwera |
 | [Automatyczne aktualizacje w Prism](docs/auto-update.pl.md) | co zmienia aktualizacja, a co zostaje |
+| [Przejście z Valhelsii 5](docs/migration.pl.md) | przenoszenie światów, map i ustawień ze starej instancji |
 | [Wydawanie wersji](docs/release.pl.md) | jak przekazać zmiany graczom i na serwer |
 | [Książka z questami](docs/questbook.pl.md) | rozdziały i zasady pisania questów |
 | [Nazwa i grafiki paczki](docs/pack-name.pl.md) | zasady dotyczące nazwy, zmiana nazwy, ikony i logo |

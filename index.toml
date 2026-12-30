@@ -3924,6 +3924,18 @@ file = "kubejs/startup_scripts/misc.js"
 hash = "c1e23001561310f0e29766e9f7342085acc5fd627797e9b6ee1713332beb2efb"
 
 [[files]]
+file = "migracja/Przenies-z-Valhelsii-5.bat"
+hash = "dfb4956b072a5dc8cea8a3d9bd67c0d2c584af6a9d1c9e2a24ffec5e1bba3305"
+
+[[files]]
+file = "migracja/przenies.ps1"
+hash = "5955996767ef7b0f05b759f8705db9d2771b13c78fa5905386c8e5bd91e21dc4"
+
+[[files]]
+file = "migracja/ustawienia-5.3.0.json"
+hash = "f3911dc2200bdb1644f741e1d913f92aecea47be69acf14ec5375d8e79766831"
+
+[[files]]
 file = "mods/abnormals-delight.pw.toml"
 hash = "394807520bf9d024ca4ee0cd4f209f718e725c506dd975a76f324771b79203f0"
 metafile = true
