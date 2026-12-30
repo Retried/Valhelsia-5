@@ -2,7 +2,7 @@
 
 **English** | [Polski](mod-list.pl.md)
 
-The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains two jar files: our own mod, Dryguy Essentials, and the code of [Trackwork](#trackwork).
+The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains one jar file, our own mod Dryguy Essentials.
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 373 mods (nine of them server-only). Twenty-four are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
@@ -37,8 +37,9 @@ On the list, downloaded from GitHub releases:
 | Sodium Extras 2.1.2 | LGPL-3.0 | client | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | client and server | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
 | Swiftboot 0.5.39 | LGPL-3.0 | client | [0.5.39-forge.1.19.2](https://github.com/Retried/swiftboot/releases/tag/0.5.39-forge.1.19.2) |
+| Trackwork 1.2.4.1 | MIT, some assets CC BY 4.0 | client and server | [1.19.2-1.2.4.1](https://github.com/Retried/trackwork/releases/tag/1.19.2-1.2.4.1) |
 | Valkyrien Sails 0.3.2 | LGPL-3.0 (`LICENSE` file; the mod metadata says MIT) | client and server | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
-| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | client and server | [1.19.2-2.4.12+9660ebb0f6](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B9660ebb0f6) |
+| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | client and server | [1.19.2-2.4.12+fd9c4e70c0](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2Bfd9c4e70c0) |
 | VMod 1.9.1 | MIT | client and server | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
 | VS Hose Connectors 0.2.4 | MIT | client and server | [1.19.2-0.2.4](https://github.com/Retried/VS_Hose_Connectors/releases/tag/1.19.2-0.2.4) |
 
@@ -49,6 +50,13 @@ Do not replace a file in an existing release. The list contains its checksum, so
 ## Valkyrien Skies 2
 
 This is a backport of version 2.4 from 1.20.1. Valkyrien Skies add-ons released for 1.19.2 were made for the old 2.1.2, and most of them refer to code that no longer exists in 2.4. This includes the official 1.19.2 release of Eureka, Clockwork, CC: VS, KubeVS and Create: Interactive. Do not add them, even though the launcher will not report a missing dependency.
+
+The mod's release does not contain its physics engine (vs-core and Krunch), because the engine is closed and has no license that lets us share it. The entries in `valkyrienskies-engine/` download its six files from the [server of the authors](https://maven.valkyrienskies.org). At startup the mod joins them with its own code and saves the result in `valkyrienskies-engine/cache`. If a file is missing or damaged, the game or server does not start and shows its name.
+
+- **Do not give anyone these six files or the `cache` folder.** Do not add them to a zip or to this repository. `.gitignore` skips them.
+- Prism instances with automatic updates and `server/update` download the engine by themselves.
+- `tools/export-client.py` leaves the engine out of the zip. Whoever installs that zip has to download the files listed in `valkyrienskies-engine/POBIERZ-DOWNLOAD.txt`. `packwiz curseforge export` on its own would put the engine in the zip.
+- When you change the version of the mod, compare the six entries with `META-INF/valkyrienskies/engine.txt` in the new jar.
 
 Eureka, Valkyrien Sails and VMod on the list are separate backports from 1.20.1, built for Valkyrien Skies 2.4.12. Eureka and VMod do not accept version 2.4.13 or newer, so they have to be rebuilt for such an update. VMod has no recipes of its own. The Toolgun only works in creative mode ([Dryguy Essentials](../addons/dryguy-essentials/docs/vmodsurvival.md), page in Polish). In survival, VS Hose Connectors join ships.
 
@@ -121,16 +129,9 @@ The tubes also work on Valkyrien Skies 2 ships, but on a rotated ship they need 
 
 ## Trackwork
 
-Wheels and tracks for Valkyrien Skies 2 vehicles, powered by Create. The author is Endalion; the [port of version 1.2.4 to 1.19.2](https://github.com/Retried/trackwork/tree/1.19.2) is ours. The mod adds nothing to world generation.
+Wheels and tracks for Valkyrien Skies 2 vehicles, powered by Create. The author is Endalion; the [port of version 1.2.4.1 to 1.19.2](https://github.com/Retried/trackwork/tree/1.19.2-1.2.4.1) is ours. The mod adds nothing to world generation.
 
-The code is under the MIT license, but all rights to the textures, models and sounds are reserved. So the pack has two files:
-
-- `mods/trackwork-1.19.2-1.2.4-code.jar`: only the code, without the `assets` folder,
-- `trackwork/trackwork-assets.jar`: the original Trackwork 1.2.3 for 1.20.1, downloaded from the author's page on Modrinth. The game takes only the look and the sounds from it, through [Dryguy Essentials](../addons/dryguy-essentials/docs/trackwork.md) (in Polish). **Do not move it to `mods/`.**
-
-`tools/export-client.py` puts the second file into the zip. Before the zip goes to anyone else, the author has to agree.
-
-To make a new code file: `./gradlew build` in the repository of the port, then `zip -d <file>.jar 'assets/*'`, add `LICENSE.txt` as `LICENSE_trackwork`, and run `packwiz refresh`.
+The code is under the MIT license. All rights to the author's current textures, models and sounds are reserved, so the port uses the ones from before 2025-12-05, which were free: MIT, and CC BY 4.0 for the files by Kipti. The horn and the shock absorber of the oleo wheels did not exist then, so the port has its own. The authors and licenses are listed in `assets/trackwork/LICENSE.txt` in the jar. **Do not copy assets from newer releases of Trackwork.**
 
 Trackwork and Dryguy Essentials must be the same version for players and on the server.
 

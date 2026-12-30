@@ -1,0 +1,8 @@
+name = "Krunch API, physics engine of Valkyrien Skies 2"
+filename = "physics_api-1.0.0+e0c015f294.jar"
+side = "both"
+
+[download]
+url = "https://maven.valkyrienskies.org/org/valkyrienskies/physics_api/1.0.0+e0c015f294/physics_api-1.0.0+e0c015f294.jar"
+hash-format = "sha256"
+hash = "c4cf0e6b2d16ee3a036f1333ae6a195f678fcb8af34a27dbaaaa905af87d482a"

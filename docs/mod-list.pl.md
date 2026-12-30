@@ -2,7 +2,7 @@
 
 [English](mod-list.md) | **Polski**
 
-Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są dwa pliki jar: nasz mod Dryguy Essentials i kod [Trackwork](#trackwork).
+Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium jest jeden plik jar: nasz mod Dryguy Essentials.
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 373 mody z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia cztery to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
@@ -37,8 +37,9 @@ Na liście, pobierane z wydań na GitHubie:
 | Sodium Extras 2.1.2 | LGPL-3.0 | klient | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | klient i serwer | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
 | Swiftboot 0.5.39 | LGPL-3.0 | klient | [0.5.39-forge.1.19.2](https://github.com/Retried/swiftboot/releases/tag/0.5.39-forge.1.19.2) |
+| Trackwork 1.2.4.1 | MIT, część zasobów CC BY 4.0 | klient i serwer | [1.19.2-1.2.4.1](https://github.com/Retried/trackwork/releases/tag/1.19.2-1.2.4.1) |
 | Valkyrien Sails 0.3.2 | LGPL-3.0 (plik `LICENSE`; metadane moda podają MIT) | klient i serwer | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
-| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+9660ebb0f6](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B9660ebb0f6) |
+| Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+fd9c4e70c0](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2Bfd9c4e70c0) |
 | VMod 1.9.1 | MIT | klient i serwer | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
 | VS Hose Connectors 0.2.4 | MIT | klient i serwer | [1.19.2-0.2.4](https://github.com/Retried/VS_Hose_Connectors/releases/tag/1.19.2-0.2.4) |
 
@@ -49,6 +50,13 @@ Nie podmieniaj pliku w istniejącym wydaniu. Lista zawiera jego sumę kontrolną
 ## Valkyrien Skies 2
 
 To backport wersji 2.4 z 1.20.1. Dodatki do Valkyrien Skies wydane na 1.19.2 powstały dla starego 2.1.2 i w większości odwołują się do kodu, którego w 2.4 już nie ma. Dotyczy to między innymi oficjalnej Eureki na 1.19.2, Clockwork, CC: VS, KubeVS i Create: Interactive. Nie dodawaj ich, choć launcher nie zgłosi braku zależności.
+
+Wydanie moda nie zawiera silnika fizyki (vs-core i Krunch), bo silnik jest zamknięty i nie ma licencji, która pozwala go rozdawać. Wpisy w `valkyrienskies-engine/` pobierają jego sześć plików z [serwera autorów](https://maven.valkyrienskies.org). Przy starcie mod łączy je ze swoim kodem i zapisuje wynik w `valkyrienskies-engine/cache`. Gdy pliku brakuje albo jest uszkodzony, gra lub serwer się nie uruchomi i poda jego nazwę.
+
+- **Nie dawaj nikomu tych sześciu plików ani folderu `cache`.** Nie dodawaj ich do zipa ani do tego repozytorium. `.gitignore` je pomija.
+- Instancje Prism z automatycznymi aktualizacjami i `server/update` pobierają silnik same.
+- `tools/export-client.py` nie wkłada silnika do zipa. Kto instaluje paczkę z takiego zipa, musi pobrać pliki wymienione w `valkyrienskies-engine/POBIERZ-DOWNLOAD.txt`. Samo `packwiz curseforge export` włożyłoby silnik do zipa.
+- Przy zmianie wersji moda porównaj sześć wpisów z plikiem `META-INF/valkyrienskies/engine.txt` w nowym jarze.
 
 Eureka, Valkyrien Sails i VMod na liście to osobne backporty z 1.20.1, zbudowane dla Valkyrien Skies 2.4.12. Eureka i VMod nie przyjmą wersji 2.4.13 ani nowszej, więc przy takiej aktualizacji trzeba zbudować je od nowa. VMod sam nie ma receptur. Toolgun działa tylko w trybie kreatywnym ([Dryguy Essentials](../addons/dryguy-essentials/docs/vmodsurvival.md)). W survivalu statki łączy VS Hose Connectors.
 
@@ -121,16 +129,9 @@ Rury działają też na statkach Valkyrien Skies 2, ale na obróconym statku pot
 
 ## Trackwork
 
-Koła i gąsienice do pojazdów Valkyrien Skies 2, napędzane przez Create. Autorem jest Endalion, a [port wersji 1.2.4 na 1.19.2](https://github.com/Retried/trackwork/tree/1.19.2) jest nasz. Mod nie dodaje niczego do generowania świata.
+Koła i gąsienice do pojazdów Valkyrien Skies 2, napędzane przez Create. Autorem jest Endalion, a [port wersji 1.2.4.1 na 1.19.2](https://github.com/Retried/trackwork/tree/1.19.2-1.2.4.1) jest nasz. Mod nie dodaje niczego do generowania świata.
 
-Kod jest na licencji MIT, ale tekstury, modele i dźwięki mają zastrzeżone wszystkie prawa. Dlatego paczka ma dwa pliki:
-
-- `mods/trackwork-1.19.2-1.2.4-code.jar`: sam kod, bez folderu `assets`,
-- `trackwork/trackwork-assets.jar`: oryginalny Trackwork 1.2.3 na 1.20.1, pobierany ze strony autora na Modrinth. Gra bierze z niego tylko wygląd i dźwięki, a dołącza go [Dryguy Essentials](../addons/dryguy-essentials/docs/trackwork.md). **Nie przenoś go do `mods/`.**
-
-Eksport `tools/export-client.py` wkłada ten drugi plik do zipa. Zanim zip trafi do kogoś poza nami, potrzebna jest zgoda autora.
-
-Nowy plik z kodem: `./gradlew build` w repozytorium portu, potem `zip -d <plik>.jar 'assets/*'`, dołączenie `LICENSE.txt` jako `LICENSE_trackwork` i `packwiz refresh`.
+Kod jest na licencji MIT. Obecne tekstury, modele i dźwięki autora mają zastrzeżone wszystkie prawa, dlatego port używa tych sprzed 2025-12-05, które były wolne: MIT, a pliki Kipti CC BY 4.0. Klaksonu i amortyzatora kół podwozia (oleo) wtedy nie było, więc port ma własne. Autorzy i licencje są w pliku `assets/trackwork/LICENSE.txt` w jarze. **Nie kopiuj zasobów z nowszych wydań Trackwork.**
 
 Trackwork i Dryguy Essentials muszą być w tej samej wersji u graczy i na serwerze.
 

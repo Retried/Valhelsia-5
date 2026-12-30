@@ -1,0 +1,8 @@
+name = "VS Core (impl), physics engine of Valkyrien Skies 2"
+filename = "impl-1.1.0+2d6eb6ff55.jar"
+side = "both"
+
+[download]
+url = "https://maven.valkyrienskies.org/org/valkyrienskies/core/impl/1.1.0+2d6eb6ff55/impl-1.1.0+2d6eb6ff55.jar"
+hash-format = "sha256"
+hash = "ad6bd015fedb267260d344c69e5234691b5e9974623aea1f5f7be5b39e8d2de9"

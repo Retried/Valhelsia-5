@@ -4438,8 +4438,8 @@ hash = "42d204e4de3abe587ff8e7ff3041d85204ed45e7ea8c1e4251b3a0eddd7e23ac"
 metafile = true
 
 [[files]]
-file = "mods/dryguy_essentials-1.18.0.jar"
-hash = "92f582d0ed7f2af48738760f4246b7ee76a509b5a2494466c2c4a5d9f3dfd6d4"
+file = "mods/dryguy_essentials-1.19.0.jar"
+hash = "6eaedc93e32bf4170ab4a6839f495d37fe552878af9f00dfc60cfe76fa904b1b"
 
 [[files]]
 file = "mods/duplicationless.pw.toml"
@@ -4818,7 +4818,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade-vs.pw.toml"
-hash = "ce0f5f94efa3bab1ff126e1a095ad232873f260b0f223d5b9cefb9c7116cbef5"
+hash = "a10d070312c9810b8aeb2cc881204853dcf91fd6a7c071075a89632b169bf83b"
 metafile = true
 
 [[files]]
@@ -5547,8 +5547,9 @@ hash = "fe61687a5ef675c3191aa4b3654759c138ba10dbcc3233baadfb4c46f83ba21a"
 metafile = true
 
 [[files]]
-file = "mods/trackwork-1.19.2-1.2.4-code.jar"
-hash = "83479714df941388bbd7aa809c3f69f27a48aa27a1195e46d02e588e93d8b556"
+file = "mods/trackwork.pw.toml"
+hash = "df847ce8a210bb1f90a7386dacf2d35ee70b23020835d76fa6a1e25f84432541"
+metafile = true
 
 [[files]]
 file = "mods/transparent.pw.toml"
@@ -5602,7 +5603,7 @@ metafile = true
 
 [[files]]
 file = "mods/valkyrien-skies.pw.toml"
-hash = "0659ab44d9665a5fb1d7444e67ce15e8eed2b1ec37b3d3911887ccd28ce2326e"
+hash = "dd2a76aadce3857b6f36b64219b502acaac4878c90419dd5bfa0f79e6733600d"
 metafile = true
 
 [[files]]
@@ -5741,6 +5742,31 @@ hash = "d6e12c488d1c682f8756822d3ca4a28d54b1bef047c50f829375e7997f7163ad"
 metafile = true
 
 [[files]]
-file = "trackwork/trackwork-assets.pw.toml"
-hash = "8c5b321c93a25139e5a2355195d4be99cd8dc74838cfef59ef7f9000690149a7"
+file = "valkyrienskies-engine/api.pw.toml"
+hash = "aa3ed90d6b57e2a7a8ffeeb85580a0025003f5a31ed30ceac23049a4941dca7e"
+metafile = true
+
+[[files]]
+file = "valkyrienskies-engine/impl.pw.toml"
+hash = "76709c7053614830dc67acd041e26a8489c96a2e3d22d80d09e27510c8225da5"
+metafile = true
+
+[[files]]
+file = "valkyrienskies-engine/internal.pw.toml"
+hash = "006837a85b18497bac36d6dd4fe238e4f098e065ea40f83aed683b5b8fa9def2"
+metafile = true
+
+[[files]]
+file = "valkyrienskies-engine/physics-api-krunch.pw.toml"
+hash = "9fc4fc524780ba4afcc76effaa1969f7c61f754ad58b1baff1072339713ec583"
+metafile = true
+
+[[files]]
+file = "valkyrienskies-engine/physics-api.pw.toml"
+hash = "6a62636a913a17f7a290d1de4aff06f054922bc36570ee94446f1f1126342c69"
+metafile = true
+
+[[files]]
+file = "valkyrienskies-engine/util.pw.toml"
+hash = "e4265a67f0ecfed9a826c7e1aefb4f186e78c95723a7b96808c013a3f14d57a6"
 metafile = true

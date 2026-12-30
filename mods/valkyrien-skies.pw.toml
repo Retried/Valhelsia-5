@@ -1,8 +1,8 @@
 name = "Valkyrien Skies 2"
-filename = "valkyrienskies-119-2.4.12+9660ebb0f6.jar"
+filename = "valkyrienskies-119-2.4.12+fd9c4e70c0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Retried/Valkyrien-Skies-2/releases/download/1.19.2-2.4.12%2B9660ebb0f6/valkyrienskies-119-2.4.12%2B9660ebb0f6.jar"
+url = "https://github.com/Retried/Valkyrien-Skies-2/releases/download/1.19.2-2.4.12%2Bfd9c4e70c0/valkyrienskies-119-2.4.12%2Bfd9c4e70c0.jar"
 hash-format = "sha256"
-hash = "76c81586f58199d7ab3bdd14faf8448134991f06270c6f73c8f5698a61512de3"
+hash = "039781150a67f94123ac520879536cb39f441b5523c59e286cc2354754d23419"
