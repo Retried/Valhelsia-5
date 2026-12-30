@@ -5,7 +5,7 @@
 The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mod has one file, `mods/<name>.pw.toml`, with its exact version, checksum and file number on CurseForge or Modrinth. The repository contains two jar files: our own mod, Dryguy Essentials, and the code of [Trackwork](#trackwork).
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 372 mods (nine of them server-only). Twenty-two are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
+- `mods/`: 373 mods (nine of them server-only). Twenty-three are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
 - `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
 
@@ -35,6 +35,7 @@ On the list, downloaded from GitHub releases:
 | Sodium Dynamic Lights 2.0.3 | MIT | client | [2.0.3-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.3-mc1.19.2) |
 | Sodium Extras 2.1.2 | LGPL-3.0 | client | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | client and server | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
+| Swiftboot 0.5.39 | LGPL-3.0 | client | [0.5.39-forge.1.19.2](https://github.com/Retried/swiftboot/releases/tag/0.5.39-forge.1.19.2) |
 | Valkyrien Sails 0.3.2 | LGPL-3.0 (`LICENSE` file; the mod metadata says MIT) | client and server | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
 | Valkyrien Skies 2 2.4.12 | LGPL-3.0 | client and server | [1.19.2-2.4.12+9660ebb0f6](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B9660ebb0f6) |
 | VMod 1.9.1 | MIT | client and server | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
@@ -205,6 +206,8 @@ Installing and updating the server: [server/README.md](../server/README.md).
 DoesPotatoTick freezes mobs that are more than 4 chunks away from a player (2 vertically). `config/doespotatotick-common.toml` adds exceptions for MineColonies, Little Logistics, More Minecarts, Steam 'n' Rails, Create Big Cannons, Immersive Aircraft, Man of Many Planes and regular minecarts, because otherwise colonists and transport stop when the player walks away. Any new mod with vehicles or working mobs has to be added there. `config/defaultoptions/extra/config/doespotatotick-client.toml` turns off hiding of frozen mobs.
 
 Alternate Current calculates redstone dust in its own way. Contraptions that depend on update order may behave differently than in regular Minecraft.
+
+Swiftboot makes the game start faster, from the second launch on. It is a port of only the loading part of the original mod. After the mod list changes, the next start is slower because the cache is rebuilt. To start once without it, add `-Dswiftboot.disable=true` to the Java arguments.
 
 Do not add back LazyDFU (ModernFix does the same thing) or FPS Reducer (Dynamic FPS already limits FPS in the background). Noisium and Put a Plug in It override the same methods as ModernFix and FerriteCore.
 
