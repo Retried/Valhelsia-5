@@ -18,6 +18,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 
 - **Effortless Building 3.5.** Build modes no longer crash with blocks that need a player to be placed, such as Twilight Forest's spiral bricks.
 - **Mekanism 10.3.9.** Cables, pipes and tubes that have no network yet no longer crash the game while they are drawn, for example on Valkyrien Skies ships. Multiblocks save a changed ID right away.
+- **Mekanism 10.3.9 with Inventory HUD+ 3.4.26.** Night vision from the Vision Enhancement Unit of the MekaSuit helmet is no longer listed on the screen and in the inventory. Night vision from potions and all other effects still are.
 - **FerriteCore 5.0.3.** Changes from newer versions: less memory for models and block states, faster model loading, and a proper error when a mod sets a block property to a wrong value.
 - **Atmospheric 5.1.2.** Saving the world while a flowering dragon fruit rolls no longer crashes the game.
 - **Create: Connected 0.9.4 with Copycats+.** Placing the Create: Connected Copycat Fence Gate no longer crashes the game.

@@ -22,6 +22,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Maszyny Immersive Engineering](docs/multiblocklist.md) | w EMI i JEI widać budowę maszyn także na serwerze | Immersive Engineering od 9.2.4-170 | gracz |
 | [PneumaticCraft](docs/pneumaticcraft.md) | koniec z powielaniem dronów, Solar Compressora i płynów | PneumaticCraft 1.19.2-4.3.15 | obie strony |
 | [Mekanism](docs/mekanism.md) | kable i rury bez sieci nie wyłączają gry, pewniejszy zapis dużych konstrukcji | Mekanism 10.3.9 | obie strony |
+| [Night vision z hełmu](docs/visionenhancement.md) | night vision z hełmu MekaSuit nie zajmuje miejsca na liście efektów na ekranie i w ekwipunku | Mekanism 10.3.9, Inventory HUD+ 3.4.26 | gracz |
 | [Effortless Building](docs/effortlessbuilding.md) | tryb budowania nie wyłącza gry przy części bloków | Effortless Building 3.5 | gracz |
 | [FerriteCore](docs/ferritecore.md) | zmiany z nowszych wersji: mniej pamięci, szybsze modele, poprawne błędy | FerriteCore 5.0.3 | obie strony |
 | [Drobne poprawki](docs/smallfixes.md) | mniej duplikacji przedmiotów, mniej awarii i mniejsze obciążenie serwera | AE2WTLib, Atmospheric, ME Requester, Farmer's Delight, Immersive Aircraft, FramedBlocks, Ensorcellation, Create: Connected, Windswept, Malum, Embeddium, Create Big Cannons, Rechiseled, Jade Addons, More Minecarts, Estrogen | obie strony |

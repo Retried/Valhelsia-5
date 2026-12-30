@@ -53,6 +53,7 @@ public enum Fix {
     TRADE_LIST("tradelistfix", "jeresources"),
     TWILIGHT_FOREST("twilightforestfix", "twilightforest"),
     UNLOADED_SECTIONS(null, "embeddium"),
+    VISION_ENHANCEMENT(null, "mekanism"),
     VIVID_COLORS("vividcolors"),
     VMOD_SURVIVAL(null, "the_vmod", "valkyrienskies"),
     VOID_STORAGE(null, "createutilities"),
