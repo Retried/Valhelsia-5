@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.20.0'
+version = '1.21.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -76,6 +76,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:immersive-aircraft-666014:6235341')
     compileOnly fg.deobf('curse.maven:immersive-engineering-231951:5222176')
     compileOnly fg.deobf('curse.maven:immersive-petroleum-268250:7413342')
+    compileOnly fg.deobf('curse.maven:inventory-hud-forge-357540:5639950')
     compileOnly fg.deobf('curse.maven:jei-238222:9827133')
     compileOnly fg.deobf('curse.maven:just-enough-resources-240630:4862430')
     compileOnly fg.deobf('curse.maven:me-requester-688367:4720764')
