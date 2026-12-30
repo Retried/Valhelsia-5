@@ -12,6 +12,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Kolejność danych mobów](docs/entitydata.md) | klient i serwer tak samo numerują dane mobów | — | obie strony |
 | [Twilight Forest](docs/twilightforest.md) | poprawki i dwie zmiany walk z bossami z nowszych wersji | Twilight Forest 4.2.1518 | obie strony |
 | [Wycieki pamięci](docs/memoryleak.md) | zamknięte światy i stare modele zwalniają pamięć, AE2 nie zawiesza ponownego wejścia | części dla Create, AE2, Tetra i Eureka | obie strony |
+| [Pliki modów po wyjściu ze świata](docs/jaraccess.md) | wyjście ze świata nie psuje plików modów, więc przeładowanie zasobów i ponowne wejście nie wyłączają gry | Xaero's World Map 1.47.0, Open Parties and Claims 0.34.x | obie strony |
 | [Dynamiczne modele](docs/dynamicmodels.md) | opcja ModernFix, która oszczędza pamięć, nie psuje łączonych tekstur, wind, maszyn AE2 i ośnieżonych roślin | ModernFix 5.28.3, Connectedness 2.0.1a, Snow! Real Magic! 6.5.4 | gracz |
 | [Kopie zapasowe](docs/backup.md) | przed kopią zapisują się wszystkie zmienione chunki, a kopia w toku nie trzyma w pamięci zamkniętego świata | Simple Backups 2.1.15 | świat |
 | [Spawnery i forceload](docs/spawner.md) | farmy na forceloadowanych chunkach działają bez gracza, limit 100 mobów | Open Parties and Claims 0.34.x | świat |
@@ -23,7 +24,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Mekanism](docs/mekanism.md) | kable i rury bez sieci nie wyłączają gry, pewniejszy zapis dużych konstrukcji | Mekanism 10.3.9 | obie strony |
 | [Effortless Building](docs/effortlessbuilding.md) | tryb budowania nie wyłącza gry przy części bloków | Effortless Building 3.5 | gracz |
 | [FerriteCore](docs/ferritecore.md) | zmiany z nowszych wersji: mniej pamięci, szybsze modele, poprawne błędy | FerriteCore 5.0.3 | obie strony |
-| [Drobne poprawki](docs/smallfixes.md) | mniej duplikacji przedmiotów, dwie awarie mniej i mniejsze obciążenie serwera | AE2WTLib, Atmospheric, ME Requester, Farmer's Delight, Immersive Aircraft, FramedBlocks, Ensorcellation, Create: Connected, Windswept, Malum, Create Big Cannons, Rechiseled, Jade Addons, More Minecarts, Estrogen | obie strony |
+| [Drobne poprawki](docs/smallfixes.md) | mniej duplikacji przedmiotów, mniej awarii i mniejsze obciążenie serwera | AE2WTLib, Atmospheric, ME Requester, Farmer's Delight, Immersive Aircraft, FramedBlocks, Ensorcellation, Create: Connected, Windswept, Malum, Embeddium, Create Big Cannons, Rechiseled, Jade Addons, More Minecarts, Estrogen | obie strony |
 | [Magazyny na kontrapcjach](docs/contraptionstorage.md) | rzeczy na konstrukcjach Create nie znikają i się nie powielają, a skrzynka Toolbox nie wywraca serwera | Create 0.5.1.i, Quark, Tetra, PneumaticCraft, Create Utilities 0.3.0, Smarter Contraption Storage 1.3.2 | świat |
 | [Dreams & Desires](docs/dreamsdesires.md) | gracze mogą niszczyć bloki na serwerze, świat się nie zawiesza, wiertła i narzędzia działają | Create: Dreams & Desires 1.2c | obie strony |
 | [Harvester i uprawy](docs/harvester.md) | Mechanical Harvester zbiera sześć roślin z modów, które wcześniej omijał lub niszczył | Create 0.5.1 | świat |
