@@ -41,7 +41,7 @@ Serwer i gracze muszą mieć tę samą wersję paczki, dlatego serwer nie aktual
 
 1. Wyłącz serwer i zrób kopię folderu `world`.
 2. Uruchom `update.bat` albo `./update.sh`. Skrypt usuwa mody skreślone z listy i podmienia tylko to, co się zmieniło. Jeśli poda nazwę moda, którego nie może pobrać, włóż wskazany plik do `mods` i uruchom go ponownie.
-3. Uruchom serwer . Gracze dostaną tę samą wersję przy następnym starcie gry.
+3. Uruchom serwer. Gracze dostaną tę samą wersję przy następnym starcie gry.
 
 Domyślnie skrypt bierze wersję wydaną graczom, z gałęzi `release` ([jak wydać wersję](https://github.com/Retried/Youngwilcy-ModPack/blob/main/docs/release.pl.md)). Serwer postawiony przed wersją 1.0 ma starsze skrypty, które biorą `main`: podmień w nim `update.sh` i `update.ps1` na te z tego folderu. Konkretną wersję wybierzesz zmienną `PACK_REF`, podając tag albo commit: `PACK_REF=<commit> ./update.sh`.
 
