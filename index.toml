@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "CREDITS.txt"
-hash = "e580e823eb304e06362a4b589180b4072bfc19a7d46a24730c573a41953da698"
+hash = "943baad339063fef23462b35290b4fef78fd5a7f830323b81ea40d0bdf605cfb"
 
 [[files]]
 file = "config/Advancedperipherals/world.toml"
@@ -183,7 +183,7 @@ hash = "edff72a6a6facb63999d3cab522f24f684ec047b22bab519b3c4bb5547d8cee1"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "f8cb0dda3840cc671f0545d292c7c8bbf137da55e7173a95c50a95caafaacf98"
+hash = "6a9f9c82eaa217853670c973bcd7f19a216b29ff0a945503731b392a6ac365f4"
 
 [[files]]
 file = "config/doespotatotick-common.toml"
@@ -3039,6 +3039,99 @@ file = "config/openloader/resources/Updated Engineering/pack.png"
 hash = "1d14fa75e3da27dfeacf0f5e7a25a798f6f6f2e242b536a3772f237b98d779b8"
 
 [[files]]
+file = "config/openloader/resources/Vanilla Details/CREDITS.txt"
+hash = "2feb1e87685ff9b64f12bbfccb953f2c0f81b9ff462c6a944222ab5f6272b3e3"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/models/block/hopper.json"
+hash = "aecf5525c08a1ad2b76e52bd78b013df2366452100bbfef6caaf6e17688ef8f9"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/models/block/hopper_side.json"
+hash = "5040b00556d5535ba47c4b5dc7f1fafb09f17d44ceb99f1553d8ae7e1d1c01c0"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/models/block/soul_campfire.json"
+hash = "f01ca371887f0d69d556279f49b6ff13a95367060618f7feee3a55050c900d63"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/models/item/slime_ball.json"
+hash = "580b141e7bf99715be6340bf217e491224eb472af22fdee991ed19dd202be838"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/block/redstone_dust_line0.png"
+hash = "3af96885b45ce300261b4591f7aedc09e3e14f46a0c1d152da34691e7438ddac"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/block/redstone_dust_line1.png"
+hash = "0c54680f4e3f057c19cc88e003fe1183146ff001ff93715c2d5da335bc7ccebc"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/block/soul_campfire_log.png"
+hash = "bdc3fbc56ebb3bac2a3377e5b5b74f4e9e3339090ce446092b666a188f823ddf"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/block/soul_campfire_log_lit.png"
+hash = "6a8ceab676bb02c519f31823dd4eb9a022cbb91fa97d2889659c5655b4172fbd"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/block/soul_campfire_log_lit.png.mcmeta"
+hash = "4df0a0cf1fbc9319ebe93ad90d934f50e997a99216340d41ea95c175ec26bcba"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/entity/beacon_beam.png"
+hash = "85beaa401e7e9ba1af418b767b4755b1d97218969da239514e0f2b1818a28677"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/entity/end_gateway_beam.png"
+hash = "af7cefea7229d20a7e66632ffd18f2f1db896d6f4df357ecd11e55932653fed2"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/campfire.png"
+hash = "00adbd0874e61ef51ad45398fabb6cfa47cc5f4fea616d6da080cb3abcb75288"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/campfire.png.mcmeta"
+hash = "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/iron_hoe.png"
+hash = "dcc874d79f395b2e21805a33c1ce037f9596cb3935ae42baa970b0ffc1dba05f"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/soul_campfire.png"
+hash = "b2cb2b0c693a03748c992981d7ffd36c85d898cc5415079fe143e188039f3690"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/soul_campfire.png.mcmeta"
+hash = "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/spyglass.png"
+hash = "04476f47e59d2f580eb9a1038a658bbc8742e429d156b86071f2fdfaa5377bac"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/spyglass_model.png"
+hash = "500bc548fac97cba0cd912c277995c3fe00b3fafd7565de28668392d46101885"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/stone_hoe.png"
+hash = "04ce5364b2484f732752cae168268234ed3188d92c2ff20f2a36f976088fd51c"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/assets/minecraft/textures/item/wooden_hoe.png"
+hash = "229fdbe0830c283d001ef4b95d4b6f9cba30c87a4913ee59055955c2d87c90fc"
+
+[[files]]
+file = "config/openloader/resources/Vanilla Details/pack.mcmeta"
+hash = "0c63d21da9967001d1e4dd5eb685927bf5055b9168cc98b1b4d9014fe7d4eaba"
+
+[[files]]
+file = "config/openloader/resources/chibi-spirits.pw.toml"
+hash = "e8b206ac766cf1546549f878fc81b4fd510b7660e02f3f6c7f76c3dc707f2a6e"
+metafile = true
+
+[[files]]
 file = "config/quark-common.toml"
 hash = "21158c73ed429a716136f3b300fa3a8e8b32a0ac0bc36d61365cb23e705862d1"
 
@@ -5701,8 +5794,12 @@ file = "resourcepacks/Extra Paintings.zip"
 hash = "62adb13620ed749781ecbda6593ba9f50ea703f7681da16a03d951e8fec278c9"
 
 [[files]]
+file = "resourcepacks/Old Sounds.zip"
+hash = "aa9682a82b8d5a40be18c08879d2f4be78caf35add0b140faca55ec8382429cb"
+
+[[files]]
 file = "resourcepacks/Pack UI.zip"
-hash = "dc207724b88b409b613378036a81cdf1569b58abba737b763e72fd4d61357d03"
+hash = "7bb20ed598b209fad8232e81cb9c001f4cd58b897892371426da4b99091d226b"
 
 [[files]]
 file = "resourcepacks/xalis-bushy-leaves.pw.toml"

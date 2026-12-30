@@ -1,0 +1,5 @@
+Vanilla Tweaks: https://vanillatweaks.net/
+
+A selection of eight tweaks, without the rest of the original pack:
+PixelConsistentBeaconBeam, RedstoneWireFix, SlimeParticleFix, HopperBottomFix, HoeFix,
+AnimatedCampfireItem, SoulSoilSoulCampfire, AccurateSpyglass.
