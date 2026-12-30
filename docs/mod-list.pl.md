@@ -5,7 +5,7 @@
 Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mod ma jeden plik `mods/<nazwa>.pw.toml` z dokładną wersją, sumą kontrolną i numerem pliku na CurseForge albo Modrinth. W repozytorium są dwa pliki jar: nasz mod Dryguy Essentials i kod [Trackwork](#trackwork).
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
-- `mods/`: 372 mody z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia dwa to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
+- `mods/`: 373 mody z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia trzy to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
 - `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
 
@@ -35,6 +35,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Sodium Dynamic Lights 2.0.3 | MIT | klient | [2.0.3-mc1.19.2](https://github.com/Retried/SodiumDynamicLights/releases/tag/2.0.3-mc1.19.2) |
 | Sodium Extras 2.1.2 | LGPL-3.0 | klient | [2.1.2-mc1.19.2](https://github.com/Retried/SodiumExtras/releases/tag/2.1.2-mc1.19.2) |
 | spark 1.10.208 | GPL-3.0 | klient i serwer | [forge-1.19.2-v1.10.208](https://github.com/Retried/spark/releases/tag/forge-1.19.2-v1.10.208) |
+| Swiftboot 0.5.39 | LGPL-3.0 | klient | [0.5.39-forge.1.19.2](https://github.com/Retried/swiftboot/releases/tag/0.5.39-forge.1.19.2) |
 | Valkyrien Sails 0.3.2 | LGPL-3.0 (plik `LICENSE`; metadane moda podają MIT) | klient i serwer | [1.19.2-0.3.2+f4670d9abb](https://github.com/Retried/valkyrien-sails/releases/tag/1.19.2-0.3.2%2Bf4670d9abb) |
 | Valkyrien Skies 2 2.4.12 | LGPL-3.0 | klient i serwer | [1.19.2-2.4.12+9660ebb0f6](https://github.com/Retried/Valkyrien-Skies-2/releases/tag/1.19.2-2.4.12%2B9660ebb0f6) |
 | VMod 1.9.1 | MIT | klient i serwer | [1.19.2-1.9.1+a6c0f78439](https://github.com/Retried/VMod/releases/tag/1.19.2-1.9.1%2Ba6c0f78439) |
@@ -205,6 +206,8 @@ Instalacja i aktualizacja serwera: [server/README.pl.md](../server/README.pl.md)
 DoesPotatoTick zatrzymuje stworzenia dalej niż 4 chunki od gracza (2 w pionie). `config/doespotatotick-common.toml` dodaje do wyjątków MineColonies, Little Logistics, More Minecarts, Steam 'n' Rails, Create Big Cannons, Immersive Aircraft, Man of Many Planes i zwykłe wagoniki, bo inaczej mieszkańcy kolonii i transport stają, gdy gracz odejdzie. Nowy mod z pojazdami lub pracującymi mobami trzeba tam dopisać. `config/defaultoptions/extra/config/doespotatotick-client.toml` wyłącza ukrywanie zatrzymanych stworzeń.
 
 Alternate Current przelicza pył redstone po swojemu. Układy, które zależą od kolejności aktualizacji, mogą działać inaczej niż w zwykłym Minecrafcie.
+
+Swiftboot przyspiesza uruchamianie gry, od drugiego startu. To port samej części ładującej oryginalnego moda. Po zmianie listy modów następny start jest wolniejszy, bo pamięć podręczna buduje się od nowa. Żeby uruchomić grę bez niego, dodaj `-Dswiftboot.disable=true` do argumentów Javy.
 
 Nie dodawaj z powrotem LazyDFU (ModernFix robi to samo) ani FPS Reducer (Dynamic FPS już ogranicza FPS w tle). Noisium i Put a Plug in It nadpisują te same metody co ModernFix i FerriteCore.
 

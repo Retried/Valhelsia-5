@@ -5487,6 +5487,11 @@ hash = "c8fe1aa2391ea5a0ed155de631d6cf9b46c90b2a2541a4afb3497a3285d537d7"
 metafile = true
 
 [[files]]
+file = "mods/swiftboot.pw.toml"
+hash = "4929f46845f563f05c2a640a84fb7f6a739a238c68739e658d8af1205df90a21"
+metafile = true
+
+[[files]]
 file = "mods/swingthroughgrass.pw.toml"
 hash = "ca83d6d210d1d289fc8999c481a778a3edcf4228c9de3d280cfd86012868e30f"
 metafile = true
