@@ -16,8 +16,8 @@ PLACES = {
     "kubejs/config/client.properties": (r"^(title=).*$", False, 1),
     "kubejs/startup_scripts/misc.js": (r"^(const PACK_NAME = )[^;]*(?=;)", True, 1),
     "kubejs/assets/valhelsia/lang/en_us.json": (r'^(\s*"valhelsia\.chat\.first_start_message": "Welcome to )[^"]*(?=! Thanks)', False, 1),
-    # Pole Realms zostaje bez zmian, bo opisuje samego Minecrafta.
-    "config/simple-rpc/simple-rpc.toml": (r'^(\s*largeImageText = )(?!"It\'s Minecraft).*$', True, 10),
+    # Pola Realms zostają bez zmian, bo opisują samego Minecrafta.
+    "config/simple-rpc/simple-rpc.toml": (r'^(\s*largeImageText = )(?!"It\'s Minecraft).*$', True, 11),
 }
 
 

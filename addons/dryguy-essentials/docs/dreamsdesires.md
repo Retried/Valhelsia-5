@@ -7,6 +7,7 @@ Poprawki do wersji 1.2c dla 1.19.2 (`dreamsdesires`). To niedokończona beta, a 
 - **Niszczenie bloków na serwerze:** żaden gracz nie mógł rozbić żadnego bloku, niczym. Wiertło i piła próbowały wysłać pakiet gracza z serwera.
 - **Giant Gear na granicy chunków:** serwer potrafił zawiesić się na zawsze przy wczytywaniu świata, bo światło i wczytywanie chunków czekały na siebie nawzajem.
 - **Brass Gearbox:** wyłączał grę każdemu, kto go zobaczył.
+- **Szukanie w creative:** wpisanie czegokolwiek w wyszukiwarkę trybu kreatywnego wyłączało grę, bo opis plecaka odrzutowego wymagał wczytanego świata, a wyszukiwarka go nie podaje.
 - **Siekiery:** mod psuł w całej grze listę bloków dla siekiery, więc drewno rąbało się jak ręką. To naprawia skrypt `kubejs/server_scripts/tags/block_tags_remove.js`, nie łatka.
 
 ## Maszyny
