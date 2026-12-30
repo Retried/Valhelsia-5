@@ -1,0 +1,3 @@
+[embeddiumextras.others]
+	#Hides the item list of JEI and EMI until something is typed into their search field
+	hideRecipeListUntilSearching = false

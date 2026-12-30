@@ -229,6 +229,8 @@ Default Options kopiuje ustawienia startowe do nowej instancji. `config/defaulto
 
 `extra/config/sodiumdynamiclights-client.toml` ustawia tryb `FAST` (światła odświeżane co 250 ms) i włącza światło stworzeń, przedmiotów, TNT i creeperów. Domyślny `REALTIME` (co 50 ms) przebudowuje teren około dwa razy częściej i powoduje zacięcia przy rzuconych pochodniach i odpalonym TNT.
 
+`extra/config/sodiumextras-client.toml` wyłącza opcję Sodium Extras „Hide JEI and EMI Until Searching”. Domyślnie zostawia ona listę EMI po prawej pustą, dopóki nic nie wpisano w wyszukiwarkę. Pozostałe ustawienia Sodium Extras dopisuje samo.
+
 Nie dodawaj `config/embeddium-options.json`, `config/sodiumdynamiclights-client.toml` ani `options.txt` bezpośrednio do paczki, bo aktualizacja nadpisałaby ustawienia graczy.
 
 ## Pamięć RAM

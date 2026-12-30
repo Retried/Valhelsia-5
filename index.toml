@@ -178,6 +178,10 @@ file = "config/defaultoptions/extra/config/sodiumdynamiclights-client.toml"
 hash = "443e30b8b1c13439d798304d2aa51b01b9b9cfde823bf882a712e18abc1b198e"
 
 [[files]]
+file = "config/defaultoptions/extra/config/sodiumextras-client.toml"
+hash = "c6f09965e0da139f8865a985a4c45303ecc957a06b5fab43070698a60e8b0295"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "edff72a6a6facb63999d3cab522f24f684ec047b22bab519b3c4bb5547d8cee1"
 

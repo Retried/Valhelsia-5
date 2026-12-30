@@ -229,6 +229,8 @@ Default Options copies the starting settings into a new instance. `config/defaul
 
 `extra/config/sodiumdynamiclights-client.toml` sets the `FAST` mode (lights refreshed every 250 ms) and turns on light from entities, items, TNT and creepers. The default `REALTIME` mode (every 50 ms) rebuilds terrain about twice as often and causes stutter with thrown torches and lit TNT.
 
+`extra/config/sodiumextras-client.toml` turns off the Sodium Extras option "Hide JEI and EMI Until Searching". By default it leaves the EMI list on the right empty until something is typed into the search field. Sodium Extras adds the remaining settings itself.
+
 Do not add `config/embeddium-options.json`, `config/sodiumdynamiclights-client.toml` or `options.txt` directly to the pack, because an update would overwrite players' settings.
 
 ## RAM
