@@ -1,0 +1,5 @@
+/** Settings of EMI for new players. EMI reads this file only when there is no config/emi.css yet. */
+#ui {
+	/** Above the inventory the effects covered its tabs. */
+	effect-location: right-compressed;
+}

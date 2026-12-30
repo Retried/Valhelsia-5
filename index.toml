@@ -3155,6 +3155,10 @@ file = "defaultconfigs/create_dd-server.toml"
 hash = "c58b921fff82b907604f868796da8c5629ab10f86453f0f4d829cdd22f2e44f0"
 
 [[files]]
+file = "defaultconfigs/emi.css"
+hash = "3f1362e94c9d63c55cf51587f47eadfda13080a0a9464bd3e10e01b21542031b"
+
+[[files]]
 file = "defaultconfigs/immersiveengineering-server.toml"
 hash = "593edb897d8bb5c631783f7c861a9576fa32ef05b6685b682007ddb5160cc379"
 
