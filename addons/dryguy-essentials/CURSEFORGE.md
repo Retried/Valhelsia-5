@@ -60,6 +60,9 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - Rechiseled 1.3.0: EMI has a readable chiseling page with all variants of a block.
 - Jade Addons 3.6.0: looking at a placed Copper Backtank shows its air again.
 - Malum 1.5.0.4 with Lodestone 1.4.2.90: the Soul Ward bar no longer crashes the game and Malum items show their particles in menus.
+- Malum 1.5.0.4: Runewood and Soulwood signs no longer crash the game.
+- Embeddium 0.3.44 with asynchronous occlusion culling: a long teleport no longer crashes the game while it draws chests or machines of unloaded chunks.
+- Xaero's World Map 1.47.0: leaving a world no longer closes the jar of a random mod, which crashed the next resource reload. Open Parties and Claims 0.34.x wakes its file thread without the same risk.
 - Trackwork 1.2.4 (backport): tracks are drawn as soon as the vehicle is assembled. A build without assets can take them from the original jar in `trackwork/trackwork-assets.jar`.
 - Vivid Colors: more vivid world colors without shaders. With Embeddium 0.3.43 or newer there is a slider in Video Settings, Quality. Without it, change `vividColorsStrength` in `config/dryguy_essentials-client.toml`. 0 turns it off.
 

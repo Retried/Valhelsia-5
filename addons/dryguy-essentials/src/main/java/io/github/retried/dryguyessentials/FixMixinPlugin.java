@@ -29,7 +29,9 @@ public class FixMixinPlugin implements IMixinConfigPlugin {
             Map.entry("AmmoContainerMixin", "createbigcannons"),
             Map.entry("AmmoContainerWrapperMixin", "createbigcannons"),
             Map.entry("MultiblockAwareGuiContainerMixin", "immersivepetroleum"),
-            Map.entry("StorageInventoryMixin", "engineersdecor"));
+            Map.entry("StorageInventoryMixin", "engineersdecor"),
+            Map.entry("WorldMapSessionMixin", "xaeroworldmap"),
+            Map.entry("IOThreadWorkerMixin", "openpartiesandclaims"));
 
     private Fix fix;
 
