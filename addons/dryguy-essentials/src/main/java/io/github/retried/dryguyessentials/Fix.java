@@ -37,6 +37,7 @@ public enum Fix {
     MOUNTED_STORAGE(null, "create"),
     MULTIBLOCK_LIST("multiblocklistfix", "immersiveengineering"),
     OLD_PLANTS("environmentalfix", "environmental"),
+    OLD_STRUCTURES(null, "modernfix"),
     OLD_WORLD("oldworldfix", "terrablender", "blueprint", "atmospheric", "environmental"),
     ORBIT_AIR("orbitair", "ad_astra"),
     PISTONS(null, "quark"),

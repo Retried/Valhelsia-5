@@ -382,7 +382,7 @@ modId = "modernfix"
 mandatory = false
 versionRange = "[5.28.3+mc1.19.2]"
 ordering = "AFTER"
-side = "CLIENT"
+side = "BOTH"
 
 [[dependencies.dryguy_essentials]]
 modId = "connectedness"
