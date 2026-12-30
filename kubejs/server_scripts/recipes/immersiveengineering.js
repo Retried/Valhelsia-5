@@ -118,9 +118,9 @@ ServerEvents.recipes(event => {
   hammer_crush('ae2:sky_dust', 'ae2:sky_stone_block');
   hammer_crush('forbidden_arcanus:arcane_crystal_dust', '#forge:gems/arcane_crystal');
   // A recipe without a result stops the server, and this mod has to be downloaded by hand.
-  if (Platform.isLoaded('galosphere_delight')) {
-    hammer_crush('galosphere_delight:allurite_shiny_powder', 'galosphere:allurite_shard');
-    hammer_crush('galosphere_delight:lumiere_shiny_powder', 'galosphere:lumiere_shard');
+  if (Platform.isLoaded('galospheric_delight')) {
+    hammer_crush('galospheric_delight:allurite_dust', 'galosphere:allurite_shard');
+    hammer_crush('galospheric_delight:lumiere_dust', 'galosphere:lumiere_shard');
   }
   
   // Fermenter Recipes

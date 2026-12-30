@@ -1,0 +1,8 @@
+name = "Galospheric Delight"
+filename = "galospheric_delight-1.19.2-6.42.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Retried/Galospheric-Delight/releases/download/1.19.2-6.42.2/galospheric_delight-1.19.2-6.42.2.jar"
+hash-format = "sha256"
+hash = "b37ff1479cec5f15dc9890fcecd9b9ffb9c7e6247d811140696821088478bf2b"

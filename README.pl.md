@@ -62,7 +62,6 @@ Paczka nie ma jeszcze publicznego wydania. Gracze dostają plik zip z gotową in
 
 1. W Prism wybierz **Add Instance**, potem **Import**, i wskaż plik zip.
 2. Uruchom instancję. Pierwszy start pobiera całą paczkę, około 1 GB.
-3. Gdy pojawi się okno z modem Galosphere Delight, kliknij **Open missing mods**, zapisz plik w folderze `minecraft/mods` tej instancji i kliknij **Continue**. Ten krok jest potrzebny tylko raz.
 
 Od tej pory instancja przy każdym starcie sama pobiera zmiany w paczce. Światy, zrzuty ekranu i ustawienia klawiszy zostają. Więcej: [automatyczne aktualizacje](docs/auto-update.pl.md).
 

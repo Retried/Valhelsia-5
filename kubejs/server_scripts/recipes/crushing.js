@@ -211,9 +211,9 @@
   mill('ae2:ender_dust', '#forge:ender_pearls');
   mill('forbidden_arcanus:arcane_crystal_dust', '#forge:gems/arcane_crystal');
   mill('9x forbidden_arcanus:arcane_crystal_dust_speck', '#forge:dusts/arcane_crystal');
-  if (Platform.isLoaded('galosphere_delight')) {
-    mill('galosphere_delight:allurite_shiny_powder', 'galosphere:allurite_shard');
-    mill('galosphere_delight:lumiere_shiny_powder', 'galosphere:lumiere_shard');
+  if (Platform.isLoaded('galospheric_delight')) {
+    mill('galospheric_delight:allurite_dust', 'galosphere:allurite_shard');
+    mill('galospheric_delight:lumiere_dust', 'galosphere:lumiere_shard');
   }
   mill('1x mekanism:sawdust', 'biomesoplenty:dead_branch');
   mill('3x neapolitan:ice_cubes', 'minecraft:ice', Item.of('3x neapolitan:ice_cubes').withChance(0.25));

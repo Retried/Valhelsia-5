@@ -51,7 +51,6 @@ There is no public release yet. Players get a zip file with a ready instance for
 
 1. In Prism choose **Add Instance**, then **Import**, and select the zip file.
 2. Start the instance. The first start downloads the whole pack, about 1 GB.
-3. When a window about Galosphere Delight appears, click **Open missing mods**, save the file in the instance's `minecraft/mods` folder and click **Continue**. This step is needed only once.
 
 From then on, the instance downloads changes to the pack by itself on every start. Worlds, screenshots and key bindings stay as they are. More: [automatic updates](docs/auto-update.md).
 

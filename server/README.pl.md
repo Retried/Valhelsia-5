@@ -11,10 +11,9 @@ Potrzebujesz Javy 17 i około 8 GB wolnej pamięci RAM dla samego serwera.
 ## Pierwsza instalacja
 
 1. Skopiuj zawartość tego folderu do nowego, pustego folderu. Nie instaluj na wierzch starego serwera Valhelsia 5.
-2. Pobierz [Galosphere Delight 1.1.0](https://www.curseforge.com/minecraft/mc-mods/galosphere-delight-a-farmers-delight-add-on/files/4458374) i włóż plik `galosphere_delight_1.1.0_forge_1.19.2.jar` do folderu `mods` (utwórz go). Ten sam plik jest w folderze `mods` starego serwera. Autor nie pozwala pobierać go automatycznie.
-3. Uruchom `update.bat` (Windows) albo `./update.sh` (Linux). Skrypt pobierze Forge, mody i konfigurację.
-4. Uruchom `start.bat` albo `./start.sh`. Za pierwszym razem serwer się zatrzyma: przeczytaj [EULA Minecrafta](https://aka.ms/MinecraftEULA) i jeśli się zgadzasz, wpisz `eula=true` w pliku `eula.txt`.
-5. Uruchom serwer ponownie.
+2. Uruchom `update.bat` (Windows) albo `./update.sh` (Linux). Skrypt pobierze Forge, mody i konfigurację.
+3. Uruchom `start.bat` albo `./start.sh`. Za pierwszym razem serwer się zatrzyma: przeczytaj [EULA Minecrafta](https://aka.ms/MinecraftEULA) i jeśli się zgadzasz, wpisz `eula=true` w pliku `eula.txt`.
+4. Uruchom serwer ponownie.
 
 Pamięć ustawisz w `user_jvm_args.txt`, a port, liczbę graczy i resztę w `server.properties`.
 
