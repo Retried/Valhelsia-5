@@ -6,7 +6,7 @@ Lista jest zapisana w formacie [packwiz](https://packwiz.infra.link/). Każdy mo
 
 - `pack.toml`: nazwa i wersja paczki, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 373 mody z listy (w tym dziewięć tylko na serwer), z czego dwadzieścia cztery to własne buildy pobierane z wydań na GitHubie. Reszta pochodzi z CurseForge i Modrinth.
-- `resourcepacks/` i `shaderpacks/`: trzy paczki zasobów xali i dwa shadery Complementary, które były już w oryginalnej Valhelsii 5.
+- `resourcepacks/`: trzy paczki zasobów xali, które były już w oryginalnej Valhelsii 5.
 - `resourcepacks/Old Sounds.zip`: stare dźwięki obrażeń, wybuchów i drzwi z [Vanilla Tweaks](https://vanillatweaks.net/). Domyślnie wyłączony. Gracz włącza go w Opcje, Paczki zasobów.
 - `config/openloader/resources/`: paczki zasobów włączone zawsze, także w instancjach, które mają już własny `options.txt`. Vanilla Details to wybór ośmiu tweaków z Vanilla Tweaks. Chibi Spirits pobiera się z [CurseForge](https://www.curseforge.com/minecraft/texture-packs/chibi-spirits), bo licencja nie pozwala kopiować go do tego repozytorium. Aplikacja CurseForge wkłada go do `resourcepacks/`, dlatego jest włączony także w `config/defaultoptions/options.txt`.
 - `index.toml`: spis wszystkich plików paczki. Tworzy go packwiz, nie edytuj go ręcznie.
@@ -91,7 +91,7 @@ Na liście jest oficjalne FancyMenu 3.10.0 z CurseForge. Zmienionego pliku jar n
 
 Nie aktualizuj FancyMenu do 3.11.0–3.11.2, bo te wersje nie uruchamiają się na 1.19.2. Wpis musi wskazywać CurseForge, a nie Modrinth. Inaczej eksport do formatu CurseForge dołączy plik jar do paczki, czego licencja zabrania.
 
-Poza listą są też Saturn (w instancji jest wyłączony) i Oculus (w instancji go nie ma, więc shadery na razie się nie włączą).
+Poza listą są też Saturn (w instancji jest wyłączony) i Oculus. Paczka nie obsługuje shaderów, więc nie ma w niej żadnych paczek shaderów.
 
 ## Effortless Building
 

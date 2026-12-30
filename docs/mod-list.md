@@ -6,7 +6,7 @@ The list is stored in the [packwiz](https://packwiz.infra.link/) format. Each mo
 
 - `pack.toml`: pack name and version, Minecraft 1.19.2, Forge 43.5.2.
 - `mods/`: 373 mods (nine of them server-only). Twenty-four are our own builds, downloaded from GitHub releases. The rest come from CurseForge and Modrinth.
-- `resourcepacks/` and `shaderpacks/`: three resource packs by xali and two Complementary shaders, all of which were already in the original Valhelsia 5.
+- `resourcepacks/`: three resource packs by xali, all of which were already in the original Valhelsia 5.
 - `resourcepacks/Old Sounds.zip`: old damage, explosion and door sounds from [Vanilla Tweaks](https://vanillatweaks.net/). It is off by default. Players turn it on in Options, Resource Packs.
 - `config/openloader/resources/`: resource packs that are always on, also in instances that already have their own `options.txt`. Vanilla Details is a selection of eight Vanilla Tweaks. Chibi Spirits is downloaded from [CurseForge](https://www.curseforge.com/minecraft/texture-packs/chibi-spirits), because its license does not allow copying it into this repository. The CurseForge app puts it in `resourcepacks/`, so it is also turned on in `config/defaultoptions/options.txt`.
 - `index.toml`: an index of every file in the pack. packwiz generates it, so do not edit it by hand.
@@ -91,7 +91,7 @@ The list uses the official FancyMenu 3.10.0 from CurseForge. A modified jar must
 
 Do not update FancyMenu to 3.11.0–3.11.2, because those versions do not start on 1.19.2. The entry must point to CurseForge, not Modrinth. Otherwise exporting to the CurseForge format will bundle the jar file in the pack, which the license forbids.
 
-Saturn (disabled in the instance) and Oculus (not present in the instance, so shaders cannot be turned on for now) are also not on the list.
+Saturn (disabled in the instance) and Oculus are also not on the list. The pack does not support shaders, so it does not include any shader packs.
 
 ## Effortless Building
 
