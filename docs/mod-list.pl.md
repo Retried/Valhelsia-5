@@ -27,7 +27,7 @@ Na liście, pobierane z wydań na GitHubie:
 | Create Hypertube 0.6.0 | Apache-2.0 | klient i serwer | [1.19.2-0.6.0](https://github.com/Retried/CreateHypertubes/releases/tag/1.19.2-0.6.0) |
 | Create: Sound of Steam 0.5.2 | MIT | klient i serwer | [1.19.2-0.5.2](https://github.com/Retried/SoundOfSteam/releases/tag/1.19.2-0.5.2) |
 | Embeddium 0.3.44 | LGPL-3.0 | klient | [0.3.44-mc1.19.2](https://github.com/Retried/embeddium/releases/tag/0.3.44-mc1.19.2) |
-| EMI 1.1.26 | MIT | klient i serwer | [1.1.26+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.26%2B1.19.2) |
+| EMI 1.1.27 | MIT | klient i serwer | [1.1.27+1.19.2](https://github.com/Retried/emi/releases/tag/1.1.27%2B1.19.2) |
 | Eureka 1.7.0 | Apache-2.0 | klient i serwer | [1.19.2-1.7.0+8709cf13a7](https://github.com/Retried/Eureka/releases/tag/1.19.2-1.7.0%2B8709cf13a7) |
 | FastSuite 7.0.0 | MIT | klient i serwer | [7.0.0-mc1.19.2](https://github.com/Retried/FastSuite/releases/tag/7.0.0-mc1.19.2) |
 | FramedBlocks BlueMap Compat 2.0.2 | MIT | serwer | [v2.0.2-build.8](https://github.com/Retried/fb-bluemap-compat/releases/tag/v2.0.2-build.8) |
@@ -103,7 +103,7 @@ Na liście jest oficjalna wersja 5.0.3, ostatnia dla 1.19.2. Zmiany z nowszych w
 
 ## EMI, JEI i Polymorph
 
-Przepisy w grze pokazuje EMI, a JEI dostarcza mu dane z modów, które nie wspierają EMI bezpośrednio. EMI 1.1.26 to własny build zgodny z nowym API JEI: gdy JEI jest zainstalowane, wymaga wersji 11.81.0 lub nowszej. Polymorph 0.46.7 wymaga JEI 11.63 lub nowszego.
+Przepisy w grze pokazuje EMI, a JEI dostarcza mu dane z modów, które nie wspierają EMI bezpośrednio. EMI 1.1.27 to własny build zgodny z nowym API JEI: gdy JEI jest zainstalowane, wymaga wersji 11.81.0 lub nowszej. Polymorph 0.46.7 wymaga JEI 11.63 lub nowszego.
 
 Te trzy mody zmieniaj razem. Oficjalne EMI 1.1.24, ostatnie dla 1.19.2, działa tylko ze starszym JEI (sprawdzone z 11.16.0.1048 i Polymorph 0.46.6).
 
