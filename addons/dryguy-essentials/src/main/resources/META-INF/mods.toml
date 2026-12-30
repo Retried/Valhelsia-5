@@ -397,3 +397,10 @@ mandatory = false
 versionRange = "[6.5.4]"
 ordering = "AFTER"
 side = "CLIENT"
+
+[[dependencies.dryguy_essentials]]
+modId = "xaeroworldmap"
+mandatory = false
+versionRange = "[1.47.0,1.48)"
+ordering = "AFTER"
+side = "CLIENT"

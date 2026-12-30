@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.17.0'
+version = '1.18.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -87,6 +87,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:terrablender-563928:4618490')
     compileOnly fg.deobf('curse.maven:tetra-289712:4941337')
     compileOnly fg.deobf('curse.maven:the-twilight-forest-227639:4389567')
+    compileOnly fg.deobf('curse.maven:xaeros-world-map-317780:9067265')
     compileOnly fg.deobf('maven.modrinth:5lpsZoRi:wvGHsmul')
     compileOnly fg.deobf('maven.modrinth:PRHeWeBs:TeeRwKXl')
     compileOnly fg.deobf('maven.modrinth:fzSKSXVK:ItOMGLwj')
