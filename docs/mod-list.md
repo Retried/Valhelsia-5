@@ -226,6 +226,8 @@ Do not add `config/embeddium-options.json`, `config/sodiumdynamiclights-client.t
 | Recommended | 8 GB | `recommended_ram` in the same file (the warning text) and `RECOMMENDED_RAM_MB` in `tools/export-client.py`. |
 | Maximum | 10 GB | `MAX_MEMORY_GB` in `kubejs/client_scripts/memory_notice.js`. Above this value the player gets a chat message after entering a world. The number also appears in the texts in `kubejs/assets/valhelsia/lang` and `kubejs/assets/valhelsia_tweaks/lang`. |
 
+Block and item models are loaded only when they have to be drawn (`mixin.perf.dynamic_resources=true` in `config/modernfix-mixins.properties`). This saves about 1.3 GB of memory. The option needs a [fix in Dryguy Essentials](../addons/dryguy-essentials/docs/dynamicmodels.md) (page in Polish), because without it connected textures and elevator arrows disappear. After adding a mod that changes models, check its blocks in the game.
+
 The pack only warns. Memory is allocated by the launcher. When importing a new instance, Prism sets the recommended value from the zip file (at most 90% of the computer's memory). When updating an existing instance, it leaves the value unchanged.
 
 Create the file for players with `python3 tools/export-client.py FILE.zip`. `packwiz curseforge export` on its own does not save the recommended memory.

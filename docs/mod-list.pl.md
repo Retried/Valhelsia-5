@@ -226,6 +226,8 @@ Nie dodawaj `config/embeddium-options.json`, `config/sodiumdynamiclights-client.
 | Zalecane | 8 GB | `recommended_ram` w tym samym pliku (treść ostrzeżenia) oraz `RECOMMENDED_RAM_MB` w `tools/export-client.py`. |
 | Maksimum | 10 GB | `MAX_MEMORY_GB` w `kubejs/client_scripts/memory_notice.js`. Powyżej tej wartości gracz dostaje wiadomość na czacie po wejściu do świata. Liczba jest też w tekstach w `kubejs/assets/valhelsia/lang` i `kubejs/assets/valhelsia_tweaks/lang`. |
 
+Modele bloków i przedmiotów wczytują się dopiero, gdy trzeba je narysować (`mixin.perf.dynamic_resources=true` w `config/modernfix-mixins.properties`). To ok. 1,3 GB mniej pamięci. Opcja wymaga [łatki w Dryguy Essentials](../addons/dryguy-essentials/docs/dynamicmodels.md), bo bez niej znikają łączone tekstury i strzałki na windach. Po dodaniu moda, który zmienia modele, sprawdź jego bloki w grze.
+
 Paczka tylko ostrzega. Pamięć przydziela launcher. Prism przy imporcie nowej instancji ustawia zalecaną wartość z pliku zip (najwyżej 90% pamięci komputera), a przy aktualizacji istniejącej instancji jej nie zmienia.
 
 Plik dla graczy twórz poleceniem `python3 tools/export-client.py PLIK.zip`. Samo `packwiz curseforge export` nie zapisuje zalecanej pamięci.

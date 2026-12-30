@@ -53,6 +53,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 
 ## Client
 
+- ModernFix 5.28.3: with `mixin.perf.dynamic_resources=true`, connected and glowing textures (Connectedness 2.0.1a), elevator arrows (ElevatorID), rotated AE2 machines, Twilight Forest leaves, Aether berry bushes, the Ghostly Pickaxe (Alex's Mobs) and snowy plants (Snow! Real Magic! 6.5.4) look the same as without that option.
 - Just Enough Resources shows villager trades that it used to skip.
 - Immersive Engineering machines appear in EMI and JEI on servers.
 - Nitrogen 1.0.7 (a library inside The Aether): fluid tooltips work with JEI 11.81 and newer.

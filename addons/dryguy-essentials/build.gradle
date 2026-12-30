@@ -3,7 +3,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
-version = '1.16.0'
+version = '1.17.0'
 group = 'io.github.retried'
 base.archivesName = 'dryguy_essentials'
 
@@ -35,6 +35,7 @@ repositories {
             includeGroup 'embeddium'
             includeGroup 'emi'
             includeGroup 'Eureka'
+            includeGroup 'ModernFix'
             includeGroup 'Valkyrien-Skies-2'
             includeGroup 'VMod'
         }
@@ -55,6 +56,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:applied-energistics-2-wireless-terminals-459929:4655495')
     compileOnly fg.deobf('curse.maven:atmospheric-362393:5239546')
     compileOnly fg.deobf('curse.maven:blueprint-382216:4749000')
+    compileOnly fg.deobf('curse.maven:connectedness-853916:4506203')
     compileOnly fg.deobf('curse.maven:create-328085:5797604')
     compileOnly fg.deobf('curse.maven:create-big-cannons-646668:5812622')
     compileOnly fg.deobf('curse.maven:create-connected-947914:6160382')
@@ -80,6 +82,7 @@ dependencies {
     compileOnly fg.deobf('curse.maven:rechiseled-558998:10293223')
     compileOnly fg.deobf('curse.maven:selene-499980:5567102')
     compileOnly fg.deobf('curse.maven:smartercontraptionstorage-1050582:6624364')
+    compileOnly fg.deobf('curse.maven:snow-real-magic-308663:4779691')
     compileOnly fg.deobf('curse.maven:storage-drawers-223852:5648923')
     compileOnly fg.deobf('curse.maven:terrablender-563928:4618490')
     compileOnly fg.deobf('curse.maven:tetra-289712:4941337')
@@ -93,6 +96,7 @@ dependencies {
     compileOnly fg.deobf('CreateHypertubes:create_hypertube-0.6.0-1.19.2-CREATE-0.5.1:1.19.2-0.6.0')
     compileOnly fg.deobf('emi:emi-1.1.26+1.19.2+forge:1.1.26+1.19.2')
     compileOnly fg.deobf('Eureka:eureka-1192-1.7.0+8709cf13a7:1.19.2-1.7.0+8709cf13a7')
+    compileOnly fg.deobf('ModernFix:modernfix-forge-5.28.3+mc1.19.2:5.28.3+mc1.19.2')
     compileOnly fg.deobf('Valkyrien-Skies-2:valkyrienskies-119-2.4.12+9660ebb0f6:1.19.2-2.4.12+9660ebb0f6')
     compileOnly fg.deobf('VMod:VMod-Forge-1.19.2-1.9.1+a6c0f78439:1.19.2-1.9.1+a6c0f78439')
     // VMod is written in Kotlin.
