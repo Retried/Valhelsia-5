@@ -40,6 +40,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 - **Create Hypertube 0.6.0 with Valkyrien Skies 2.4.x.** Tubes work on rotated and moving ships: the ride, the camera and the exit follow the ship, and so do accelerators and detectors.
 - **Valkyrien Skies 2.4.12.** Removing a ship with two or more disabled collision pairs, such as a vehicle with Trackwork sprockets, no longer kills the physics thread and freezes the world.
 - **Open Parties and Claims 0.34.x.** Spawner farms in forceloaded chunks work while nobody is near, and forceloads work right after a server restart. Spawners stop at 100 of their mobs in any 3x3 chunks.
+- **Open Parties and Claims 0.34.x.** Witches and illagers from spawners no longer get stuck at chunk borders inside a claim that does not allow village raids. Raids and mobs from outside are still kept out.
 - **Open Parties and Claims 0.34.x with Valkyrien Skies 2.4.12.** A ship over a claim is protected like the claim: strangers cannot break it, open its chests or blow it up. Helms and seats still work with an empty hand, so a pilot is never stuck.
 - **Open Parties and Claims 0.34.x with Create Big Cannons 5.6.0.** Shells, autocannons, shrapnel and fluid shells no longer break blocks in claims that do not allow explosions. Shells have no owner, so this includes your own claim.
 - **Valkyrien Skies 2.4.12.** Menus of Engineer's Decor, Immersive Petroleum machines and the Create Big Cannons ammo container stay open on ships.

@@ -41,6 +41,7 @@ public enum Fix {
     ORBIT_AIR("orbitair", "ad_astra"),
     PISTONS(null, "quark"),
     PNEUMATICCRAFT(null, "pneumaticcraft"),
+    RAIDER_CLAIMS(null, "openpartiesandclaims"),
     REQUESTER(null, "merequester"),
     SHIP_CANNONS(null, "createbigcannons", "valkyrienskies"),
     SHIP_CLAIMS(null, "valkyrienskies", "openpartiesandclaims"),

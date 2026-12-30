@@ -15,7 +15,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Pliki modów po wyjściu ze świata](docs/jaraccess.md) | wyjście ze świata nie psuje plików modów, więc przeładowanie zasobów i ponowne wejście nie wyłączają gry | Xaero's World Map 1.47.0, Open Parties and Claims 0.34.x | obie strony |
 | [Dynamiczne modele](docs/dynamicmodels.md) | opcja ModernFix, która oszczędza pamięć, nie psuje łączonych tekstur, wind, maszyn AE2 i ośnieżonych roślin | ModernFix 5.28.3, Connectedness 2.0.1a, Snow! Real Magic! 6.5.4 | gracz |
 | [Kopie zapasowe](docs/backup.md) | przed kopią zapisują się wszystkie zmienione chunki, a kopia w toku nie trzyma w pamięci zamkniętego świata | Simple Backups 2.1.15 | świat |
-| [Spawnery i forceload](docs/spawner.md) | farmy na forceloadowanych chunkach działają bez gracza, limit 100 mobów | Open Parties and Claims 0.34.x | świat |
+| [Spawnery i forceload](docs/spawner.md) | farmy na forceloadowanych chunkach działają bez gracza, limit 100 mobów, wiedźmy i złosadnicy chodzą po całej działce | Open Parties and Claims 0.34.x | świat |
 | [Powietrze na orbicie](docs/orbitair.md) | na stacjach kosmicznych zawsze jest powietrze | Ad Astra 1.12.x od 1.12.7 | świat |
 | [Pusty przycisk FancyMenu](docs/fancymenu.md) | gra nie wyłącza się przy bardzo wąskich przyciskach | FancyMenu od 3.10.0 | gracz |
 | [Lista wymian wieśniaków](docs/tradelist.md) | w EMI i JEI widać pominięte zawody | Just Enough Resources | gracz |
