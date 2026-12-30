@@ -47,12 +47,12 @@ More: [how the quest book is built](docs/questbook.md).
 
 ## Installation
 
-There is no public release yet. Players get a zip file with a ready instance for [Prism Launcher](https://prismlauncher.org/).
+Players get a zip file with a ready instance for [Prism Launcher](https://prismlauncher.org/).
 
 1. In Prism choose **Add Instance**, then **Import**, and select the zip file.
 2. Start the instance. The first start downloads the whole pack, about 1 GB.
 
-From then on, the instance downloads changes to the pack by itself on every start. Worlds, screenshots and key bindings stay as they are. More: [automatic updates](docs/auto-update.md).
+From then on, the instance downloads new released versions of the pack by itself on every start. Worlds, screenshots and key bindings stay as they are. More: [automatic updates](docs/auto-update.md).
 
 | Memory for the game | |
 |---|---|
@@ -84,6 +84,7 @@ The server installs from the same mod list as the game, so the versions always m
 | [Mod list](docs/mod-list.md) | how the list works, our own builds, notes on individual mods |
 | [Server](server/README.md) | installing, updating and moving a server |
 | [Automatic updates in Prism](docs/auto-update.md) | what an update changes and what it keeps |
+| [Releasing a version](docs/release.md) | how changes reach players and the server |
 | [Quest book](docs/questbook.md) | chapters and rules for writing quests |
 | [Pack name and branding](docs/pack-name.md) | naming rules, changing the name, icon and logo |
 

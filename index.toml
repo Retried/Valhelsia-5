@@ -86,7 +86,7 @@ hash = "70bd073e863e4304807baa0dd88e460a0b9cb044498b5c998ffbbb5a72ece9ca"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "0240bda1f399526a6e2f4c3e98b2995bd5f7be14c272af8bc215bfc526bac75b"
+hash = "34e636ab8ff9dfaaf2630de8df7f0e545d982716b532d2bf28df395e46fcd099"
 
 [[files]]
 file = "config/bettermineshafts-forge-1_19.toml"
@@ -215,7 +215,7 @@ hash = "3f85b340e1b318fc56387fc047fb0b4e8cf99db0d6982db7fa78666d5e28336e"
 
 [[files]]
 file = "config/fancymenu/customization/main_menu.txt"
-hash = "85841e440ea3fd26004c8db8697136da99444a6159f68e185a1cb398689ebcef"
+hash = "7aab830160125c58d29acfe439e93aa6e3ac42397e02b15acd9d9c5795a4b272"
 
 [[files]]
 file = "config/fancymenu/extensions/fmaudio/config.cfg"

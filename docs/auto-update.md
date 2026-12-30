@@ -2,7 +2,7 @@
 
 **English** | [Polski](auto-update.pl.md)
 
-An instance made with `tools/export-prism.py` compares itself with the mod list in this repository on every start and downloads only what has changed. There is no need to import a new file after every change. It works in Prism Launcher, but not in the CurseForge app.
+An instance made with `tools/export-prism.py` compares itself with the released version of the pack in this repository on every start and downloads only what has changed. There is no need to import a new file after every change. It works in Prism Launcher, but not in the CurseForge app.
 
 ## Installation
 
@@ -30,4 +30,6 @@ To mark another file, add `preserve = true` under its entry in `index.toml`. `pa
 python3 tools/export-prism.py "Instance name.zip" [branch or tag]
 ```
 
-By default the instance follows `main`, so it gets every merged change on the next start. **The server does not update itself.** Anyone who starts the game after a mod change is merged may be unable to join the server until you run `update.bat` on it. Give players an instance that follows a separate branch, and move that branch together with the server update (`PACK_REF`).
+By default the instance follows the `release` branch, the same one as the server scripts. Changes from `main` reach players only after you [release a version](release.md). For testing, create an instance that follows `main`: give `main` as the second argument.
+
+Keep the zip file name the same in every version, without a version number, because Prism uses it to recognise the instance.

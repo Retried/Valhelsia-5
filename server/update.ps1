@@ -9,8 +9,8 @@ Set-Location $PSScriptRoot
 
 # Java 17. Mozesz podac pelna sciezke w zmiennej srodowiskowej JAVA.
 $Java = if ($env:JAVA) { $env:JAVA } else { 'java' }
-# Wersja paczki: galaz, tag albo commit. Musi odpowiadac wersji, ktora maja gracze.
-$PackRef = if ($env:PACK_REF) { $env:PACK_REF } else { 'main' }
+# Wersja paczki: galaz, tag albo commit. Galaz release to wersja wydana graczom. Musi odpowiadac wersji, ktora maja gracze.
+$PackRef = if ($env:PACK_REF) { $env:PACK_REF } else { 'release' }
 $PackUrl = if ($env:PACK_URL) { $env:PACK_URL } else { "https://raw.githubusercontent.com/Retried/Youngwilcy-ModPack/$PackRef/pack.toml" }
 
 $BootstrapUrl = 'https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar'

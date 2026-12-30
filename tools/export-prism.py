@@ -2,7 +2,7 @@
 """Tworzy instancję Prism Launcher, która przy każdym starcie sama pobiera zmiany paczki.
 
 Użycie: python3 tools/export-prism.py PLIK.zip [GAŁĄŹ_LUB_TAG]
-Domyślnie instancja śledzi gałąź main. Nazwa instancji to nazwa pliku zip.
+Domyślnie instancja śledzi gałąź release, czyli wydane wersje. Nazwa instancji to nazwa pliku zip.
 
 W pliku zip są tylko ustawienia instancji i packwiz-installer (licencja MIT).
 Mody i konfigurację pobiera on z listy w repozytorium przed startem gry.
@@ -43,7 +43,7 @@ def main():
     if len(sys.argv) not in (2, 3):
         sys.exit(__doc__)
     target = Path(sys.argv[1]).resolve()
-    ref = sys.argv[2] if len(sys.argv) == 3 else "main"
+    ref = sys.argv[2] if len(sys.argv) == 3 else "release"
     if not re.fullmatch(r"[A-Za-z0-9._/+-]+", ref):
         sys.exit(f"Niedozwolona nazwa gałęzi lub tagu: {ref}")
     root = Path(__file__).resolve().parent.parent

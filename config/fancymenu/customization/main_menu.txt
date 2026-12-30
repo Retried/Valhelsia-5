@@ -106,6 +106,33 @@ element {
 }
 
 element {
+  button_element_executable_block_identifier = 6b1f0c0e-51a7-4a53-9f0e-7d1c8a2b1001-1798668000001
+  [executable_block:6b1f0c0e-51a7-4a53-9f0e-7d1c8a2b1001-1798668000001][type:generic] = [executables:]
+  backgroundnormal = [source:local]kubejs\assets\custom-menu\textures\gui\transparent-button.png
+  backgroundhovered = [source:local]kubejs\assets\custom-menu\textures\gui\transparent-button.png
+  restartbackgroundanimations = true
+  loopbackgroundanimations = true
+  hoverlabel = Youngwilcy ModPack 1.0
+  label = Youngwilcy ModPack 1.0
+  element_type = custom_button
+  instance_identifier = 6b1f0c0e-51a7-4a53-9f0e-7d1c8a2b10021798668000002
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in = false
+  fade_in_speed = 1.0
+  anchor_point = bottom-right
+  x = -126
+  y = -46
+  width = 126
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 6b1f0c0e-51a7-4a53-9f0e-7d1c8a2b1003-1798668000003
+  [loading_requirement_container_meta:6b1f0c0e-51a7-4a53-9f0e-7d1c8a2b1003-1798668000003] = [groups:][instances:]
+}
+
+element {
   button_element_executable_block_identifier = 308c0df7-f2be-4419-9305-37b833560600-1707574719559
   [executable_action_instance:00a19a45-cfc3-4d89-b63b-231b4a0cb263-1707574719559][action_type:openlink] = https://www.curseforge.com/minecraft/modpacks/valhelsia-5
   [executable_block:308c0df7-f2be-4419-9305-37b833560600-1707574719559][type:generic] = [executables:00a19a45-cfc3-4d89-b63b-231b4a0cb263-1707574719559;]
