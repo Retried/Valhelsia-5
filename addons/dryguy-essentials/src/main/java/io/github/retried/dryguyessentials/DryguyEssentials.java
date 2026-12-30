@@ -5,6 +5,7 @@ import io.github.retried.dryguyessentials.dreamsdesires.InvertedTools;
 import io.github.retried.dryguyessentials.dynamicmodels.DynamicModels;
 import io.github.retried.dryguyessentials.malumsigns.MalumSigns;
 import io.github.retried.dryguyessentials.oldplants.OldPlantNames;
+import io.github.retried.dryguyessentials.oldstructures.OldStructures;
 import io.github.retried.dryguyessentials.oldworld.OldWorldFix;
 import io.github.retried.dryguyessentials.spawner.SpawnerFix;
 import io.github.retried.dryguyessentials.vividcolors.VividColors;
@@ -38,6 +39,9 @@ public final class DryguyEssentials {
         }
         if (Fix.OLD_PLANTS.isActive()) {
             new OldPlantNames();
+        }
+        if (Fix.OLD_STRUCTURES.isActive()) {
+            new OldStructures();
         }
         if (Fix.OLD_WORLD.isActive()) {
             new OldWorldFix();

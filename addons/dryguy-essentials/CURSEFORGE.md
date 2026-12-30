@@ -13,6 +13,7 @@ Unofficial fixes for modded Minecraft 1.19.2 on Forge, collected in one mod. Eac
 
 - Closed worlds and reloaded models no longer stay in memory (Citadel, Alex's Mobs, Tetra, Eureka and others). Create 0.5.1 trains no longer collect useless data.
 - Reopening a world with Applied Energistics 2 no longer hangs on the loading screen.
+- **ModernFix 5.28.3.** Structures that mods made for older versions of the game are converted in the background after the first world load. Before, the world froze for 1 to 2 seconds each time such a structure generated.
 - FancyMenu no longer crashes on buttons that are 0 or 1 pixel wide.
 - Client and server number the entity data added by mods in the same order, which stops "Invalid entity data item type" errors.
 
