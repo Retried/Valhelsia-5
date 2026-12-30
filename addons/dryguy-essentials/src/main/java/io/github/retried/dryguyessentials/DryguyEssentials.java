@@ -2,6 +2,7 @@ package io.github.retried.dryguyessentials;
 
 import io.github.retried.dryguyessentials.backup.RunningBackups;
 import io.github.retried.dryguyessentials.dreamsdesires.InvertedTools;
+import io.github.retried.dryguyessentials.dynamicmodels.DynamicModels;
 import io.github.retried.dryguyessentials.oldplants.OldPlantNames;
 import io.github.retried.dryguyessentials.oldworld.OldWorldFix;
 import io.github.retried.dryguyessentials.spawner.SpawnerFix;
@@ -28,6 +29,9 @@ public final class DryguyEssentials {
         }
         if (Fix.DREAMS_DESIRES.isActive()) {
             InvertedTools.register();
+        }
+        if (Fix.DYNAMIC_MODELS.isActive() && FMLEnvironment.dist == Dist.CLIENT) {
+            DynamicModels.register();
         }
         if (Fix.OLD_PLANTS.isActive()) {
             new OldPlantNames();

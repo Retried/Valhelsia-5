@@ -17,6 +17,7 @@ public enum Fix {
     CROSSBOW(null, "immersive_aircraft"),
     DRAGON_FRUIT(null, "atmospheric"),
     DREAMS_DESIRES(null, "create_dd"),
+    DYNAMIC_MODELS(null, "modernfix"),
     EFFORTLESS_BUILDING("effortlessbuildingfix", "effortlessbuilding"),
     ENTITY_DATA("entitydataorder"),
     ESTROGEN(null, "estrogen"),

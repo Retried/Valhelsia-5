@@ -376,3 +376,24 @@ mandatory = false
 versionRange = "[4.1.1,4.1.2)"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.dryguy_essentials]]
+modId = "modernfix"
+mandatory = false
+versionRange = "[5.28.3+mc1.19.2]"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.dryguy_essentials]]
+modId = "connectedness"
+mandatory = false
+versionRange = "[2.0.1a]"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.dryguy_essentials]]
+modId = "snowrealmagic"
+mandatory = false
+versionRange = "[6.5.4]"
+ordering = "AFTER"
+side = "CLIENT"

@@ -12,6 +12,7 @@ Własny mod paczki dla Minecraft 1.19.2 i Forge. Zbiera w jednym pliku wszystkie
 | [Kolejność danych mobów](docs/entitydata.md) | klient i serwer tak samo numerują dane mobów | — | obie strony |
 | [Twilight Forest](docs/twilightforest.md) | poprawki i dwie zmiany walk z bossami z nowszych wersji | Twilight Forest 4.2.1518 | obie strony |
 | [Wycieki pamięci](docs/memoryleak.md) | zamknięte światy i stare modele zwalniają pamięć, AE2 nie zawiesza ponownego wejścia | części dla Create, AE2, Tetra i Eureka | obie strony |
+| [Dynamiczne modele](docs/dynamicmodels.md) | opcja ModernFix, która oszczędza pamięć, nie psuje łączonych tekstur, wind, maszyn AE2 i ośnieżonych roślin | ModernFix 5.28.3, Connectedness 2.0.1a, Snow! Real Magic! 6.5.4 | gracz |
 | [Kopie zapasowe](docs/backup.md) | przed kopią zapisują się wszystkie zmienione chunki, a kopia w toku nie trzyma w pamięci zamkniętego świata | Simple Backups 2.1.15 | świat |
 | [Spawnery i forceload](docs/spawner.md) | farmy na forceloadowanych chunkach działają bez gracza, limit 100 mobów | Open Parties and Claims 0.34.x | świat |
 | [Powietrze na orbicie](docs/orbitair.md) | na stacjach kosmicznych zawsze jest powietrze | Ad Astra 1.12.x od 1.12.7 | świat |

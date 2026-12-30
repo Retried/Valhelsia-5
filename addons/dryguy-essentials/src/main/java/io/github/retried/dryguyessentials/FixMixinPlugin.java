@@ -1,5 +1,6 @@
 package io.github.retried.dryguyessentials;
 
+import io.github.retried.dryguyessentials.dynamicmodels.DynamicModels;
 import io.github.retried.dryguyessentials.malumparticles.ParticleTypes;
 import java.util.List;
 import java.util.Map;
@@ -16,6 +17,10 @@ public class FixMixinPlugin implements IMixinConfigPlugin {
             Map.entry("CraftingCalculationMixin", "ae2"),
             Map.entry("TickHandlerMixin", "ae2"),
             Map.entry("ScheduleRuntimeMixin", "create"),
+            Map.entry("ConnectedTexturesBakeryMixin", "connectedness"),
+            Map.entry("ConnectednessWarningMixin", "connectedness"),
+            Map.entry("CTMPropertiesLoaderAccessor", "connectedness"),
+            Map.entry("ModelBakeryHelpersMixin", "connectedness"),
             Map.entry("ModularModelLoaderInvoker", "tetra"),
             Map.entry("BackpackBehaviourMixin", "sophisticatedbackpacks"),
             Map.entry("CompactingHandlerMixin", "storagedrawers"),
@@ -26,18 +31,19 @@ public class FixMixinPlugin implements IMixinConfigPlugin {
             Map.entry("MultiblockAwareGuiContainerMixin", "immersivepetroleum"),
             Map.entry("StorageInventoryMixin", "engineersdecor"));
 
-    private boolean active;
+    private Fix fix;
 
     @Override
     public void onLoad(String mixinPackage) {
         String fixPackage = mixinPackage.substring(0, mixinPackage.lastIndexOf('.'));
-        active = Fix.ofPackage(fixPackage.substring(fixPackage.lastIndexOf('.') + 1)).isActive();
+        fix = Fix.ofPackage(fixPackage.substring(fixPackage.lastIndexOf('.') + 1));
     }
 
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
         String extraMod = EXTRA_MODS.get(mixinClassName.substring(mixinClassName.lastIndexOf('.') + 1));
-        return active && (extraMod == null || Fix.isLoaded(extraMod));
+        return fix.isActive() && (extraMod == null || Fix.isLoaded(extraMod))
+                && (fix != Fix.DYNAMIC_MODELS || DynamicModels.isEnabled());
     }
 
     @Override
