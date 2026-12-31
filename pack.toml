@@ -1,12 +1,12 @@
 name = "Youngwilcy ModPack"
-version = "0.1.0-beta"
+version = "1.0"
 description = "Na podstawie paczki Valhelsia 5 autorstwa ValhelsiaTeam."
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "1b30f60863b0d5014dc461e95bd69db74580816fb9c6d1469e76a2220e4b85ce"
+hash = "95011343c998ec36e6991aa2c3a0130e1792bca0abb2b7859d7e37d3929a2c50"
 
 [versions]
 forge = "43.5.2"

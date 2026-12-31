@@ -2,7 +2,7 @@
 
 [English](auto-update.md) | **Polski**
 
-Instancja z `tools/export-prism.py` przy każdym starcie porównuje się z listą modów w tym repozytorium i pobiera tylko to, co się zmieniło. Nie trzeba importować nowego pliku po każdej zmianie. Działa w Prism Launcher, a w aplikacji CurseForge nie.
+Instancja z `tools/export-prism.py` przy każdym starcie porównuje się z wydaną wersją paczki w tym repozytorium i pobiera tylko to, co się zmieniło. Nie trzeba importować nowego pliku po każdej zmianie. Działa w Prism Launcher, a w aplikacji CurseForge nie.
 
 ## Instalacja
 
@@ -30,4 +30,6 @@ Nowy plik oznaczysz, dopisując `preserve = true` pod jego wpisem w `index.toml`
 python3 tools/export-prism.py "Nazwa instancji.zip" [gałąź lub tag]
 ```
 
-Domyślnie instancja śledzi `main`, więc dostaje każdą scaloną zmianę przy następnym starcie. **Serwer sam się nie aktualizuje.** Kto uruchomi grę po scaleniu zmiany w modach, może nie wejść na serwer, dopóki nie uruchomisz na nim `update.bat`. Dlatego graczom daj instancję śledzącą osobną gałąź i przesuwaj tę gałąź razem z aktualizacją serwera (`PACK_REF`).
+Domyślnie instancja śledzi gałąź `release`, tak samo jak skrypty serwera. Zmiany z `main` trafiają do graczy dopiero po [wydaniu wersji](release.pl.md). Do testów utwórz instancję śledzącą `main`: podaj `main` jako drugi argument.
+
+Nazwy pliku zip nie zmieniaj między wersjami i nie dodawaj do niej numeru, bo Prism rozpoznaje po niej tę samą instancję.

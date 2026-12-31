@@ -6,8 +6,8 @@ cd "$(dirname "$0")"
 
 # Java 17. Możesz podać pełną ścieżkę, np. /usr/lib/jvm/java-17-openjdk-amd64/bin/java
 JAVA="${JAVA:-java}"
-# Wersja paczki: gałąź, tag albo commit. Musi odpowiadać wersji, którą mają gracze.
-PACK_REF="${PACK_REF:-main}"
+# Wersja paczki: gałąź, tag albo commit. Gałąź release to wersja wydana graczom. Musi odpowiadać wersji, którą mają gracze.
+PACK_REF="${PACK_REF:-release}"
 PACK_URL="${PACK_URL:-https://raw.githubusercontent.com/Retried/Youngwilcy-ModPack/$PACK_REF/pack.toml}"
 
 BOOTSTRAP_URL="https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"

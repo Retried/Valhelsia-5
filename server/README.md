@@ -41,9 +41,9 @@ The server and the players must have the same version of the pack, so the server
 
 1. Stop the server and back up the `world` folder.
 2. Run `update.bat` or `./update.sh`. The script removes mods that were taken off the list and replaces only what has changed. If it names a mod it cannot download, put that file in `mods` and run the script again.
-3. Start the server and give players the pack file from the same version.
+3. Start the server. Players get the same version the next time they start the game.
 
-By default the script uses the newest version from the `main` branch. To choose a specific version, set the `PACK_REF` variable to a tag or commit: `PACK_REF=<commit> ./update.sh`.
+By default the script uses the version released to players, from the `release` branch ([how to release a version](https://github.com/Retried/Youngwilcy-ModPack/blob/main/docs/release.md)). A server set up before version 1.0 has older scripts that use `main`: replace its `update.sh` and `update.ps1` with the ones from this folder. To choose a specific version, set the `PACK_REF` variable to a tag or commit: `PACK_REF=<commit> ./update.sh`.
 
 An update may overwrite `config` files that are part of the pack. Keep settings meant only for this server in `world/serverconfig`, or write down what you change.
 
