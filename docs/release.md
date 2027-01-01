@@ -20,6 +20,8 @@ Changes go to `main` first. Players and the server take the pack from the `relea
 
 Players get the new version the next time they start the game. Do not send them a new zip file. Anyone who had the game open has to start it again.
 
+After the merge the version appears in [Releases](https://github.com/Retried/Youngwilcy-ModPack/releases/latest) on its own, with a file for players and a file for the server. This takes about a minute. You can edit the description on the release page afterwards. The automation never touches a release that already exists, so a fix without a new number does not create a new release. The description template is `.github/release-notes.md`.
+
 The version number is shown in the corner of the main menu. Better Compatibility Checker also compares it with the server in the server list.
 
 ## Changes that skip `main`

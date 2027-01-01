@@ -20,6 +20,8 @@ Zmiany trafiają najpierw do `main`. Gracze i serwer biorą paczkę z gałęzi `
 
 Gracze dostaną nową wersję przy następnym starcie gry. Nie wysyłaj im nowego pliku zip. Kto miał włączoną grę, musi ją uruchomić ponownie.
 
+Po scaleniu wersja sama pojawia się w [Releases](https://github.com/Retried/Youngwilcy-ModPack/releases/latest), razem z plikiem dla gracza i plikiem serwera. Trwa to około minuty. Opis możesz potem zmienić na stronie wydania. Automat nie rusza wydania, które już istnieje, więc poprawka bez nowego numeru nie tworzy nowego wydania. Szablon opisu jest w `.github/release-notes.md`.
+
 Numer wersji widać w rogu menu głównego. Better Compatibility Checker porównuje go też z serwerem na liście serwerów.
 
 ## Zmiana bez przejścia przez `main`

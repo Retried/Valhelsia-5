@@ -1,0 +1,49 @@
+# Dodaje wydanie na GitHubie dla wersji, która jest na gałęzi release.
+# Jeśli wydanie z tym numerem już istnieje, niczego nie zmienia.
+name: GitHub Release
+
+on:
+  push:
+    branches: [release, main]
+    # Po zmianie na main też sprawdza tylko wersję z gałęzi release,
+    # więc dodanie tego pliku publikuje wersję, która nie miała jeszcze wydania.
+    paths: [pack.toml, .github/workflows/release.yml]
+  pull_request:
+    paths: ['.github/**', 'tools/github-release.sh', 'tools/export-prism.py', 'server/**']
+  workflow_dispatch:
+
+concurrency:
+  group: github-release-${{ github.event_name == 'pull_request' && github.ref || 'publish' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  # W pull requeście tylko buduje pliki, niczego nie publikuje.
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: tools/github-release.sh --dry-run
+
+  publish:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: release
+          path: released
+          persist-credentials: false
+      - run: tools/github-release.sh released
+        env:
+          GH_TOKEN: ${{ github.token }}
